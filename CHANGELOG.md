@@ -9,6 +9,8 @@ an old setting stops working). A release moves those lines under its version num
 
 ## Unreleased
 
+## 0.15.1 - 2026-11-28
+
 ### Fixed
 - A Lua error on the first load after installing ("Usage: SaveBindings"), from the addon giving the frozen tooltip its Ctrl+F key before the game had loaded the player's key bindings. The key is now lent for the session and the addon never writes your key bindings: nothing of yours can change, and the game's Keybindings page shows the freeze binding with no key unless you set one.
 - Action bars that stopped working in combat, and a vendor that refused to sell, after the Professions window (or another window with popup dictionary text in it) had been open. The addon kept a note on its own popup dictionary frames that the game's layout code also reads, and the game then treated its own windows as changed by an addon until a reload. The addon now keeps all of its notes in its own tables.
