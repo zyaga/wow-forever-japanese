@@ -466,6 +466,12 @@ describe("name widgets", function()
       assert.are.equal("60 | Thrall", fs:GetText())
     end)
 
+    it("takes a name right after a colour code as a whole word, the code kept", function()
+      fs.text = "|cffff0000Thrall|r"
+      assert.are.equal(1, WFJ.NameLabels.around("spec", "plate", fs, "Thrall"))
+      assert.are.equal("|cffff0000スロール|r", fs:GetText())
+    end)
+
     it("leaves a text without the name, a name with no Japanese and a hidden text as written", function()
       for _, case in ipairs({ { "60 | Hogger", "Thrall" }, { "Nobody Known", "Nobody Known" }, { "", "Thrall" },
         { "Thrallmar", "Thrall" } }) do -- a name only as a whole word
@@ -481,7 +487,7 @@ describe("name widgets", function()
   end)
 
   -- The line under a creature's name on another addon's plate: its title, alone or in angle brackets.
-  describe("a list name alone or in angle brackets", function()
+  describe("a list name in angle brackets", function()
     it("shows the name in Japanese with the brackets kept", function()
       fs.text = "<Thrall>"
       assert.are.equal(1, WFJ.NameLabels.bracketed("spec", "title", fs))
@@ -489,13 +495,10 @@ describe("name widgets", function()
       hold(true)
       assert.are.equal("<Thrall>", fs:GetText())
       hold(false)
-      fs.text = "Elwynn Forest"
-      assert.are.equal(1, WFJ.NameLabels.bracketed("spec", "title", fs))
-      assert.are.equal("エルウィン・フォレスト", fs:GetText())
     end)
 
     it("leaves anything else as written", function()
-      for _, text in ipairs({ "<Nobody Known>", "Thrall's <Guild>", "<|cffffffffThrall|r>", "100%" }) do
+      for _, text in ipairs({ "<Nobody Known>", "Thrall's <Guild>", "<|cffffffffThrall|r>", "100%", "Thrall" }) do
         fs.text = text
         assert.are.equal(0, WFJ.NameLabels.bracketed("spec", "title", fs))
         assert.are.equal(text, fs:GetText())

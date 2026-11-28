@@ -25,10 +25,10 @@
 --     whose text the game names takes this: a colon in any other text joins nothing.
 --   NameLabels.around(surface, recKey, widget, name[, area]) → the same for another addon's text that holds `name`
 --     (the unit it shows) anywhere in it, what is around the name kept byte for byte. The caller has checked the
---     unit is a creature's. The name counts only as a whole word ("Wolf" is in "12 | Wolf", not in
---     "Wolfhound"). NameLabels.contains(text, name) → whether it is there, writing nothing.
---   NameLabels.bracketed(surface, recKey, widget[, area]) → the same for a text that is one name, alone or in angle
---     brackets ("<Guild Master>", the title line another addon writes under a creature's name), brackets kept.
+--     unit is a creature's. The name counts only as a whole word ("Wolf" is in "12 | Wolf" and in
+--     "|cffff0000Wolf|r", not in "Wolfhound"). NameLabels.contains(text, name) → whether it is there, writing nothing.
+--   NameLabels.bracketed(surface, recKey, widget[, area]) → the same for a text that is one name in angle brackets
+--     ("<Guild Master>", the title line another addon writes under a creature's name), brackets kept.
 --     NameLabels.bracketedName(text) → that name, or nil, writing nothing.
 --   NameLabels.unit(surface, recKey, widget, unit[, area]) → the same for a unit's name; a player's is never touched
 --   NameLabels.title(surface, frame[, recKey[, unit]]) → the same for a window whose title bar is its NPC's name
@@ -222,7 +222,11 @@ local function wordAt(text, name)
   while true do
     local at, stop = text:find(name, from, true)
     if not at then return nil end
-    if not text:sub(at - 1, at - 1):find("%w") and not text:sub(stop + 1, stop + 1):find("%w") then return at, stop end
+    -- a colour code right before the name ends in a hex digit, and is no part of a word
+    local opens = at > 10 and text:sub(at - 10, at - 1):find("^|c%x%x%x%x%x%x%x%x$") ~= nil
+    if (opens or not text:sub(at - 1, at - 1):find("%w")) and not text:sub(stop + 1, stop + 1):find("%w") then
+      return at, stop
+    end
     from = at + 1
   end
 end
@@ -240,16 +244,15 @@ function NameLabels.around(surface, recKey, widget, name, area)
   return WFJ.Perf.call(surface, parts, surface, recKey, widget, area, nil, split)
 end
 
--- bracketed: a text that is one name, alone or in angle brackets (the title line another addon writes under a
--- creature's name, "<Guild Master>")
+-- bracketed: a text that is one name in angle brackets (the title line another addon writes under a creature's name,
+-- "<Guild Master>")
 local function bracketedParts(en)
   local inner = en:match("^<(.+)>$")
   if inner and not inner:find("[|<>]") and WFJ.Names.item(inner) then return inner, "<", ">" end
-  if not en:find("[|<>]") and WFJ.Names.item(en) then return en, nil, nil end
   return nil
 end
 
--- → the name a text is, alone or in angle brackets, or nil (a caller choosing which texts to follow)
+-- → the name a text holds in angle brackets, or nil (a caller choosing which texts to follow)
 function NameLabels.bracketedName(text)
   if type(text) ~= "string" or secret(text) then return nil end
   return (bracketedParts(text))

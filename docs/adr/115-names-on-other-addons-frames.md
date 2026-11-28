@@ -26,21 +26,27 @@ in game on Forever showed NPC names and titles in katakana over their heads and 
 
 ## Decision
 
-1. **Nameplates are followed generically.** `UI/OtherAddonNames` looks at a nameplate a frame after
-   `NAME_PLATE_UNIT_ADDED`, and at the target's and the pointed-at unit's plate after `PLAYER_TARGET_CHANGED` and
-   `UPDATE_MOUSEOVER_UNIT` (an addon may draw a friendly NPC's name only then). Every FontString under the client's
-   nameplate frame, outside the client's own `UnitFrame` (which `UI/UnitFrames` writes), down to six frames deep,
-   that holds the unit's English name, or that is a title from the name list alone or in angle brackets, is followed.
-   No addon is named: any addon that draws its plate under the client's nameplate is covered the same way.
+1. **Nameplates are followed generically.** `UI/OtherAddonNames` looks at a nameplate after `NAME_PLATE_UNIT_ADDED`
+   and `UNIT_NAME_UPDATE` (a name the server sends late), and at the target's and the pointed-at unit's plate after
+   `PLAYER_TARGET_CHANGED` and `UPDATE_MOUSEOVER_UNIT` (an addon may draw a friendly NPC's name only then). The looks
+   are queued for the next frame, each once, at most four per frame, so a crowd of plates is spread over frames. Every
+   shown FontString under the client's nameplate frame, outside the client's own `UnitFrame` (which `UI/UnitFrames`
+   writes), down to six frames deep, that holds the unit's English name as a whole word, or that is a title from the
+   name list in angle brackets, is followed. Only shown texts: the client releases a plate's `UnitFrame` hidden, still
+   a child of the plate, with the last name in it. With names off nothing is followed; choosing Japanese names looks
+   at every plate again. No addon is named: any addon that draws its plate under the client's nameplate should be
+   covered the same way (seen in game with Ellesmere UI).
 2. **Unit frames are a list per addon.** `OtherAddonNames.FRAMES` names Ellesmere UI's nine unit frames (target,
    focus, target-of-target, focus-target, boss 1 to 5). The unit is read from the frame's secure `unit` attribute,
    which every unit button built on the client's secure template carries. They are looked at after
-   `PLAYER_TARGET_CHANGED`, `PLAYER_FOCUS_CHANGED` and `INSTANCE_ENCOUNTER_ENGAGE_UNIT`.
+   `PLAYER_TARGET_CHANGED`, `PLAYER_FOCUS_CHANGED`, `INSTANCE_ENCOUNTER_ENGAGE_UNIT` and `UNIT_TARGET` for the target
+   and the focus (their target-of-target frames show someone else then).
 3. **Following a text is a post-hook on that widget.** `SetText` and `SetFormattedText` are hooked with
    `hooksecurefunc` on that one FontString, so the other addon's code runs first and untouched
    ([ADR-009](009-surfaces-post-hook-the-writer.md)). After each of its writes, the name inside the text shows its
    Japanese through `UI/NameLabels` (`NameLabels.around` for a text that holds the name, `NameLabels.bracketed` for a
-   title), what the other addon wrote around it (a level, colour codes, brackets) kept byte for byte. The unit is
+   title). A text is written only as what it was followed as, so another lone name on the plate (its target-of-target
+   line, which may be a player's) is never taken for a title. What the other addon wrote around it (a level, colour codes, brackets) kept byte for byte. The unit is
    found again at each write, from the nearest frame above the text that names one, so a pooled plate follows the
    unit it now shows. The addon's own write, and the English `UI/Render` puts back for the reveal key, do not fire it
    again.
@@ -53,7 +59,8 @@ in game on Forever showed NPC names and titles in katakana over their heads and 
    `UpdateFriendlyNameplateSystem`. Once per Ellesmere profile (a character may use any of its named
    profiles): the player's earlier value is kept in `WFJ_DB.euiFriendly[<profile name>].was`, and that record says the
    profile was asked. A player who turns the option off again keeps it off: there is
-   no second write while Japanese names stay on. Choosing English names puts the kept value back and clears both keys.
+   no second write while Japanese names stay on. Choosing English names puts the active profile's kept value back and
+   removes its record; another profile's is put back the next time that profile is active.
    The client refuses settings in a fight, so a write asked for in one waits for `PLAYER_REGEN_ENABLED`. It looks
    again a frame after each `PLAYER_ENTERING_WORLD`, after Ellesmere's own pass.
 6. **Nothing of the other addon is shipped, embedded or copied.** No dependency field names it. Ellesmere's members
@@ -78,7 +85,7 @@ in game on Forever showed NPC names and titles in katakana over their heads and 
 
 - With Japanese names chosen, creature names and titles on Ellesmere UI's nameplates and on its target, focus and boss
   frames show in katakana, with Ellesmere's level and colours kept. Other nameplate addons that draw under the
-  client's nameplate get the same.
+  client's nameplate should get the same; only Ellesmere UI has been seen in game.
 - Friendly NPCs get Ellesmere's plate, so their names over their heads are Japanese too. The option stays on after the
   player goes back to English names only if it was on before.
 - A name another addon shortens itself (Ellesmere's Name Format: initials, the first word, a character count) stays

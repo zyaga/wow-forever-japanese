@@ -101,7 +101,7 @@ local function applyNow(fs, rk)
   -- a text with no name the unit has (or no creature behind it) is dropped by NameLabels itself
   if followed[fs] == TITLE then
     local text = fs:GetText()
-    if not secret(text) and type(text) == "string" and text:sub(1, 1) == "<" and creatureName(unitOf(fs)) then
+    if not secret(text) and WFJ.NameLabels.bracketedName(text) and creatureName(unitOf(fs)) then
       WFJ.NameLabels.bracketed(SURFACE, rk, fs)
     else
       WFJ.SurfaceState.drop(SURFACE, rk)
@@ -139,7 +139,7 @@ end
 local function reason(text, name)
   if secret(text) or type(text) ~= "string" or text == "" then return nil end
   if WFJ.NameLabels.contains(text, name) then return NAME end
-  if text:sub(1, 1) == "<" and WFJ.NameLabels.bracketedName(text) then return TITLE end
+  if WFJ.NameLabels.bracketedName(text) then return TITLE end
   return nil
 end
 
@@ -192,7 +192,9 @@ end
 -- queued once, and a frame takes at most PER_FRAME of them, so a crowd of nameplates appearing at once (a zone-in,
 -- a city) is spread over frames instead of walked in one.
 local FRAMES_JOB = "frames"
-local MAX_PLATES = 40 -- nameplate tokens run nameplate1..nameplate40
+-- nameplate tokens run nameplate1..nameplate40 [unverified on Forever: the highest token the client hands out; a
+-- plate past it is still looked at on its own NAME_PLATE_UNIT_ADDED, only not when names are chosen]
+local MAX_PLATES = 40
 local PER_FRAME = 4
 local queued, order, scheduled = {}, {}, false
 local drain
@@ -213,10 +215,11 @@ drain = function()
     local job = table.remove(order, 1)
     if not job then break end
     queued[job] = nil
+    -- one look that fails never holds up the rest of the queue
     if job == FRAMES_JOB then
-      WFJ.Perf.call(SURFACE, OtherAddonNames.onFrames)
+      pcall(WFJ.Perf.call, SURFACE, OtherAddonNames.onFrames)
     else
-      WFJ.Perf.call(SURFACE, OtherAddonNames.onPlate, job)
+      pcall(WFJ.Perf.call, SURFACE, OtherAddonNames.onPlate, job)
     end
   end
   if #order > 0 and not scheduled then
@@ -233,9 +236,11 @@ function OtherAddonNames.init()
   started = true
   local events = CreateFrame("Frame")
   for _, event in ipairs({ "NAME_PLATE_UNIT_ADDED", "PLAYER_TARGET_CHANGED", "PLAYER_FOCUS_CHANGED",
-    "INSTANCE_ENCOUNTER_ENGAGE_UNIT", "UPDATE_MOUSEOVER_UNIT", "UNIT_TARGET", "UNIT_NAME_UPDATE" }) do
+    "INSTANCE_ENCOUNTER_ENGAGE_UNIT", "UPDATE_MOUSEOVER_UNIT", "UNIT_NAME_UPDATE" }) do
     events:RegisterEvent(event)
   end
+  -- only the target's and the focus's: every nameplate's unit fires it too, all fight long
+  events:RegisterUnitEvent("UNIT_TARGET", "target", "focus")
   -- names chosen while plates are up: every plate and frame is looked at again (with names off nothing is followed)
   WFJ.State.on("names", function(on)
     if not on then return end
