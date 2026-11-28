@@ -179,3 +179,21 @@ so closing a window with Esc leaves nothing of the addon's on the window.
 Rules other addons follow that do not apply here, checked against the code: the addon forwards no click to a client
 handler, hides no client panel in combat, uses no bottom-managed frame template, adds no handler to the game menu's
 Esc, reads no Edit Mode field, makes no item button, and embeds no library.
+
+## 11. The player's saved key bindings are the player's
+
+The game keeps one list of key bindings per account or per character and saves it to disk and to its servers. A
+save writes the whole list as it stands at that moment. On a first load the addon's code runs before the client has
+loaded that list: a save then is refused with a Lua error, or goes through and writes an empty list over the
+player's own, and no key works (both seen in game, [ADR-113](../adr/113-the-freeze-key-is-lent-never-saved.md)).
+
+| Rule | Why | Held by |
+| --- | --- | --- |
+| A key the addon gives itself is an override binding on its own frame, for the session. Only a key the player sets with a click is a saved binding | An override is never saved, so nothing of the player's can be lost, and disabling the addon gives the key back. The other addons that give themselves a key do the same | `UI/RevealBinding.lua`, `UI/TooltipFreeze.lua`; `tooltip_freeze_spec` checks that no `SetBinding` or `SaveBindings` is called |
+| Nothing about bindings is read or written before the client has said its saved bindings are in (`BINDINGS_LOADED`) and the player is in the world | Before that every key reads as free and the binding set is not one the client can save to | `TooltipFreeze.applyKey`; the first-load step of the frozen tooltip checklist |
+| A key is lent only while nothing of the player's is on it and the action has no key of the player's | The player's own binding always wins | `GetBindingAction` and `GetBindingKey`, which answer the saved bindings |
+| Every bindings event looks again, and gives the key back the moment the player binds it or sets their own | An override wins over a saved binding: kept on, it would silently break the key the player just chose | `Main.lua` on `UPDATE_BINDINGS` |
+| Nothing is written when the key wanted is the key already lent | The addon's own override write raises the same bindings event, so a blind rewrite would feed itself | `applyKey`; a test calls it three times and sees no write |
+| No binding change in combat: it waits for `PLAYER_REGEN_ENABLED` | The client refuses binding changes in combat. The key already in place keeps working | `InCombatLockdown` before every write |
+| A key the player sets is saved only into the set the client names (1, account, or 2, character), and only from a click | The client refuses any other set, and a save outside a click can land at a moment the list is not loaded | `KeyCapture.setToggle` |
+

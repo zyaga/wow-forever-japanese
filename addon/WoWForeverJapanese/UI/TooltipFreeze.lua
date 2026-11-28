@@ -264,30 +264,112 @@ function Freeze.toggle()
   end
 end
 
--- A key with no action is free only once the client has loaded the player's saved bindings: before that every
--- key reads as free, and binding one would take it from the player's own action for good. The client's own
--- frames read their keys on UPDATE_BINDINGS [verified: forever blizzard_actionbar/wowlabs/keybindreminder.lua:15,
--- :26; blizzard_actionbar/shared/actionbutton.lua:217, :994], so the offer waits for the first one
--- [unverified: that the first UPDATE_BINDINGS of a session follows the saved bindings' load; in-game check: a
--- fresh login on a character whose saved bindings hold Ctrl+F keeps that action].
-local bindingsIn = false
+-- The freeze key. The binding ships with no key, and the addon lends it Ctrl+F for the session as an override
+-- binding: nothing is written to the player's saved bindings, so nothing of theirs can be lost, and disabling the
+-- addon gives the key back. (It was first bound and saved, at the first UPDATE_BINDINGS of a first load. The client
+-- had not loaded the saved bindings by then: the save was refused with a Lua error, and where it went through it
+-- wrote the bindings as they stood, empty, over the player's own.)
+--   When: only once the client has said its saved bindings are in (BINDINGS_LOADED) and the player is in the world,
+--   the two events the client's own code waits for before it touches bindings at login [verified: forever
+--   blizzard_rpe_turnstrafe/blizzard_rpe_turnstrafe.lua:106; blizzard_apidocumentationgenerated/
+--   keybindingsdocumentation.lua:152-155]. Before that every key reads as free.
+--   Which key: Ctrl+F, and only while nothing is in its way: the player has given the binding no key of their own,
+--   Ctrl+F has no action of theirs (GetBindingAction without the override flag answers the saved bindings), and Ctrl
+--   is not the reveal key (holding it would show the English, and a copy made then takes no cards).
+--   Handing it back: every binding change is looked at again, so a player who binds Ctrl+F to something, or gives
+--   the binding a key, has theirs at once. An override binding wins over a saved one, so this is not optional.
+--   The addon's own override write raises UPDATE_BINDINGS too: nothing is written when the key wanted is the key
+--   lent, which is what ends that loop.
+--   Combat: override bindings cannot be set or cleared in combat; the change waits for PLAYER_REGEN_ENABLED, and
+--   the key already lent keeps working until then.
+local KEY_NAMESPACE = "freezekey"
+local KEY_API = {
+  inCombat = { "InCombatLockdown" },
+  clearOverrides = { "ClearOverrideBindings" },
+  setOverride = { "SetOverrideBinding" },
+  bindingAction = { "GetBindingAction" },
+  bindingKey = { "GetBindingKey" },
+}
+for key, cands in pairs(KEY_API) do Compat.declare(KEY_NAMESPACE, key, cands) end
+Freeze.KEY_API = KEY_API
 
-function Freeze.bindingsLoaded(db)
-  bindingsIn = true
-  Freeze.offerKey(db)
+local function keyApi(key)
+  for _, name in ipairs(KEY_API[key]) do
+    local fn = Compat.resolve(name)
+    if type(fn) == "function" then return fn end
+  end
+  return nil
 end
 
--- The binding's first key, offered once per account: bound only when the binding has no key and nothing is on the
--- key. `db` (the saved settings table) remembers that the offer was made, whichever way it went; an offer that
--- could not be decided (combat) is made again.
-function Freeze.offerKey(db)
-  if not bindingsIn or type(db) ~= "table" or db.freezeKeyOffered then return end
-  -- With Ctrl as the reveal key, holding Ctrl for this chord would show the English, and a copy made then takes
-  -- no cards: no offer while that is so.
+local bindingsIn, inWorld = false, false
+local keyOwner
+Freeze.lent = nil -- the key lent now, or nil
+Freeze.keyPending = false -- a change that waits for combat to end
+-- "waiting" (the client has not loaded the bindings yet) | "lent" | "none" | "queued" | "unavailable"
+Freeze.keyState = "waiting"
+
+-- The key the binding should be lent now, or nil.
+local function wanted()
+  local action, key = keyApi("bindingAction"), keyApi("bindingKey")
+  if key(WFJ.KeyCapture.FREEZE) then return nil end -- the player's own key
+  local held = action(FIRST_KEY)
+  if type(held) == "string" and held ~= "" then return nil end -- Ctrl+F is theirs
   local reveal = WFJ.Settings.get("modifier")
-  if type(reveal) == "string" and reveal:lower():find("ctrl", 1, true) then return end
-  if WFJ.KeyCapture.offerDefault(WFJ.KeyCapture.FREEZE, FIRST_KEY) then db.freezeKeyOffered = true end
+  if type(reveal) == "string" and reveal:lower():find("ctrl", 1, true) then return nil end
+  return FIRST_KEY
 end
+
+-- Lends the key, takes it back, or leaves it, as things stand now. → Freeze.keyState
+function Freeze.applyKey()
+  if not (bindingsIn and inWorld) then return Freeze.keyState end
+  local inCombat, clear, set = keyApi("inCombat"), keyApi("clearOverrides"), keyApi("setOverride")
+  if not (inCombat and clear and set and keyApi("bindingAction") and keyApi("bindingKey")) then
+    Freeze.keyPending, Freeze.keyState = false, "unavailable"
+    return Freeze.keyState
+  end
+  local key = wanted()
+  if key == Freeze.lent then
+    Freeze.keyPending, Freeze.keyState = false, key and "lent" or "none"
+    return Freeze.keyState
+  end
+  if inCombat() then
+    Freeze.keyPending, Freeze.keyState = true, "queued"
+    return Freeze.keyState
+  end
+  if not keyOwner then keyOwner = CreateFrame("Frame") end
+  Freeze.keyPending = false
+  Freeze.lent = key -- before the write: the write raises UPDATE_BINDINGS, which comes back here
+  clear(keyOwner)
+  if key then set(keyOwner, false, key, WFJ.KeyCapture.FREEZE) end
+  Freeze.keyState = key and "lent" or "none"
+  return Freeze.keyState
+end
+
+-- BINDINGS_LOADED: the client's saved bindings are in.
+function Freeze.bindingsLoaded()
+  bindingsIn = true
+  return Freeze.applyKey()
+end
+
+-- PLAYER_ENTERING_WORLD at a login or a reload.
+function Freeze.enteredWorld()
+  inWorld = true
+  return Freeze.applyKey()
+end
+
+-- PLAYER_REGEN_ENABLED: a change that waited for combat to end.
+function Freeze.flushKey()
+  if not Freeze.keyPending then return false end
+  Freeze.applyKey()
+  return true
+end
+
+-- The key that freezes a tooltip now: the player's own, else the one lent. → key | nil
+function Freeze.key()
+  return WFJ.KeyCapture.keyOf(WFJ.KeyCapture.FREEZE) or Freeze.lent
+end
+
+WFJ.State.on("revealKey", function() Freeze.applyKey() end)
 
 -- A copy made while Japanese showed keeps its text, but its cards follow what the screen shows now: gone while
 -- English shows or translation is off, back when the Japanese is.

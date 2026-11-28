@@ -638,6 +638,7 @@ local function onEvent(self, event, name, ...)
       self:RegisterEvent("PLAYER_REGEN_DISABLED")
       self:RegisterEvent("PLAYER_REGEN_ENABLED")
       self:RegisterEvent("UPDATE_BINDINGS")
+      self:RegisterEvent("BINDINGS_LOADED")
       self:RegisterEvent("PLAYER_LOGOUT")
       for _, blocked in ipairs(WFJ.Diag.BLOCK_EVENTS) do self:RegisterEvent(blocked) end
     else
@@ -654,9 +655,12 @@ local function onEvent(self, event, name, ...)
   elseif event == "ADDON_ACTION_BLOCKED" or event == "ADDON_ACTION_FORBIDDEN" then
     local entry = WFJ.Diag.onBlocked(event, name, ..., ADDON)
     if entry then WFJ.TaintWatch.onBlocked(entry) end
+  elseif event == "BINDINGS_LOADED" then
+    step("freezekey", WFJ.TooltipFreeze.bindingsLoaded) -- the client's saved bindings are in
+    WFJ.IntroWindow.bindingsChanged()
   elseif event == "UPDATE_BINDINGS" then
-    WFJ.TooltipFreeze.bindingsLoaded(WFJ_DB) -- the frozen tooltip's first key, once the saved bindings are in
-    WFJ.IntroWindow.bindingsChanged() -- the welcome window names the freeze key as it is bound now
+    step("freezekey", WFJ.TooltipFreeze.applyKey) -- the key lent to the frozen tooltip is the player's to take
+    WFJ.IntroWindow.bindingsChanged() -- the welcome window names the freeze key as it is now
   elseif event == "PLAYER_REGEN_DISABLED" then
     WFJ.Options.setCombat(true)
     WFJ.StudyWindow.setCombat(true)
@@ -667,8 +671,8 @@ local function onEvent(self, event, name, ...)
     WFJ.ChatUnlisted.flush() -- chat lines that waited for combat to end
     WFJ.Options.setCombat(false)
     WFJ.StudyWindow.setCombat(false)
-    -- an offer a login in combat could not make; last and guarded, so a fault in it costs nothing above
-    step("freezekey", function() WFJ.TooltipFreeze.offerKey(WFJ_DB) end)
+    -- a change of the lent freeze key that waited for combat to end; last and guarded
+    step("freezekey", WFJ.TooltipFreeze.flushKey)
   elseif event == "PLAYER_LOGOUT" then
     WFJ.VoicePlayer.stop() -- the dialog channel is saved with the logout: put it back first
     WFJ.VoiceErrors.restore() -- and the error speech
@@ -693,7 +697,7 @@ local function onEvent(self, event, name, ...)
     local isLogin, isReload = name, ... -- PLAYER_ENTERING_WORLD(isInitialLogin, isReloadingUi)
     if isLogin or isReload then
       WFJ.RevealBinding.apply() -- again once bindings are loaded
-      step("freezekey", function() WFJ.TooltipFreeze.offerKey(WFJ_DB) end) -- once per account
+      step("freezekey", WFJ.TooltipFreeze.enteredWorld)
     end
     WFJ.Modifier.refresh()
     local disclosed = WFJ.Collector.disclose() -- once per dump, after the chat frame is up
