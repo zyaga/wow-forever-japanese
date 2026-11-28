@@ -1,4 +1,4 @@
--- Core/Perf: per-frame timing of the addon's write paths, the slow-frame log, the session report and the trail.
+-- Core/Perf: per-frame timing of the addon's write paths, the slow-frame log and the session report.
 local H = require("tests.lua.spec.helpers")
 
 local function fresh()
@@ -8,9 +8,9 @@ local function fresh()
   ns.Diag.setDeps({ now = function() return 1 end, mem = function() return 0 end,
     clock = function() return "2026-11-07 17:00:00" end, print = function() end })
   local db = ns.Diag.load(nil)
-  local w = { ms = 0, kb = 100, frame = 1, trail = {} }
+  local w = { ms = 0, kb = 100, frame = 1 }
   ns.Perf.setDeps({ clock = function() return w.ms end, mem = function(what) return what == "count" and w.kb end,
-    frame = function() return w.frame end, trail = function(label) w.trail[#w.trail + 1] = label end })
+    frame = function() return w.frame end })
   return ns.Perf, db, w
 end
 
@@ -86,42 +86,11 @@ describe("Core/Perf", function()
     assert.are.same({}, P.report(10))
   end)
 
-  it("hands each finished frame's labels to the trail as one line, in the order they ran", function()
-    local P, _, w = fresh()
-    call(P, w, "items", 1)
-    call(P, w, "quest", 1)
-    call(P, w, "items", 1)
-    assert.are.same({}, w.trail) -- the frame is still running
-    w.frame = 2
-    call(P, w, "items", 1)
-    w.frame = 3
-    call(P, w, "items", 1)
-    P.flush() -- the taint watch reads the ring: the frame so far goes in too
-    assert.are.same({ "items quest", "items", "items" }, w.trail)
-    P.flush()
-    assert.are.equal(3, #w.trail) -- nothing timed since
-  end)
-
   it("the session's totals as one line for the log: label calls ms longest kb", function()
     local P, _, w = fresh()
     call(P, w, "b", 5, 30)
     call(P, w, "a", 1)
     assert.are.equal("b 1 5.0 5.0 30 | a 1 1.0 1.0 0", P.summary(10))
-  end)
-
-  it("keeps the idle.* labels out of the trail, in the totals; a frame of idle work alone adds no line", function()
-    local P, _, w = fresh()
-    call(P, w, "idle.watch.event", 1)
-    call(P, w, "items", 1)
-    w.frame = 2
-    call(P, w, "idle.textwatch", 1)
-    w.frame = 3
-    call(P, w, "items", 1)
-    P.flush()
-    assert.are.same({ "items", "items" }, w.trail)
-    local labels = {}
-    for _, r in ipairs(P.report(10)) do labels[r.label] = r.calls end
-    assert.are.same({ 1, 1 }, { labels["idle.watch.event"], labels["idle.textwatch"] })
   end)
 
   it("switched off, nothing is timed or kept; switched on again, it times again", function()

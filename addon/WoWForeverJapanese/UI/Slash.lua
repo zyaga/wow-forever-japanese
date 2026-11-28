@@ -23,7 +23,6 @@
 --   /wfj version              the addon, normalization and Lua versions
 --   /wfj bug                  the report window (a bug, with the addon's own Lua errors, or an idea)
 --   /wfj log [<n>]            the problem log's last n entries, then how many Lua errors it holds
---   /wfj taint                the taint scan into the problem log (UI/TaintWatch)
 --   /wfj perf [n|reset|off|on]  the n (10) slowest timed passes and counts this session (Core/Perf), clear them,
 --                             or switch the timing off and on for the session
 --   /wfj collector [on|off|status|path|clear|send [all]]   the English collector; other words fall through to
@@ -567,11 +566,6 @@ function Slash.handle(msg)
     say("perf: the addon's slowest passes this session (calls, total ms, longest ms, KB made)")
     for _, r in ipairs(rows) do say("  %s  %d  %.1f  %.1f  %d", r.label, r.calls, r.ms, r.max, r.kb or 0) end
     return
-  end
-  if lower == "taint" then -- the taint scan (UI/TaintWatch): fields and globals this addon's taint reached, to the log
-    local fields, globals = WFJ.TaintWatch.scan("slash")
-    return say("taint: %d tainted fields, %d globals of this addon; /reload saves them, /wfj log shows them", fields,
-      globals)
   end
   if lower == "collector" and Slash.collector(words[2] and words[2]:lower(), words[3] and words[3]:lower()) then
     return

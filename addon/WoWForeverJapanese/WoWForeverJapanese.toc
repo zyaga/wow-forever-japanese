@@ -3105,7 +3105,6 @@ UI\Labels.lua
 UI\NameLabels.lua
 UI\NamePlateSetting.lua
 UI\TextWatch.lua
-UI\TaintWatch.lua
 UI\HtmlText.lua
 UI\PlayerText.lua
 UI\IconPicker.lua

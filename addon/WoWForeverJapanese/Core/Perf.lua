@@ -1,9 +1,8 @@
 -- Core/Perf.lua: how long the addon's write paths take, added up per label per frame, so a lag report comes with the
 -- surface that caused it (docs/systems/diagnostics.md). A label is a surface name or a tooltip pass, never game text.
--- Pure: the clock (milliseconds), collectgarbage (called with "count", KB), the frame stamp (constant within one frame)
--- and the trail are injected by Main; without a clock every call is a no-op. Nothing allocates per call, and nothing
--- runs on its own: a frame's totals are looked at when the first timed call of a later frame stops, or when the taint
--- watch asks for the trail (Perf.flush).
+-- Pure: the clock (milliseconds), collectgarbage (called with "count", KB) and the frame stamp (constant within one
+-- frame) are injected by Main; without a clock every call is a no-op. Nothing allocates per call, and nothing runs on
+-- its own: a frame's totals are looked at when the first timed call of a later frame stops (Perf.flush).
 local _, WFJ = ...
 local Perf = {}
 WFJ.Perf = Perf
@@ -14,8 +13,6 @@ local deps = {}
 local session = {} -- label → { calls, ms, max, kb }
 local frame = {} -- label → { ms, kb, calls } for the frame being counted (rows are reused, zeroed on flush)
 local ran = {} -- the labels with a row in use this frame, in the order they first ran
-local last = {} -- the previous flushed frame's labels, to tell a repeat of the same frame from a new one
-local lastLine
 local depth = {} -- label → open calls; only the outermost one counts, so a pass that calls itself counts once
 local opened = {} -- label → the frame its outermost call opened in
 local current
@@ -41,33 +38,8 @@ local function mem()
   return deps.mem and deps.mem("count") or 0
 end
 
--- The frame's line for the trail: its labels in order, the same string again for a frame that ran the same labels
--- (a hovered item refreshing), so the taint watch counts it in place instead of filling its ring. The idle.*
--- labels (the work that runs with no window: every event, every frame) stay out of it: they would put a line after
--- nearly every event and halve the ring's history. They stay in the totals and the slow log. → line | nil
-local shown = {}
-local function trailLine()
-  local n = 0
-  for i = 1, #ran do
-    if ran[i]:sub(1, 5) ~= "idle." then
-      n = n + 1
-      shown[n] = ran[i]
-    end
-  end
-  for i = #shown, n + 1, -1 do shown[i] = nil end
-  if n == 0 then return nil end
-  local same = n == #last
-  for i = 1, n do
-    if shown[i] ~= last[i] then same = false end
-    last[i] = shown[i]
-  end
-  for i = #last, n + 1, -1 do last[i] = nil end
-  if not same or not lastLine then lastLine = table.concat(shown, " ") end
-  return lastLine
-end
-
--- Looks at the frame counted so far: a label that took SLOW_MS or more in it is logged, the frame's labels go to the
--- trail, and the rows are zeroed for the next frame.
+-- Looks at the frame counted so far: a label that took SLOW_MS or more in it is logged, and the rows are zeroed for
+-- the next frame.
 local function logSlow(label, row)
   local ms, kb = math.floor(row.ms * 10 + 0.5) / 10, math.floor(row.kb + 0.5)
   local e = WFJ.Diag.log("slow", label, { ms = ms, kb = kb, calls = row.calls })
@@ -78,24 +50,14 @@ function Perf.flush()
   if #ran == 0 then return end
   for _, label in ipairs(ran) do
     local row = frame[label]
-    -- the log and the trail are diagnostics: a failure there must never reach the write that was timed
+    -- the log is diagnostics: a failure there must never reach the write that was timed
     if row.ms >= Perf.SLOW_MS and WFJ.Diag then pcall(logSlow, label, row) end
   end
-  local line = trailLine()
-  -- the rows are cleared before the trail runs: the trail writes the ring, which settles this frame again
   for i = #ran, 1, -1 do
     local row = frame[ran[i]]
     row.ms, row.kb, row.calls = 0, 0, 0
     ran[i] = nil
   end
-  if line and deps.trail then pcall(deps.trail, line) end
-end
-
--- A frame that has ended goes to the trail now, before anything else is written to the ring after it (the taint
--- watch calls this on every line it adds), so the ring keeps the order things ran in.
-function Perf.settle()
-  if #ran == 0 or not deps.frame then return end
-  if deps.frame() ~= current then Perf.flush() end
 end
 
 -- Opens a timed call of `label`. → the clock and memory at the start (nil when there is no clock)

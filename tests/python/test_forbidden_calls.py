@@ -29,8 +29,8 @@ FRAME_OWNERS = {"Main.lua", "UI/Options.lua", "UI/OptionsWidgets.lua", "UI/KeyCa
                 "UI/NamePlateSetting.lua",
                 # the tooltip trace window (/wfj debug tooltip)
                 "UI/Slash.lua",
-                # the text watch and the taint watch script only their own frame (an OnUpdate, an all-events ring)
-                "UI/TextWatch.lua", "UI/TaintWatch.lua",
+                # the text watch scripts only its own frame (an OnUpdate)
+                "UI/TextWatch.lua",
                 # the spellbook's labels: its own frame's OnUpdate and OnHide, never a spellbook frame's
                 "UI/SpellBookNames.lua",
                 # the professions page's labels: its own frame's OnUpdate and OnHide, never a spell button's

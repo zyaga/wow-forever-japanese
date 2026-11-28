@@ -169,8 +169,10 @@ exception for "a value nothing important reads": an entry in that list needs an 
 is never read on the way to anything else. The price is that the box keeps the scroll range it measured for the
 English, so `Labels.scrolling` draws a taller Japanese text smaller until it fits that range.
 
-When the game refuses an action because of the addon, the addon says so once in chat, and the bug report
-(`/wfj bug`) carries the first values of that session it found in its own name (`UI/TaintWatch.lua`).
+The addon carries no watcher for values written in its name and does not listen for the game's refused-action
+events. None of the other addons studied for these rules does: they keep clean by never making the write, and
+catching errors is BugGrabber's job. The reading is done by the window test, in the test addon only the maintainer
+runs ([ADR-114](../adr/114-no-taint-watcher-in-the-addon.md)).
 
 When a client window hides, the addon puts the client's text back from a `HookScript("OnHide", ...)` hook. That
 hook runs after the client's own handler and apart from it, and it writes only through the widget's plain `SetText`,

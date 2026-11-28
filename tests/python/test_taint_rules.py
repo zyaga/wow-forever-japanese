@@ -43,7 +43,6 @@ _DRIVER_NAMED = re.compile(r'"(?:ChatFrameUtil\.OpenChat|ChatFrame_OpenChat|Chat
                            r'|ChatEdit_ActivateChat|ChatEdit_InsertLink)"')
 # The files that may name such a call, each with its reason. A new line here is a decision.
 NAMED_FOR_A_HOOK = {
-    "TaintWatch.lua": "lists client calls to follow with a post-hook, never to call",
     "PhraseBook.lua": "opens the chat box with the clicked phrase typed. Measured in game: the open leaves four of "
                       "the client's chat values in the addon's name (the window test's `send` part lists them), and "
                       "a protected slash command typed afterwards still runs",

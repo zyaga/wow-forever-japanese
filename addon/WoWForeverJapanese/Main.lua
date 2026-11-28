@@ -279,14 +279,13 @@ function WFJ.OnLoad()
       clock = function()
         local clock = WFJ.Compat.resolve("date")
         return type(clock) == "function" and clock("%Y-%m-%d %H:%M:%S") or ""
-      end, print = print, stack = debugstack, inCombat = InCombatLockdown })
+      end, print = print })
     return WFJ.Diag.load(WFJ_Log)
   end) or WFJ_Log
   step("compat", function() WFJ.Compat.init(function(name) return _G[name] end) end)
-  -- the write paths' timing and the trail of our own passes in the taint watch's ring (Core/Perf)
+  -- the write paths' timing (Core/Perf)
   step("perf", function()
-    WFJ.Perf.setDeps({ clock = debugprofilestop, mem = collectgarbage, frame = GetTime,
-      trail = WFJ.TaintWatch and WFJ.TaintWatch.trail })
+    WFJ.Perf.setDeps({ clock = debugprofilestop, mem = collectgarbage, frame = GetTime })
   end)
   -- the addon's own Lua errors (Core/ErrorLog wrapped the error handler when its file loaded), kept in WFJ_Log;
   -- after compat, which its clock reads `date` through
@@ -599,7 +598,6 @@ function WFJ.OnLoad()
       C_Timer.NewTicker(WFJ.Diag.CHECK_INTERVAL, WFJ.Perf.wrap("idle.diag.tick", WFJ.Diag.tick))
     end
   end)
-  step("taintwatch", WFJ.TaintWatch.init) -- the action-bar taint watch (UI/TaintWatch)
 
   -- The settings pages lean on client templates; a failure there must not take /wfj down with it (three
   -- pages, one AddOns category + two subcategories). The page error keeps its own field (the settings surface
@@ -640,7 +638,6 @@ local function onEvent(self, event, name, ...)
       self:RegisterEvent("UPDATE_BINDINGS")
       self:RegisterEvent("BINDINGS_LOADED")
       self:RegisterEvent("PLAYER_LOGOUT")
-      for _, blocked in ipairs(WFJ.Diag.BLOCK_EVENTS) do self:RegisterEvent(blocked) end
     else
       -- Guarded like the load sequence. These run the deferred setup for the talent frame, the trainer and the
       -- raid roster; a failure in the first must not stop the second from running for the same event.
@@ -652,9 +649,6 @@ local function onEvent(self, event, name, ...)
         step("loadondemand." .. tostring(name), function() WFJ.LoadOnDemand.loaded(name) end)
       end
     end
-  elseif event == "ADDON_ACTION_BLOCKED" or event == "ADDON_ACTION_FORBIDDEN" then
-    local entry = WFJ.Diag.onBlocked(event, name, ..., ADDON)
-    if entry then WFJ.TaintWatch.onBlocked(entry) end
   elseif event == "BINDINGS_LOADED" then
     step("freezekey", WFJ.TooltipFreeze.bindingsLoaded) -- the client's saved bindings are in
     WFJ.IntroWindow.bindingsChanged()

@@ -58,12 +58,12 @@ it. Flipped live, five times, with and without the addon: 1 errors, 0 does not. 
 3. **Nothing of this addon runs inside the spellbook's own passes.** The title is followed by `UI/TextWatch` (read
    once a frame from the addon's own frame), not by a post-hook on `UpdateFrameTitle`. The search preview's hooks
    are placed on the talent and Legacy trees only, never on the spellbook's.
-4. **A taint watch is always on** (`UI/TaintWatch`, [Diagnostics](../systems/diagnostics.md)): a check every 2
+4. *Replaced by ADR-114: the addon carries no taint watch; the window test reads instead.* **A taint watch is always on** (`UI/TaintWatch`, [Diagnostics](../systems/diagnostics.md)): a check every 2
    seconds on the fields the bar layout reads, a stack from each of their writers when the value comes out tainted,
    a sweep of the bars' other fields, the last 60 game events with every finding, a stack on every block and a
    tainted-field scan after the first block of a session, once combat is over (also `/wfj taint`). It only reads; its cost is a few dozen
    checks every 2 seconds.
-5. **`taintLog` is never used on Forever.** Not in the in-game checklists, not to debug. The taint watch replaces it.
+5. **`taintLog` is never used on Forever.** Not in the in-game checklists, not to debug. The window test replaces it.
 
 ## Consequences
 

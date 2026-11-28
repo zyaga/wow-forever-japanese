@@ -951,21 +951,6 @@ def test_the_bag_click_read_runs_out_of_combat_before_the_freeze_and_never_uses_
     assert "EnumerateFrames()" in body and "GetBagID" in body
 
 
-def test_the_bag_click_read_lists_the_same_values_the_addon_watches():
-    from pathlib import Path
-
-    def names(text: str, table: str) -> list[str]:
-        body = re.search(table + r" = \{(.*?)\}", text, re.S)
-        assert body is not None, table
-        return re.findall(r'"([^"]+)"', body.group(1))
-
-    watch = (Path(__file__).resolve().parents[2] / "addon/WoWForeverJapanese/UI/TaintWatch.lua").read_text(
-        encoding="utf-8")
-    lua = client_surface.TEXT_LUA
-    assert names(lua, "local BAG_CLICK_GLOBALS") == names(watch, "TaintWatch.BAG_CLICK_GLOBALS")
-    assert names(lua, "local BAG_CLICK_MERCHANT") == names(watch, "TaintWatch.BAG_CLICK_MERCHANT")
-
-
 def test_the_bag_click_read_fails_a_value_carrying_the_addons_taint_and_only_lists_another_addons():
     def saved(record: str) -> str:
         return "WFJScanDB = {\n[\"probe\"] = {\n" + record + "\n},\n}\n"

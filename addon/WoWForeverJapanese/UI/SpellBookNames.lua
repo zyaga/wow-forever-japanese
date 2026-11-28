@@ -313,8 +313,7 @@ function SpellBookNames.tick()
   local paged = Compat.get(SURFACE, "paged")
   local frames = type(paged) == "table" and paged.frames or nil
   if type(frames) ~= "table" or not active() then
-    local n = SpellBookNames.restore()
-    if n > 0 and WFJ.TaintWatch then WFJ.TaintWatch.push("spellbooknames gave back " .. n) end
+    SpellBookNames.restore()
     return 0
   end
   stamp = stamp + 1
@@ -339,11 +338,6 @@ function SpellBookNames.tick()
   -- a text the page no longer shows (its frame handed back to its pool) gets its alpha back at once
   for fs, e in pairs(entries) do
     if e.stamp ~= stamp and (e.hidden or (e.label and e.label:IsShown())) and giveBack(fs, e) then back = back + 1 end
-  end
-  if WFJ.TaintWatch then
-    -- into the taint watch's event list, so a block shows whether this module wrote just before it
-    if hid > 0 then WFJ.TaintWatch.push("spellbooknames " .. SpellBookNames.PROPERTY .. " " .. hid) end
-    if back > 0 then WFJ.TaintWatch.push("spellbooknames gave back " .. back) end
   end
   if shown > 0 and not logged then
     logged = true

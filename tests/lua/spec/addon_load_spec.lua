@@ -25,7 +25,6 @@ local TAIL = {
   "UI/VoicePanel.lua", "UI/VoiceQuestLog.lua",
   "UI/VoiceErrors.lua", "UI/ButtonText.lua", "UI/Labels.lua", "UI/NameLabels.lua", "UI/NamePlateSetting.lua",
   "UI/TextWatch.lua",
-  "UI/TaintWatch.lua",
   "UI/HtmlText.lua", "UI/PlayerText.lua", "UI/IconPicker.lua",
   "UI/LoadOnDemand.lua",
   "UI/HelpTooltip.lua", "UI/TooltipData.lua",
@@ -279,36 +278,20 @@ describe("addon loads in TOC order and answers /wfj version", function()
     _G.C_Timer = nil
   end)
 
-  it("keeps a problem log: a session on load, a blocked action naming this addon, /wfj log prints it", function()
+  it("keeps a problem log: a session on load; a blocked action is left to the game and other addons", function()
     Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
     Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()
-    local loaded = Loader.load("WoWForeverJapanese")
+    Loader.load("WoWForeverJapanese")
     Stub.fireAll("ADDON_LOADED", "WoWForeverJapanese")
     assert.are.equal(1, WFJ_Log.version)
     assert.are.equal("session", WFJ_Log.entries[#WFJ_Log.entries].kind)
+    local before = #WFJ_Log.entries
     Stub.prints = {}
-    Stub.fireAll("ADDON_ACTION_BLOCKED", "SomeOtherAddon", "CastSpellByName()")
     Stub.fireAll("ADDON_ACTION_BLOCKED", "WoWForeverJapanese", "MainActionBar:SetPointBase()")
-    Stub.fireAll("ADDON_ACTION_BLOCKED", "WoWForeverJapanese", "MainActionBar:SetPointBase()")
-    loaded.TaintWatch.finish() -- the scan a block asks for is read by the walk, a little per timer tick
-    local blocked, kinds = nil, {}
-    for _, e in ipairs(WFJ_Log.entries) do
-      if e.kind == "blocked" then blocked = e end
-      kinds[e.kind] = (kinds[e.kind] or 0) + 1
-    end
-    assert.are.same({ "MainActionBar:SetPointBase()", 2 }, { blocked.fn, blocked.n })
-    assert.are.equal(1, kinds.blocked) -- the other addon's block is not ours
-    assert.are.equal(1, kinds.taint) -- the taint watch scans once, at the first block of the session
-    assert.are.equal(1, #Stub.prints) -- one chat line per session
-    Stub.prints = {}
+    assert.are.equal(before, #WFJ_Log.entries)
+    assert.are.same({}, Stub.prints)
     SlashCmdList.WFJ("log 5")
-    -- the refused action is kept as one caught error, so the bug report carries it with what the addon found
-    assert.are.equal("WFJ: errors: 1 recorded, 1 not sent (/wfj bug)", Stub.prints[#Stub.prints])
-    local shown = false
-    for _, line in ipairs(Stub.prints) do
-      if line:find("MainActionBar:SetPointBase()", 1, true) and line:find("×2", 1, true) then shown = true end
-    end
-    assert.is_true(shown)
+    assert.is_true(#Stub.prints > 0)
   end)
 
   it("gives an error caught before the log loaded the load time (the clock is wired after compat)", function()
