@@ -497,7 +497,7 @@ _Avoid_: chat header (that is the edit box's "Say:" label, `CHAT_<type>_SEND`), 
 → [ADR-035](adr/035-ui-errors-frame-surface.md) §9
 
 **Key-restricted chat path**:
-The [[System chat line]] rewrite applied to a message frame outside the chat windows whose client lines can only be a few [[UI key]]s: the Communities chat's date and unread separators and its message-of-the-day label. A line is rewritten only when it is wholly one of those keys; members' messages never are (`ChatSystem.hookKeyed`).
+The [[System chat line]] rewrite applied to a message frame outside the chat windows whose client lines can only be a few [[UI key]]s: the Communities chat's date and unread separators and its message-of-the-day label. A line is shown in Japanese only when it is wholly one of those keys; members' messages never are (`ChatSystem.hookKeyed`). Unlike a chat window's line, the stored line is left as the client wrote it and the Japanese goes on the visible line at each redraw: rewriting a stored line of that chat from the addon left its scroll bar's state in the addon's name.
 _Avoid_: communities chat hook, keyed frame, chat filter
 → [Addon modules](architecture/addon-modules.md) · [ADR-038](adr/038-menus-callouts-and-composite-forms.md) §16
 
@@ -857,7 +857,7 @@ _Avoid_: bug window, feedback window, fix window (that one reports a line as a [
 → [Fix reports](systems/fix-reports.md#bug-and-idea-reports) · [ADR-057](adr/057-catching-the-addons-own-lua-errors.md)
 
 **Problem log**:
-The addon's own record of problems seen in game, kept in the `WFJ_Log` SavedVariables table (`Core/Diag`): one entry per load, surfaces whose setup failed, protected actions the client blocked, hooks that stopped working, the taint watch's findings, the addon's own slow passes and its session timing totals (`Core/Perf`, by label, never text) and the Lua memory, plus, under `errors`, the addon's own Lua errors (`Core/ErrorLog`: only errors raised in a file under `WoWForeverJapanese/`, judged by the file the message names or else the top Lua frame of the stack, at most 30, the player's name written as `<name>`). `/wfj log` prints it. No game text, chat or location.
+The addon's own record of problems seen in game, kept in the `WFJ_Log` SavedVariables table (`Core/Diag`): one entry per load, surfaces whose setup failed, hooks that stopped working, the addon's own slow passes and its session timing totals (`Core/Perf`, by label, never text) and the Lua memory, plus, under `errors`, the addon's own Lua errors (`Core/ErrorLog`: only errors raised in a file under `WoWForeverJapanese/`, judged by the file the message names or else the top Lua frame of the stack, at most 30, the player's name written as `<name>`). `/wfj log` prints it. No game text, chat or location.
 _Avoid_: error log, debug log, diagnostics file, BugSack
 → [Diagnostics log](systems/diagnostics.md) · [ADR-057](adr/057-catching-the-addons-own-lua-errors.md)
 

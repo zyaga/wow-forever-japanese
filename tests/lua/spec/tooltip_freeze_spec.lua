@@ -110,8 +110,21 @@ describe("UI/TooltipFreeze", function()
 
   local function copy(n) return F.copies[n or 1] end
   local function line(n, i) return copy(n).lines[i] end
+  -- A cover is a table that holds its frame (the frame carries no field): the tests read both through one view,
+  -- the cover's state first, then its frame.
   local function coverOf(fs)
-    for _, f in ipairs(Stub.frames) do if f.allPoints == fs then return f end end
+    for _, fr in ipairs(Stub.frames) do
+      if fr.allPoints == fs then
+        local state = WFJ.ReadingView.coverAt(fs)
+        return setmetatable({ frame = fr }, { __index = function(_, k)
+          local v = state and state[k]
+          if v ~= nil then return v end
+          return fr[k]
+        end, __newindex = function(_, k, v)
+          if state then state[k] = v else fr[k] = v end
+        end })
+      end
+    end
     return nil
   end
 
@@ -432,54 +445,93 @@ describe("UI/TooltipFreeze", function()
     end)
   end)
 
-  describe("the first key", function()
-    it("is not offered before the client says its bindings are in", function()
-      local db = {}
-      F.offerKey(db) -- a key reads as free until the saved bindings arrive
+  describe("the freeze key: Ctrl+F lent for the session, never saved", function()
+    local function saves()
+      local n = 0
+      for _, c in ipairs(Stub.bindingCalls) do
+        if c[1] == "SaveBindings" or c[1] == "SetBinding" then n = n + 1 end
+      end
+      return n
+    end
+    local function lentKey()
+      local key
+      for _, c in ipairs(Stub.bindingCalls) do
+        if c[1] == "SetOverrideBinding" and c[5] == "WFJ_FREEZE_TOOLTIP" then key = c[4] end
+        if c[1] == "ClearOverrideBindings" then key = nil end
+      end
+      return key
+    end
+    local function ready() F.bindingsLoaded(); F.enteredWorld() end
+
+    it("is lent only once the client has loaded the saved bindings and the player is in the world", function()
+      assert.are.equal("waiting", F.applyKey()) -- before both, every key reads as free: nothing is done
+      F.enteredWorld()
       assert.are.same({}, Stub.bindingCalls)
-      assert.is_nil(db.freezeKeyOffered)
-      F.bindingsLoaded(db)
-      assert.is_true(db.freezeKeyOffered)
+      F.bindingsLoaded()
+      assert.are.equal("CTRL-F", lentKey())
+      assert.are.equal("CTRL-F", F.key())
+      assert.are.equal(0, saves()) -- the player's saved bindings are never written
     end)
 
-    it("is offered once: bound when free, and never asked again", function()
-      local db = {}
-      F.bindingsLoaded(db)
-      assert.are.same({ { "SetBinding", "CTRL-F", "WFJ_FREEZE_TOOLTIP" }, { "SaveBindings", 2 } }, Stub.bindingCalls)
-      assert.is_true(db.freezeKeyOffered)
-      Stub.bindingCalls, Stub.bindings = {}, {}
-      F.offerKey(db)
-      assert.are.same({}, Stub.bindingCalls)
-    end)
-
-    it("is not bound over another action, and that is the one offer", function()
-      local db = {}
+    it("is not lent over a key of the player's, nor when the binding has a key of its own", function()
       Stub.bindings["CTRL-F"] = "ACTIONBUTTON5"
-      F.bindingsLoaded(db)
-      assert.are.same({}, Stub.bindingCalls)
-      assert.is_true(db.freezeKeyOffered)
+      ready()
+      assert.is_nil(lentKey())
+      assert.are.equal("ACTIONBUTTON5", Stub.bindings["CTRL-F"])
+      Stub.bindings, Stub.bindingCalls = { F9 = "WFJ_FREEZE_TOOLTIP" }, {}
+      assert.are.equal("none", F.applyKey())
+      assert.is_nil(lentKey())
+      assert.are.equal("F9", F.key())
+      assert.are.equal(0, saves())
     end)
 
-    it("is not offered while Ctrl is the reveal key: Ctrl held would show the English", function()
-      local db = {}
-      WFJ.Settings.set("modifier", "lctrl")
-      F.bindingsLoaded(db)
-      assert.are.same({}, Stub.bindingCalls)
-      assert.is_nil(db.freezeKeyOffered) -- asked again once the reveal key is another one
-      WFJ.Settings.set("modifier", "alt")
+    it("is handed back at once when the player binds Ctrl+F or gives the binding a key", function()
+      ready()
+      assert.are.equal("CTRL-F", lentKey())
+      Stub.bindings["CTRL-F"] = "TOGGLEWORLDMAP" -- the client raises UPDATE_BINDINGS; Main calls applyKey
+      assert.are.equal("none", F.applyKey())
+      assert.is_nil(lentKey())
+      Stub.bindings = {}
+      F.applyKey()
+      assert.are.equal("CTRL-F", lentKey())
+      Stub.bindings = { F9 = "WFJ_FREEZE_TOOLTIP" }
+      F.applyKey()
+      assert.is_nil(lentKey())
+      assert.are.equal(0, saves())
+    end)
+
+    it("writes nothing when nothing changed: its own write raises UPDATE_BINDINGS again", function()
+      ready()
       Stub.bindingCalls = {}
-      F.offerKey(db)
-      assert.is_true(db.freezeKeyOffered)
+      for _ = 1, 3 do assert.are.equal("lent", F.applyKey()) end
+      assert.are.same({}, Stub.bindingCalls)
     end)
 
-    it("waits for the end of combat", function()
-      local db = {}
+    it("is not lent while Ctrl is the reveal key: Ctrl held would show the English", function()
+      WFJ.Settings.set("modifier", "lctrl")
+      ready()
+      assert.is_nil(lentKey())
+      WFJ.Settings.set("modifier", "alt")
+      F.applyKey()
+      assert.are.equal("CTRL-F", lentKey())
+    end)
+
+    it("waits for the end of combat to lend or take back, and keeps working meanwhile", function()
       Stub.combat = true
-      F.bindingsLoaded(db)
-      assert.is_nil(db.freezeKeyOffered)
+      ready()
+      assert.are.equal("queued", F.keyState)
+      assert.are.same({}, Stub.bindingCalls)
       Stub.combat = false
-      F.offerKey(db)
-      assert.is_true(db.freezeKeyOffered)
+      assert.is_true(F.flushKey())
+      assert.are.equal("CTRL-F", lentKey())
+      Stub.combat = true
+      Stub.bindings["CTRL-F"] = "TOGGLEWORLDMAP"
+      F.applyKey()
+      assert.are.equal("CTRL-F", lentKey()) -- nothing written in combat
+      Stub.combat = false
+      F.flushKey()
+      assert.is_nil(lentKey())
+      assert.is_false(F.flushKey()) -- nothing owed
     end)
   end)
 end)

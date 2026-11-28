@@ -616,7 +616,7 @@ Text.SLASH = {
 }
 -- The diagnostic verbs: part of the grammar, left off the About page.
 Text.SLASH_DEBUG = {
-  "/wfj log [<n>]  (the problem log)  ·  /wfj taint  (action-bar taint scan)",
+  "/wfj log [<n>]  (the problem log)",
   "/wfj debug [hash | quest <id> | item <id> | spell <id>]",
   "/wfj debug [gossip | book | objective | fonts | ui [scan]]",
   "/wfj debug tooltip [on | off]  (record spell / item tooltip passes)",

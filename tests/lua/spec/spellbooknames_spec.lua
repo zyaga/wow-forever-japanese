@@ -8,7 +8,7 @@ local FILES = {}
 for i, f in ipairs(H.UI_FILES) do FILES[i] = f end
 FILES[#FILES + 1] = "UI/SpellBookNames.lua"
 
-local WFJ, SBN, log, pushed
+local WFJ, SBN, log
 local realFontString, realCreateFrame
 local fitAt -- a label is cut short while its font is larger than this
 
@@ -82,8 +82,6 @@ local function start(ui, spells, order)
   }
   WFJ.State.setNames(true)
   log = WFJ.Diag.load(nil)
-  pushed = {}
-  WFJ.TaintWatch = { push = function(text) pushed[#pushed + 1] = text end }
   SBN = WFJ.SpellBookNames
   PS.loadPlayerSpells()
   PS.spells, PS.book, PS.perPage = spells, order, #order
@@ -318,7 +316,7 @@ describe("spell names over the spellbook's own text", function()
     assert.are.equal(writes + 1, item.Name.alphaWrites)
   end)
 
-  it("the first pass of a session is logged once, and each alpha write goes into the taint watch's events", function()
+  it("the first pass of a session is logged once", function()
     SBN.init()
     SBN.tick()
     SBN.tick()
@@ -331,10 +329,6 @@ describe("spell names over the spellbook's own text", function()
     assert.are.equal("alpha", found[1].property)
     assert.is_false(found[1].combat)
     assert.is_nil(found[1].n)
-    assert.are.same({ "spellbooknames alpha 2" }, pushed)
-    WFJ.State.setNames(false)
-    SBN.tick()
-    assert.are.same({ "spellbooknames alpha 2", "spellbooknames gave back 2" }, pushed)
   end)
 
   it("waits for Blizzard_PlayerSpells; one frame is made, and none before the book exists", function()
@@ -547,13 +541,11 @@ describe("the words around the spell names: subtext, level line, header, page nu
     local writes = {}
     for i, fs in ipairs(texts()) do writes[i] = fs.alphaWrites end
     local labelWrites = SBN.labelOf(pageText()).calls.SetText
-    pushed = {}
     SBN.tick()
     SBN.tick()
     assert.are.equal(0, lookups)
     for i, fs in ipairs(texts()) do assert.are.equal(writes[i], fs.alphaWrites) end
     assert.are.equal(labelWrites, SBN.labelOf(pageText()).calls.SetText)
-    assert.are.same({}, pushed)
     -- one text changes: one lookup
     items()[2].SubName.text = "Rank 4"
     SBN.tick()
@@ -572,6 +564,5 @@ describe("the words around the spell names: subtext, level line, header, page nu
     assert.are.same({ 10, 2, 3, 2, 2, 1 },
       { found.labels, found.names, found.subtexts, found.levels, found.headers, found.pages })
     assert.are.equal("alpha", found.property)
-    assert.are.same({ "spellbooknames alpha 10" }, pushed)
   end)
 end)

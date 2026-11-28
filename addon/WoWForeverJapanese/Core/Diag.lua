@@ -2,13 +2,11 @@
 -- read afterwards, across reloads and up to the last save before a crash (docs/systems/diagnostics.md).
 -- Any module writes to it with Diag.log(kind, message, fields). Built in:
 --   session  one entry per load: client build, addon version, Lua memory, and every surface whose setup failed;
---   blocked  the client's ADDON_ACTION_BLOCKED / ADDON_ACTION_FORBIDDEN naming this addon (a taint, and the
---            protected function it reached);
 --   hook     a method this addon post-hooked on a single frame (Diag.watch) that no longer reads as a function:
 --            what is left on the frame's own table and on what it inherits, and the Lua memory then;
 --   memory   the Lua memory, sampled on a timer.
 -- The log holds no text the game showed, no names and no chat: only addon and frame names, counts and times.
-local ADDON, WFJ = ...
+local _, WFJ = ...
 local Diag = {}
 WFJ.Diag = Diag
 
@@ -17,14 +15,8 @@ Diag.MAX_ENTRIES = 500
 Diag.MAX_SESSIONS = 50 -- session entries kept; the oldest go past this
 Diag.SPEECH_SHARE = 100 -- speechline entries a full log keeps
 Diag.MAX_LINES = 50 -- the most /wfj log prints
--- A block and the taint that led to it are what the log is for, and are rare: other entries never push them out,
--- and only the newest MAX_KEPT of them stay. A field another addon tainted is not kept this way: an action bar
--- addon can turn many, and they would push out this addon's own blocks.
-Diag.KEPT = { blocked = true, turned = true, taint = true, context = true }
-Diag.MAX_KEPT = 50
 Diag.CHECK_INTERVAL = 5 -- seconds between hook checks
 Diag.MEMORY_EVERY = 60 -- hook checks between memory samples (5 minutes)
-Diag.BLOCK_EVENTS = { "ADDON_ACTION_BLOCKED", "ADDON_ACTION_FORBIDDEN" }
 
 local db -- WFJ_Log
 local deps = {
@@ -50,47 +42,37 @@ function Diag.load(saved)
   return db
 end
 
--- Over the cap, the oldest memory sample goes first; then the oldest speechline while they hold more than
--- SPEECH_SHARE entries (one per NPC line, so the most numerous); then the oldest problem entry that is not a block or
--- taint entry (KEPT); then the oldest speechline; then the oldest session; a KEPT entry only last. A full log of
--- problem entries still keeps the latest NPC lines, so a line that stayed English can be traced. Never more than
--- MAX_SESSIONS session entries or MAX_KEPT block and taint entries, and a problem entry is never dropped to make room
--- for a session.
+-- Over the cap, the oldest memory sample goes first; then the oldest timing sample; then the oldest speechline while
+-- they hold more than SPEECH_SHARE entries (one per NPC line, so the most numerous); then the oldest problem entry;
+-- then the oldest speechline; then the oldest session. A full log of problem entries still keeps the latest NPC
+-- lines, so a line that stayed English can be traced. Never more than MAX_SESSIONS session entries, and a problem
+-- entry is never dropped to make room for a session.
 local function oldest(list, keep)
   for i, e in ipairs(list) do
     if keep(e) then return i end
   end
   return nil
 end
-local function kept(e) return Diag.KEPT[e.kind] == true and (e.kind ~= "turned" or e.by == ADDON) end
 local function forget(gone)
   local key = tostring(gone.kind) .. "\0" .. tostring(gone.msg)
   if repeats[key] == gone then repeats[key] = nil end -- its next repeat starts a new entry
 end
 local function trim(list)
-  local sessions, keptN = 0, 0
+  local sessions = 0
   for _, e in ipairs(list) do
     if e.kind == "session" then sessions = sessions + 1 end
-    if kept(e) then keptN = keptN + 1 end
   end
   while sessions > Diag.MAX_SESSIONS do
     table.remove(list, oldest(list, function(e) return e.kind == "session" end))
     sessions = sessions - 1
   end
-  while keptN > Diag.MAX_KEPT do
-    forget(table.remove(list, oldest(list, kept)))
-    keptN = keptN - 1
-  end
   local speech = 0
   for _, e in ipairs(list) do if e.kind == "speechline" then speech = speech + 1 end end
   while #list > Diag.MAX_ENTRIES do
-    -- timing samples go before blocks and taint: a session adds one per slow label and one set of totals, and the
-    -- blocks are rarer
     local drop = oldest(list, function(e) return e.kind == "memory" end)
       or oldest(list, function(e) return e.kind == "slow" or e.kind == "perf" end)
       or (speech > Diag.SPEECH_SHARE and oldest(list, function(e) return e.kind == "speechline" end))
-      or oldest(list, function(e) return e.kind ~= "session" and e.kind ~= "speechline" and not kept(e) end)
-      or oldest(list, function(e) return e.kind ~= "session" and not kept(e) end)
+      or oldest(list, function(e) return e.kind ~= "session" and e.kind ~= "speechline" end)
       or oldest(list, function(e) return e.kind ~= "session" end) or 1
     if list[drop].kind == "speechline" then speech = speech - 1 end
     forget(table.remove(list, drop))
@@ -179,34 +161,6 @@ function Diag.checkHooks()
     end
   end
   return found
-end
-
--- The first Lua line of the stack that is not this addon's: the Blizzard site the block was reached from. It keys
--- the entry, so one function blocked from two paths makes two entries. → site, the whole stack
-function Diag.blockedSite(stack)
-  local site = "?"
-  for line in tostring(stack or ""):gmatch("[^\n]+") do
-    local trimmed = line:gsub("^%s+", "")
-    if trimmed ~= "" and not trimmed:find("WoWForeverJapanese", 1, true) and not trimmed:find("^%[C%]")
-        and not trimmed:find("^%[tail call%]") and not trimmed:find("^%.%.%.$") then
-      site = trimmed:gsub(":%s*in function.*$", "")
-      break
-    end
-  end
-  return site, tostring(stack or "")
-end
-
--- A blocked or forbidden action the client names this addon in: logged with the stack at the event (the client
--- fires it inside the blocked call, so the stack is the path that was blocked) and whether combat was on.
--- → the entry, or nil when it is another addon's
-function Diag.onBlocked(event, addon, fn, addonName)
-  if addon ~= addonName then return nil end
-  local site, stack = Diag.blockedSite(type(deps.stack) == "function" and deps.stack(2, 40, 40) or "")
-  local combat = type(deps.inCombat) == "function" and deps.inCombat() and true or false
-  local e = Diag.log("blocked", tostring(fn) .. " <" .. site .. ">", { event = event, fn = tostring(fn),
-    site = site, stack = stack, combat = combat })
-  say(("WFJ: the game blocked %s (%s). Logged; /wfj log shows it."):format(tostring(fn), event))
-  return e
 end
 
 -- The session entry. info = { build, version, initErrors = { {surface, err}, … } }

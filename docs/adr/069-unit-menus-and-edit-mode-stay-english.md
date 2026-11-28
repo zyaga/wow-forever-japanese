@@ -87,7 +87,7 @@ recorded the tainted fields and writers around them.
   ticket plans it.
 - The quest list is laid out on the English heights. A Japanese title or objective that wraps to more lines than
   its English could overlap the row below; in game, the wrapped Zephras Isle rows fitted.
-- The taint watch keeps the probes that found it: the `MarkDirty` write entry, a writer check on the quest log's
+- *Since ADR-114 the addon carries no taint watch; the window test reads instead.* The taint watch kept the probes that found it: the `MarkDirty` write entry, a writer check on the quest log's
   stored quest id, a check of a clicked tracker block's keys, and a block-time scan that reaches the tracker's blocks,
   the quest log and its list (its pooled rows too, through the pools' `EnumerateActive`), the map and the quest cache.
 - The Edit Mode keys are excluded in `pipeline/ui_exclusions.txt` with this ADR as the reason, and their English and

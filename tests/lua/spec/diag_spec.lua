@@ -1,4 +1,4 @@
--- Core/Diag: the diagnostics log (load, log, cap), hook watching, blocked actions and the session entry.
+-- Core/Diag: the diagnostics log (load, log, cap), hook watching and the session entry.
 local H = require("tests.lua.spec.helpers")
 
 local function fresh()
@@ -30,13 +30,13 @@ describe("Core/Diag", function()
     assert.are.equal(tostring(6), db.entries[1].msg)
   end)
 
-  it("timing samples are dropped before blocks when the log is full", function()
+  it("timing samples are dropped before problems when the log is full", function()
     local D = fresh()
     local db = D.load(nil)
-    D.log("blocked", "UseContainerItem()")
+    D.log("hook", "ChatFrame1:AddMessage")
     for i = 1, D.MAX_ENTRIES / 2 do D.log("slow", "surface" .. i) end
     for i = 1, D.MAX_ENTRIES / 2 do D.log("perf", "session " .. i) end
-    assert.are.equal("blocked", db.entries[1].kind)
+    assert.are.equal("hook", db.entries[1].kind)
     assert.are.equal(D.MAX_ENTRIES, #db.entries)
   end)
 
@@ -44,8 +44,7 @@ describe("Core/Diag", function()
     local D = fresh()
     local db = D.load(nil)
     D.session({ build = "b", version = "v" })
-    for _ = 1, 3 do D.onBlocked("ADDON_ACTION_BLOCKED", "WoWForeverJapanese", "MainActionBar:SetPointBase()",
-      "WoWForeverJapanese") end
+    for _ = 1, 3 do D.log("speech", "no hook", { event = "CHAT_MSG_MONSTER_SAY" }) end
     assert.are.equal(2, #db.entries)
     assert.are.same({ 3, "2026-10-03 14:40:00" }, { db.entries[2].n, db.entries[2].last })
     assert.matches("×3", D.lines(1)[1])
@@ -72,12 +71,10 @@ describe("Core/Diag", function()
     assert.are.equal(1, #printed)
   end)
 
-  it("logs a blocked action only when it names this addon, and the session with any failed setup", function()
+  it("logs a failed setup and the session with it; lines are clamped", function()
     local D = fresh()
     local db = D.load(nil)
-    assert.is_nil(D.onBlocked("ADDON_ACTION_BLOCKED", "OtherAddon", "CastSpell()", "WoWForeverJapanese"))
-    local e = D.onBlocked("ADDON_ACTION_FORBIDDEN", "WoWForeverJapanese", "UNKNOWN()", "WoWForeverJapanese")
-    assert.are.same({ "blocked", "UNKNOWN()", "ADDON_ACTION_FORBIDDEN" }, { e.kind, e.fn, e.event })
+    D.log("speech", "no hook")
     D.initFailed("gossip", "boom")
     D.session({ build = "1.60.1.70205", version = "0.1.0", initErrors = { { surface = "gossip", err = "boom" } } })
     assert.are.same({ "init", "gossip", "boom" }, { db.entries[2].kind, db.entries[2].msg, db.entries[2].err })
@@ -114,7 +111,7 @@ describe("Core/Diag", function()
   it("over the cap a speechline goes before any other problem, after the memory samples", function()
     local D = fresh()
     local db = D.load(nil)
-    D.log("blocked", "old problem")
+    D.log("hook", "old problem")
     D.log("speechline", "translated a")
     for i = 1, D.MAX_ENTRIES - 2 do D.log("speechline", "translated " .. i) end
     assert.are.equal(D.MAX_ENTRIES, #db.entries)
@@ -122,33 +119,6 @@ describe("Core/Diag", function()
     assert.are.equal(D.MAX_ENTRIES, #db.entries)
     assert.are.equal("old problem", db.entries[1].msg) -- the problem stays; the oldest speechline went
     assert.are.equal("translated 1", db.entries[2].msg)
-  end)
-
-  it("a block and its taint entries are never pushed out by other entries; only their newest MAX_KEPT stay", function()
-    local D = fresh()
-    local db = D.load(nil)
-    D.log("blocked", "UseContainerItem() <containerframe.lua:1611>")
-    D.log("turned", "MerchantFrame.selectedTab", { by = "WoWForeverJapanese" })
-    D.log("turned", "MultiBarBottomLeftButton1.action", { by = "SomeBarAddon" }) -- another addon's: not kept
-    D.log("taint", "scan 1")
-    D.log("context", "events before MerchantFrame.selectedTab")
-    for i = 1, D.MAX_ENTRIES * 2 do D.log("write", "writer " .. i) end
-    for i = 1, D.MAX_ENTRIES do D.log("speechline", "translated " .. i) end
-    assert.are.equal(D.MAX_ENTRIES, #db.entries)
-    local kinds = {}
-    for _, e in ipairs(db.entries) do kinds[e.kind] = (kinds[e.kind] or 0) + 1 end
-    assert.are.same({ 1, 1, 1, 1 }, { kinds.blocked, kinds.turned, kinds.taint, kinds.context })
-    for _, e in ipairs(db.entries) do assert.are_not.equal("SomeBarAddon", e.by) end
-    for i = 1, D.MAX_KEPT + 3 do D.log("blocked", "block " .. i) end
-    local blocks, first = 0, nil
-    for _, e in ipairs(db.entries) do
-      if D.KEPT[e.kind] and (e.kind ~= "turned" or e.by == "WoWForeverJapanese") then
-        blocks = blocks + 1
-        first = first or e.msg
-      end
-    end
-    assert.are.equal(D.MAX_KEPT, blocks)
-    assert.are.equal("block 4", first) -- the oldest went first, the four from before among them
   end)
 
   it("a log full of problem entries still keeps the latest speechlines, up to their share", function()
@@ -177,25 +147,4 @@ describe("Core/Diag", function()
     assert.are.same({ "x", nil, nil, 1 }, { e.kind, e.n, e.last, e.extra })
   end)
 
-  it("a block keeps the stack, the Blizzard site it came through and whether combat was on", function()
-    local D = fresh()
-    local db = D.load(nil)
-    D.setDeps({ stack = function() return table.concat({
-      "[Interface/AddOns/WoWForeverJapanese/Main.lua]:414: in function <Main.lua:391>",
-      "[C]: in function 'SetPointBase'",
-      "[Interface/AddOns/Blizzard_EditMode/Shared/EditModeSystemTemplates.lua]:148: in function 'SetPoint'",
-      "[Interface/AddOns/Blizzard_EditMode/Shared/EditModeManager.lua]:317: in function 'SetToLayoutAnchor'" }, "\n")
-    end, inCombat = function() return true end })
-    local e = D.onBlocked("ADDON_ACTION_BLOCKED", "WoWForeverJapanese", "MainActionBar:SetPointBase()",
-      "WoWForeverJapanese")
-    assert.are.equal("[Interface/AddOns/Blizzard_EditMode/Shared/EditModeSystemTemplates.lua]:148", e.site)
-    assert.are.equal("MainActionBar:SetPointBase() <" .. e.site .. ">", e.msg)
-    assert.are.equal("MainActionBar:SetPointBase()", e.fn)
-    assert.is_true(e.combat)
-    assert.is_truthy(e.stack:find("SetToLayoutAnchor", 1, true))
-    assert.are.equal(1, #db.entries)
-    assert.are.equal("?", (D.blockedSite("")))
-    D.setDeps({ inCombat = function() return false end })
-    assert.is_false(D.onBlocked("ADDON_ACTION_BLOCKED", "WoWForeverJapanese", "X()", "WoWForeverJapanese").combat)
-  end)
 end)

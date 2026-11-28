@@ -111,7 +111,7 @@ local POINTS = {
   ["status.marks"] = function() return Text.get("intro.status.marks") end,
   ["status.import"] = function() return Text.get("intro.status.import") end,
   freeze = function()
-    local key = WFJ.KeyCapture.keyOf(WFJ.KeyCapture.FREEZE)
+    local key = WFJ.TooltipFreeze.key()
     if key then return Text.get("intro.freeze", KEY:format(WFJ.KeyCapture.keyText(key))) end
     return Text.get("intro.freeze.unset")
   end,

@@ -37,7 +37,7 @@ From there the client's own code would carry it:
 - Holding the reveal key over a long quest text changes its length; the scroll range follows on the client's next layout pass instead of at once [likely: the client's own quest window relies on the same upkeep for English; a long Japanese quest text scrolling to its end in game confirms it].
 - A session that already ran tainted stays tainted until a reload: the fix stops new taint, it does not clean old.
 - The block-time taint scan walks the quest popup's and the quest window's scroll frames too (`UI/TaintWatch` `SCAN_ROOTS`): their scroll bars were reached before only through the lookups this change removed.
-- The taint watch keeps the writer checks that traced this (`QuestMapFrame.DetailsFrame.questID`, `WorldMapFrame.mapID`, `ObjectiveTrackerFrame.topModulePadding`, the clicked tracker block). A normal solo session shows any of them turning tainted again, with no group needed.
+- *Since ADR-114 the addon carries no taint watch; the window test reads instead.* The taint watch kept the writer checks that traced this (`QuestMapFrame.DetailsFrame.questID`, `WorldMapFrame.mapID`, `ObjectiveTrackerFrame.topModulePadding`, the clicked tracker block). A normal solo session shows any of them turning tainted again, with no group needed.
 
 ## Open explanations
 

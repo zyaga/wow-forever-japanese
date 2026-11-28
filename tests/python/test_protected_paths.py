@@ -3,14 +3,13 @@ would land on a path that ends in a protected call (ADR-058, ADR-069, ADR-088). 
 measuring their text and then moves the action bars: no addon source may reach it. A menu sets each entry's click and
 hover scripts in the same function that runs the entry's initializers, so an initializer of the addon leaves every
 pick from that menu tainted: no addon source adds one, or registers a Menu.ModifyMenu callback (menus are written once
-shown, UI/Menus). UI/TaintWatch only reads (issecurevariable), so its scan roots may name Edit Mode."""
+shown, UI/Menus)."""
 
 import re
 from pathlib import Path
 
 from test_forever_only import _addon_lua
 
-READ_ONLY = {"UI/TaintWatch.lua"}
 EDIT_MODE = re.compile(
     r"EditModeManagerFrame|EditModeSystemSettingsDialog|EditModeSettingDropdownMixin|EditModeLayoutDialog"
     r"|EditModeImportLayout|EditModeUnsavedChangesDialog|MENU_EDIT_MODE_|EDIT_MODE_HELPTIPS_|\.Selection\b"
@@ -27,8 +26,7 @@ def _code(text: str) -> str:
 
 def _hits(root: Path, pattern: re.Pattern[str]) -> list[str]:
     addon = root / "addon/WoWForeverJapanese"
-    return [path.relative_to(addon).as_posix() for path, text in _addon_lua(root)
-            if path.relative_to(addon).as_posix() not in READ_ONLY and pattern.search(_code(text))]
+    return [path.relative_to(addon).as_posix() for path, text in _addon_lua(root) if pattern.search(_code(text))]
 
 
 def test_no_source_touches_edit_mode(root):
