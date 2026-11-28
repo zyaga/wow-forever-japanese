@@ -450,6 +450,58 @@ describe("name widgets", function()
     end)
   end)
 
+  -- Another addon's text with a creature's name inside it ("60 | Thrall", a level before the name on a unit frame):
+  -- the name the caller knows the text holds shows its Japanese, everything around it kept byte for byte.
+  describe("a known name inside another addon's text", function()
+    it("shows the name in Japanese with the text around it kept, and gives the English back", function()
+      fs.text = "60 | Thrall"
+      assert.are.equal(1, WFJ.NameLabels.around("spec", "plate", fs, "Thrall"))
+      assert.are.equal("60 | スロール", fs:GetText())
+      hold(true)
+      assert.are.equal("60 | Thrall", fs:GetText())
+      hold(false)
+      assert.are.equal("60 | スロール", fs:GetText())
+      assert.are.equal(1, WFJ.NameLabels.around("spec", "plate", fs, "Thrall")) -- asked again while it still shows
+      WFJ.State.setNames(false)
+      assert.are.equal("60 | Thrall", fs:GetText())
+    end)
+
+    it("leaves a text without the name, a name with no Japanese and a hidden text as written", function()
+      for _, case in ipairs({ { "60 | Hogger", "Thrall" }, { "Nobody Known", "Nobody Known" }, { "", "Thrall" } }) do
+        fs.text = case[1]
+        assert.are.equal(0, WFJ.NameLabels.around("spec", "plate", fs, case[2]))
+        assert.are.equal(case[1], fs:GetText())
+      end
+      fs.text = SECRET
+      assert.are.equal(0, WFJ.NameLabels.around("spec", "plate", fs, "Thrall"))
+      assert.are.equal(0, WFJ.NameLabels.around("spec", "plate", fs, nil))
+      assert.are.equal(0, fs.calls.addonSetText)
+    end)
+  end)
+
+  -- The line under a creature's name on another addon's plate: its title, alone or in angle brackets.
+  describe("a list name alone or in angle brackets", function()
+    it("shows the name in Japanese with the brackets kept", function()
+      fs.text = "<Thrall>"
+      assert.are.equal(1, WFJ.NameLabels.bracketed("spec", "title", fs))
+      assert.are.equal("<スロール>", fs:GetText())
+      hold(true)
+      assert.are.equal("<Thrall>", fs:GetText())
+      hold(false)
+      fs.text = "Elwynn Forest"
+      assert.are.equal(1, WFJ.NameLabels.bracketed("spec", "title", fs))
+      assert.are.equal("エルウィン・フォレスト", fs:GetText())
+    end)
+
+    it("leaves anything else as written", function()
+      for _, text in ipairs({ "<Nobody Known>", "Thrall's <Guild>", "<|cffffffffThrall|r>", "100%" }) do
+        fs.text = text
+        assert.are.equal(0, WFJ.NameLabels.bracketed("spec", "title", fs))
+        assert.are.equal(text, fs:GetText())
+      end
+    end)
+  end)
+
   it("takes no widget, an empty widget and a hidden unit without an error", function()
     assert.are.equal(0, WFJ.NameLabels.show("spec", "name", nil))
     fs.text = ""

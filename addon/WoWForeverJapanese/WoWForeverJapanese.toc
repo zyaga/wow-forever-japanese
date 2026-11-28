@@ -3217,6 +3217,8 @@ UI\PvPMatch.lua
 UI\QueueStatus.lua
 UI\RaidManager.lua
 UI\UnitFrames.lua
+UI\OtherAddonNames.lua
+UI\EllesmereFriendlyPlates.lua
 UI\GroupFinder.lua
 UI\Channels.lua
 UI\QuickJoin.lua

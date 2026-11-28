@@ -692,6 +692,57 @@ def test_the_names_read_fails_on_a_name_left_english_a_wrong_japanese_and_a_play
     assert not any("Unknown New Spell" in p for p in client_surface.names_problems(record, JAPANESE))
 
 
+OTHER_NAMES = """
+WFJScanDB = {
+["probe"] = {
+["test"] = { ["started"] = "2026-11-28 18:10:04", ["finished"] = "2026-11-28 18:10:19", ["build"] = "71139" },
+["names"] = { ["on"] = true, ["otherAddon"] = true, ["friendlyPlates"] = "1", ["otherPlates"] = 2,
+  ["otherFrames"] = 1, ["rows"] = {
+  { ["kind"] = "otherplate", ["english"] = "Kobold Vermin", ["shown"] = "コボルド・バーミン" },
+  { ["kind"] = "otherplate", ["english"] = "Kobold Vermin", ["shown"] = "<ギルド・マスター>" },
+  { ["kind"] = "otherplate", ["english"] = "Kobold Vermin", ["shown"] = "100%" },
+  { ["kind"] = "otherplate", ["english"] = "Thrall", ["shown"] = "Thrall" },
+  { ["kind"] = "otherplate", ["english"] = "Thrall", ["shown"] = "<Guild Master>" },
+  { ["kind"] = "otherframe", ["english"] = "Kobold Vermin", ["shown"] = "60 | Kobold Vermin" },
+  { ["kind"] = "otherframe", ["english"] = "Unknown Mob", ["shown"] = "60 | Unknown Mob" },
+} },
+},
+}
+"""
+
+
+def test_the_names_read_fails_on_another_addons_name_or_title_left_english():
+    record = client_surface.read_names(OTHER_NAMES)
+    assert record["other_addon"] is True and record["other_read"] == 3 and record["friendly_plates"] == "1"
+    names = {**JAPANESE, "Guild Master": "ギルド・マスター"}
+    assert client_surface.names_problems(record, names) == [
+        "name left English: otherframe Kobold Vermin shows 60 | Kobold Vermin (its Japanese is コボルド・バーミン)",
+        "name left English: otherplate Thrall shows Thrall (its Japanese is スロール)",
+        "title left English: otherplate Thrall shows <Guild Master> (its Japanese is ギルド・マスター)",
+    ]
+
+
+def test_the_names_read_fails_when_another_addon_showed_nothing_or_hides_friendly_plates():
+    record = {"on": True, "refused": "", "other_addon": True, "other_read": 0, "friendly_plates": "0",
+              "rows": [("item", "Hearthstone", "ハースストーン")]}
+    assert client_surface.names_problems(record, JAPANESE) == [
+        "friendly NPC nameplates are off with Japanese names on: friendly NPC names over heads stay English "
+        "(Ellesmere UI's Show Friendly NPC Nameplates)",
+        "names not read on another addon's nameplates or unit frames: none showed a creature (stand near NPCs, "
+        "target one, then run it again)",
+    ]
+    # without another nameplate addon neither line is owed
+    assert client_surface.names_problems({**record, "other_addon": False}, JAPANESE) == []
+
+
+def test_the_probe_reads_a_secret_text_without_comparing_it():
+    lua = client_surface.probe_lua({"entries": []}, walk=True, english=["Friends"], keys=["FRIENDS"])
+    readable = lua[lua.index("local function readable(text)"):]
+    readable = readable[:readable.index("end") + 3]
+    # the secret test first: comparing a secret string with "" raises on the client
+    assert readable.index("issecretvalue") < readable.index('text ~= ""')
+
+
 def test_the_names_read_says_why_it_proved_nothing():
     assert client_surface.read_names(TOOLTIPS) is None
     assert client_surface.names_problems(None, JAPANESE)[0].startswith("names not read: this run's test addon")

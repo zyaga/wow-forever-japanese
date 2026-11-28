@@ -23,6 +23,11 @@
 --     names the client joined with ": " (a holiday's title on the calendar, "Call to Arms: Warsong Gulch"): both
 --     names in Japanese, the separator kept. A text with a half that is no name stays as written. Only a widget
 --     whose text the game names takes this: a colon in any other text joins nothing.
+--   NameLabels.around(surface, recKey, widget, name[, area]) → the same for another addon's text that holds `name`
+--     (the unit it shows) anywhere in it, what is around the name kept byte for byte. The caller has checked the
+--     unit is a creature's.
+--   NameLabels.bracketed(surface, recKey, widget[, area]) → the same for a text that is one name, alone or in angle
+--     brackets ("<Guild Master>", the title line another addon writes under a creature's name), brackets kept.
 --   NameLabels.unit(surface, recKey, widget, unit[, area]) → the same for a unit's name; a player's is never touched
 --   NameLabels.title(surface, frame[, recKey[, unit]]) → the same for a window whose title bar is its NPC's name
 --     (frame:SetTitle(UnitName("npc")) → TitleContainer.TitleText): shown now and after every later SetTitle. `unit`
@@ -204,6 +209,32 @@ end
 
 function NameLabels.joined(surface, recKey, widget, area, refit)
   return WFJ.Perf.call(surface, parts, surface, recKey, widget, area, refit, joinedParts)
+end
+
+-- around: another addon's text that holds a name the caller knows (the unit it shows), anywhere in it ("60 | <name>",
+-- a level before the name on a unit frame), the rest kept byte for byte
+function NameLabels.around(surface, recKey, widget, name, area)
+  local function split(en)
+    if type(name) ~= "string" or name == "" or secret(name) then return nil end
+    local at, stop = en:find(name, 1, true)
+    if not at or not WFJ.Names.item(name) then return nil end
+    local head, tail = en:sub(1, at - 1), en:sub(stop + 1)
+    return name, head ~= "" and head or nil, tail ~= "" and tail or nil
+  end
+  return WFJ.Perf.call(surface, parts, surface, recKey, widget, area, nil, split)
+end
+
+-- bracketed: a text that is one name, alone or in angle brackets (the title line another addon writes under a
+-- creature's name, "<Guild Master>")
+local function bracketedParts(en)
+  local inner = en:match("^<(.+)>$")
+  if inner and not inner:find("[|<>]") and WFJ.Names.item(inner) then return inner, "<", ">" end
+  if not en:find("[|<>]") and WFJ.Names.item(en) then return en, nil, nil end
+  return nil
+end
+
+function NameLabels.bracketed(surface, recKey, widget, area)
+  return WFJ.Perf.call(surface, parts, surface, recKey, widget, area, nil, bracketedParts)
 end
 
 function NameLabels.unit(surface, recKey, widget, unit, area)

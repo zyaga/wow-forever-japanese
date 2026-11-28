@@ -574,6 +574,8 @@ function WFJ.OnLoad()
   step("raid", WFJ.Raid.init)
   step("micromenu", WFJ.MicroMenu.init)
   for _, name in ipairs(forever) do step(name:lower(), function() return WFJ[name].init() end) end
+  step("otheraddonnames", WFJ.OtherAddonNames.init) -- names on frames another addon draws (ADR-115)
+  step("ellesmerefriendlyplates", WFJ.EllesmereFriendlyPlates.init) -- its friendly NPC plates, with names
   -- NPC speech, after ChatSystem (in the list above): it rewrites lines through the chat side's Alt / switch
   step("speech", function() -- NPC speech
     WFJ.Speech.init({ key = gossipKey, expand = expand, keyAs = gossipKeyAs, expandAs = expandAs })
