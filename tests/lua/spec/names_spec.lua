@@ -53,6 +53,9 @@ describe("Core/Names (the Lua twin of wfj.core.names for names on screen)", func
       WFJ.Names.value("|cffffffff|Hitem:2589::::::::1:::::|h[Linen Cloth]|h|r"))
     assert.are.equal("|Hitem:2589|h[リネン・クロス]|hx2", WFJ.Names.value("|Hitem:2589|h[Linen Cloth]|hx2"))
     assert.is_nil(WFJ.Names.value("|Hitem:1|h[Unknown Thing]|h"))
+    -- a stack's name with its count, as the auction house writes it in chat
+    assert.are.equal("リネン・クロス (x108)", WFJ.Names.value("Linen Cloth (x108)"))
+    assert.is_nil(WFJ.Names.value("Unknown Thing (x3)"))
     -- a link with a bare label (a recipe's required tool), and several in one value, an unmet one in its colour
     WFJ.Data.add("name", { [WFJ.Names.key("Forge")] = "フォージ\tふぉーじ", [WFJ.Names.key("Anvil")] = "アンビル\tあんびる" })
     assert.are.equal("|Hrequirement|hフォージ|h", WFJ.Names.value("|Hrequirement|hForge|h"))

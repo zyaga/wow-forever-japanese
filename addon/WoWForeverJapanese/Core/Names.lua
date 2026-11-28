@@ -156,6 +156,13 @@ function Names.value(text)
     end)
     return changed > 0 and out or nil
   end
+  -- a stack's name with its count after it, as the auction house writes it in chat ("Iron Ore (x108)"): the count
+  -- stays as written
+  local name, count = text:match("^(.-)( %(x%d+%))$")
+  if name then
+    local ja = Names.item(name)
+    return ja and (ja .. count) or nil
+  end
   return (Names.item(text))
 end
 
