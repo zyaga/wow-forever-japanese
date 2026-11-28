@@ -4,9 +4,12 @@
 -- turned on. With no nameplate the client draws an NPC's English name over its head, where no addon writes.
 -- So when the player chooses Japanese names the option is turned on the way Ellesmere's own options page does it
 -- (EllesmereUIOptions/Nameplates_Options/FriendlyPage_Options.lua: the profile's showFriendlyNPCs, the client's two
--- settings, then the module's UpdateFriendlyNameplateSystem), once: the player's value is kept in the saved settings
--- (euiFriendlyWas) and a player who turns it off again keeps it off (euiFriendlyAsked). Choosing English names puts
--- the kept value back. The client refuses settings in a fight, so a write asked for in one waits for its end.
+-- settings, then the module's UpdateFriendlyNameplateSystem), once per Ellesmere profile: Ellesmere keeps its settings
+-- in named profiles and a character may use any of them (EllesmereUI_Lite.lua NewDB, EllesmereUIDB.activeProfile).
+-- The saved settings hold, per profile name, the player's value from before (euiFriendly[<profile>] = { was = … }); a
+-- profile with a record has been asked, so a player who turns the option off again keeps it off. Choosing English
+-- names puts a profile's kept value back the next time that profile is active. The client refuses settings in a
+-- fight, so a write asked for in one waits for its end.
 -- Without Ellesmere's nameplates module, or with one whose members changed, nothing is written.
 --   EllesmereFriendlyPlates.init()  follows the names choice; looks again a frame after each login and zone change
 --   EllesmereFriendlyPlates.sync()  brings the option in step with the names choice now
@@ -38,6 +41,13 @@ end
 
 local waiting = false -- a write asked for in a fight
 
+-- → the name of Ellesmere's active profile (its own default is "Default")
+local function profileName()
+  local central = rawget(_G, "EllesmereUIDB")
+  local name = type(central) == "table" and rawget(central, "activeProfile") or nil
+  return type(name) == "string" and name ~= "" and name or "Default"
+end
+
 function EllesmereFriendlyPlates.sync()
   local db = rawget(_G, "WFJ_DB")
   local ns, profile = module()
@@ -47,18 +57,20 @@ function EllesmereFriendlyPlates.sync()
     return
   end
   waiting = false
+  local kept = type(db.euiFriendly) == "table" and db.euiFriendly or {}
+  local name = profileName()
   if WFJ.State.names then
-    if db.euiFriendlyAsked then return end -- asked once: the option is the player's from then on
-    db.euiFriendlyAsked = true
-    if profile.showFriendlyNPCs ~= true then
-      db.euiFriendlyWas = profile.showFriendlyNPCs == true
-      setOption(ns, profile, true)
-    end
+    if kept[name] then return end -- asked once: the option is the player's from then on
+    kept[name] = { was = profile.showFriendlyNPCs == true }
+    db.euiFriendly = kept
+    if profile.showFriendlyNPCs ~= true then setOption(ns, profile, true) end
     return
   end
-  local was = db.euiFriendlyWas
-  db.euiFriendlyAsked, db.euiFriendlyWas = nil, nil
-  if was ~= nil and profile.showFriendlyNPCs ~= was then setOption(ns, profile, was) end
+  local record = kept[name]
+  if not record then return end
+  kept[name] = nil
+  db.euiFriendly = next(kept) and kept or nil
+  if profile.showFriendlyNPCs ~= record.was then setOption(ns, profile, record.was) end
 end
 
 local started = false

@@ -741,6 +741,9 @@ def test_the_probe_reads_a_secret_text_without_comparing_it():
     readable = readable[:readable.index("end") + 3]
     # the secret test first: comparing a secret string with "" raises on the client
     assert readable.index("issecretvalue") < readable.index('text ~= ""')
+    # friendly NPC plates are judged by Ellesmere's own option: it turns the client's setting off in every instance
+    names = lua[lua.index("record.otherFrames = 0"):]
+    assert "profile.showFriendlyNPCs" in names[:2000] and 'GetCVar("nameplateShowFriendlyNPCs")' not in names[:2000]
 
 
 def test_the_names_read_says_why_it_proved_nothing():

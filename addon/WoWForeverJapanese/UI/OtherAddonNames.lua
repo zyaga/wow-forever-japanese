@@ -22,7 +22,11 @@ WFJ.OtherAddonNames = OtherAddonNames
 local SURFACE = "unitframes" -- the records join the client's unit frames' (UI/UnitFrames)
 local Compat = WFJ.Compat
 local key = WFJ.Labels.keyer("other.")
-local followed = setmetatable({}, { __mode = "k" }) -- a followed text → true
+-- a followed text → why: NAME (it held its unit's name) or TITLE (it was a list name in angle brackets). A text is
+-- only ever written as what it was followed as, so another lone name on the plate (its target-of-target line, a
+-- player's name) is never taken for a title.
+local followed = setmetatable({}, { __mode = "k" })
+local NAME, TITLE = "name", "title"
 -- Our own write fires the hooks again, and so does the English UI/Render puts back for the reveal key: those are
 -- ours, never the other addon's.
 local busy = false
@@ -57,8 +61,9 @@ local function creatureName(unit)
 end
 
 -- A frame the client keeps from addons raises when looked into: asked first, through pcall.
+local function isForbidden(frame) return frame.IsForbidden ~= nil and frame:IsForbidden() end
 local function forbidden(frame)
-  local ok, no = pcall(function() return frame.IsForbidden ~= nil and frame:IsForbidden() end)
+  local ok, no = pcall(isForbidden, frame)
   return not ok or no == true
 end
 
@@ -86,48 +91,71 @@ local function unitOf(fs)
   return nil
 end
 
-local function apply(fs)
-  if busy then return end
-  local rk = key(fs)
+local function applyNow(fs, rk)
   local rec = WFJ.SurfaceState.get(SURFACE, rk)
-  -- the English UI/Render left there (the reveal key): ours, nothing to do
-  if rec and rec.fs == fs and rec.applied == nil and fs:GetText() == rec.en then return end
-  busy = true
-  local name = creatureName(unitOf(fs))
+  if rec and rec.fs == fs and rec.applied == nil then
+    -- the English UI/Render left there (the reveal key): ours, nothing to do. A secret is never compared.
+    local text = fs:GetText()
+    if not secret(text) and text == rec.en then return end
+  end
   -- a text with no name the unit has (or no creature behind it) is dropped by NameLabels itself
-  local ok, n = pcall(WFJ.NameLabels.around, SURFACE, rk, fs, name)
-  if ok and n == 0 and name then ok = pcall(WFJ.NameLabels.bracketed, SURFACE, rk, fs) end
-  if not ok then WFJ.SurfaceState.drop(SURFACE, rk) end
-  busy = false
+  if followed[fs] == TITLE then
+    local text = fs:GetText()
+    if not secret(text) and type(text) == "string" and text:sub(1, 1) == "<" and creatureName(unitOf(fs)) then
+      WFJ.NameLabels.bracketed(SURFACE, rk, fs)
+    else
+      WFJ.SurfaceState.drop(SURFACE, rk)
+    end
+    return
+  end
+  WFJ.NameLabels.around(SURFACE, rk, fs, creatureName(unitOf(fs)))
 end
 
-local function follow(fs)
+-- Runs inside the other addon's own write: whatever fails here leaves its English and never reaches its code.
+local function apply(fs)
+  if busy then return end
+  busy = true
+  local rk = key(fs)
+  local ok = pcall(applyNow, fs, rk)
+  busy = false
+  if not ok then WFJ.SurfaceState.drop(SURFACE, rk) end
+end
+
+local WRITERS = { "SetText", "SetFormattedText" }
+
+local function follow(fs, why)
   if not followed[fs] then
-    followed[fs] = true
     local function after() apply(fs) end
-    for _, method in ipairs({ "SetText", "SetFormattedText" }) do
+    for _, method in ipairs(WRITERS) do
       if type(fs[method]) == "function" then hooksecurefunc(fs, method, after) end
     end
   end
+  followed[fs] = why
   apply(fs)
 end
 
--- → whether a text is worth following: it holds `name` (a name with Japanese, checked by the caller), or it is a
--- name from the list, alone or in angle brackets (a title)
-local function holdsName(text, name)
-  if secret(text) or type(text) ~= "string" or text == "" then return false end
-  return text:find(name, 1, true) ~= nil or WFJ.NameLabels.bracketedName(text) ~= nil
+-- → why a text is worth following, or nil: it holds `name` (a name with Japanese, checked by the caller), or it is a
+-- list name in angle brackets (a title)
+local function reason(text, name)
+  if secret(text) or type(text) ~= "string" or text == "" then return nil end
+  if WFJ.NameLabels.contains(text, name) then return NAME end
+  if text:sub(1, 1) == "<" and WFJ.NameLabels.bracketedName(text) then return TITLE end
+  return nil
 end
 
--- Every text under `frame` (DEPTH levels down) that holds `name` or a title, outside `skip`. → texts followed
+-- Every shown text under `frame` (DEPTH levels down) that holds `name` or a title, outside `skip`. Only shown
+-- texts: the client releases a nameplate's UnitFrame to a pool hidden, still a child of the plate, with the last
+-- unit's English in its name [verified: blizzard_nameplates/blizzard_nameplates.lua:163-180]. → texts followed
 local function scan(frame, name, skip, depth)
   if depth > DEPTH or frame == skip or forbidden(frame) then return 0 end
   local n = 0
   for _, region in ipairs({ frame:GetRegions() }) do
-    if type(region.GetObjectType) == "function" and region:GetObjectType() == "FontString"
-      and holdsName(region:GetText(), name) then
-      follow(region)
-      n = n + 1
+    if type(region.GetObjectType) == "function" and region:GetObjectType() == "FontString" and region:IsVisible() then
+      local why = reason(region:GetText(), name)
+      if why then
+        follow(region, why)
+        n = n + 1
+      end
     end
   end
   for _, child in ipairs({ frame:GetChildren() }) do n = n + scan(child, name, skip, depth + 1) end
@@ -136,6 +164,7 @@ end
 
 -- The nameplate showing `unit` (a nameplate token, "target", "mouseover"). → texts followed
 function OtherAddonNames.onPlate(unit)
+  if not WFJ.State.names then return 0 end
   local plates = Compat.resolve("C_NamePlate")
   if type(plates) ~= "table" or type(plates.GetNamePlateForUnit) ~= "function" then return 0 end
   local plate = plates.GetNamePlateForUnit(unit)
@@ -147,6 +176,7 @@ end
 
 -- The listed unit frames that exist. → texts followed
 function OtherAddonNames.onFrames()
+  if not WFJ.State.names then return 0 end
   local n = 0
   for _, frameName in ipairs(OtherAddonNames.FRAMES) do
     local frame = rawget(_G, frameName)
@@ -158,6 +188,43 @@ function OtherAddonNames.onFrames()
   return n
 end
 
+-- The looks waiting for the next frame: a nameplate's unit, or FRAMES_JOB for the listed unit frames. Each is
+-- queued once, and a frame takes at most PER_FRAME of them, so a crowd of nameplates appearing at once (a zone-in,
+-- a city) is spread over frames instead of walked in one.
+local FRAMES_JOB = "frames"
+local MAX_PLATES = 40 -- nameplate tokens run nameplate1..nameplate40
+local PER_FRAME = 4
+local queued, order, scheduled = {}, {}, false
+local drain
+
+local function queue(job)
+  if type(job) ~= "string" or queued[job] then return end
+  queued[job] = true
+  order[#order + 1] = job
+  if not scheduled then
+    scheduled = true
+    C_Timer.After(0, drain)
+  end
+end
+
+drain = function()
+  scheduled = false
+  for _ = 1, PER_FRAME do
+    local job = table.remove(order, 1)
+    if not job then break end
+    queued[job] = nil
+    if job == FRAMES_JOB then
+      WFJ.Perf.call(SURFACE, OtherAddonNames.onFrames)
+    else
+      WFJ.Perf.call(SURFACE, OtherAddonNames.onPlate, job)
+    end
+  end
+  if #order > 0 and not scheduled then
+    scheduled = true
+    C_Timer.After(0, drain)
+  end
+end
+
 local started = false
 
 -- Called by Main. The other addon fills its frames on the same events, so each look is a frame later.
@@ -166,20 +233,30 @@ function OtherAddonNames.init()
   started = true
   local events = CreateFrame("Frame")
   for _, event in ipairs({ "NAME_PLATE_UNIT_ADDED", "PLAYER_TARGET_CHANGED", "PLAYER_FOCUS_CHANGED",
-    "INSTANCE_ENCOUNTER_ENGAGE_UNIT", "UPDATE_MOUSEOVER_UNIT" }) do
+    "INSTANCE_ENCOUNTER_ENGAGE_UNIT", "UPDATE_MOUSEOVER_UNIT", "UNIT_TARGET", "UNIT_NAME_UPDATE" }) do
     events:RegisterEvent(event)
   end
-  events:SetScript("OnEvent", function(_, event, token)
-    C_Timer.After(0, function()
-      if event == "NAME_PLATE_UNIT_ADDED" then
-        WFJ.Perf.call(SURFACE, OtherAddonNames.onPlate, token)
-      elseif event == "UPDATE_MOUSEOVER_UNIT" then
-        WFJ.Perf.call(SURFACE, OtherAddonNames.onPlate, "mouseover")
-      else
-        WFJ.Perf.call(SURFACE, OtherAddonNames.onFrames)
-        if event == "PLAYER_TARGET_CHANGED" then WFJ.Perf.call(SURFACE, OtherAddonNames.onPlate, "target") end
-      end
-    end)
+  -- names chosen while plates are up: every plate and frame is looked at again (with names off nothing is followed)
+  WFJ.State.on("names", function(on)
+    if not on then return end
+    for i = 1, MAX_PLATES do queue("nameplate" .. i) end
+    queue(FRAMES_JOB)
+  end)
+  events:SetScript("OnEvent", function(_, event, unit)
+    if event == "NAME_PLATE_UNIT_ADDED" then
+      queue(unit)
+    elseif event == "UPDATE_MOUSEOVER_UNIT" then
+      queue("mouseover")
+    elseif event == "UNIT_NAME_UPDATE" then
+      -- the server sent a name after the plate came up ("Unknown" until then): the plate is looked at again
+      if type(unit) == "string" and unit:sub(1, 9) == "nameplate" then queue(unit) end
+    elseif event == "UNIT_TARGET" then
+      -- the target's or the focus's target changed: their target frames show someone else now
+      if unit == "target" or unit == "focus" then queue(FRAMES_JOB) end
+    else
+      queue(FRAMES_JOB)
+      if event == "PLAYER_TARGET_CHANGED" then queue("target") end
+    end
   end)
   return true
 end

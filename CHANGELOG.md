@@ -11,7 +11,7 @@ an old setting stops working). A release moves those lines under its version num
 
 ### Added
 - With Japanese names on, names also show in Japanese on nameplate addons that draw their own nameplates, such as Ellesmere UI: a creature's name and its title ("<Guild Master>"), with the level and colours the other addon writes around them kept. Ellesmere UI's target, focus, target-of-target and boss frames show the name in Japanese too. Players' and pets' names stay as they are, and holding the reveal key shows the English. A name the other addon shortens itself (initials, the first word) stays English.
-- With Ellesmere UI, choosing Japanese names turns on its Show Friendly NPC Nameplates once, so friendly NPCs get a nameplate and their names over their heads are Japanese. Turn it off again in Ellesmere's options (`/eui`, Nameplates) and it stays off; choosing English names puts your old setting back. With another nameplate addon, turn on that addon's friendly NPC nameplates if names over friendly NPCs stay English.
+- With Ellesmere UI, choosing Japanese names turns on its Show Friendly NPC Nameplates once, so friendly NPCs get a nameplate and their names over their heads are Japanese. Turn it off again in Ellesmere UI's nameplate options (`/eui`) and it stays off; choosing English names puts your old setting back. With another nameplate addon, turn on that addon's friendly NPC nameplates if names over friendly NPCs stay English.
 
 ## 0.15.1 - 2026-11-28
 

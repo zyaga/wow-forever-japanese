@@ -11,7 +11,7 @@ FILES[#FILES + 1] = "UI/OtherAddonNames.lua"
 
 local SECRET = {} -- stands for a secret value: comparing or matching it would raise on the client
 local GLOBALS = { "C_NamePlate", "C_Timer", "UnitExists", "UnitIsPlayer", "UnitPlayerControlled", "UnitName",
-  "issecretvalue", "EllesmereUIUnitFrames_Target" }
+  "issecretvalue", "EllesmereUIUnitFrames_Target", "EllesmereUIUnitFrames_TargetTarget" }
 
 -- A frame with what the follower asks of one: its parent, its regions and children, its attributes.
 local function frame(parent, fields)
@@ -231,5 +231,96 @@ describe("names on frames another addon draws", function()
     hold(true)
     hold(false)
     assert.are.equal(before + 4, name.calls.SetText) -- the English back, the Japanese again
+  end)
+
+  it("a secret the other addon writes while the English shows is left alone, with no error", function()
+    units.nameplate1 = { name = "Kobold Vermin" }
+    local _, plate = nameplate("nameplate1")
+    local name = text(plate, "Kobold Vermin")
+    fire("NAME_PLATE_UNIT_ADDED", "nameplate1")
+    hold(true)
+    local written = name.calls.addonSetText
+    assert.has_no.errors(function() name:SetText(SECRET) end)
+    assert.has_no.errors(function() hold(false) end)
+    assert.are.equal(SECRET, name:GetText())
+    assert.are.equal(written, name.calls.addonSetText)
+  end)
+
+  it("a client UnitFrame the plate let go of, hidden with the last name in it, is never written", function()
+    units.nameplate1 = { name = "Kobold Vermin" }
+    local np = nameplate("nameplate1")
+    local released = np.UnitFrame
+    released.name.text = "Kobold Vermin"
+    released.name.shown = false
+    np.UnitFrame = nil -- the client's ReleaseUnitFrame: back to its pool, still a child of the plate
+    fire("NAME_PLATE_UNIT_ADDED", "nameplate1")
+    assert.are.equal(0, released.name.calls.addonSetText)
+  end)
+
+  it("a title is only ever written as a title; another lone name on the plate is left", function()
+    units.nameplate1 = { name = "Kobold Vermin" }
+    local _, plate = nameplate("nameplate1")
+    local title = text(plate, "<Guild Master>")
+    local tot = text(plate, "Hogger") -- the plate's target-of-target line: someone else's name
+    fire("NAME_PLATE_UNIT_ADDED", "nameplate1")
+    assert.are.equal("<ギルド・マスター>", title:GetText())
+    assert.are.equal("Hogger", tot:GetText())
+    assert.are.equal(0, tot.calls.addonSetText)
+    title:SetText("Hogger") -- the title line reused for a lone name
+    assert.are.equal("Hogger", title:GetText())
+  end)
+
+  it("with names off nothing is followed; choosing Japanese names looks at the plates again", function()
+    WFJ.State.setNames(false)
+    units.nameplate1 = { name = "Kobold Vermin" }
+    local _, plate = nameplate("nameplate1")
+    local name = text(plate, "Kobold Vermin")
+    fire("NAME_PLATE_UNIT_ADDED", "nameplate1")
+    assert.are.equal(0, name.calls.addonSetText)
+    WFJ.State.setNames(true)
+    assert.are.equal("コボルド・バーミン", name:GetText())
+  end)
+
+  it("a name the server sends after the plate came up is followed then", function()
+    units.nameplate1 = { name = "Unknown" }
+    local _, plate = nameplate("nameplate1")
+    local name = text(plate, "Unknown")
+    fire("NAME_PLATE_UNIT_ADDED", "nameplate1")
+    units.nameplate1.name = "Kobold Vermin"
+    name.text = "Kobold Vermin" -- the other addon's own UNIT_NAME_UPDATE write, before ours
+    fire("UNIT_NAME_UPDATE", "nameplate1")
+    assert.are.equal("コボルド・バーミン", name:GetText())
+  end)
+
+  it("a target-of-target frame that turns to a creature is followed when the target's target changes", function()
+    local tot = frame(nil, { attrs = { unit = "targettarget" } })
+    _G.EllesmereUIUnitFrames_TargetTarget = tot
+    local name = text(frame(tot), "Thrall")
+    units.targettarget = { name = "Thrall", player = true }
+    fire("PLAYER_TARGET_CHANGED")
+    assert.are.equal(0, name.calls.addonSetText)
+    units.targettarget = { name = "Hogger" }
+    name.text = "Hogger"
+    fire("UNIT_TARGET", "target")
+    assert.are.equal("ホッガー", name:GetText())
+  end)
+
+  it("a crowd of nameplates appearing at once is looked at a few per frame", function()
+    local timers = {}
+    _G.C_Timer = { After = function(_, fn) timers[#timers + 1] = fn end }
+    local names = {}
+    for i = 1, 6 do
+      units["nameplate" .. i] = { name = "Kobold Vermin" }
+      local _, plate = nameplate("nameplate" .. i)
+      names[i] = text(plate, "Kobold Vermin")
+      fire("NAME_PLATE_UNIT_ADDED", "nameplate" .. i)
+    end
+    assert.are.equal(1, #timers) -- one look queued for the next frame, not six
+    table.remove(timers, 1)()
+    local done = 0
+    for i = 1, 6 do if names[i]:GetText() ~= "Kobold Vermin" then done = done + 1 end end
+    assert.are.equal(4, done)
+    table.remove(timers, 1)()
+    for i = 1, 6 do assert.are.equal("コボルド・バーミン", names[i]:GetText()) end
   end)
 end)

@@ -25,7 +25,8 @@
 --     whose text the game names takes this: a colon in any other text joins nothing.
 --   NameLabels.around(surface, recKey, widget, name[, area]) → the same for another addon's text that holds `name`
 --     (the unit it shows) anywhere in it, what is around the name kept byte for byte. The caller has checked the
---     unit is a creature's.
+--     unit is a creature's. The name counts only as a whole word ("Wolf" is in "12 | Wolf", not in
+--     "Wolfhound"). NameLabels.contains(text, name) → whether it is there, writing nothing.
 --   NameLabels.bracketed(surface, recKey, widget[, area]) → the same for a text that is one name, alone or in angle
 --     brackets ("<Guild Master>", the title line another addon writes under a creature's name), brackets kept.
 --     NameLabels.bracketedName(text) → that name, or nil, writing nothing.
@@ -214,10 +215,24 @@ end
 
 -- around: another addon's text that holds a name the caller knows (the unit it shows), anywhere in it ("60 | <name>",
 -- a level before the name on a unit frame), the rest kept byte for byte
+-- → where `name` stands in `text` as a whole word (no letter or digit right before or after it), or nil
+local function wordAt(text, name)
+  if type(text) ~= "string" or type(name) ~= "string" or name == "" or secret(text) or secret(name) then return nil end
+  local from = 1
+  while true do
+    local at, stop = text:find(name, from, true)
+    if not at then return nil end
+    if not text:sub(at - 1, at - 1):find("%w") and not text:sub(stop + 1, stop + 1):find("%w") then return at, stop end
+    from = at + 1
+  end
+end
+
+-- → whether `text` holds `name` as a whole word (a caller choosing which texts to follow)
+function NameLabels.contains(text, name) return wordAt(text, name) ~= nil end
+
 function NameLabels.around(surface, recKey, widget, name, area)
   local function split(en)
-    if type(name) ~= "string" or name == "" or secret(name) then return nil end
-    local at, stop = en:find(name, 1, true)
+    local at, stop = wordAt(en, name)
     if not at or not WFJ.Names.item(name) then return nil end
     local head, tail = en:sub(1, at - 1), en:sub(stop + 1)
     return name, head ~= "" and head or nil, tail ~= "" and tail or nil

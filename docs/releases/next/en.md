@@ -1,3 +1,3 @@
-- **Japanese names on nameplate addons.** With Japanese names on, Ellesmere UI's nameplates and other addons that draw their own nameplates show a creature's name and title in Japanese, with the level and colours kept.
+- **Japanese names on nameplate addons.** With Japanese names on, Ellesmere UI's nameplates show a creature's name and title in Japanese, and other addons that draw their own nameplates should too, with the level and colours kept.
 - **Ellesmere UI's unit frames too.** Its target, focus, target-of-target and boss frames show the name in Japanese. Players' and pets' names stay as they are, and the reveal key shows the English.
 - **Friendly NPC names over heads.** With Ellesmere UI, choosing Japanese names turns on its Show Friendly NPC Nameplates once. Turn it off again and it stays off; choosing English names puts your old setting back. With another nameplate addon, turn on its friendly NPC nameplates.

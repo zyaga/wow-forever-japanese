@@ -2818,8 +2818,13 @@ local function WFJScanNamesRead(done)
     end
     record.otherFrames = 0
     record.otherAddon = type(_G.EllesmereUIUnitFrames_Target) == "table"
-    -- with no friendly NPC nameplate the client draws an NPC's English name over its head, where no addon writes
-    record.friendlyPlates = C_CVar.GetCVar("nameplateShowFriendlyNPCs") or "none"
+    -- with no friendly NPC nameplate the client draws an NPC's English name over its head, where no addon writes.
+    -- Ellesmere's own option, not the client's setting: Ellesmere turns that setting off in every instance.
+    local eui = rawget(_G, "EllesmereUI")
+    local mods = type(eui) == "table" and rawget(eui, "_ModuleNS") or nil
+    local plates = type(mods) == "table" and mods.EllesmereUINameplates or nil
+    local profile = type(plates) == "table" and type(plates.db) == "table" and plates.db.profile or nil
+    record.friendlyPlates = type(profile) == "table" and (profile.showFriendlyNPCs == true and "1" or "0") or "none"
     for _, frameName in ipairs({ "EllesmereUIUnitFrames_Target", "EllesmereUIUnitFrames_Focus",
         "EllesmereUIUnitFrames_TargetTarget", "EllesmereUIUnitFrames_FocusTarget" }) do
       local frame = _G[frameName]
@@ -5774,8 +5779,9 @@ def read_names(text: str) -> dict[str, Any] | None:
     rows = record.get("rows")
     return {
         "on": bool(record.get("on")), "refused": str(record.get("refused") or ""),
-        "other_addon": bool(record.get("otherAddon")), "friendly_plates": str(record.get("friendlyPlates") or ""), "other_read": int(record.get("otherPlates") or 0)
-        + int(record.get("otherFrames") or 0),
+        "other_addon": bool(record.get("otherAddon")),
+        "friendly_plates": str(record.get("friendlyPlates") or ""),
+        "other_read": int(record.get("otherPlates") or 0) + int(record.get("otherFrames") or 0),
         "rows": [(str(r.get("kind")), str(r.get("english")), str(r.get("shown")))
                  for r in (rows.positional() if rows is not None else [])],
     }
@@ -6488,6 +6494,33 @@ def _suffixed_name(english: str, japanese: Mapping[str, str]) -> str | None:
     return None
 
 
+OTHER_ADDON_KINDS = ("otherplate", "otherframe")  # texts another addon drew: its nameplates, its unit frames
+
+
+def _other_addon_problems(record: dict[str, Any], japanese: Mapping[str, str]) -> list[str]:
+    """The names read's lines for another addon's nameplates and unit frames: friendly NPC plates off (the client
+    then draws friendly NPC names over heads, in English), nothing read while such an addon is loaded, and a name or
+    a title ("<Guild Master>") still English where the name list has its Japanese. A text that holds neither (health,
+    a level) is not a name text and says nothing."""
+    out = []
+    if record.get("other_addon") and record.get("friendly_plates") == "0":
+        out.append("friendly NPC nameplates are off with Japanese names on: friendly NPC names over heads stay "
+                   "English (Ellesmere UI's Show Friendly NPC Nameplates)")
+    if record.get("other_addon") and not record.get("other_read"):
+        out.append("names not read on another addon's nameplates or unit frames: none showed a creature (stand near "
+                   "NPCs, target one, then run it again)")
+    for kind, english, shown in record["rows"]:
+        if kind not in OTHER_ADDON_KINDS:
+            continue
+        want = japanese.get(english) or _joined_name(english, japanese) or _suffixed_name(english, japanese)
+        if want is not None and english in shown:
+            out.append(f"name left English: {kind} {english} shows {shown} (its Japanese is {want})")
+        title = shown[1:-1] if shown.startswith("<") and shown.endswith(">") else None
+        if title and japanese.get(title):
+            out.append(f"title left English: {kind} {english} shows {shown} (its Japanese is {japanese[title]})")
+    return out
+
+
 def names_problems(record: dict[str, Any] | None, japanese: Mapping[str, str]) -> list[str]:
     """What the names read found wrong, one line each, held to the name list (`japanese`: English name → its
     Japanese). A name the list has a line for must show that Japanese; a name it has none for stays the client's
@@ -6502,24 +6535,11 @@ def names_problems(record: dict[str, Any] | None, japanese: Mapping[str, str]) -
                 "again)"]
     if not record["rows"]:
         return ["names not read: nothing with a name could be read"]
-    out = []
-    if record.get("other_addon") and record.get("friendly_plates") == "0":
-        out.append("friendly NPC nameplates are off with Japanese names on: friendly NPC names over heads stay "
-                   "English (Ellesmere UI's Show Friendly NPC Nameplates)")
-    if record.get("other_addon") and not record.get("other_read"):
-        out.append("names not read on another addon's nameplates or unit frames: none showed a creature (stand near "
-                   "NPCs, target one, then run it again)")
+    out = _other_addon_problems(record, japanese)
     for kind, english, shown in record["rows"]:
-        want = japanese.get(english) or _joined_name(english, japanese) or _suffixed_name(english, japanese)
-        if kind in ("otherplate", "otherframe"):
-            # a text another addon drew: only one that holds the name is a name text (the rest: health, level)
-            if want is not None and english in shown:
-                out.append(f"name left English: {kind} {english} shows {shown} (its Japanese is {want})")
-            # the title line under it ("<Guild Master>"), when the name list has the title
-            title = shown[1:-1] if shown.startswith("<") and shown.endswith(">") else None
-            if title and japanese.get(title):
-                out.append(f"title left English: {kind} {english} shows {shown} (its Japanese is {japanese[title]})")
+        if kind in OTHER_ADDON_KINDS:
             continue
+        want = japanese.get(english) or _joined_name(english, japanese) or _suffixed_name(english, japanese)
         if kind == "player":
             if shown != english:
                 out.append(f"player's name changed: {english} shows {shown}")

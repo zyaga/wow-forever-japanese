@@ -9,7 +9,7 @@ local FILES = {}
 for i, f in ipairs(H.UI_FILES) do FILES[i] = f end
 FILES[#FILES + 1] = "UI/EllesmereFriendlyPlates.lua"
 
-local GLOBALS = { "EllesmereUI", "WFJ_DB", "C_Timer", "C_CVar" }
+local GLOBALS = { "EllesmereUI", "EllesmereUIDB", "WFJ_DB", "C_Timer", "C_CVar" }
 
 describe("Ellesmere UI's friendly NPC nameplates", function()
   local WFJ, events, profile, cvars, refreshes
@@ -56,8 +56,7 @@ describe("Ellesmere UI's friendly NPC nameplates", function()
       assert.are.equal("1", cvars.nameplateShowFriendlyNPCs)
       assert.are.equal("1", cvars.nameplateShowFriendlyNpcs)
       assert.are.equal(1, refreshes)
-      assert.is_true(_G.WFJ_DB.euiFriendlyAsked)
-      assert.is_false(_G.WFJ_DB.euiFriendlyWas)
+      assert.are.same({ Default = { was = false } }, _G.WFJ_DB.euiFriendly)
     end)
 
   it("an option already on is left alone and nothing is kept", function()
@@ -65,8 +64,10 @@ describe("Ellesmere UI's friendly NPC nameplates", function()
     WFJ.State.setNames(true)
     assert.are.equal(0, refreshes)
     assert.is_nil(cvars.nameplateShowFriendlyNPCs)
-    assert.is_true(_G.WFJ_DB.euiFriendlyAsked)
-    assert.is_nil(_G.WFJ_DB.euiFriendlyWas)
+    assert.are.same({ Default = { was = true } }, _G.WFJ_DB.euiFriendly)
+    WFJ.State.setNames(false) -- the kept value is the one it already has: nothing written
+    assert.are.equal(0, refreshes)
+    assert.is_true(profile.showFriendlyNPCs)
   end)
 
   it("a player who turns it off again keeps it off; English names put the kept value back", function()
@@ -81,8 +82,24 @@ describe("Ellesmere UI's friendly NPC nameplates", function()
     assert.is_false(profile.showFriendlyNPCs)
     assert.are.equal("0", cvars.nameplateShowFriendlyNPCs)
     assert.are.equal(2, refreshes)
-    assert.is_nil(_G.WFJ_DB.euiFriendlyAsked)
-    assert.is_nil(_G.WFJ_DB.euiFriendlyWas)
+    assert.is_nil(_G.WFJ_DB.euiFriendly)
+  end)
+
+  it("each Ellesmere profile is asked once and put back on its own", function()
+    install(false)
+    _G.EllesmereUIDB = { activeProfile = "Healer" }
+    WFJ.State.setNames(true)
+    assert.is_true(profile.showFriendlyNPCs)
+    local healer = profile
+    install(false) -- another character, on another profile
+    _G.EllesmereUIDB.activeProfile = "Tank"
+    fire("PLAYER_ENTERING_WORLD")
+    assert.is_true(profile.showFriendlyNPCs)
+    assert.are.same({ Healer = { was = false }, Tank = { was = false } }, _G.WFJ_DB.euiFriendly)
+    WFJ.State.setNames(false) -- only the active profile can be written: Tank now, Healer when it is active again
+    assert.is_false(profile.showFriendlyNPCs)
+    assert.is_true(healer.showFriendlyNPCs)
+    assert.are.same({ Healer = { was = false } }, _G.WFJ_DB.euiFriendly)
   end)
 
   it("in a fight the write waits for the fight's end", function()
@@ -90,7 +107,7 @@ describe("Ellesmere UI's friendly NPC nameplates", function()
     Stub.combat = true
     WFJ.State.setNames(true)
     assert.is_false(profile.showFriendlyNPCs)
-    assert.is_nil(_G.WFJ_DB.euiFriendlyAsked)
+    assert.is_nil(_G.WFJ_DB.euiFriendly)
     Stub.combat = false
     fire("PLAYER_REGEN_ENABLED")
     assert.is_true(profile.showFriendlyNPCs)
@@ -99,7 +116,7 @@ describe("Ellesmere UI's friendly NPC nameplates", function()
 
   it("a login with Japanese names already chosen asks once, after Ellesmere's own pass", function()
     WFJ.State.setNames(true) -- before Ellesmere's module was loaded: nothing to ask
-    assert.is_nil(_G.WFJ_DB.euiFriendlyAsked)
+    assert.is_nil(_G.WFJ_DB.euiFriendly)
     install(false)
     fire("PLAYER_ENTERING_WORLD")
     assert.is_true(profile.showFriendlyNPCs)

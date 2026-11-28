@@ -50,8 +50,9 @@ in game on Forever showed NPC names and titles in katakana over their heads and 
 5. **Ellesmere UI's friendly NPC option is turned on once.** `UI/EllesmereFriendlyPlates` turns Ellesmere's
    `showFriendlyNPCs` on when the player chooses Japanese names, the way Ellesmere's own options page does it: the
    profile value, the client's `nameplateShowFriendlyNPCs` and `nameplateShowFriendlyNpcs`, then the module's
-   `UpdateFriendlyNameplateSystem`. The player's earlier value is kept in `WFJ_DB.euiFriendlyWas`, and
-   `WFJ_DB.euiFriendlyAsked` records that it was asked. A player who turns the option off again keeps it off: there is
+   `UpdateFriendlyNameplateSystem`. Once per Ellesmere profile (a character may use any of its named
+   profiles): the player's earlier value is kept in `WFJ_DB.euiFriendly[<profile name>].was`, and that record says the
+   profile was asked. A player who turns the option off again keeps it off: there is
    no second write while Japanese names stay on. Choosing English names puts the kept value back and clears both keys.
    The client refuses settings in a fight, so a write asked for in one waits for `PLAYER_REGEN_ENABLED`. It looks
    again a frame after each `PLAYER_ENTERING_WORLD`, after Ellesmere's own pass.
@@ -88,7 +89,7 @@ in game on Forever showed NPC names and titles in katakana over their heads and 
 - If Ellesmere renames its internals, the option switch does nothing. The window test's names part fails on friendly
   NPC plates being off with Ellesmere loaded and Japanese names on, so it is seen before a release.
 - A rollback release cannot put back an Ellesmere option this addon turned on. Its changelog says where the switch is
-  (Ellesmere's options, Nameplates, Show Friendly NPC Nameplates).
+  (Ellesmere UI's nameplate options, Show Friendly NPC Nameplates).
 - The no-dependencies principle has a third written exception: reading another addon's text after its own writes, and
   one of Ellesmere's saved options, written once.
 - Each look walks one plate or one unit frame, a few dozen frames, a frame after the event. Nothing runs every frame.

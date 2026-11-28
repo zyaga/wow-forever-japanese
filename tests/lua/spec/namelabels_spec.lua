@@ -467,7 +467,8 @@ describe("name widgets", function()
     end)
 
     it("leaves a text without the name, a name with no Japanese and a hidden text as written", function()
-      for _, case in ipairs({ { "60 | Hogger", "Thrall" }, { "Nobody Known", "Nobody Known" }, { "", "Thrall" } }) do
+      for _, case in ipairs({ { "60 | Hogger", "Thrall" }, { "Nobody Known", "Nobody Known" }, { "", "Thrall" },
+        { "Thrallmar", "Thrall" } }) do -- a name only as a whole word
         fs.text = case[1]
         assert.are.equal(0, WFJ.NameLabels.around("spec", "plate", fs, case[2]))
         assert.are.equal(case[1], fs:GetText())

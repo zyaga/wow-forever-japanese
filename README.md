@@ -285,7 +285,7 @@ use the game's Japanese words; a few words of its own stay English. Dialogue UI 
 ![A Dialogue UI quest window in Japanese, with the quest's names such as Defias Pillager left in English](docs/images/dialogue-ui.jpg)
 
 **Does it work with Ellesmere UI?** Partly. Ellesmere UI draws much of the game's interface itself, and this addon
-does not translate Ellesmere UI: its bars, options and chat window stay English. What the addon does is keep its
+does not translate Ellesmere UI: its bars, options, chat window and most of its frames stay English. What the addon does is keep its
 Japanese readable in the game windows Ellesmere UI restyles (the character window, settings, the mailbox, NPC and
 quest windows). Ellesmere UI's fonts have no Japanese letters, so in its options (`/eui`), on the Fonts page, set
 Global Font to "WoW Forever Japanese". English text in those windows then uses the same font. With Japanese names
@@ -295,7 +295,7 @@ heads. You can turn it back off in Ellesmere UI's options, and choosing English 
 For Japanese chat, turn Ellesmere UI's Chat module (EllesmereUI Chat) off in the addon list. Ellesmere UI is not
 needed and not included.
 
-**Does it work with other nameplate addons?** Other addons that draw their own nameplates get Japanese names too,
+**Does it work with other nameplate addons?** Other addons that draw their own nameplates should get Japanese names too,
 when you choose Japanese names. If names over friendly NPCs stay English, turn on that addon's friendly NPC
 nameplates.
 
@@ -479,9 +479,9 @@ GitHub アカウントがなければ、[Discord](https://foreverjapanese.com/di
 
 ![日本語で表示された Dialogue UI のクエストウィンドウ。Defias Pillager などの名前は英語のまま](docs/images/dialogue-ui.jpg)
 
-**Ellesmere UI と一緒に使える？** 一部だけです。Ellesmere UI はゲームのインターフェースの多くを自分で描きますが、このアドオンは Ellesmere UI 自体を翻訳しません。Ellesmere UI のバー、設定、チャットウィンドウは英語のままです。このアドオンの日本語が表示されるのは、Ellesmere UI が描き直すゲームのウィンドウ（キャラクター、設定、メールボックス、NPC やクエストのウィンドウ）です。Ellesmere UI のフォントには日本語の文字がないため、設定（`/eui`）の Fonts ページで Global Font を「WoW Forever Japanese」にしてください。そのウィンドウの英語も同じフォントで表示されます。名前を日本語で表示する設定にすると、Ellesmere UI のネームプレートと、ターゲット、フォーカス、ボスのフレームでも名前が日本語になります。友好的な NPC の頭上にも日本語の名前が出るように、このアドオンは Ellesmere UI の「Show Friendly NPC Nameplates」を一度だけオンにします。Ellesmere UI の設定でオフに戻すこともでき、英語の名前を選ぶと元の設定に戻ります。チャットを日本語にするには、アドオン一覧で Ellesmere UI の Chat モジュール（EllesmereUI Chat）をオフにしてください。Ellesmere UI は必須ではなく、このアドオンには含まれていません。
+**Ellesmere UI と一緒に使える？** 一部だけです。Ellesmere UI はゲームのインターフェースの多くを自分で描きますが、このアドオンは Ellesmere UI 自体を翻訳しません。Ellesmere UI のバー、設定、チャットウィンドウ、ほとんどのフレームは英語のままです。このアドオンの日本語が表示されるのは、Ellesmere UI が描き直すゲームのウィンドウ（キャラクター、設定、メールボックス、NPC やクエストのウィンドウ）です。Ellesmere UI のフォントには日本語の文字がないため、設定（`/eui`）の Fonts ページで Global Font を「WoW Forever Japanese」にしてください。そのウィンドウの英語も同じフォントで表示されます。名前を日本語で表示する設定にすると、Ellesmere UI のネームプレートと、ターゲット、フォーカス、ボスのフレームでも名前が日本語になります。友好的な NPC の頭上にも日本語の名前が出るように、このアドオンは Ellesmere UI の「Show Friendly NPC Nameplates」を一度だけオンにします。Ellesmere UI の設定でオフに戻すこともでき、英語の名前を選ぶと元の設定に戻ります。チャットを日本語にするには、アドオン一覧で Ellesmere UI の Chat モジュール（EllesmereUI Chat）をオフにしてください。Ellesmere UI は必須ではなく、このアドオンには含まれていません。
 
-**ほかのネームプレートのアドオンと一緒に使える？** 名前を日本語で表示する設定にすると、独自のネームプレートを描くほかのアドオンでも名前が日本語になります。友好的な NPC の頭上の名前が英語のままなら、そのアドオンで友好的な NPC のネームプレートをオンにしてください。
+**ほかのネームプレートのアドオンと一緒に使える？** 名前を日本語で表示する設定にすると、独自のネームプレートを描くほかのアドオンでも名前が日本語になるはずです。友好的な NPC の頭上の名前が英語のままなら、そのアドオンで友好的な NPC のネームプレートをオンにしてください。
 
 ### クレジット
 
