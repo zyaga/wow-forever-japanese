@@ -112,12 +112,11 @@ local function follow(fs)
   apply(fs)
 end
 
--- → whether a text is worth following: it holds `name`, or it is a title from the name list
+-- → whether a text is worth following: it holds `name` (a name with Japanese, checked by the caller), or it is a
+-- name from the list, alone or in angle brackets (a title)
 local function holdsName(text, name)
   if secret(text) or type(text) ~= "string" or text == "" then return false end
-  if text:find(name, 1, true) then return WFJ.Names.item(name) ~= nil end
-  local inner = text:match("^<(.+)>$") or text
-  return not inner:find("[|<>]") and WFJ.Names.item(inner) ~= nil
+  return text:find(name, 1, true) ~= nil or WFJ.NameLabels.bracketedName(text) ~= nil
 end
 
 -- Every text under `frame` (DEPTH levels down) that holds `name` or a title, outside `skip`. → texts followed

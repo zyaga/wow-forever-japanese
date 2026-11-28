@@ -28,6 +28,7 @@
 --     unit is a creature's.
 --   NameLabels.bracketed(surface, recKey, widget[, area]) → the same for a text that is one name, alone or in angle
 --     brackets ("<Guild Master>", the title line another addon writes under a creature's name), brackets kept.
+--     NameLabels.bracketedName(text) → that name, or nil, writing nothing.
 --   NameLabels.unit(surface, recKey, widget, unit[, area]) → the same for a unit's name; a player's is never touched
 --   NameLabels.title(surface, frame[, recKey[, unit]]) → the same for a window whose title bar is its NPC's name
 --     (frame:SetTitle(UnitName("npc")) → TitleContainer.TitleText): shown now and after every later SetTitle. `unit`
@@ -231,6 +232,12 @@ local function bracketedParts(en)
   if inner and not inner:find("[|<>]") and WFJ.Names.item(inner) then return inner, "<", ">" end
   if not en:find("[|<>]") and WFJ.Names.item(en) then return en, nil, nil end
   return nil
+end
+
+-- → the name a text is, alone or in angle brackets, or nil (a caller choosing which texts to follow)
+function NameLabels.bracketedName(text)
+  if type(text) ~= "string" or secret(text) then return nil end
+  return (bracketedParts(text))
 end
 
 function NameLabels.bracketed(surface, recKey, widget, area)
