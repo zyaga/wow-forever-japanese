@@ -26,5 +26,5 @@ Until then the guards were added file by file, after each report. Each fix cover
 ## Consequences
 - Readable values behave as before at every converted call site. About 30 UI files changed how they measure, none what they do with the answer.
 - A new measuring call outside the listed windows fails the PR until it goes through the guard or its file is listed with a reason.
-- The test cannot see a measuring call through a method name held in a variable (`obj[method](obj)`), or a comparison on an earlier line than its check. The ones that existed were converted by hand; new ones are a review item.
+- The test cannot see a measuring call through a method name held in a variable, or a comparison on an earlier line than its check. The ones that existed were converted by hand; new ones are a review item.
 - The window test's secret chat line try runs with every chat tool on and a readable line stacked under the secret one, and a new try freezes a tooltip that holds a secret line ([Testing → Window test](../testing/strategy.md)).
