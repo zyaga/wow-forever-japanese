@@ -19,10 +19,11 @@ MEASURING = (
     "GetStringHeight", "GetStringWidth", "GetTop", "GetUnboundedStringWidth", "GetUnboundedStringWidthForText",
     "GetWidth", "GetWrappedWidth", "Intersects", "IsMouseOver", "IsTruncated",
 )
-# a call (fs:GetWidth(), fs.GetWidth(fs)) or a protected one (pcall(fs.GetWidth, fs)); a check that the method
-# exists (type(fs.GetWidth) == "function") measures nothing
+# any use of the method (a call, a pcall(fs.GetWidth, fs), a method taken into a local to call later), checked
+# after a test that the method exists (type(fs.GetWidth) == "function") is taken out: that measures nothing
 _NAMES = "(?:" + "|".join(MEASURING) + ")"
-MEASURE = re.compile(r"[:.]" + _NAMES + r"\s*\(|pcall\(\s*[\w.]+\." + _NAMES + r"\b")
+MEASURE = re.compile(r"[:.]" + _NAMES + r"\b")
+TYPE_OF = re.compile(r"\btype\([^()]*\)")
 HELPER = "Core/Compat.lua"
 
 # a secret check: Compat.secret(, secret(, issecretvalue(, anySecretOf(, ...
@@ -64,7 +65,7 @@ def test_every_measuring_call_goes_through_compat_measure(root):
         if rel == HELPER:
             continue
         for n, line in enumerate(lines, 1):
-            if MEASURE.search(_code(line)):
+            if MEASURE.search(TYPE_OF.sub("", _code(line))):
                 measured.add(rel)
                 if rel not in own:
                     hits.append(f"{rel}:{n}: {line.strip()}")
@@ -92,7 +93,8 @@ def test_the_rules_catch_what_they_are_for():
     assert MEASURE.search("local w = line:GetWidth()")
     assert MEASURE.search("local ok, areas = pcall(fs.CalculateScreenAreaFromCharacterSpan, fs, a, b)")
     assert not MEASURE.search('local w = Compat.measure(line, "GetWidth")')
-    assert not MEASURE.search('if type(fs.GetWidth) ~= "function" then return end')
+    assert MEASURE.search("local measure = text.GetStringHeight or text.GetHeight")
+    assert not MEASURE.search(TYPE_OF.sub("", 'if type(fs.GetWidth) ~= "function" then return end'))
     line = 'if type(text) == "string" and text ~= "" and not WFJ.ChatLines.secret(text) then'
     m = CHECK.search(line)
     assert m and COMPARE.search(QUOTED.sub('""', TYPE_TEST.sub("", line[: m.start()])))

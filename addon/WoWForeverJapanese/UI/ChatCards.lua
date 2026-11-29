@@ -99,6 +99,7 @@ function Cards.follow(frame, line, text)
   if type(cursor) ~= "function" then return clear() end
   local cx, cy = cursor()
   local scale = frame:GetEffectiveScale()
+  if Compat.secret(scale) then return clear() end
   local ok, i, inside = pcall(Compat.measure, line, "FindCharacterIndexAtCoordinate", cx / scale, cy / scale)
   if not (ok and inside and type(i) == "number") then return clear() end
   -- still on the word that is showing: nothing to find again

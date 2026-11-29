@@ -3752,13 +3752,14 @@ end
 -- a chat frame stacks its lines (what it answers, kept in `stacked`: a region anchored to a secret measures secret
 -- too), and a line that answers every question with a secret. Every chat tool is on for the try (the word status
 -- marks on chat are off by default), and each setting the try changed is put back after it. An error
--- the chat tools throw on any line is caught like any other error of the run. `looks` counts the looks they took.
+-- the chat tools throw on any line is caught like any other error of the run. `looks` counts the looks the tools
+-- that follow the mouse took, `marks` the chat marks' looks; the try waits for both (three seconds at most).
 local SECRET_TRY_TOOLS = { { "marks.enabled", true }, { "marks.chat", false }, { "chat.cards", true },
   { "chat.copy", true } }
 local function WFJScanSecretLine(done)
   local db = probeDb()
   db.chat = db.chat or {}
-  local try = { looks = 0, answers = {}, stacked = {} }
+  local try = { looks = 0, marks = 0, answers = {}, stacked = {} }
   db.chat.secretTry = try
   if type(secretwrap) ~= "function" or type(issecretvalue) ~= "function" or type(CHAT_FRAMES) ~= "table" then
     try.refused = "this client has no secretwrap, issecretvalue or CHAT_FRAMES"
@@ -3819,7 +3820,14 @@ local function WFJScanSecretLine(done)
   end
   local frame = setmetatable({ visibleLines = { real, stacked, every } },
     { __index = function() return function() end end })
-  frame.IsVisible = function() return true end
+  -- the chat marks ask the frame whether it shows and never where the mouse is, every quarter second; the chat
+  -- tools that follow the mouse ask both: the difference counts the marks' looks
+  local visible = 0
+  frame.IsVisible = function()
+    visible = visible + 1
+    return true
+  end
+  frame.GetEffectiveScale = function() return 1 end
   -- the client's own walk of CHAT_FRAMES on every frame (FCF_OnUpdate) reads a shown chat frame's parts: this one
   -- says it is not shown there, and the chat tools ask IsVisible
   frame.IsShown = function() return false end
@@ -3834,7 +3842,8 @@ local function WFJScanSecretLine(done)
   local started, turns = GetTime(), 0
   local function wait()
     turns = turns + 1
-    if try.looks < 3 and GetTime() - started < 3 then return C_Timer.After(0.1, wait) end
+    try.marks = visible - try.looks
+    if (try.looks < 3 or try.marks < 2) and GetTime() - started < 3 then return C_Timer.After(0.1, wait) end
     try.turns, try.seconds = turns, GetTime() - started
     for i = #CHAT_FRAMES, 1, -1 do
       if CHAT_FRAMES[i] == NAME then table.remove(CHAT_FRAMES, i) end
@@ -6330,7 +6339,8 @@ def read_chat(text: str) -> dict[str, Any] | None:
         def listed(key: str) -> list[str]:
             kept = tried.get(key)
             return [str(v) for v in (kept.positional() if kept is not None else [])]
-        out["secret_try"] = {"looks": int(tried.get("looks") or 0), "refused": str(tried.get("refused") or ""),
+        out["secret_try"] = {"looks": int(tried.get("looks") or 0), "marks": int(tried.get("marks") or 0),
+                             "refused": str(tried.get("refused") or ""),
                              "answers": listed("answers"), "stacked": listed("stacked")}
     froze = record.get("secretFreeze")
     out["secret_freeze"] = None
@@ -6387,6 +6397,9 @@ def secret_try_problems(record: dict[str, Any]) -> list[str]:
     if not tried["looks"]:
         return ["secret chat line not tried: the chat tools never looked at the test's chat frame (chat word "
                 "cards and the copy icon are both off, or translation is off)"]
+    if not tried["marks"]:
+        return ["secret chat line not tried by the chat marks: they never looked at the test's chat frame (word "
+                "status marks off, or translation is off)"]
     return []
 
 

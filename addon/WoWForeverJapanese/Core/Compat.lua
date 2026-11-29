@@ -57,13 +57,6 @@ function Compat.secret(v)
   return type(f) == "function" and f(v) == true
 end
 
--- A size or a place: `region:method(...)`, or nil when the region has no such method or any answer is secret. A
--- region anchored, directly or through others, to a region holding secret text answers every measuring call with
--- secret values [verified: SecretWhenAnchoringSecret in blizzard_apidocumentationgenerated, 1.60.1.71037: GetWidth,
--- GetStringWidth, GetLeft, GetNumLines, CalculateScreenAreaFromCharacterSpan and 18 more]: a chat line holding secret
--- text makes the lines stacked on it secret, a tooltip holding a secret line is secret as a whole. Comparing or doing
--- arithmetic on one raises, so every measurement of a frame the client's text can reach comes through here
--- (tests/python/test_measure.py). A table answered (a span's areas) is not looked into: its caller checks it.
 -- True when any of the values is secret.
 function Compat.anySecret(...)
   for i = 1, select("#", ...) do
@@ -77,6 +70,13 @@ local function pass(...)
   return ...
 end
 
+-- A size or a place: `region:method(...)`, or nil when the region has no such method or any answer is secret. A
+-- region anchored, directly or through others, to a region holding secret text answers every measuring call with
+-- secret values [verified: SecretWhenAnchoringSecret in blizzard_apidocumentationgenerated, 1.60.1.71037: GetWidth,
+-- GetStringWidth, GetLeft, GetNumLines, CalculateScreenAreaFromCharacterSpan and 18 more]: a chat line holding secret
+-- text makes the lines stacked on it secret, a tooltip holding a secret line is secret as a whole. Comparing or doing
+-- arithmetic on one raises, so every measurement of a frame the client's text can reach comes through here
+-- (tests/python/test_measure.py). A table answered (a span's areas) is not looked into: its caller checks it.
 function Compat.measure(region, method, ...)
   local f = type(region) == "table" and region[method] or nil
   if type(f) ~= "function" then return nil end

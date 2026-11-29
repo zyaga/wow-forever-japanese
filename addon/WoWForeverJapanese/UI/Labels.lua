@@ -121,7 +121,8 @@ function Labels.scrolling(sf)
       local path, size, flags = fs:GetFont()
       local fit = scrollingFit[sf]
       -- a height other than the one set here last is the client's, measured for a new English text
-      if not fit or math.abs(now - fit.set) > 0.5 then
+      -- a fit whose last height was secret has no `set`: measured again as new
+      if not fit or type(fit.set) ~= "number" or math.abs(now - fit.set) > 0.5 then
         fit = { room = now, size = fit and fit.size or size }
         scrollingFit[sf] = fit
       end

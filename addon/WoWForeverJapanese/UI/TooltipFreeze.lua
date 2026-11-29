@@ -207,7 +207,8 @@ local function copyOf(i, tip, rect, cards)
   local s = slot(i)
   local frame, ui = s.frame, Compat.resolve("UIParent")
   -- the copy takes the tooltip's own scale, so its lengths and positions carry over as they are
-  if frame.SetScale then frame:SetScale(tip:GetEffectiveScale() / ui:GetEffectiveScale()) end
+  local scale, uiScale = tip:GetEffectiveScale(), ui:GetEffectiveScale()
+  if frame.SetScale and not Compat.anySecret(scale, uiScale) then frame:SetScale(scale / uiScale) end
   frame:SetSize(rect.width, rect.height)
   frame:ClearAllPoints()
   frame:SetPoint("BOTTOMLEFT", ui, "BOTTOMLEFT", rect.left, rect.bottom)

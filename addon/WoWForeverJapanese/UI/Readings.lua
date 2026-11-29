@@ -272,7 +272,9 @@ View.showHover, View.clearHover = showHover, clearHover
 -- The words' rectangles, now: nil when the FontString no longer shows the text the cover was attached for.
 local function measure(cover)
   local fs = cover.fs
-  if not cover.spans or not fs:IsVisible() or fs:GetText() ~= cover.text then return nil end
+  if not cover.spans or not fs:IsVisible() then return nil end
+  local now = fs:GetText()
+  if Compat.secret(now) or now ~= cover.text then return nil end -- text the client now keeps secret is not ours
   local words = {}
   for _, sp in ipairs(cover.spans) do
     -- a kana word (its reading is itself) is listed for the popup only: with no meaning to show, or with
@@ -309,6 +311,7 @@ local function onUpdate(cover)
   if not cursor or not left or not bottom or not cover.words then return end
   local x, y = cursor()
   local scale = cover.frame:GetEffectiveScale()
+  if Compat.secret(scale) then return end
   local word = View.wordAt(cover.words, x / scale - left, y / scale - bottom)
   if word ~= cover.hovered then
     if word then showHover(cover, word) else clearHover(cover) end
