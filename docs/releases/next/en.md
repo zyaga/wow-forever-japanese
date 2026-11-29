@@ -1,0 +1,4 @@
+- **No more error floods in battlegrounds and dungeons.** With the word status marks on chat, the addon could throw thousands of Lua errors in Alterac Valley. Where the game hides a chat line or its size from addons, that line now gets no marks until the game shows it again.
+- **The popup dictionary keeps working there.** Looking up a word in chat during lockdown could make the next card anywhere throw an error. Cards are now measured before they are placed.
+- **Saving a word from chat** no longer throws when the game hides where the line is.
+- **Ctrl+F on a hidden tooltip does nothing instead of erroring.** The minimap's hover tooltip and some tooltips in combat are kept from addons; the freeze now leaves them alone.
