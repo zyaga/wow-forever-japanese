@@ -405,7 +405,9 @@ def test_forevers_own_group_finder_is_opened_page_by_page_the_clients_way(root):
 
 def test_closed_windows_are_read_without_being_shown_and_listed_to_read():
     lua = client_surface.TEXT_LUA
-    read = lua[lua.index("local function WFJScanClosedRead(done)"):lua.index("local characterReader")]
+    # the read alone: from its start to the next definition after it
+    start = lua.index("local function WFJScanClosedRead(done)")
+    read = lua[start:lua.index("\nlocal COLLECTOR = ", start)]
     assert ":Show(" not in read and ":Click(" not in read  # nothing is shown or clicked
     assert "not tested[top]" in read  # a window the live sweep opened was judged open
     saved = """
