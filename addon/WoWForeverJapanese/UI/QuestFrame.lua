@@ -503,7 +503,7 @@ local function showGreetingTitles()
     if fs and questID then
       local function refit()
         local icon = button.Icon
-        button:SetHeight(math.max(button:GetTextHeight() + 2, icon and icon:GetHeight() or 0))
+        button:SetHeight(math.max(button:GetTextHeight() + 2, Compat.measure(icon, "GetHeight") or 0))
       end
       n = n + WFJ.QuestMap.showTitle(QuestFrame.GREETING, questID, fs, refit, en)
     end

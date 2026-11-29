@@ -103,7 +103,7 @@ local function refitOf(row)
         or type(row.SetHeight) ~= "function" then
       return
     end
-    local h, now = label:GetStringHeight(), row:GetHeight()
+    local h, now = Compat.measure(label, "GetStringHeight"), Compat.measure(row, "GetHeight")
     if type(h) ~= "number" or type(now) ~= "number" or h <= now then return end
     row:SetHeight(h)
     local content = type(detail) == "table" and detail.Content or nil

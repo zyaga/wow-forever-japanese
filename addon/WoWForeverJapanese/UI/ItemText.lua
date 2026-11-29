@@ -104,7 +104,8 @@ end
 local function layout(fs, html)
   fs:ClearAllPoints()
   fs:SetPoint("TOPLEFT", html, "TOPLEFT", 0, 0)
-  fs:SetWidth(html:GetWidth())
+  local width = Compat.measure(html, "GetWidth")
+  if width then fs:SetWidth(width) end
   local path, size, flags = html:GetFont("P")
   if path then fs:SetFont(path, WFJ.Font.size(size) or WFJ.Font.DEFAULT_SIZE, flags) end
   local r, g, b, a = html:GetTextColor("P")
@@ -289,16 +290,19 @@ local function refit()
   child:SetHeight(1)
   sf:UpdateScrollChildRect()
   if page.drawn and page.fs then
-    local _, _, _, _, y = page.html:GetPoint(1)
-    local need = math.abs(tonumber(y) or 0) + page.fs:GetStringHeight()
-    if need > sf:GetHeight() then
+    local _, _, _, _, y = Compat.measure(page.html, "GetPoint", 1)
+    local textHeight, shown = Compat.measure(page.fs, "GetStringHeight"), Compat.measure(sf, "GetHeight")
+    if not (textHeight and shown) then return end
+    local need = math.abs(tonumber(y) or 0) + textHeight
+    if need > shown then
       child:SetHeight(need + 30)
       sf:UpdateScrollChildRect()
     end
     return
   end
   local range = sf:GetVerticalScrollRange()
-  if math.floor(range) > 0 then child:SetHeight(sf:GetHeight() + range + 30) end
+  local shown = Compat.measure(sf, "GetHeight")
+  if shown and math.floor(range) > 0 then child:SetHeight(shown + range + 30) end
 end
 ItemText.refit = refit
 

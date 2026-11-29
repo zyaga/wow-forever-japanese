@@ -211,9 +211,10 @@ end
 local function fitDescription()
   local form = get("form")
   local fs = type(form) == "table" and form.Description or nil
-  if type(fs) ~= "table" or type(fs.GetStringHeight) ~= "function" or type(fs.SetHeight) ~= "function" then return end
+  if type(fs) ~= "table" or type(fs.SetHeight) ~= "function" then return end
   fs:SetHeight(600)
-  fs:SetHeight(fs:GetStringHeight() + 1)
+  local height = Compat.measure(fs, "GetStringHeight")
+  if height then fs:SetHeight(height + 1) end
 end
 -- The form's recipe description (UpdateRecipeDescription, blizzard_professionsrecipeschematicform.lua:1466–1490):
 -- C_TradeSkillUI.GetRecipeDescription of the recipe's spell, so it shows that spell's description Japanese, as its
@@ -240,14 +241,15 @@ local function fitOf(form)
   fit = function()
     local fs = form.OutputText
     local max = type(form.GetOutputItemMaxWidth) == "function" and form:GetOutputItemMaxWidth() or nil
-    if type(fs) ~= "table" or type(max) ~= "number" or type(fs.GetStringWidth) ~= "function"
-        or type(fs.GetStringHeight) ~= "function" or type(fs.SetHeight) ~= "function" then return end
+    if type(fs) ~= "table" or type(max) ~= "number" or type(fs.SetHeight) ~= "function" then return end
     fs:SetHeight(200)
     fs:SetWidth(max)
     if not (type(form.ShouldAllowMultiline) == "function" and form:ShouldAllowMultiline()) then
-      fs:SetWidth(fs:GetStringWidth())
+      local width = Compat.measure(fs, "GetStringWidth")
+      if width then fs:SetWidth(width) end
     end
-    fs:SetHeight(fs:GetStringHeight())
+    local height = Compat.measure(fs, "GetStringHeight")
+    if height then fs:SetHeight(height) end
   end
   fits[form] = fit
   return fit
@@ -345,19 +347,17 @@ local rowKey = WFJ.Labels.keyer("row.") -- a pooled list row's record key
 -- 10 of padding). The client measured the English, so the name is sized again for the text shown, the same way.
 local function fitRow(row)
   local label = row.Label
-  if type(label) ~= "table" or type(label.SetWidth) ~= "function" or type(label.GetStringWidth) ~= "function"
-      or type(row.GetWidth) ~= "function" then
-    return
-  end
-  local function width(piece, measure, onlyShown)
-    if type(piece) ~= "table" or type(piece[measure]) ~= "function" then return 0 end
+  local rowWidth = Compat.measure(row, "GetWidth")
+  if type(label) ~= "table" or type(label.SetWidth) ~= "function" or not rowWidth then return end
+  local function width(piece, method, onlyShown)
+    if type(piece) ~= "table" then return 0 end
     if onlyShown and not (type(piece.IsShown) == "function" and piece:IsShown()) then return 0 end
-    return piece[measure](piece) or 0
+    return Compat.measure(piece, method) or 0
   end
-  local room = row:GetWidth() - 10 - width(row.SkillUps, "GetWidth") - width(row.LockedIcon, "GetWidth", true)
+  local room = rowWidth - 10 - width(row.SkillUps, "GetWidth") - width(row.LockedIcon, "GetWidth", true)
     - width(row.Count, "GetStringWidth", true)
-  label:SetWidth(row:GetWidth())
-  label:SetWidth(math.max(1, math.min(room, label:GetStringWidth() or room)))
+  label:SetWidth(rowWidth)
+  label:SetWidth(math.max(1, math.min(room, Compat.measure(label, "GetStringWidth") or room)))
 end
 
 -- ScrollUtil callback for a recipe list row: (owner, frame, node) on initialization, (frame, node) on the

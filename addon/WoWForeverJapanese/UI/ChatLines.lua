@@ -84,8 +84,7 @@ end
 
 local function readable(line)
   if not Lines.showing(line) then return nil end
-  local over = line:IsMouseOver()
-  if secret(over) or not over then return nil end
+  if not Compat.measure(line, "IsMouseOver") then return nil end
   local text = line:GetText()
   if type(text) == "string" and not secret(text) and text ~= "" then return text end
   return nil
@@ -97,7 +96,8 @@ local function lineUnderMouse()
   if type(names) ~= "table" then return nil end
   for _, name in ipairs(names) do
     local f = Compat.resolve(name)
-    if type(f) == "table" and type(f.visibleLines) == "table" and f:IsVisible() and f:IsMouseOver() then
+    if type(f) == "table" and type(f.visibleLines) == "table" and f:IsVisible()
+        and Compat.measure(f, "IsMouseOver") then
       for _, line in ipairs(f.visibleLines) do
         local text = readable(line)
         if text then return f, line, text end

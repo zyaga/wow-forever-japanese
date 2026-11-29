@@ -806,7 +806,7 @@ local function callNote(method, fs)
 end
 local function wrappedLine(frame)
   for _, l in ipairs(Tooltip.lines(frame)) do
-    local ok, n = pcall(l.fs.GetNumLines, l.fs)
+    local ok, n = pcall(Compat.measure, l.fs, "GetNumLines")
     if ok and type(n) == "number" and not anySecretOf(n) and n > 1 then return l.fs end
   end
   return nil
@@ -830,7 +830,7 @@ function Tooltip.installCallTrace()
         if type(fs[m]) == "function" then
           hooksecurefunc(fs, m, function(self)
             if not Tooltip.trace then return end
-            local ok, n = pcall(self.GetNumLines, self)
+            local ok, n = pcall(Compat.measure, self, "GetNumLines")
             if ok and type(n) == "number" and not anySecretOf(n) and n > 1 then callNote(m, self) end
           end)
         end

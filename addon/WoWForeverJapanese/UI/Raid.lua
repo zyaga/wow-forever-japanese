@@ -144,10 +144,9 @@ local function refitDescription()
   local box = type(sf) == "table" and sf.ScrollBox or nil
   local container = type(box) == "table" and box.FontStringContainer or nil
   local fs = type(container) == "table" and container.FontString or nil
-  if type(fs) ~= "table" or type(fs.GetStringHeight) ~= "function" or type(container.SetHeight) ~= "function" then
-    return
-  end
-  container:SetHeight(fs:GetStringHeight())
+  local height = Compat.measure(fs, "GetStringHeight")
+  if not height or type(container) ~= "table" or type(container.SetHeight) ~= "function" then return end
+  container:SetHeight(height)
 end
 
 function Raid.showStatic()

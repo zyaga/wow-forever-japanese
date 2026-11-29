@@ -158,8 +158,8 @@ local function dress(e, fs, ja, en)
   local label = e.label
   local _, size, flags = fs:GetFont()
   size, flags = WFJ.Font.size(size) or WFJ.Font.DEFAULT_SIZE, flags or ""
-  local lines = math.max(1, fs:GetNumLines() or 1)
-  local width = fs:GetWidth()
+  local lines = math.max(1, Compat.measure(fs, "GetNumLines") or 1)
+  local width = Compat.measure(fs, "GetWidth")
   if e.en ~= en or e.shownJa ~= ja or e.size ~= size or e.lines ~= lines or e.width ~= width then
     e.en = nil
     if WFJ.Font.set(label, WFJ.Font.PATH, size, flags) == false then return false end
@@ -169,7 +169,7 @@ local function dress(e, fs, ja, en)
     label:SetShadowOffset(fs:GetShadowOffset())
     label:SetText(ja)
     local fit = size
-    while fit > SpellBookNames.MIN_SIZE and label:IsTruncated() do
+    while fit > SpellBookNames.MIN_SIZE and Compat.measure(label, "IsTruncated") do
       fit = fit - 1
       label:SetFont(WFJ.Font.PATH, fit, flags)
     end

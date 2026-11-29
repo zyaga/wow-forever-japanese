@@ -509,7 +509,7 @@ end
 local MIN_SIZE = 8
 -- `fontObject` (optional): the frame's own font, whose size a row starts from (a row may still hold a shrunk size)
 function ChatSystem.fit(line, fontObject)
-  local room = type(line.GetHeight) == "function" and line:GetHeight() or 0
+  local room = Compat.measure(line, "GetHeight") or 0
   local size = WFJ.Font.bundle(line, fontObject)
   if size == nil then return nil end
   local _, _, flags = line:GetFont()
@@ -520,8 +520,8 @@ function ChatSystem.fit(line, fontObject)
   -- the bundled face's line is a few pixels taller than the chat font's, and shrinking for that alone made
   -- one-line Japanese smaller than the English around it (seen in game)
   while size > MIN_SIZE do
-    local h = line:GetStringHeight()
-    if secret(h) or h <= room + size * 0.5 then break end
+    local h = Compat.measure(line, "GetStringHeight")
+    if not h or h <= room + size * 0.5 then break end
     size = size - 1
     line:SetFont(WFJ.Font.PATH, size, flags)
   end

@@ -147,9 +147,8 @@ local refits = setmetatable({}, { __mode = "k" }) -- prompt frame → its refit 
 local function refit(prompt)
   local ctl = prompt.ControlDescText
   local fs = type(ctl) == "table" and ctl.FontString or nil
-  if type(fs) == "table" and type(fs.GetWidth) == "function" and type(ctl.SetWidth) == "function" then
-    ctl:SetWidth(fs:GetWidth())
-  end
+  local width = Compat.measure(fs, "GetWidth")
+  if width and type(ctl.SetWidth) == "function" then ctl:SetWidth(width) end
   if type(prompt.RefreshInputPromptSize) == "function" then prompt:RefreshInputPromptSize() end
   local container = type(prompt.GetParent) == "function" and prompt:GetParent() or nil
   local legend = type(container) == "table" and type(container.GetParent) == "function" and container:GetParent() or nil

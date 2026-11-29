@@ -89,8 +89,8 @@ local function fitHeader(box)
   local text = header:GetText()
   if Compat.secret(text) then return end -- the client's inset stays: a secret is neither compared nor measured
   if text ~= base.text and not (type(suffix) == "table" and suffix:IsShown()) then
-    local width = header:GetStringWidth()
-    if Compat.secret(width) then return end
+    local width = Compat.measure(header, "GetStringWidth")
+    if not width then return end
     left = math.max(HEADER_PAD, base.left + width - base.width)
   end
   box:SetTextInsets(left, HEADER_RIGHT, 0, 0)
@@ -109,9 +109,9 @@ function ChatTabs.onHeader(box)
     refits[box] = refit
   end
   if type(box.GetTextInsets) == "function" then
-    local left, text, width = (box:GetTextInsets()), header:GetText(), header:GetStringWidth()
+    local left, text, width = (box:GetTextInsets()), header:GetText(), Compat.measure(header, "GetStringWidth")
     -- a header the client wrote with a secret (a name it hides in combat) is neither kept nor measured later
-    if Compat.secret(left) or Compat.secret(text) or Compat.secret(width) then
+    if Compat.secret(left) or Compat.secret(text) or width == nil then
       bases[box] = nil
     else
       bases[box] = { left = left, text = text, width = width }
