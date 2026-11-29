@@ -100,7 +100,7 @@ function Cards.follow(frame, line, text)
   local cx, cy = cursor()
   local scale = frame:GetEffectiveScale()
   local ok, i, inside = pcall(Compat.measure, line, "FindCharacterIndexAtCoordinate", cx / scale, cy / scale)
-  if not (ok and inside and type(i) == "number") or WFJ.ChatLines.secret(i) then return clear() end
+  if not (ok and inside and type(i) == "number") then return clear() end
   -- still on the word that is showing: nothing to find again
   if at and at.line == line and at.text == text and i >= at.first and i <= at.last then
     return WFJ.ReadingView.poll(cover)

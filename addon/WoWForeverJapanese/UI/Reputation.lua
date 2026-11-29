@@ -219,8 +219,7 @@ local function refitOf(row)
   if fn then return fn end
   fn = function()
     local label, d = row.Label, detail()
-    if type(label) ~= "table" or type(label.GetStringHeight) ~= "function" or type(row.GetHeight) ~= "function"
-        or type(row.SetHeight) ~= "function" then
+    if type(label) ~= "table" or type(row.SetHeight) ~= "function" then
       return
     end
     local h, now = Compat.measure(label, "GetStringHeight"), Compat.measure(row, "GetHeight")

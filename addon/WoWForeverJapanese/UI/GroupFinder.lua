@@ -422,7 +422,7 @@ function GroupFinder.onButtons() return GroupFinder.show("groupInvite", "sendMes
 -- `method`: the voice line is as wide as its text (GetStringWidth); an activity line is held between the tooltip's
 -- edges, so only its text's own width says what it needs (GetUnboundedStringWidth).
 local function fitTipLine(fs, method)
-  if type(fs) ~= "table" or type(fs.GetParent) ~= "function" or type(fs[method]) ~= "function" then return end
+  if type(fs) ~= "table" or type(fs.GetParent) ~= "function" then return end
   if type(fs.IsShown) == "function" and not fs:IsShown() then return end
   local tip = fs:GetParent()
   if type(tip) ~= "table" or type(tip.SetWidth) ~= "function" then return end

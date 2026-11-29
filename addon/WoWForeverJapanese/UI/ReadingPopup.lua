@@ -57,8 +57,7 @@ end
 
 -- No card: nothing about it could be measured. → nil
 local function unshown()
-  frame:Hide()
-  frame.owner = nil
+  Popup.hide()
   return nil
 end
 

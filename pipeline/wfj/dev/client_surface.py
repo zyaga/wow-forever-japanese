@@ -3751,14 +3751,14 @@ end
 -- what a secret chat line answers, kept in `answers`), a real text region with readable text stacked under it as
 -- a chat frame stacks its lines (what it answers, kept in `stacked`: a region anchored to a secret measures secret
 -- too), and a line that answers every question with a secret. Every chat tool is on for the try (the word status
--- marks on chat are off by default), and each setting the try changed is put back after it (`tools`). An error
+-- marks on chat are off by default), and each setting the try changed is put back after it. An error
 -- the chat tools throw on any line is caught like any other error of the run. `looks` counts the looks they took.
 local SECRET_TRY_TOOLS = { { "marks.enabled", true }, { "marks.chat", false }, { "chat.cards", true },
   { "chat.copy", true } }
 local function WFJScanSecretLine(done)
   local db = probeDb()
   db.chat = db.chat or {}
-  local try = { looks = 0, answers = {}, stacked = {}, tools = {} }
+  local try = { looks = 0, answers = {}, stacked = {} }
   db.chat.secretTry = try
   if type(secretwrap) ~= "function" or type(issecretvalue) ~= "function" or type(CHAT_FRAMES) ~= "table" then
     try.refused = "this client has no secretwrap, issecretvalue or CHAT_FRAMES"
@@ -3810,13 +3810,11 @@ local function WFJScanSecretLine(done)
       if was ~= true then
         pcall(slash, tool[1] .. " on")
         putBack[#putBack + 1] = tool[1] .. " off"
-        try.tools[#try.tools + 1] = tool[1]
       end
     end
     if saved["words.saveClick"] == "off" then
       pcall(slash, "words.saveClick ctrl")
       putBack[#putBack + 1] = "words.saveClick off"
-      try.tools[#try.tools + 1] = "words.saveClick"
     end
   end
   local frame = setmetatable({ visibleLines = { real, stacked, every } },
@@ -6333,7 +6331,7 @@ def read_chat(text: str) -> dict[str, Any] | None:
             kept = tried.get(key)
             return [str(v) for v in (kept.positional() if kept is not None else [])]
         out["secret_try"] = {"looks": int(tried.get("looks") or 0), "refused": str(tried.get("refused") or ""),
-                             "answers": listed("answers"), "stacked": listed("stacked"), "tools": listed("tools")}
+                             "answers": listed("answers"), "stacked": listed("stacked")}
     froze = record.get("secretFreeze")
     out["secret_freeze"] = None
     if froze is not None:
@@ -6418,7 +6416,7 @@ def secret_lines_note(record: dict[str, Any]) -> str:
     if tried is not None and tried["looks"]:
         made = (f"the chat tools looked {tried['looks']} times at the test's own secret chat lines (a text region "
                 f"holding secret text answers {', '.join(tried['answers']) or 'nothing'} with a secret; one "
-                f"stacked under it answers {', '.join(tried.get('stacked') or []) or 'nothing'} with a secret); ")
+                f"stacked under it answers {', '.join(tried['stacked']) or 'nothing'} with a secret); ")
     if not record["secret_lines"]:
         return made + "no secret chat line of the game's own was on screen"
     answers = ", ".join(record["secret_answers"]) or "nothing"

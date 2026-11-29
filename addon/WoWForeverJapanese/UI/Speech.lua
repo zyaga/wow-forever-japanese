@@ -57,6 +57,8 @@ local ready = false
 local function get(key) return Compat.get(SURFACE, key) end
 
 local function secret(value) return Compat.secret(value) end
+-- equal, where neither side is secret: a history entry from chat messaging lockdown is never compared
+local function same(a, b) return not secret(a) and not secret(b) and a == b end
 
 local ids -- { [chat type id] = type name }
 local function typeIds()
@@ -476,8 +478,7 @@ local function handle(frame, line, typeId, event, eventArgs, formatter)
   if not WFJ.ChatSystem.remember(jaLine, line, AREA) then return why("remember refused", frame, event, en, key) end
   local matched = 0 -- the history is filtered synchronously [verified: scrollingmessageframe.lua:95–107]
   frame:TransformMessages(function(text, _, _, _, lineType, _, _, _, args)
-    local hit = not secret(lineType) and not secret(text) and lineType == typeId and type(args) == "table"
-      and not secret(args[11]) and args[11] == lineID and text == line
+    local hit = same(lineType, typeId) and same(text, line) and type(args) == "table" and same(args[11], lineID)
     if hit then matched = matched + 1 end
     return hit
   end, function(_, ...)

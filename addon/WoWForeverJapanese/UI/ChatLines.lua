@@ -86,7 +86,7 @@ local function readable(line)
   if not Lines.showing(line) then return nil end
   if not Compat.measure(line, "IsMouseOver") then return nil end
   local text = line:GetText()
-  if type(text) == "string" and not secret(text) and text ~= "" then return text end
+  if Compat.readable(text) then return text end
   return nil
 end
 

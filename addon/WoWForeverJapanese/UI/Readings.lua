@@ -157,8 +157,7 @@ local function areasOf(fs, text, first, last, where, escapes)
   if not ok or type(areas) ~= "table" then return nil, "no areas" end
   -- a text anchored to a secret holds secret numbers in its areas: a word with no place to point at
   for _, a in ipairs(areas) do
-    if type(a) ~= "table" or Compat.secret(a.left) or Compat.secret(a.bottom) or Compat.secret(a.width)
-        or Compat.secret(a.height) then
+    if type(a) ~= "table" or Compat.anySecret(a.left, a.bottom, a.width, a.height) then
       return nil, "secret areas"
     end
   end

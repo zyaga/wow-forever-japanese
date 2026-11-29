@@ -9,5 +9,4 @@ UI/OptionsWidgets.lua	the settings pages: the addon's own captions and tips on i
 UI/PhraseBook.lua	the phrase book card and button: the addon's own phrases and tabs; its own frames' saved place
 UI/ReportWindow.lua	the report window: the addon's own buttons on UIParent
 UI/StudyWindow.lua	the study card and tab: the saved word list's Japanese in the addon's own frames on UIParent
-UI/VoicePanel.lua	the voice panel: the addon's own frame on UIParent, with names it shows only once they are readable
 UI/VoicePanelText.lua	the voice panel's whole-text window: the shipped Japanese in the addon's own frame

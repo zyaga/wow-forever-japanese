@@ -115,10 +115,7 @@ function Labels.scrolling(sf)
   if not ok or type(fs) ~= "table" then return nil end
   local function refit()
     local okC, container = pcall(sf.GetFontStringContainer, sf)
-    if not okC or type(container) ~= "table" or type(container.SetHeight) ~= "function"
-        or type(fs.GetStringHeight) ~= "function" then
-      return
-    end
+    if not okC or type(container) ~= "table" or type(container.SetHeight) ~= "function" then return end
     local now = Compat.measure(container, "GetHeight")
     if type(now) == "number" and type(fs.GetFont) == "function" and type(fs.SetFont) == "function" then
       local path, size, flags = fs:GetFont()
@@ -131,7 +128,7 @@ function Labels.scrolling(sf)
       if type(path) == "string" and type(size) == "number" and type(fit.size) == "number" then
         local okB, box = pcall(sf.GetScrollBox, sf)
         local shown = okB and Compat.measure(box, "GetHeight") or 0
-        local room = math.max(fit.room, type(shown) == "number" and shown or 0)
+        local room = math.max(fit.room, shown)
         if size ~= fit.size then -- the size a shorter text before this one was drawn at
           size = fit.size
           fs:SetFont(path, size, flags)

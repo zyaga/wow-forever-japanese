@@ -46,8 +46,10 @@ local function rectOf(tip)
   return { left = left, bottom = bottom, top = top, width = width, height = height }
 end
 
+-- → the tooltip's rect (rectOf) when it shows lines that may be measured, else nil
 local function showing(tip)
-  return type(tip) == "table" and tip:IsShown() and rectOf(tip) ~= nil and (tip:NumLines() or 0) > 0
+  if type(tip) ~= "table" or not tip:IsShown() or (tip:NumLines() or 0) == 0 then return nil end
+  return rectOf(tip)
 end
 
 -- In combat the client hands out a tooltip's texts, colours and sizes as values an addon may pass on but never
@@ -201,14 +203,11 @@ local function colours(tip, frame)
   if from.GetBorderColor and to.SetBorderColor then pcall(function() to:SetBorderColor(from:GetBorderColor()) end) end
 end
 
-local function copyOf(i, tip, cards)
-  local rect = rectOf(tip)
-  if not rect then return nil end
+local function copyOf(i, tip, rect, cards)
   local s = slot(i)
   local frame, ui = s.frame, Compat.resolve("UIParent")
   -- the copy takes the tooltip's own scale, so its lengths and positions carry over as they are
-  local scale, uiScale = tip:GetEffectiveScale(), ui:GetEffectiveScale()
-  if frame.SetScale and not secret(scale) and not secret(uiScale) then frame:SetScale(scale / uiScale) end
+  if frame.SetScale then frame:SetScale(tip:GetEffectiveScale() / ui:GetEffectiveScale()) end
   frame:SetSize(rect.width, rect.height)
   frame:ClearAllPoints()
   frame:SetPoint("BOTTOMLEFT", ui, "BOTTOMLEFT", rect.left, rect.bottom)
@@ -266,8 +265,8 @@ function Freeze.show()
   local ok, err = pcall(function()
     for _, name in ipairs(FRAMES) do
       local tip = Compat.resolve(name)
-      local copy = showing(tip) and copyOf(#copies + 1, tip, cards) or nil
-      if copy then copies[#copies + 1] = copy end
+      local rect = showing(tip)
+      if rect then copies[#copies + 1] = copyOf(#copies + 1, tip, rect, cards) end
     end
   end)
   Freeze.copies = copies

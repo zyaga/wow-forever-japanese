@@ -64,10 +64,16 @@ end
 -- text makes the lines stacked on it secret, a tooltip holding a secret line is secret as a whole. Comparing or doing
 -- arithmetic on one raises, so every measurement of a frame the client's text can reach comes through here
 -- (tests/python/test_measure.py). A table answered (a span's areas) is not looked into: its caller checks it.
-local function pass(...)
+-- True when any of the values is secret.
+function Compat.anySecret(...)
   for i = 1, select("#", ...) do
-    if Compat.secret((select(i, ...))) then return nil end
+    if Compat.secret((select(i, ...))) then return true end
   end
+  return false
+end
+
+local function pass(...)
+  if Compat.anySecret(...) then return nil end
   return ...
 end
 

@@ -65,6 +65,8 @@ local keyedJa = {}
 local ready = false
 
 local function secret(value) return Compat.secret(value) end
+-- equal, where neither side is secret: a history entry from chat messaging lockdown is never compared
+local function same(a, b) return not secret(a) and not secret(b) and a == b end
 
 -- All system chat: the chat types the event handler adds as the bare text, no sender
 -- prefix: self:AddMessage(arg1, info.r, info.g, info.b, info.id) (chatframeoverrides.lua:408–424): system, loot,
@@ -328,10 +330,7 @@ local function onPlayerLine(frame, message, typeId, eventArgs)
   if not ja or ja == message or not remember(ja, message) then return 0 end
   local lineID = eventArgs[11]
   frame:TransformMessages(function(text, _, _, _, lineType, _, _, _, args)
-    -- a history entry from chat messaging lockdown is secret: never compared (an addon may not)
-    if secret(lineType) or lineType ~= typeId then return false end
-    return type(args) == "table" and not secret(args[11]) and args[11] == lineID and not secret(text)
-      and text == message
+    return same(lineType, typeId) and same(text, message) and type(args) == "table" and same(args[11], lineID)
   end, function(_, ...)
     return ja, ...
   end)
@@ -426,9 +425,8 @@ local function onEmoteLine(frame, message, typeId, eventArgs)
   local ja = ChatSystem.emote(message, knownNames(eventArgs))
   if not ja or ja == message or not remember(ja, message) then return 0 end
   frame:TransformMessages(function(text, _, _, _, lineType, _, _, _, args)
-    if secret(lineType) or secret(text) or lineType ~= typeId or text ~= message then return false end
-    if lineID == nil then return true end
-    return type(args) == "table" and not secret(args[11]) and args[11] == lineID
+    if not (same(lineType, typeId) and same(text, message)) then return false end
+    return lineID == nil or (type(args) == "table" and same(args[11], lineID))
   end, function(_, ...)
     return ja, ...
   end)
@@ -440,7 +438,7 @@ end
 local function rewrite(frame, message, typeId, ja)
   if not remember(ja, message) then return 0 end
   frame:TransformMessages(function(text, _, _, _, lineType)
-    return not secret(lineType) and not secret(text) and lineType == typeId and text == message
+    return same(lineType, typeId) and same(text, message)
   end, function(_, ...)
     return ja, ...
   end)

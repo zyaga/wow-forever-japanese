@@ -292,10 +292,9 @@ local function entriesOf(menuFrame)
   return out
 end
 
-local function num(v) return type(v) == "number" and not secret(v) and v or nil end
 local function call(obj, method)
-  if type(obj) ~= "table" or type(obj[method]) ~= "function" then return nil end
-  return num(Compat.measure(obj, method))
+  local v = Compat.measure(obj, method)
+  return type(v) == "number" and v or nil
 end
 
 -- Widens what the Japanese needs, with SetWidth alone (no client layout runs). A label's widget is set to its whole
