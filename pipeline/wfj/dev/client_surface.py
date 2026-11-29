@@ -3747,20 +3747,27 @@ end
 -- itself (is it visible, how faint, is the mouse on it) with secret values, which tainted code may not test. No
 -- such line can be ordered up, so the test makes its own with `secretwrap` and puts them where the chat tools
 -- look: a chat frame of the test's own, listed in CHAT_FRAMES until they have looked (three seconds at most),
--- that says the mouse is on it. It holds two lines: a real text region given secret text (what it answers is what a secret chat line
--- answers, kept in `answers`), and a line that answers every question with a secret. An error the chat tools
--- throw on either is caught like any other error of the run. `looks` counts the looks the chat tools took.
+-- that says the mouse is on it. It holds three lines: a real text region given secret text (what it answers is
+-- what a secret chat line answers, kept in `answers`), a real text region with readable text stacked under it as
+-- a chat frame stacks its lines (what it answers, kept in `stacked`: a region anchored to a secret measures secret
+-- too), and a line that answers every question with a secret. Every chat tool is on for the try (the word status
+-- marks on chat are off by default), and each setting the try changed is put back after it (`tools`). An error
+-- the chat tools throw on any line is caught like any other error of the run. `looks` counts the looks they took.
+local SECRET_TRY_TOOLS = { { "marks.enabled", true }, { "marks.chat", false }, { "chat.cards", true },
+  { "chat.copy", true } }
 local function WFJScanSecretLine(done)
   local db = probeDb()
   db.chat = db.chat or {}
-  local try = { looks = 0, answers = {} }
+  local try = { looks = 0, answers = {}, stacked = {}, tools = {} }
   db.chat.secretTry = try
   if type(secretwrap) ~= "function" or type(issecretvalue) ~= "function" or type(CHAT_FRAMES) ~= "table" then
     try.refused = "this client has no secretwrap, issecretvalue or CHAT_FRAMES"
     return done()
   end
-  local ASKED = { "IsVisible", "IsShown", "GetAlpha", "IsMouseOver", "GetWidth", "GetText" }
-  local holder, real
+  local ASKED = { "IsVisible", "IsShown", "GetAlpha", "IsMouseOver", "GetWidth", "GetLeft", "GetStringWidth",
+    "GetText" }
+  local NUMBERS = { GetAlpha = true, GetWidth = true, GetLeft = true, GetStringWidth = true }
+  local holder, real, stacked
   local every = {}
   -- a client that refuses any of this proves nothing here and says why; nothing is listed until it all worked
   local made, why = pcall(function()
@@ -3770,12 +3777,17 @@ local function WFJScanSecretLine(done)
     real = holder:CreateFontString(nil, "OVERLAY", "GameFontNormal")
     real:SetPoint("LEFT")
     real:SetText(secretwrap("WFJ secret line"))
+    stacked = holder:CreateFontString(nil, "OVERLAY", "GameFontNormal")
+    stacked:SetPoint("TOPLEFT", real, "BOTTOMLEFT")
+    stacked:SetText("今日は WFJ test")
     for _, method in ipairs(ASKED) do
       local ok, answer = pcall(real[method], real)
       if ok and issecretvalue(answer) then try.answers[#try.answers + 1] = method end
+      ok, answer = pcall(stacked[method], stacked)
+      if ok and issecretvalue(answer) then try.stacked[#try.stacked + 1] = method end
     end
     for _, method in ipairs(ASKED) do
-      local plain = method == "GetText" and "WFJ secret line" or (method == "GetAlpha" or method == "GetWidth") and 1
+      local plain = method == "GetText" and "WFJ secret line" or NUMBERS[method] and 1
       if plain == false then plain = true end
       every[method] = function() return secretwrap(plain) end
     end
@@ -3787,7 +3799,27 @@ local function WFJScanSecretLine(done)
   end
   -- anything else asked of the frame, by the client's own walks of CHAT_FRAMES too, is a call that does nothing
   local NAME = "WFJScanSecretChat"
-  local frame = setmetatable({ visibleLines = { real, every } },
+  -- every chat tool on, through the addon's own command so each one starts as it does for a player
+  local slash = type(SlashCmdList) == "table" and SlashCmdList.WFJ or nil
+  local saved = addonSettings() or {}
+  local putBack = {}
+  if type(slash) == "function" then
+    for _, tool in ipairs(SECRET_TRY_TOOLS) do
+      local was = saved[tool[1]]
+      if was == nil then was = tool[2] end
+      if was ~= true then
+        pcall(slash, tool[1] .. " on")
+        putBack[#putBack + 1] = tool[1] .. " off"
+        try.tools[#try.tools + 1] = tool[1]
+      end
+    end
+    if saved["words.saveClick"] == "off" then
+      pcall(slash, "words.saveClick ctrl")
+      putBack[#putBack + 1] = "words.saveClick off"
+      try.tools[#try.tools + 1] = "words.saveClick"
+    end
+  end
+  local frame = setmetatable({ visibleLines = { real, stacked, every } },
     { __index = function() return function() end end })
   frame.IsVisible = function() return true end
   -- the client's own walk of CHAT_FRAMES on every frame (FCF_OnUpdate) reads a shown chat frame's parts: this one
@@ -3811,9 +3843,46 @@ local function WFJScanSecretLine(done)
     end
     _G[NAME] = nil
     holder:Hide()
+    for _, line in ipairs(putBack) do pcall(slash, line) end
     done()
   end
   C_Timer.After(0.1, wait)
+end
+
+-- The frozen tooltip of a tooltip holding a secret line. A tooltip is sized from its lines, so one holding a
+-- secret measures secret as a whole (`secretSize`: whether GameTooltip's width answered with a secret), and the
+-- freeze must then make no copy and raise nothing. The freeze is called as the key calls it; an error it raises
+-- is kept in `error`, and `copied` says whether a copy showed.
+local function WFJScanSecretFreeze(done)
+  local db = probeDb()
+  db.chat = db.chat or {}
+  local try = {}
+  db.chat.secretFreeze = try
+  if type(secretwrap) ~= "function" or type(issecretvalue) ~= "function"
+      or type(WFJ_FreezeTooltip) ~= "function" then
+    try.refused = "this client has no secretwrap or issecretvalue, or the addon no freeze binding"
+    return done()
+  end
+  local made, why = pcall(function()
+    GameTooltip:SetOwner(UIParent, "ANCHOR_NONE")
+    GameTooltip:ClearAllPoints()
+    GameTooltip:SetPoint("CENTER", UIParent, "CENTER")
+    GameTooltip:SetText("WFJ test")
+    GameTooltip:AddLine(secretwrap("WFJ secret tooltip line"))
+    GameTooltip:Show()
+    try.secretSize = issecretvalue(GameTooltip:GetWidth()) and true or false
+  end)
+  if not made then
+    try.refused = tostring(why)
+  else
+    local ok, err = pcall(WFJ_FreezeTooltip)
+    if not ok then try.error = tostring(err) end
+    local copy = _G.WFJFrozenTooltip1
+    try.copied = copy ~= nil and copy:IsShown() and true or false
+    if try.copied then pcall(WFJ_FreezeTooltip) end
+  end
+  GameTooltip:Hide()
+  done()
 end
 
 local function WFJScanFreezeRead(done)
@@ -4996,7 +5065,7 @@ SlashCmdList.WFJTEST = function(how)
     { "plates", function(nxt) outOfCombat(function() WFJScanPlatesRead() nxt() end) end },
     { "load", function(nxt) WFJScanLoadRead() nxt() end },
     -- the addon's own chat windows: opened, read and closed at once
-    { "chat", function(nxt) WFJScanChatRead() WFJScanSecretLine(nxt) end },
+    { "chat", function(nxt) WFJScanChatRead() WFJScanSecretLine(function() WFJScanSecretFreeze(nxt) end) end },
     -- the addon's own known words window, and the word status marks wherever they are
     { "marks", function(nxt) outOfCombat(function() WFJScanMarksRead(nxt) end) end },
     -- the interface is hidden and shown again, which waits for the end of a fight too
@@ -6260,9 +6329,16 @@ def read_chat(text: str) -> dict[str, Any] | None:
     tried = record.get("secretTry")
     out["secret_try"] = None
     if tried is not None:
-        kept = tried.get("answers")
+        def listed(key: str) -> list[str]:
+            kept = tried.get(key)
+            return [str(v) for v in (kept.positional() if kept is not None else [])]
         out["secret_try"] = {"looks": int(tried.get("looks") or 0), "refused": str(tried.get("refused") or ""),
-                             "answers": [str(v) for v in (kept.positional() if kept is not None else [])]}
+                             "answers": listed("answers"), "stacked": listed("stacked"), "tools": listed("tools")}
+    froze = record.get("secretFreeze")
+    out["secret_freeze"] = None
+    if froze is not None:
+        out["secret_freeze"] = {"refused": str(froze.get("refused") or ""), "error": str(froze.get("error") or ""),
+                                "copied": froze.get("copied") is True, "secret_size": froze.get("secretSize") is True}
     for kind in ("blank", "english"):
         rows = record.get(kind)
         out[kind] = [tuple(str(r).split("\t", 1)) for r in (rows.positional() if rows is not None else [])]
@@ -6298,7 +6374,7 @@ def chat_problems(record: dict[str, Any] | None) -> list[str]:
         out.append("word list window shows no text")
     if record["expect"]:
         out += [f"chat tools left English: {seen!r} ({what})" for what, seen in record["english"]]
-    return out + secret_try_problems(record)
+    return out + secret_try_problems(record) + secret_freeze_problems(record)
 
 
 def secret_try_problems(record: dict[str, Any]) -> list[str]:
@@ -6316,6 +6392,24 @@ def secret_try_problems(record: dict[str, Any]) -> list[str]:
     return []
 
 
+def secret_freeze_problems(record: dict[str, Any]) -> list[str]:
+    """What the frozen tooltip of a tooltip holding a secret line found wrong: an error the freeze raised, or a
+    copy made of a tooltip whose size was secret. A run without the try, or one that could not make the tooltip,
+    proves nothing and says so."""
+    froze = record.get("secret_freeze")
+    if froze is None:
+        return ["frozen tooltip with a secret line not tried: this run's test addon has no such try (make "
+                "scan-install, then run it again)"]
+    if froze["refused"]:
+        return [f"frozen tooltip with a secret line not tried: {froze['refused']}"]
+    out = []
+    if froze["error"]:
+        out.append(f"frozen tooltip with a secret line raised: {froze['error']}")
+    if froze["copied"] and froze["secret_size"]:
+        out.append("frozen tooltip with a secret line: a copy was made of a tooltip whose size is secret")
+    return out
+
+
 def secret_lines_note(record: dict[str, Any]) -> str:
     """What a run saw of chat lines the client keeps secret. The game cannot be made to show one, so a run with
     none on screen proved nothing about how the chat tools take them."""
@@ -6323,7 +6417,8 @@ def secret_lines_note(record: dict[str, Any]) -> str:
     made = ""
     if tried is not None and tried["looks"]:
         made = (f"the chat tools looked {tried['looks']} times at the test's own secret chat lines (a text region "
-                f"holding secret text answers {', '.join(tried['answers']) or 'nothing'} with a secret); ")
+                f"holding secret text answers {', '.join(tried['answers']) or 'nothing'} with a secret; one "
+                f"stacked under it answers {', '.join(tried.get('stacked') or []) or 'nothing'} with a secret); ")
     if not record["secret_lines"]:
         return made + "no secret chat line of the game's own was on screen"
     answers = ", ".join(record["secret_answers"]) or "nothing"
