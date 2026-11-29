@@ -84,7 +84,13 @@ function EllesmereFriendlyPlates.init()
   events:RegisterEvent("PLAYER_REGEN_ENABLED")
   events:SetScript("OnEvent", function(_, event)
     -- Ellesmere sets the client's settings from its profile on PLAYER_ENTERING_WORLD too: a frame after it
-    if event == "PLAYER_ENTERING_WORLD" or waiting then C_Timer.After(0, EllesmereFriendlyPlates.sync) end
+    if event ~= "PLAYER_ENTERING_WORLD" and not waiting then return end
+    local timer = WFJ.Compat.resolve("C_Timer")
+    if type(timer) == "table" and type(timer.After) == "function" then
+      timer.After(0, EllesmereFriendlyPlates.sync)
+    else
+      EllesmereFriendlyPlates.sync()
+    end
   end)
   return true
 end

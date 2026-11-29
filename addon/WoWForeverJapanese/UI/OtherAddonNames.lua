@@ -149,7 +149,7 @@ end
 local function scan(frame, name, skip, depth)
   if depth > DEPTH or frame == skip or forbidden(frame) then return 0 end
   local n = 0
-  for _, region in ipairs({ frame:GetRegions() }) do
+  for _, region in ipairs(WFJ.Frames.regions(frame)) do
     if type(region.GetObjectType) == "function" and region:GetObjectType() == "FontString" and region:IsVisible() then
       local why = reason(region:GetText(), name)
       if why then
@@ -158,7 +158,7 @@ local function scan(frame, name, skip, depth)
       end
     end
   end
-  for _, child in ipairs({ frame:GetChildren() }) do n = n + scan(child, name, skip, depth + 1) end
+  for _, child in ipairs(WFJ.Frames.children(frame)) do n = n + scan(child, name, skip, depth + 1) end
   return n
 end
 
@@ -199,14 +199,23 @@ local PER_FRAME = 4
 local queued, order, scheduled = {}, {}, false
 local drain
 
+-- The next frame's drain, once. Without the client's timer (a stand-in client) the queue drains now.
+local function schedule()
+  if scheduled then return end
+  local timer = Compat.resolve("C_Timer")
+  if type(timer) == "table" and type(timer.After) == "function" then
+    scheduled = true
+    timer.After(0, drain)
+  else
+    drain()
+  end
+end
+
 local function queue(job)
   if type(job) ~= "string" or queued[job] then return end
   queued[job] = true
   order[#order + 1] = job
-  if not scheduled then
-    scheduled = true
-    C_Timer.After(0, drain)
-  end
+  schedule()
 end
 
 drain = function()
@@ -222,10 +231,7 @@ drain = function()
       pcall(WFJ.Perf.call, SURFACE, OtherAddonNames.onPlate, job)
     end
   end
-  if #order > 0 and not scheduled then
-    scheduled = true
-    C_Timer.After(0, drain)
-  end
+  if #order > 0 then schedule() end
 end
 
 local started = false
