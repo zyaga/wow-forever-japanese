@@ -975,7 +975,7 @@ local function actionIdOf(frame, want)
   local info = Compat.resolve("GetActionInfo")
   if type(slot) ~= "number" or anySecretOf(slot) or type(info) ~= "function" then return nil end
   local ok, kind, id = pcall(info, slot)
-  if not ok or kind ~= want or type(id) ~= "number" or anySecretOf(id) then return nil end
+  if not ok or anySecretOf(kind, id) or kind ~= want or type(id) ~= "number" then return nil end
   return id
 end
 

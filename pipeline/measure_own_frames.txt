@@ -1,0 +1,3 @@
+# The addon's own windows, which measure their own frames directly: they hold no client text and are anchored to
+# nothing that can hold any, so nothing they measure can be secret (tests/python/test_measure.py).
+# <file under addon/WoWForeverJapanese/>\t<why its measured frames can hold no secret>

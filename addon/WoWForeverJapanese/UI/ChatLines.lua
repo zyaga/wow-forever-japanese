@@ -50,7 +50,7 @@ local function typedLine(line)
   -- blizzard_chatframebase/mainline/chatframeoverrides.lua:416, AddMessage(text, r, g, b, info.id)]
   local id = type(info) == "table" and type(info.extraData) == "table" and info.extraData[1] or nil
   local types = Compat.get(SURFACE, "typeInfo")
-  if id == nil or secret(id) or type(types) ~= "table" then return false end
+  if secret(id) or id == nil or type(types) ~= "table" then return false end
   if not typedIds then
     -- read by name: walking the client's table of chat types finds no entries on this client
     typedIds = {}

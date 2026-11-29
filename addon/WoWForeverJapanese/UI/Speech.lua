@@ -476,8 +476,8 @@ local function handle(frame, line, typeId, event, eventArgs, formatter)
   if not WFJ.ChatSystem.remember(jaLine, line, AREA) then return why("remember refused", frame, event, en, key) end
   local matched = 0 -- the history is filtered synchronously [verified: scrollingmessageframe.lua:95–107]
   frame:TransformMessages(function(text, _, _, _, lineType, _, _, _, args)
-    local hit = lineType == typeId and type(args) == "table" and not secret(args[11]) and args[11] == lineID
-      and not secret(text) and text == line
+    local hit = not secret(lineType) and not secret(text) and lineType == typeId and type(args) == "table"
+      and not secret(args[11]) and args[11] == lineID and text == line
     if hit then matched = matched + 1 end
     return hit
   end, function(_, ...)
@@ -576,7 +576,9 @@ function Speech.onRaidWarning(frame, event, message, playerName)
   local okEn, enBody = pcall(string.format, message, playerName, playerName)
   if not ok or not okEn then return 0 end
   for fs in pool:EnumerateActive() do
-    if fs.messageOrder == frame.messageCounter and not secret(fs:GetText()) and fs:GetText() == enBody then
+    local order, counter = fs.messageOrder, frame.messageCounter
+    if not secret(order) and not secret(counter) and order == counter and not secret(fs:GetText())
+        and fs:GetText() == enBody then
       local me = Compat.resolve("UnitName")
       warnText[fs] = { en = enBody, ja = jaBody, keep = { type(me) == "function" and me("player") or nil } }
       setBubble(fs, warnText[fs])

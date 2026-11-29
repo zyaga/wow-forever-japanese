@@ -55,6 +55,13 @@ local function ensure()
   return frame
 end
 
+-- No card: nothing about it could be measured. → nil
+local function unshown()
+  frame:Hide()
+  frame.owner = nil
+  return nil
+end
+
 -- The lines the card shows for `word` (a Core/Readings span: { word, reading }) and its gloss → head, reading,
 -- dictionary form (nil when it is the word itself), meaning. Pure layout text, tested on its own.
 function Popup.lines(word, gloss)
@@ -90,6 +97,10 @@ function Popup.show(anchor, x, y, word, gloss, size, hint)
   local f = ensure()
   local head, reading, lemma, meaning = Popup.lines(word, gloss)
   local headSize = math.max((WFJ.Font.size(size) or 12) + 2, 14)
+  -- measured while standing on UIParent: where the card last stood (a chat line's cover, say) may by now hold a secret,
+  -- and a card anchored to one measures secret too (Core/Compat.measure). A size still secret shows no card.
+  f:ClearAllPoints()
+  f:SetPoint("CENTER", Compat.resolve("UIParent"), "CENTER")
   WFJ.Font.set(wordFs, WFJ.Font.PATH, headSize, "")
   wordFs:SetText(head)
   readingFs:SetText(reading)
@@ -97,8 +108,12 @@ function Popup.show(anchor, x, y, word, gloss, size, hint)
   wordFs:SetPoint("TOPLEFT", f, "TOPLEFT", PAD, -PAD)
   readingFs:ClearAllPoints()
   readingFs:SetPoint("LEFT", wordFs, "RIGHT", 8, 0)
-  local height = PAD + wordFs:GetStringHeight()
+  local headHeight, headWidth = Compat.measure(wordFs, "GetStringHeight"), Compat.measure(wordFs, "GetStringWidth")
+  local readingWidth = Compat.measure(readingFs, "GetStringWidth")
+  if not (headHeight and headWidth and readingWidth) then return unshown() end
+  local height = PAD + headHeight
   local below = wordFs
+  local width = math.max(Popup.WIDTH, 2 * PAD + headWidth + 8 + readingWidth)
   if lemma then
     -- an English word's second line is its Japanese word: the thing looked for, so a size up
     WFJ.Font.set(lemmaFs, WFJ.Font.PATH, gloss.english and 14 or 12, "")
@@ -106,21 +121,24 @@ function Popup.show(anchor, x, y, word, gloss, size, hint)
     lemmaFs:ClearAllPoints()
     lemmaFs:SetPoint("TOPLEFT", below, "BOTTOMLEFT", 0, -GAP)
     lemmaFs:Show()
-    height = height + GAP + lemmaFs:GetStringHeight()
+    local h, w = Compat.measure(lemmaFs, "GetStringHeight"), Compat.measure(lemmaFs, "GetStringWidth")
+    if not (h and w) then return unshown() end
+    height = height + GAP + h
+    width = math.max(width, 2 * PAD + w)
     below = lemmaFs
   else
     lemmaFs:SetText("")
     lemmaFs:Hide()
   end
-  local width = math.max(Popup.WIDTH, 2 * PAD + wordFs:GetStringWidth() + 8 + readingFs:GetStringWidth())
-  if lemma then width = math.max(width, 2 * PAD + lemmaFs:GetStringWidth()) end
   meaningFs:SetWidth(width - 2 * PAD)
   meaningFs:SetText(meaning)
   meaningFs:ClearAllPoints()
   meaningFs:SetPoint("TOPLEFT", below, "BOTTOMLEFT", 0, -GAP - 2)
   if meaning ~= "" then
     meaningFs:Show()
-    height = height + GAP + 2 + meaningFs:GetStringHeight()
+    local h = Compat.measure(meaningFs, "GetStringHeight")
+    if not h then return unshown() end
+    height = height + GAP + 2 + h
   else
     meaningFs:Hide() -- an English word whose Japanese word is already its dictionary form
   end
@@ -131,7 +149,9 @@ function Popup.show(anchor, x, y, word, gloss, size, hint)
     hintFs:ClearAllPoints()
     hintFs:SetPoint("TOPLEFT", meaningFs, "BOTTOMLEFT", 0, -GAP - 2)
     hintFs:Show()
-    height = height + GAP + 2 + hintFs:GetStringHeight()
+    local h = Compat.measure(hintFs, "GetStringHeight")
+    if not h then return unshown() end
+    height = height + GAP + 2 + h
   else
     hintFs:Hide()
   end

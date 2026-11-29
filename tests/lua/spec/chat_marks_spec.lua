@@ -97,6 +97,23 @@ describe("word status marks on chat", function()
     assert.equals(1, ChatMarks.look())
   end)
 
+  it("draws nothing on and keeps no width for a line whose width is secret; the line beside it is marked", function()
+    local H = require("tests.lua.spec.helpers")
+    frame.visibleLines[2] = Env.line(SAID, Env.SAY)
+    local other = frame.visibleLines[2]
+    function line.GetWidth() return H.secret("number") end
+    assert.has_no.errors(function() ChatMarks.look() end)
+    assert.has_no.errors(function() ChatMarks.look() end) -- a second look compares what it kept
+    assert.equals(0, marks())
+    local o
+    for _, f in ipairs(Stub.frames) do if f.allPoints == other and f.markTex then o = f end end
+    assert.is_table(o)
+    assert.is_number(o.width)
+    function line.GetWidth() return 400 end
+    assert.equals(1, ChatMarks.look()) -- readable again: marked again
+    assert.equals(4, marks())
+  end)
+
   it("marks nothing while the reveal key is held or with word cards off", function()
     Stub.keys.alt = true
     WFJ.Modifier.refresh()

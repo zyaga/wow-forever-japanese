@@ -258,7 +258,7 @@ function TooltipUnit.onUnit(tt, data)
   local kinds, notes = TooltipUnit.lineKinds(data), {}
   if lines == 1 then
     local fs = Compat.resolve(name .. "TextLeft1")
-    local single = minimapType ~= nil and type(data) == "table" and not Compat.secret(data.type)
+    local single = type(data) == "table" and not Compat.secret(data.type) and minimapType ~= nil
       and data.type == minimapType
     local ja, why = TooltipUnit.minimapBlock(type(fs) == "table" and fs:GetText() or nil, single)
     if ja and WFJ.State.enabled ~= false and not WFJ.Modifier.english() and WFJ.State.areaEnabled("quests") then

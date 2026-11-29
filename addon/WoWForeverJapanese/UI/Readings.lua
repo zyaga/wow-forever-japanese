@@ -153,8 +153,15 @@ local function areasOf(fs, text, first, last, where, escapes)
     View.refusedAt = View.refusedAt or ((where or "?") .. " " .. first .. ".." .. right .. ": " .. why)
     return nil, why
   end
-  local ok, areas = pcall(fs.CalculateScreenAreaFromCharacterSpan, fs, first, right)
+  local ok, areas = pcall(Compat.measure, fs, "CalculateScreenAreaFromCharacterSpan", first, right)
   if not ok or type(areas) ~= "table" then return nil, "no areas" end
+  -- a text anchored to a secret holds secret numbers in its areas: a word with no place to point at
+  for _, a in ipairs(areas) do
+    if type(a) ~= "table" or Compat.secret(a.left) or Compat.secret(a.bottom) or Compat.secret(a.width)
+        or Compat.secret(a.height) then
+      return nil, "secret areas"
+    end
+  end
   return areas
 end
 
@@ -238,10 +245,18 @@ function showHover(cover, word)
     return
   end
   local b = ensureBox()
+  -- measured while standing on UIParent, as the word card is (UI/ReadingPopup): a size still secret shows no box
+  b:ClearAllPoints()
+  b:SetPoint("CENTER", Compat.resolve("UIParent"), "CENTER")
   WFJ.Font.set(boxText, WFJ.Font.PATH, math.max(WFJ.Font.size(size) or 12, 12), "")
   boxText:SetTextColor(1, 1, 1)
   boxText:SetText(word.reading)
-  b:SetSize(boxText:GetStringWidth() + 18, boxText:GetStringHeight() + 12) -- room for the tooltip border
+  local w, h = Compat.measure(boxText, "GetStringWidth"), Compat.measure(boxText, "GetStringHeight")
+  if not (w and h) then
+    b:Hide()
+    return
+  end
+  b:SetSize(w + 18, h + 12) -- room for the tooltip border
   View.reparent(b, cover.frame)
   b:ClearAllPoints()
   b:SetPoint("BOTTOM", cover.frame, "BOTTOMLEFT", r.left + r.width / 2, r.bottom + r.height + 2)
@@ -291,7 +306,7 @@ end
 
 local function onUpdate(cover)
   local cursor = Compat.resolve("GetCursorPosition")
-  local left, bottom = cover.frame:GetLeft(), cover.frame:GetBottom()
+  local left, bottom = Compat.measure(cover.frame, "GetLeft"), Compat.measure(cover.frame, "GetBottom")
   if not cursor or not left or not bottom or not cover.words then return end
   local x, y = cursor()
   local scale = cover.frame:GetEffectiveScale()
@@ -503,7 +518,7 @@ local function lay(rec, fs, text, spans, english)
   if WFJ.WordMarks then WFJ.WordMarks.laid(cover, rec, english) end
   View.attached = View.attached + 1
   -- a re-attach under a resting mouse (the pane redisplayed on QUEST_LOG_UPDATE) gets no new OnEnter: start again
-  if View.enabled and cover.frame.IsMouseOver and cover.frame:IsMouseOver() then onEnter(cover) end
+  if View.enabled and Compat.measure(cover.frame, "IsMouseOver") then onEnter(cover) end
   return true
 end
 
@@ -607,13 +622,16 @@ function View.poll(cover)
     cover.pressWord = cover.hovered
     -- where the cover was at the press: a frame dragged by its text (the voice panel) moves the cover with it, and a
     -- drag is not a click
-    cover.pressLeft, cover.pressBottom = cover.frame:GetLeft(), cover.frame:GetBottom()
+    cover.pressLeft = Compat.measure(cover.frame, "GetLeft")
+    cover.pressBottom = Compat.measure(cover.frame, "GetBottom")
   elseif not down and cover.wasDown then
     local w = cover.pressWord
     cover.pressWord = nil
-    -- a name's card is never saved: a name is not a word to study
-    if w and not w.name and w == cover.hovered and cover.frame:GetLeft() == cover.pressLeft
-        and cover.frame:GetBottom() == cover.pressBottom then
+    -- a name's card is never saved: a name is not a word to study. A place the client keeps secret cannot tell a
+    -- click from a drag: no click
+    local left, bottom = Compat.measure(cover.frame, "GetLeft"), Compat.measure(cover.frame, "GetBottom")
+    if w and not w.name and w == cover.hovered and left ~= nil and bottom ~= nil and left == cover.pressLeft
+        and bottom == cover.pressBottom then
       if not (marking and marks.click(cover, w, "LeftButton")) and saving then save.release(cover, w) end
     end
   end
