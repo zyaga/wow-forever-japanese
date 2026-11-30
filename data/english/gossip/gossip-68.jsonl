@@ -24,6 +24,7 @@
 {"id": "687c3574bac76b4d", "field": "text", "en": "It's a rescue attempt!  Slay them all!", "hash": "687c3574bac76b4d", "src": "vmangos@13b49dc"}
 {"id": "6881870c711e283c", "field": "text", "en": "Consider it done, Jeztor. Give me a beacon.", "hash": "6881870c711e283c", "src": "vmangos@13b49dc"}
 {"id": "68827e303e7a6504", "field": "text", "en": "%s begins to craft...", "hash": "68827e303e7a6504", "src": "vmangos@13b49dc"}
+{"id": "68965bdfc72348ba", "field": "text", "en": "What have you learned from Ira's dagger?", "hash": "68965bdfc72348ba", "src": "collector@1.60.1.71139", "npcs": [268]}
 {"id": "6897c3475726ef54", "field": "text", "en": "Teleport me to the lair of the Twin Emperors, please.", "hash": "6897c3475726ef54", "src": "vmangos@13b49dc"}
 {"id": "689ac350516217ba", "field": "text", "en": "I require training, sir!", "hash": "689ac350516217ba", "src": "vmangos@13b49dc"}
 {"id": "689ef04bb0d6b9ce", "field": "text", "en": "Get it done! These monstrosities won't be kept at bay for long.", "hash": "689ef04bb0d6b9ce", "src": "collector@1.60.1.70959"}

@@ -213,6 +213,7 @@
 {"id": 15220, "field": "name", "en": "Battlefell Sabre", "hash": "69448202df4aac5e", "src": "db2@1.60.1.71139"}
 {"id": 15221, "field": "name", "en": "Holy War Sword", "hash": "786f0451b3711218", "src": "db2@1.60.1.71139"}
 {"id": 15222, "field": "name", "en": "Barbed Club", "hash": "e91a8471775c07f2", "src": "db2@1.60.1.71139"}
+{"id": 15222, "field": "description", "en": "Equip: Increased Defense +1 (+0.04% Block Chance, Crit Avoid, Avoid).", "hash": "e7c2fa4539409f05", "src": "collector@1.60.1.71139"}
 {"id": 15223, "field": "name", "en": "Jagged Star", "hash": "8865104ecfb5aeb1", "src": "db2@1.60.1.71139"}
 {"id": 15224, "field": "name", "en": "Battlesmasher", "hash": "8735d2259cf181b8", "src": "db2@1.60.1.71139"}
 {"id": 15225, "field": "name", "en": "Sequoia Hammer", "hash": "d232aae054f319c7", "src": "db2@1.60.1.71139"}

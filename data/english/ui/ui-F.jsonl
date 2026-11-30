@@ -2,6 +2,8 @@
 {"id": "FACTION_CONTROLLED_TERRITORY", "field": "text", "en": "(%s Territory)", "hash": "dee1b4a21185d685", "src": "db2@1.60.1.71139"}
 {"id": "FACTION_INACTIVE", "field": "text", "en": "Inactive", "hash": "dabc2f300f7c9634", "src": "db2@1.60.1.71139"}
 {"id": "FACTION_OTHER", "field": "text", "en": "Other", "hash": "7a61dd1d7a6004c7", "src": "db2@1.60.1.71139"}
+{"id": "FACTION_STANDING_CHANGED", "field": "text", "en": "You are now %s with %s.", "hash": "f7b458712020b640", "src": "db2@1.60.1.71139"}
+{"id": "FACTION_STANDING_CHANGED_GUILDNAME", "field": "text", "en": "You are now %s with %s.", "hash": "f7b458712020b640", "src": "db2@1.60.1.71139"}
 {"id": "FACTION_STANDING_DECREASED", "field": "text", "en": "Reputation with %s decreased by %d.", "hash": "076aab6833db4c04", "src": "db2@1.60.1.71139"}
 {"id": "FACTION_STANDING_DECREASED_ACCOUNT_WIDE", "field": "text", "en": "Your Account's reputation with %s decreased by %d.", "hash": "9418a2fe526f10c9", "src": "db2@1.60.1.71139"}
 {"id": "FACTION_STANDING_DECREASED_GENERIC", "field": "text", "en": "Reputation with %s decreased.", "hash": "7a31e3f7c697df6a", "src": "db2@1.60.1.71139"}
@@ -42,6 +44,7 @@
 {"id": "FEATURE_NOT_YET_AVAILABLE", "field": "text", "en": "This feature is not yet available.", "hash": "82c179b50a8276b2", "src": "db2@1.60.1.71139"}
 {"id": "FEATURE_UNAVAILBLE_PLAYER_IS_NEUTRAL", "field": "text", "en": "This feature is not available until you pick a faction.", "hash": "845b8ccb9a104344", "src": "db2@1.60.1.71139"}
 {"id": "FEAT_OF_STRENGTH_DESCRIPTION", "field": "text", "en": "Feats of Strength are accomplishments that players will find very difficult if not impossible to earn.  Worth no points, Feats of Strength are a collection of past glories on Azeroth.", "hash": "2b9f26539191e81f", "src": "db2@1.60.1.71139"}
+{"id": "FEEDPET_LOG_FIRSTPERSON", "field": "text", "en": "Your pet begins eating the %s.", "hash": "d840e8b874390a10", "src": "db2@1.60.1.71139"}
 {"id": "FEEDPET_LOG_THIRDPERSON", "field": "text", "en": "%s's pet begins eating a %s.", "hash": "36e29ebaff113847", "src": "db2@1.60.1.71139"}
 {"id": "FEETSLOT", "field": "text", "en": "Feet", "hash": "097bdf123b6c09c0", "src": "db2@1.60.1.71139"}
 {"id": "FILTER", "field": "text", "en": "Filter", "hash": "07e3c6b02e3904a0", "src": "db2@1.60.1.71139"}

@@ -87,9 +87,16 @@ UIStrings.ARGS = {
   DRUNK_MESSAGE_ITEM_OTHER3 = { [1] = "text", [2] = "name" },
   DRUNK_MESSAGE_ITEM_OTHER4 = { [1] = "text", [2] = "name" },
   -- the food and the creature a guild defeated are game names; a player, and a pet a player named, as written
-  FEEDPET_LOG_THIRDPERSON = { [1] = "text", [2] = "name" },
+  FEEDPET_LOG_THIRDPERSON = { [1] = "text", [2] = "name" }, FEEDPET_LOG_FIRSTPERSON = { [1] = "name" },
   SPELLDISMISSPETOTHER = { [1] = "text", [2] = "text" },
   GUILD_NEWS_FORMAT2 = { [1] = "text", [2] = "name" },
+  -- the standing is a dictionary word; the faction a game name (a guild's name has none and stays as written)
+  FACTION_STANDING_CHANGED = { [1] = "word", [2] = "name" },
+  FACTION_STANDING_CHANGED_GUILDNAME = { [1] = "word", [2] = "name" },
+  -- a /who row: the player's link and name as written, the race or spec and the class as names are, the guild as
+  -- written, the zone a game name
+  WHO_LIST_FORMAT = { [1] = "text", [2] = "text", [4] = "spec", [5] = "class", [6] = "name" },
+  WHO_LIST_GUILD_FORMAT = { [1] = "text", [2] = "text", [4] = "spec", [5] = "class", [6] = "text", [7] = "name" },
   COMBATLOG_XPGAIN_EXHAUSTION2 = { [1] = "name", [3] = "text", [4] = "text" },
   ERR_AUCTION_WON_S = { [1] = "name" }, ERR_AUCTION_SOLD_S = { [1] = "name" },
   ERR_AUCTION_OUTBID_S = { [1] = "name" }, ERR_AUCTION_EXPIRED_S = { [1] = "name" },
@@ -736,6 +743,9 @@ UIStrings.CHAT_FAMILIES = { "^LOOT_ITEM$", "^LOOT_ITEM_", "^LOOT_ROLL_", "^CREAT
   "^CLEARED_AFK", "^CLEARED_DND", "^LEVEL_UP_NO_LINK$", "^LEVEL_UP_HEALTH", "^LEVEL_UP_STAT$",
   "^LEVEL_UP_SKILL_POINTS$", "^DURABILITYDAMAGE_DEATH$", "^INSTANCE_RESET_", "^RANDOM_ROLL_RESULT$",
   "^ACHIEVEMENT_BROADCAST", "^DRUNK_MESSAGE_", "^DUEL_WINNER_",
+  -- lines the C client writes itself that players' English Collectors found in chat
+  "^FEEDPET_LOG_", "^SPELLDISMISSPETOTHER$", "^GUILD_NEWS_FORMAT2$", "^FACTION_STANDING_CHANGED", "^WHO_LIST_FORMAT$",
+  "^WHO_LIST_GUILD_FORMAT$", "^WHO_NUM_RESULTS$",
   -- the lines Blizzard's Lua prints into chat (ui_inventory chat_call_keys), each by name
   "^EVENT_SCHEDULER_CHAT_REMINDER_", "^GENERIC_MONEY_GAINED_RECEIPT$", "^QUEST_SESSION_REPLAY_QUEST_REMOVED$",
   "^ROLE_CHANGED_INFORM", "^ROLE_REMOVED_INFORM", "^SLASH_COMMENTATOR", "^BN_UNABLE_TO_RESOLVE_NAME$",

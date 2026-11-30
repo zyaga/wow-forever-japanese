@@ -245,6 +245,8 @@
 {"id": 91905, "field": "progress", "en": "Another delivery! Fantastic. Set it over by the pile and we can discuss your compensation.", "hash": "5e066350a1f5e9ff", "src": "collector@1.60.1.70938"}
 {"id": 91905, "field": "completion", "en": "Thank you for your hard work, $N. There has been an uprising in bandits and thieves intercepting trade routes as of late. If you find other crates lying around, please bring them here and we'll handle the rest.$B$BHere is your payment.", "hash": "8ac6a9d3f236ddb9", "src": "collector@1.60.1.70938"}
 {"id": 91906, "field": "title", "en": "A Sealed Crate", "hash": "fc2b137e12afc223", "src": "wdb@1.60.1.71139"}
+{"id": 91906, "field": "progress", "en": "Another delivery! Fantastic. Set it over by the pile and we can discuss your compensation.", "hash": "5e066350a1f5e9ff", "src": "collector@1.60.1.71037"}
+{"id": 91906, "field": "completion", "en": "Thank you for your hard work, $N. There has been an uprising in bandits and thieves intercepting trade routes as of late. If you find other crates lying around, please bring them here and we'll handle the rest.$B$BHere is your payment.", "hash": "8ac6a9d3f236ddb9", "src": "collector@1.60.1.71037"}
 {"id": 91907, "field": "title", "en": "A Sealed Crate", "hash": "fc2b137e12afc223", "src": "wdb@1.60.1.71139"}
 {"id": 91920, "field": "title", "en": "Wild Eyes", "hash": "44275ed7295adbc9", "src": "wdb@1.60.1.71139"}
 {"id": 91920, "field": "objectives", "en": "Gather 3 murloc eyes and bring them to Apothecary Renferrel at the Sepulcher.", "hash": "d4c23f405169acc4", "src": "wdb@1.60.1.71139"}

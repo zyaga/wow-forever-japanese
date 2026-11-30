@@ -22,6 +22,7 @@
 {"id": 280029, "field": "name", "en": "Cinderedge Crescent", "hash": "c1764e894a34952d", "src": "db2@1.60.1.71139"}
 {"id": 280031, "field": "name", "en": "Sparklance Wand", "hash": "695c6254a4ecf6a6", "src": "db2@1.60.1.71139"}
 {"id": 280032, "field": "name", "en": "Bolt's Charged Eyeball", "hash": "e2d9acbe3a1e2811", "src": "db2@1.60.1.71139"}
+{"id": 280032, "field": "description", "en": "Equip: Dealing damage has a chance to deal 60 Nature damage to you or your current target. Deals 3 times as much damage to Dinosaurs.", "hash": "dee25a186dac2e5f", "src": "collector@1.60.1.71037"}
 {"id": 280042, "field": "name", "en": "Tattered Spellbook", "hash": "be42159c62b71ad7", "src": "db2@1.60.1.71139"}
 {"id": 280045, "field": "name", "en": "Regal Direhorn Drape", "hash": "82527d64bdb332c4", "src": "db2@1.60.1.71139"}
 {"id": 280056, "field": "name", "en": "Flameslash Crescent", "hash": "c44b2d294bf2123c", "src": "db2@1.60.1.71139"}

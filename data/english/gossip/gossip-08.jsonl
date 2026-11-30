@@ -1,3 +1,4 @@
+{"id": "0800a1ac5e3e065b", "field": "text", "en": "Friend bring Jom-jom home. No trouble at all!", "hash": "0800a1ac5e3e065b", "src": "collector@1.60.1.71139"}
 {"id": "0806952737e9ac18", "field": "text", "en": "Thank you $g mister : miss; for finding my necklace!  You're the best!", "hash": "0806952737e9ac18", "src": "vmangos@13b49dc"}
 {"id": "080875fa6363fa7a", "field": "text", "en": "But your real punishment lies ahead.", "hash": "080875fa6363fa7a", "src": "vmangos@13b49dc"}
 {"id": "0811c7211cc1fd5b", "field": "text", "en": "Were you able to retrieve the tome? If it, too, is lost, I fear that may be the end of this pursuit.", "hash": "0811c7211cc1fd5b", "src": "collector@1.60.1.70938", "npcs": [273642]}
@@ -17,6 +18,7 @@
 {"id": "087752b4db9289c0", "field": "text", "en": "Hey Nagmara!  How about a mug of Dark Iron Ale?", "hash": "087752b4db9289c0", "src": "vmangos@13b49dc"}
 {"id": "0879136559eae016", "field": "text", "en": "I don't quite understand...", "hash": "0879136559eae016", "src": "vmangos@13b49dc"}
 {"id": "087ab206760ea567", "field": "text", "en": "Kel'thuzad make Patchwerk his avatar of war!", "hash": "087ab206760ea567", "src": "vmangos@13b49dc"}
+{"id": "087d72d47fb06d89", "field": "text", "en": "<The ram lets out a small snort.>", "hash": "087d72d47fb06d89", "src": "collector@1.60.1.70862", "npcs": [267473]}
 {"id": "088743d70561dff3", "field": "text", "en": "If you have lost a piece of your Zandalarian armor, I may be able to help you.", "hash": "088743d70561dff3", "src": "vmangos@13b49dc"}
 {"id": "088ed6c5add107f6", "field": "text", "en": "%s disappears in a cloud of dust.", "hash": "088ed6c5add107f6", "src": "vmangos@13b49dc"}
 {"id": "0899e97b5dd36917", "field": "text", "en": "Ah!  Please, if you see a survivor of Darrowshire, tell them I am free!", "hash": "0899e97b5dd36917", "src": "vmangos@13b49dc"}

@@ -18,6 +18,8 @@
 {"id": "db51d29cb9c8b47e", "field": "text", "en": "%s is noticeably weakened. The Felcurse is working!", "hash": "db51d29cb9c8b47e", "src": "vmangos@13b49dc"}
 {"id": "db57966fbb2a62b9", "field": "text", "en": "What do you mean?", "hash": "db57966fbb2a62b9", "src": "vmangos@13b49dc"}
 {"id": "db5d4d314aa3594b", "field": "text", "en": "Keever is unhappy with this. Perhaps if Keever were to try a larger dose, that may fix this dilemma.", "hash": "db5d4d314aa3594b", "src": "vmangos@13b49dc"}
+{"id": "db65e1761c5fe645", "field": "text", "en": "Tastes better than it smells.", "hash": "db65e1761c5fe645", "src": "collector@1.60.1.71037"}
+{"id": "db6a7a5244d0f611", "field": "text", "en": "Hey, hey. Quiet down! Looks like somebody's about to make friends with ol' Snufflesnout here.", "hash": "db6a7a5244d0f611", "src": "collector@1.60.1.71139"}
 {"id": "db6d44787758620f", "field": "text", "en": "Mailbox in middle of city, Trade Quarter, upper ring... next to inn.", "hash": "db6d44787758620f", "src": "vmangos@13b49dc"}
 {"id": "db6fd50011db0b88", "field": "text", "en": "Prepare to meet your--", "hash": "db6fd50011db0b88", "src": "collector@1.60.1.71139"}
 {"id": "db719bc644ce808d", "field": "text", "en": "For our Masters!", "hash": "db719bc644ce808d", "src": "vmangos@13b49dc"}

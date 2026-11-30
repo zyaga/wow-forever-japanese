@@ -14,6 +14,7 @@
 {"id": "f639fde295d16043", "field": "text", "en": "There comes a time when the life we know falls short.  We are trapped and look for answers, and we find hope burning in dark places.$B$BOnly then, $n, do we take our first steps to freedom.", "hash": "f639fde295d16043", "src": "vmangos@13b49dc"}
 {"id": "f6404eaceb0e4c80", "field": "text", "en": "You have done well, $n. Continue your search for knowledge, and remember the history you have learned.", "hash": "f6404eaceb0e4c80", "src": "vmangos@13b49dc"}
 {"id": "f64128a29785627b", "field": "text", "en": "Must be careful not to damage the specimen...", "hash": "f64128a29785627b", "src": "vmangos@13b49dc"}
+{"id": "f64517108ea5750a", "field": "text", "en": "Bring another; we are running out of time.", "hash": "f64517108ea5750a", "src": "collector@1.60.1.71037"}
 {"id": "f64af4a53ee70a4c", "field": "text", "en": "It is my dream to one day serve under your command, $G Master:Mistress; $n. That is, should you ever deem me worthy of such things...", "hash": "f64af4a53ee70a4c", "src": "vmangos@13b49dc"}
 {"id": "f64cfee276a1a590", "field": "text", "en": "Your challenge has failed!", "hash": "f64cfee276a1a590", "src": "vmangos@13b49dc"}
 {"id": "f652f6b91595bf6e", "field": "text", "en": "Only the righteous will be saved from what is to come! Death to non-believers!", "hash": "f652f6b91595bf6e", "src": "collector@1.60.1.70862"}
@@ -44,4 +45,5 @@
 {"id": "f6ee09b0247875c3", "field": "text", "en": "Mmmh...I SMELL FOOD!", "hash": "f6ee09b0247875c3", "src": "vmangos@13b49dc"}
 {"id": "f6f3fc2231b4166d", "field": "text", "en": "Oh, enough of that crazy talk, swimmers. You are going to scare off the few customers we have with your drunken ghost stories!", "hash": "f6f3fc2231b4166d", "src": "collector@1.60.1.70790"}
 {"id": "f6f5b95ae5b636a5", "field": "text", "en": "I give unto you cordial salutations, $r.  You've come far off the beaten path merely to speak to someone dwelling inside a cave.  I trust there is a reason for your strange, yet not unforeseen visit here.  Yes?", "hash": "f6f5b95ae5b636a5", "src": "vmangos@13b49dc"}
+{"id": "f6fb03d8b69e394e", "field": "text", "en": "Brill is this way. Let's keep moving.", "hash": "f6fb03d8b69e394e", "src": "collector@1.60.1.71091"}
 {"id": "f6fddae86839a7b4", "field": "text", "en": "Do we have much further to go, $n?", "hash": "f6fddae86839a7b4", "src": "vmangos@13b49dc"}

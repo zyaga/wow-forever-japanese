@@ -58,8 +58,11 @@
 {"id": "WHO_FRAME_SHOWN_TEMPLATE", "field": "text", "en": "(%d displayed)", "hash": "5bc1dd3971129795", "src": "db2@1.60.1.71139"}
 {"id": "WHO_FRAME_TOTAL_TEMPLATE", "field": "text", "en": "%d |4Person:People; Found", "hash": "3c6f4b0641874a06", "src": "db2@1.60.1.71139"}
 {"id": "WHO_LIST", "field": "text", "en": "Who List", "hash": "4a8a6e8d7f9cd9f2", "src": "db2@1.60.1.71139"}
+{"id": "WHO_LIST_FORMAT", "field": "text", "en": "|Hplayer:%s|h[%s]|h: Level %d %s %s - %s", "hash": "229526f65e060e9c", "src": "db2@1.60.1.71139"}
+{"id": "WHO_LIST_GUILD_FORMAT", "field": "text", "en": "|Hplayer:%s|h[%s]|h: Level %d %s %s <%s> - %s", "hash": "f0c921def5071a78", "src": "db2@1.60.1.71139"}
 {"id": "WHO_LIST_LEVEL_TOOLTIP", "field": "text", "en": "Level %d", "hash": "aa985ae04e775368", "src": "db2@1.60.1.71139"}
 {"id": "WHO_LIST_SEARCH_INSTRUCTIONS", "field": "text", "en": "Search Name, Guilds, Levels", "hash": "ba241027d29debb3", "src": "db2@1.60.1.71139"}
+{"id": "WHO_NUM_RESULTS", "field": "text", "en": "%d |4player:players; total", "hash": "8fdaa134e8ff2aa0", "src": "db2@1.60.1.71139"}
 {"id": "WHO_PARTY_BUTTON_TOOLTIP", "field": "text", "en": "Invite to Group", "hash": "36db2de9f846c335", "src": "db2@1.60.1.71139"}
 {"id": "WHO_SORT_ASCENDING_LABEL", "field": "text", "en": "Ascending", "hash": "41413e97d3a7f15e", "src": "db2@1.60.1.71139"}
 {"id": "WHO_SORT_DESCENDING_LABEL", "field": "text", "en": "Descending", "hash": "4ebb4eed1f501b91", "src": "db2@1.60.1.71139"}

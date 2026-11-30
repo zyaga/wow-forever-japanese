@@ -24,6 +24,7 @@
 {"id": "7365f99fff8307b8", "field": "text", "en": "Here's another load for ya!", "hash": "7365f99fff8307b8", "src": "vmangos@13b49dc"}
 {"id": "736a56ebf1be89c9", "field": "text", "en": "%s drinks the cure brought by $n.", "hash": "736a56ebf1be89c9", "src": "vmangos@13b49dc"}
 {"id": "736a9896bd7e6241", "field": "text", "en": "Lookin' to be an engineer, eh? Well, by Muradin, ye've come to the right place!", "hash": "736a9896bd7e6241", "src": "vmangos@13b49dc"}
+{"id": "73715427c942fcb5", "field": "text", "en": "Clugfist says to join him in Bolder'ok.", "hash": "73715427c942fcb5", "src": "collector@1.60.1.71139", "npcs": [260995]}
 {"id": "7373b6aa6e76bdad", "field": "text", "en": "Are these lands not beyond healing? They look pretty beat up.", "hash": "7373b6aa6e76bdad", "src": "vmangos@13b49dc"}
 {"id": "7379594f5a1af604", "field": "text", "en": "Malygos is my answer.", "hash": "7379594f5a1af604", "src": "vmangos@13b49dc"}
 {"id": "737de85c9451e4e4", "field": "text", "en": "Go with grace, and may the Lady's magic protect you.", "hash": "737de85c9451e4e4", "src": "vmangos@13b49dc"}

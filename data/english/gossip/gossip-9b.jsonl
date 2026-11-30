@@ -32,6 +32,7 @@
 {"id": "9bb76531cc1edd6a", "field": "text", "en": "We'll have your heads!", "hash": "9bb76531cc1edd6a", "src": "vmangos@13b49dc"}
 {"id": "9bb7aafc3a30f77c", "field": "text", "en": "Aye and thanks for letting me carry my own hand back to the priests that night.", "hash": "9bb7aafc3a30f77c", "src": "vmangos@13b49dc"}
 {"id": "9bb815a7157aaf91", "field": "text", "en": "The Stormpike Guard is in need of your assistance in the fight against the Frostwolf Clan, $n. Speak to Brogun Stoneshield on the Warrior's Terrace and he will help you find your way to Alterac Valley. Elune be praised!", "hash": "9bb815a7157aaf91", "src": "vmangos@13b49dc"}
+{"id": "9bba7c98b235d308", "field": "text", "en": "There are dark powers growing within the Riverglades, $N. We must learn what we can from them, then snuff them out.", "hash": "9bba7c98b235d308", "src": "collector@1.60.1.71139", "npcs": [256710]}
 {"id": "9bbb92ac446aac42", "field": "text", "en": "Do ye need some help finding something?", "hash": "9bbb92ac446aac42", "src": "vmangos@13b49dc"}
 {"id": "9bc3a601b0e6a746", "field": "text", "en": "In need of some alchemy supplies, are we?  Or do you have other business with me?", "hash": "9bc3a601b0e6a746", "src": "vmangos@13b49dc"}
 {"id": "9bdca097df2feb19", "field": "text", "en": "That's it! That's what you were waiting for! KILL THEM!", "hash": "9bdca097df2feb19", "src": "vmangos@13b49dc"}

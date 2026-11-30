@@ -39,6 +39,22 @@
 {"id": "HELPFRAME_TICKET_CLICK_HELP", "field": "text", "en": "Click here to open your ticket.", "hash": "38feb5bdfd074bab", "src": "db2@1.60.1.71139"}
 {"id": "HELP_BUTTON", "field": "text", "en": "Customer Support", "hash": "c8016ecaa41136db", "src": "db2@1.60.1.71139"}
 {"id": "HELP_FRAME_TITLE", "field": "text", "en": "Customer Support", "hash": "c8016ecaa41136db", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE1", "field": "text", "en": "WoW help:", "hash": "632545a9673ddf27", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE10", "field": "text", "en": "- '1' or 't' to attack current target (selects nearest enemy if no current target)", "hash": "5e9c8b9c84a73439", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE11", "field": "text", "en": "- 'PageUp/PageDown' to scroll chat pane", "hash": "a77dbce49b9237b2", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE12", "field": "text", "en": "- 'r' or '/r' to reply to the last tell", "hash": "b24254a3f7edb332", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE13", "field": "text", "en": "- /who to get a list of players", "hash": "059bc8537ffc3e56", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE14", "field": "text", "en": "- /chat for a list of chat commands", "hash": "58ded231b707be9a", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE15", "field": "text", "en": "- For help with the new macro UI type /macrohelp", "hash": "ce95709d907b5e66", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE16", "field": "text", "en": "- For a list of Text to Speech commands type /tts help", "hash": "cacc07c557f0d37f", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE2", "field": "text", "en": "- 'x' to sit/stand", "hash": "c30ac80f12f0b5e3", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE3", "field": "text", "en": "- To group/inspect/trade: target another player, right click their portrait", "hash": "7764e54425f5e83a", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE4", "field": "text", "en": "- 'F1-F5' to target self/groupmates", "hash": "06bfb142e9e1698a", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE5", "field": "text", "en": "- 'Shift-1 through Shift-6' to access extra action bars.  Shift up/down and Shift-mousewheel also work.", "hash": "e7c61273aad1e158", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE6", "field": "text", "en": "- 'Numlock' to autorun", "hash": "b5ef188f8ba86d47", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE7", "field": "text", "en": "- 'z' to draw/sheathe your weapons", "hash": "ef4fb8268d5583ea", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE8", "field": "text", "en": "- 'v' to see nearby targets.  Also useful for target selection", "hash": "751c68c7e9b6e5eb", "src": "db2@1.60.1.71139"}
+{"id": "HELP_TEXT_LINE9", "field": "text", "en": "- Tab to target nearest enemy", "hash": "b0ff3242538acccb", "src": "db2@1.60.1.71139"}
 {"id": "HELP_TEXT_SIMPLE", "field": "text", "en": "Type '/help' for a listing of a few commands.", "hash": "a6867b5068b51bc8", "src": "db2@1.60.1.71139"}
 {"id": "HELP_TICKET_QUEUE_DISABLED", "field": "text", "en": "GM Help Tickets are currently unavailable.", "hash": "9ed29200d0ad4b67", "src": "db2@1.60.1.71139"}
 {"id": "HELP_TIP_BUTTON_GOT_IT", "field": "text", "en": "Got It", "hash": "6db6b7c8d70793ba", "src": "db2@1.60.1.71139"}

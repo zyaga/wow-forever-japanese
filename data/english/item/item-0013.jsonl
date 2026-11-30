@@ -127,6 +127,7 @@
 {"id": 13096, "field": "name", "en": "Band of the Hierophant", "hash": "43f8055120322ba2", "src": "db2@1.60.1.71139"}
 {"id": 13097, "field": "name", "en": "Thunderbrow Ring", "hash": "5b258afa8925be05", "src": "db2@1.60.1.71139"}
 {"id": 13098, "field": "name", "en": "Painweaver Band", "hash": "7e8db6f8ae9fbdb3", "src": "db2@1.60.1.71139"}
+{"id": 13098, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%.$B$BEquip: +12 Attack Power.", "hash": "9ed4737484b36c53", "src": "collector@1.60.1.71037"}
 {"id": 13099, "field": "name", "en": "Moccasins of the White Hare", "hash": "5d516dd53d635229", "src": "db2@1.60.1.71139"}
 {"id": 13100, "field": "name", "en": "Furen's Boots", "hash": "f736592cc7c3a612", "src": "db2@1.60.1.71139"}
 {"id": 13101, "field": "name", "en": "Wolfrunner Shoes", "hash": "e22ae7bd1404cb24", "src": "db2@1.60.1.71139"}
@@ -241,6 +242,7 @@
 {"id": 13199, "field": "name", "en": "Crushridge Bindings", "hash": "e083f7fe527a803e", "src": "db2@1.60.1.71139"}
 {"id": 13202, "field": "name", "en": "Extended Annals of Darrowshire", "hash": "74c57d9bb8c9d4b9", "src": "db2@1.60.1.71139"}
 {"id": 13203, "field": "name", "en": "Armswake Cloak", "hash": "faa8403614f6b767", "src": "db2@1.60.1.71139"}
+{"id": 13203, "field": "description", "en": "Equip: +16 Attack Power.", "hash": "69ed766b332f6bf3", "src": "collector@1.60.1.70938"}
 {"id": 13204, "field": "name", "en": "Bashguuder", "hash": "fda32c2afa04f9d8", "src": "db2@1.60.1.71139"}
 {"id": 13204, "field": "description", "en": "Punctures target's armor lowering it by $s1. Can be applied up to $u times.", "hash": "8f6154c3a8915dad", "src": "db2@1.60.1.71139"}
 {"id": 13205, "field": "name", "en": "Rhombeard Protector", "hash": "18107c2114f9db82", "src": "db2@1.60.1.71139"}

@@ -390,7 +390,7 @@
 {"id": 8228, "field": "title", "en": "Could I get a Fishing Flier?", "hash": "b9940f6d7827e2e5", "src": "wdb@1.60.1.71139"}
 {"id": 8228, "field": "completion", "en": "There be a Fishin Contest in Booty Bay this Sunday! Here are the rules for ya!", "hash": "a4fae08ee98684e1", "src": "vmangos@13b49dc"}
 {"id": 8229, "field": "title", "en": "Could I get a Fishing Flier?", "hash": "b9940f6d7827e2e5", "src": "wdb@1.60.1.71139"}
-{"id": 8229, "field": "completion", "en": "There is a Fishing Contest in Booty Bay this Sunday! Here are the rules for you!", "hash": "bd192294e5911329", "src": "vmangos@13b49dc"}
+{"id": 8229, "field": "completion", "en": "There be a Fishin Contest in Booty Bay this Sunday! Here are the rules for ya!", "hash": "a4fae08ee98684e1", "src": "collector@1.60.1.71139"}
 {"id": 8230, "field": "title", "en": "Collin's Test Quest", "hash": "fed429e70febde53", "src": "wdb@1.60.1.71139"}
 {"id": 8231, "field": "title", "en": "Wavethrashing", "hash": "44de0f035f2c7410", "src": "wdb@1.60.1.71139"}
 {"id": 8231, "field": "objectives", "en": "Bring 6 Wavethrasher Scales to Ogtinc in Azshara.  Ogtinc resides atop the cliffs northeast the Ruins of Eldarath.", "hash": "4d0a92ac74d38373", "src": "wdb@1.60.1.71139"}
@@ -859,7 +859,7 @@
 {"id": 8383, "field": "completion", "en": "You continue to honor the Alliance, $N.  The Horde will be crushed before long if we keep our efforts up.", "hash": "cbee7dbb57f5d8a0", "src": "vmangos@13b49dc"}
 {"id": 8384, "field": "title", "en": "Claiming Arathi Basin", "hash": "637e1f39f9a30fbc", "src": "wdb@1.60.1.71139"}
 {"id": 8384, "field": "progress", "en": "The war against the Horde is quickly depleting our supplies, $n.  It is vital to maintain control of Arathi Basin to keep the stream of resources flowing!  Have you lent a hand in Arathi yet?", "hash": "8991271da73bbb84", "src": "vmangos@13b49dc"}
-{"id": 8384, "field": "completion", "en": "Good work, soldier! Keep it up and we'll have the Horde running all the way back to Orgrimmar.", "hash": "43526442757873bc", "src": "vmangos@13b49dc"}
+{"id": 8384, "field": "completion", "en": "Excellent work, $C! Your efforts will help to provide the Alliance with the resources it needs.", "hash": "2c5e6d7b0b5b0597", "src": "collector@1.60.1.71037"}
 {"id": 8385, "field": "title", "en": "Concerted Efforts", "hash": "3f0cde759d9ead6b", "src": "wdb@1.60.1.71139"}
 {"id": 8385, "field": "progress", "en": "Ah, $N.  I hope you continue to lend your experience to the different battlefronts.  A lot of our lads and lasses in the field look up to seasoned veterans like you.", "hash": "88691f11844802bd", "src": "vmangos@13b49dc"}
 {"id": 8385, "field": "completion", "en": "You live up to yer reputation, $N.  Without people like you, the Alliance wouldn't stand a chance against the savage forces of the Horde.", "hash": "20d31299ed01c96f", "src": "vmangos@13b49dc"}
@@ -877,7 +877,7 @@
 {"id": 8389, "field": "completion", "en": "Excellent! You've shown your worth by defending our operations in Warsong Gulch! May word of your honor spread far and wide across our lands.", "hash": "f832f61bb589eaa4", "src": "vmangos@13b49dc"}
 {"id": 8390, "field": "title", "en": "Conquering Arathi Basin", "hash": "c2935afd5d1070b3", "src": "wdb@1.60.1.71139"}
 {"id": 8390, "field": "progress", "en": "The war against the Alliance scum demands resources, $N! We cannot allow our stockpiles to run dry in the middle of a battle.  Continue to ensure Arathi Basin remains in our hands! ", "hash": "6512dfccf148f76c", "src": "vmangos@13b49dc"}
-{"id": 8390, "field": "completion", "en": "Securing our resources in Arathi is an important task! You've done well, $N.", "hash": "b1dc9ed25b8e4d25", "src": "vmangos@13b49dc"}
+{"id": 8390, "field": "completion", "en": "Excellent work, $N! As long as Arathi Basin stays under our control our supplies will be well stocked.", "hash": "3c72d78a1cd7d423", "src": "collector@1.60.1.70938"}
 {"id": 8391, "field": "title", "en": "Claiming Arathi Basin", "hash": "637e1f39f9a30fbc", "src": "wdb@1.60.1.71139"}
 {"id": 8391, "field": "progress", "en": "The war against the Horde is quickly depleting our supplies, $n.  It is vital to maintain control of Arathi Basin to keep the stream of resources flowing!  Have you lent a hand in Arathi yet?", "hash": "8991271da73bbb84", "src": "vmangos@13b49dc"}
 {"id": 8391, "field": "completion", "en": "Excellent work, $C! Your efforts will help provide the Alliance with the resources it needs.", "hash": "c58d6fd2ae8db694", "src": "collector@1.60.1.70959"}

@@ -22,6 +22,7 @@
 {"id": "8356e966e9105596", "field": "text", "en": "Daddy!", "hash": "8356e966e9105596", "src": "vmangos@13b49dc"}
 {"id": "8359f8c1f195e36a", "field": "text", "en": "The ashes from the burning wickerman radiate magical power.", "hash": "8359f8c1f195e36a", "src": "vmangos@13b49dc"}
 {"id": "835a2b1feeb5d63e", "field": "text", "en": "Hey, who Fengus callin' a gnoll lover?!  Take da prisoners to da king; you smart to bring them with their weapons and show da king that they a threat.  I'll go see if Fengus talk smack when I give him da beatdown!  HAR!", "hash": "835a2b1feeb5d63e", "src": "vmangos@13b49dc"}
+{"id": "835ba1a308b1f5f7", "field": "text", "en": "Me tired of mining. Me in!", "hash": "835ba1a308b1f5f7", "src": "collector@1.60.1.71139"}
 {"id": "835cc67fbadb69dd", "field": "text", "en": "The death of our flesh marked the birth of our spirit and our sacred task.", "hash": "835cc67fbadb69dd", "src": "vmangos@13b49dc"}
 {"id": "83630cf57b1accde", "field": "text", "en": "You go to inner ring of The Apothecarium.  Lavinia Crowe is there.", "hash": "83630cf57b1accde", "src": "vmangos@13b49dc"}
 {"id": "83637c7e14ac6bd2", "field": "text", "en": "The temperature is 122 degrees Kraklenheit.", "hash": "83637c7e14ac6bd2", "src": "vmangos@13b49dc"}
@@ -31,6 +32,7 @@
 {"id": "837b51080daaf5cb", "field": "text", "en": "You're telling me! It's even stranger considering between Brann, Rutgar, me and the monkey, we know 38 different languages including a touch of Titan - both Vanir and Aesir.$B$BSo anyway, whatever she was click clacking about, it definitely wasn't with anyone \"present.\" She then nodded and went on the offensive! Attacked us outright!", "hash": "837b51080daaf5cb", "src": "vmangos@13b49dc"}
 {"id": "837d4c7785803cac", "field": "text", "en": "No other race on Azeroth has suffered as much as our people, $c. To laugh in the face of death has become second nature for all of us.", "hash": "837d4c7785803cac", "src": "vmangos@13b49dc"}
 {"id": "83959312ba26ef73", "field": "text", "en": "Another fool falls for the trap!", "hash": "83959312ba26ef73", "src": "vmangos@13b49dc"}
+{"id": "839a810fb4ba6d95", "field": "text", "en": "I don't have time for idle chatter, $C.", "hash": "839a810fb4ba6d95", "src": "collector@1.60.1.71037", "npcs": [267309]}
 {"id": "839c020b966934f6", "field": "text", "en": "The ground upon which the Scholomance was built was given to Kel'Thuzad by the Barov family. In exchange for this land - a place where the Cult of the Damned could learn the foul magics of the Scourge - Kel'Thuzad granted the Barov's immortality through undeath.$B$BIt is in Shadow Vault that you will find both the skin of shadow and its owner, Lady Illucia Barov.$B$BA finer mirror for the vain and dead never existed.", "hash": "839c020b966934f6", "src": "vmangos@13b49dc"}
 {"id": "83b7b9da5d6d810e", "field": "text", "en": "%s senses your fear.", "hash": "83b7b9da5d6d810e", "src": "vmangos@13b49dc"}
 {"id": "83be086fc41d5e8a", "field": "text", "en": "Oh, that's rich, little mage. What of the Windshapers that your agent killed in the highlands? Who will answer for them?", "hash": "83be086fc41d5e8a", "src": "collector@1.60.1.70938"}

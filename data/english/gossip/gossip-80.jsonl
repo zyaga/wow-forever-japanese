@@ -31,6 +31,7 @@
 {"id": "809e98e4cb6a439e", "field": "text", "en": "Name, rank and serial number, soldier.\n", "hash": "809e98e4cb6a439e", "src": "vmangos@13b49dc"}
 {"id": "80a00226fc2fba8f", "field": "text", "en": "Only the renowned Doctor Gregory Victor can improve your skill now.  He can be found in Arathi Highlands at Hammerfall.", "hash": "80a00226fc2fba8f", "src": "vmangos@13b49dc"}
 {"id": "80a5448c7843fd4b", "field": "text", "en": "Those thieving elementals are up the path, this way.  Good luck, $n.", "hash": "80a5448c7843fd4b", "src": "vmangos@13b49dc"}
+{"id": "80a67c177f4cf0c6", "field": "text", "en": "No talk! Must dig! Twilight say Clubtoe dig. Clubtoe dig.", "hash": "80a67c177f4cf0c6", "src": "collector@1.60.1.71139", "npcs": [260931]}
 {"id": "80ac03a1d4109483", "field": "text", "en": "Cursed spirits! Let go of the past! The Crystal of Zin-Malor no longer binds you!", "hash": "80ac03a1d4109483", "src": "vmangos@13b49dc"}
 {"id": "80ac0871afed9441", "field": "text", "en": "Are they all... dead?", "hash": "80ac0871afed9441", "src": "vmangos@13b49dc"}
 {"id": "80ac7b04a28e83c2", "field": "text", "en": "Why have you come here, $c?", "hash": "80ac7b04a28e83c2", "src": "vmangos@13b49dc"}

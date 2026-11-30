@@ -20,6 +20,7 @@
 {"id": 18083, "field": "name", "en": "Jumanza Grips", "hash": "c632f6077eca5a27", "src": "db2@1.60.1.71139"}
 {"id": 18102, "field": "name", "en": "Dragonrider Boots", "hash": "acb058b699f86d7d", "src": "db2@1.60.1.71139"}
 {"id": 18103, "field": "name", "en": "Band of Rumination", "hash": "b123c2a19affb3c4", "src": "db2@1.60.1.71139"}
+{"id": 18103, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%.$B$BEquip: Restores 5 Mana per 5 sec.", "hash": "b3f53a0d00a6a0ee", "src": "collector@1.60.1.71037"}
 {"id": 18104, "field": "name", "en": "Feralsurge Girdle", "hash": "d0589b6b96338061", "src": "db2@1.60.1.71139"}
 {"id": 18105, "field": "name", "en": "PVP TEST Alliance Ear", "hash": "a84179d6b02b08df", "src": "db2@1.60.1.71139"}
 {"id": 18106, "field": "name", "en": "PVP TEST Horde Ear", "hash": "8fc005675af73b15", "src": "db2@1.60.1.71139"}
@@ -452,6 +453,7 @@
 {"id": 18498, "field": "description", "en": "Slice the target with magically enhanced precision, dealing $s1 Arcane damage. Deals $s2 times as much damage to Plants.", "hash": "10ef73e8a839bcb7", "src": "db2@1.60.1.71139"}
 {"id": 18499, "field": "name", "en": "Barrier Shield", "hash": "cb05d04ebafa9252", "src": "db2@1.60.1.71139"}
 {"id": 18500, "field": "name", "en": "Tarnished Elven Ring", "hash": "693a11324d1b67bb", "src": "db2@1.60.1.71139"}
+{"id": 18500, "field": "description", "en": "Equip: Improves your chance to hit by 1.0%.", "hash": "76a10ce633557145", "src": "collector@1.60.1.71037"}
 {"id": 18501, "field": "name", "en": "Felvine Shard", "hash": "a8dffe1a5e9130bc", "src": "db2@1.60.1.71139"}
 {"id": 18502, "field": "name", "en": "Monstrous Glaive", "hash": "c735eb5b3f49fe27", "src": "db2@1.60.1.71139"}
 {"id": 18503, "field": "name", "en": "Kromcrush's Chestplate", "hash": "2a3ed09e11f984f3", "src": "db2@1.60.1.71139"}
@@ -485,6 +487,7 @@
 {"id": 18521, "field": "name", "en": "Grimy Metal Boots", "hash": "760090a70e4bcb3f", "src": "db2@1.60.1.71139"}
 {"id": 18522, "field": "name", "en": "Band of the Ogre King", "hash": "870d4e6be20f8d73", "src": "db2@1.60.1.71139"}
 {"id": 18523, "field": "name", "en": "Brightly Glowing Stone", "hash": "12f756afdca8aadb", "src": "db2@1.60.1.71139"}
+{"id": 18523, "field": "description", "en": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects.", "hash": "5aae0973614d8383", "src": "collector@1.60.1.70938"}
 {"id": 18524, "field": "name", "en": "Leggings of Destruction", "hash": "3a9bdb16a6e9ac0b", "src": "db2@1.60.1.71139"}
 {"id": 18525, "field": "name", "en": "Bracers of Prosperity", "hash": "075534529fc662b5", "src": "db2@1.60.1.71139"}
 {"id": 18526, "field": "name", "en": "Crown of the Ogre King", "hash": "ea73e1e3383e1e01", "src": "db2@1.60.1.71139"}
@@ -674,6 +677,7 @@
 {"id": 18694, "field": "name", "en": "Shadowy Mail Greaves", "hash": "3f6126c97583ea44", "src": "db2@1.60.1.71139"}
 {"id": 18695, "field": "name", "en": "Spellbound Tome", "hash": "090bb981f4453e20", "src": "db2@1.60.1.71139"}
 {"id": 18696, "field": "name", "en": "Intricately Runed Shield", "hash": "6e12db1905804ef1", "src": "db2@1.60.1.71139"}
+{"id": 18696, "field": "description", "en": "Equip: Increases damage and healing done by magical spells and effects by up to 6.$B$BEquip: Increases the Block Value of your shield by 23.", "hash": "44be440b44b1ffd7", "src": "collector@1.60.1.71091"}
 {"id": 18697, "field": "name", "en": "Coldstone Slippers", "hash": "19be70dfaf6fc4dc", "src": "db2@1.60.1.71139"}
 {"id": 18698, "field": "name", "en": "Tattered Leather Hood", "hash": "84f235cb37143e7d", "src": "db2@1.60.1.71139"}
 {"id": 18699, "field": "name", "en": "Icy Tomb Spaulders", "hash": "ee845862ce02f3c3", "src": "db2@1.60.1.71139"}
@@ -721,6 +725,7 @@
 {"id": 18731, "field": "name", "en": "Pattern: Heavy Leather Ball", "hash": "e506cc8269448ceb", "src": "db2@1.60.1.71139"}
 {"id": 18731, "field": "description", "en": "Teaches you how to craft a Heavy Leather Ball.", "hash": "7a6dff034ea1eb4f", "src": "db2@1.60.1.71139"}
 {"id": 18734, "field": "name", "en": "Pale Moon Cloak", "hash": "f063c7486450fec9", "src": "db2@1.60.1.71139"}
+{"id": 18734, "field": "description", "en": "Equip: Improves your chance to hit by 0.3%.", "hash": "65141fb06053bd0d", "src": "collector@1.60.1.70938"}
 {"id": 18735, "field": "name", "en": "Maleki's Footwraps", "hash": "097b32b559524c9e", "src": "db2@1.60.1.71139"}
 {"id": 18736, "field": "name", "en": "Plaguehound Leggings", "hash": "bd64a87ecfea2a69", "src": "db2@1.60.1.71139"}
 {"id": 18737, "field": "name", "en": "Bone Slicing Hatchet", "hash": "404a0d31d3db64cc", "src": "db2@1.60.1.71139"}

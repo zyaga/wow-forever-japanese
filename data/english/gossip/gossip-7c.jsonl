@@ -5,6 +5,7 @@
 {"id": "7c1b6ff4f915b6fc", "field": "text", "en": "What can you tell me about the status of the High Order?", "hash": "7c1b6ff4f915b6fc", "src": "collector@1.60.1.70245", "npcs": [251371]}
 {"id": "7c1b716564b26b20", "field": "text", "en": "Maywiki, I've lost my talisman and require a replacement.", "hash": "7c1b716564b26b20", "src": "vmangos@13b49dc"}
 {"id": "7c258328e4d48f8e", "field": "text", "en": "I will take you up on that offer, Eitrigg.", "hash": "7c258328e4d48f8e", "src": "vmangos@13b49dc"}
+{"id": "7c270563535d186e", "field": "text", "en": "Well, well... are you ready to fight for the Horde in Darkspear Islands?", "hash": "7c270563535d186e", "src": "collector@1.60.1.71037", "npcs": [263645]}
 {"id": "7c279e046295b09d", "field": "text", "en": "Well now, it would appear that we have some time on our hands. The Horde has completed its gathering tasks, and all is being prepared for final shipment to Silithus. We're only waiting on the Alliance to finish with theirs. You should go ask that silly, little ambassador of theirs how far along they are.", "hash": "7c279e046295b09d", "src": "vmangos@13b49dc"}
 {"id": "7c36ccdfb7cf9599", "field": "text", "en": "Greetings, $c. I trust that you bring me good news concerning the Worldwide Invitational event? If you are, then surely that means you were given a secret code to tell me. In return for your code I will give you a gift of one of the panda cubs that I take care of.$B$BJust whisper it in my ear when you are ready.", "hash": "7c36ccdfb7cf9599", "src": "vmangos@13b49dc"}
 {"id": "7c3e7aa7f70c8a6a", "field": "text", "en": "The forest shakes and shudders! The winds howl! Does the Forest Lord approach?", "hash": "7c3e7aa7f70c8a6a", "src": "vmangos@13b49dc"}
@@ -21,6 +22,7 @@
 {"id": "7c79582296214901", "field": "text", "en": "An interesting turning of events.", "hash": "7c79582296214901", "src": "vmangos@13b49dc"}
 {"id": "7c8302dd13f153a1", "field": "text", "en": "$964w, young $c.", "hash": "7c8302dd13f153a1", "src": "vmangos@13b49dc"}
 {"id": "7c85f12cf9a46be5", "field": "text", "en": "Alas $c, you are not considered to be exalted to Darnassus and the night elves of Teldrassil.  Only when you prove yourself to us through deeds - not just mere words - will I then make available my selection of mounts for your perusal.", "hash": "7c85f12cf9a46be5", "src": "vmangos@13b49dc"}
+{"id": "7c9378c63c02bb28", "field": "text", "en": "Port me out of here.", "hash": "7c9378c63c02bb28", "src": "collector@1.60.1.71139"}
 {"id": "7c961f7154360fb2", "field": "text", "en": "The Horde has taken the stables!", "hash": "7c961f7154360fb2", "src": "vmangos@13b49dc"}
 {"id": "7ca1d6a8ed27330a", "field": "text", "en": "Surely you do not think that you will get away with this incursion. They will come for me and you shall pay for your insolence.", "hash": "7ca1d6a8ed27330a", "src": "vmangos@13b49dc"}
 {"id": "7cac39bbffb8128e", "field": "text", "en": "It is... as it should be. ", "hash": "7cac39bbffb8128e", "src": "vmangos@13b49dc"}

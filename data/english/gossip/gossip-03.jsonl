@@ -1,5 +1,7 @@
+{"id": "0303e0179ca9211b", "field": "text", "en": "Crafting a battle-ready blade is the key to victory. I won't rest until I've mastered my craft.", "hash": "0303e0179ca9211b", "src": "collector@1.60.1.71037"}
 {"id": "0307eea487624bfd", "field": "text", "en": "Would you like a flight to Thunder Bluff, courtesy of the Cenarion Circle?", "hash": "0307eea487624bfd", "src": "vmangos@13b49dc"}
 {"id": "0310089941202749", "field": "text", "en": "Another entrepreneur, eh? Well, the Auction House can be found in the Trade District.  Not far from the bank.", "hash": "0310089941202749", "src": "vmangos@13b49dc"}
+{"id": "031845e9b2cfdbc7", "field": "text", "en": "What can these old bones do for you, $C? Perhaps you would like to hear of a troll legend?", "hash": "031845e9b2cfdbc7", "src": "collector@1.60.1.71037", "npcs": [2519]}
 {"id": "031a1d969b83e6bf", "field": "text", "en": "<You are well versed in the creation and function of this robot.>", "hash": "031a1d969b83e6bf", "src": "vmangos@13b49dc"}
 {"id": "031de8b8af2d653f", "field": "text", "en": "%s lets out a massive roar, calling for aid!", "hash": "031de8b8af2d653f", "src": "vmangos@13b49dc"}
 {"id": "032b0b600d3e6e77", "field": "text", "en": "Vira Younghoof keeps her practice inside the long house on the west side of the village.", "hash": "032b0b600d3e6e77", "src": "vmangos@13b49dc"}
@@ -16,6 +18,7 @@
 {"id": "036580e6398f6d50", "field": "text", "en": "I wish to ask you something else.", "hash": "036580e6398f6d50", "src": "collector@1.60.1.70205", "npcs": [251902]}
 {"id": "036a13f5e0a55935", "field": "text", "en": "The Horde stands ready now that we have finished with all of our resource gathering. We only wait for the sluggish Alliance to finish with theirs, and then on to glorious battle!", "hash": "036a13f5e0a55935", "src": "vmangos@13b49dc"}
 {"id": "037e8f0a74c325b3", "field": "text", "en": "Skinning", "hash": "037e8f0a74c325b3", "src": "vmangos@13b49dc"}
+{"id": "037f14884e19ee4d", "field": "text", "en": "I don't need a reason to leave you in the dust! Race you there!", "hash": "037f14884e19ee4d", "src": "collector@1.60.1.71037"}
 {"id": "038bccd447dce093", "field": "text", "en": "Gimme my dolly!!", "hash": "038bccd447dce093", "src": "vmangos@13b49dc"}
 {"id": "039ca46f29d1762f", "field": "text", "en": "Uldaman", "hash": "039ca46f29d1762f", "src": "vmangos@13b49dc"}
 {"id": "03a4ea8cdbea3c0d", "field": "text", "en": "That would be Shelene Rhobart.  Take the road southeast out of Brill then head east at the intersection.  She's at a camp along the side of the road.", "hash": "03a4ea8cdbea3c0d", "src": "vmangos@13b49dc"}

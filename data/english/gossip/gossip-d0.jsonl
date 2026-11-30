@@ -6,7 +6,9 @@
 {"id": "d02361ed268d1225", "field": "text", "en": "Understood.", "hash": "d02361ed268d1225", "src": "collector@1.60.1.70790", "npcs": [251968, 252475]}
 {"id": "d029618373c7816a", "field": "text", "en": "Narain, I need another special kit.", "hash": "d029618373c7816a", "src": "vmangos@13b49dc"}
 {"id": "d02a50fc0c9d6c3a", "field": "text", "en": "I am interested in tailor training.", "hash": "d02a50fc0c9d6c3a", "src": "vmangos@13b49dc"}
+{"id": "d02c969df99ba7ad", "field": "text", "en": "<Bibbly sniffs the air>$B$BCan you smell that? It's the smell of a successful Goblin$B$B<Bibbly sniffs the air again>$B$BOr is that the smell of these old bones?", "hash": "d02c969df99ba7ad", "src": "collector@1.60.1.71037", "npcs": [11438]}
 {"id": "d035977b8bff237b", "field": "text", "en": "I cannot be teachin' a Tauren to ride a Raptor.", "hash": "d035977b8bff237b", "src": "vmangos@13b49dc"}
+{"id": "d0395459444609ef", "field": "text", "en": "Hollee... I don't know how to say this...", "hash": "d0395459444609ef", "src": "collector@1.60.1.71037", "npcs": [2913]}
 {"id": "d03ea24d98759581", "field": "text", "en": "%s throws Anton's letter down on the table.", "hash": "d03ea24d98759581", "src": "vmangos@13b49dc"}
 {"id": "d0410525ee565060", "field": "text", "en": "You can find the cooking trainer in a small house on the north end of town.", "hash": "d0410525ee565060", "src": "forever-vo@025070f", "npcs": [253474]}
 {"id": "d046cc7d2b696be5", "field": "text", "en": "Hello, $c, good of you to show up. Allow me to be succinct; we are gathering supplies for the Ahn'Qiraj war effort. We wouldn't want to have more casualties than necessary, now would we? I have the responsibility of coordinating the collection of $2086w mageweave bandages. To date we have garnered $2085w. Care to assist?", "hash": "d046cc7d2b696be5", "src": "vmangos@13b49dc"}

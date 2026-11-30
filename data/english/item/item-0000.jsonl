@@ -260,6 +260,7 @@
 {"id": 859, "field": "name", "en": "Fine Cloth Shirt", "hash": "5b49b74920add9ea", "src": "db2@1.60.1.71139"}
 {"id": 860, "field": "name", "en": "Cavalier's Boots", "hash": "21ba374a0ed0358d", "src": "db2@1.60.1.71139"}
 {"id": 862, "field": "name", "en": "Runed Ring", "hash": "b02325ce6e3c4937", "src": "db2@1.60.1.71139"}
+{"id": 862, "field": "description", "en": "Equip: Increases damage and healing done by magical spells and effects by up to 7.$B$BEquip: Increases damage done by Nature spells and effects by up to 17.", "hash": "1862f6f27f361cdb", "src": "collector@1.60.1.71139"}
 {"id": 863, "field": "name", "en": "Gloom Reaper", "hash": "29752f5146aa468f", "src": "db2@1.60.1.71139"}
 {"id": 864, "field": "name", "en": "Knightly Longsword", "hash": "2388b12bd22546d0", "src": "db2@1.60.1.71139"}
 {"id": 865, "field": "name", "en": "Leaden Mace", "hash": "82354ae684c2d503", "src": "db2@1.60.1.71139"}

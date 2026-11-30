@@ -447,6 +447,7 @@
 {"id": 6438, "field": "name", "en": "Dull Elemental Bracer", "hash": "ef9db30af56131d6", "src": "db2@1.60.1.71139"}
 {"id": 6439, "field": "name", "en": "Broken Binding Bracer", "hash": "ea3caf303d8c013b", "src": "db2@1.60.1.71139"}
 {"id": 6440, "field": "name", "en": "Brainlash", "hash": "6ea1c4ba2dbd2c22", "src": "db2@1.60.1.71139"}
+{"id": 6440, "field": "description", "en": "Equip: Increases damage and healing done by magical spells and effects by up to 11.", "hash": "ea89c5e98fbffb62", "src": "collector@1.60.1.71139"}
 {"id": 6441, "field": "name", "en": "Shadowstalker Scalp", "hash": "c36b9a16e7d8b1a9", "src": "db2@1.60.1.71139"}
 {"id": 6442, "field": "name", "en": "Oracle Crystal", "hash": "75002026988392fb", "src": "db2@1.60.1.71139"}
 {"id": 6443, "field": "name", "en": "Deviate Hide", "hash": "90d2e950449ad581", "src": "db2@1.60.1.71139"}

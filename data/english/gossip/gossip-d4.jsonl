@@ -28,6 +28,7 @@
 {"id": "d4840318b445995e", "field": "text", "en": "Potions and oils, these are things that Yelmak will teach you of if you are worthy.  Look for his shop in the middle of The Drag.", "hash": "d4840318b445995e", "src": "vmangos@13b49dc"}
 {"id": "d48da2343f725705", "field": "text", "en": "Warsong Gulch you say? Well then, you'll be wanting to speak with fair Lylandris over in the Hall of Arms.", "hash": "d48da2343f725705", "src": "vmangos@13b49dc"}
 {"id": "d48e979a34d289dc", "field": "text", "en": "%s is immobilized.", "hash": "d48e979a34d289dc", "src": "vmangos@13b49dc"}
+{"id": "d4917949650f48e3", "field": "text", "en": "This city is a wondrous place, but I also find it unsettling. Concentrating as much magic in one place carries many dangers, as my own people well know.", "hash": "d4917949650f48e3", "src": "collector@1.60.1.71037", "npcs": [270459]}
 {"id": "d494ba6cc9fa71ea", "field": "text", "en": "A grinning face from ear to ear...", "hash": "d494ba6cc9fa71ea", "src": "vmangos@13b49dc"}
 {"id": "d49a8d45089d74c1", "field": "text", "en": "So, you wish to learn more about our elven weaponry? Let your first lesson begin.", "hash": "d49a8d45089d74c1", "src": "vmangos@13b49dc"}
 {"id": "d4a0e6b176afa7dd", "field": "text", "en": "Listen, dragon. Let the truth resonate throughout these halls.", "hash": "d4a0e6b176afa7dd", "src": "vmangos@13b49dc"}
@@ -51,5 +52,6 @@
 {"id": "d4e48356dc5cc8e7", "field": "text", "en": "Then it is Thelman Slatefist that you wish to speak to. You can find him in the presence of the King at Stormwind Keep.", "hash": "d4e48356dc5cc8e7", "src": "vmangos@13b49dc"}
 {"id": "d4e550e46bef0ba5", "field": "text", "en": "So what did Ragnaros do next?", "hash": "d4e550e46bef0ba5", "src": "vmangos@13b49dc"}
 {"id": "d4e86fc70fb73ea1", "field": "text", "en": "The Defias shall succeed! No meek adventurer will stop us!", "hash": "d4e86fc70fb73ea1", "src": "vmangos@13b49dc"}
+{"id": "d4f0e2be81d2fc94", "field": "text", "en": "Where is that dog?", "hash": "d4f0e2be81d2fc94", "src": "collector@1.60.1.70862"}
 {"id": "d4f508c301db50ad", "field": "text", "en": "I have nothing more to teach you. Talk to Karolek if you wish to further your leatherworking skills.", "hash": "d4f508c301db50ad", "src": "vmangos@13b49dc"}
 {"id": "d4fd517de1f38af5", "field": "text", "en": "Access secret gnome engineering schemata!", "hash": "d4fd517de1f38af5", "src": "vmangos@13b49dc"}

@@ -35,3 +35,4 @@
 {"id": "ebe5f1442d53de72", "field": "text", "en": "Gimme the hippogryph hatchling!", "hash": "ebe5f1442d53de72", "src": "vmangos@13b49dc"}
 {"id": "ebe6ad8601976d7d", "field": "text", "en": "Rin'wosho, I require repairs.", "hash": "ebe6ad8601976d7d", "src": "vmangos@13b49dc"}
 {"id": "ebee92b9619d6131", "field": "text", "en": "Which battleground are you interested in?", "hash": "ebee92b9619d6131", "src": "vmangos@13b49dc"}
+{"id": "ebf5375a225f1c7f", "field": "text", "en": "The kingdom of Dalaran can be found west of the Alterac Mountains. Find the Hillsbrad Fields and travel north; you're sure to see the looming spires of the Kirin Tor.", "hash": "ebf5375a225f1c7f", "src": "collector@1.60.1.70938", "npcs": [6790, 12196]}

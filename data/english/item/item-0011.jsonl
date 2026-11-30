@@ -69,6 +69,7 @@
 {"id": 11116, "field": "name", "en": "A Mangled Journal", "hash": "a637c2eb5e9c230f", "src": "db2@1.60.1.71139"}
 {"id": 11116, "field": "description", "en": "Property of Williden Marshal", "hash": "23615d727c8ce93b", "src": "db2@1.60.1.71139"}
 {"id": 11118, "field": "name", "en": "Archaedic Stone", "hash": "9096189da07a19e6", "src": "db2@1.60.1.71139"}
+{"id": 11118, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71091"}
 {"id": 11119, "field": "name", "en": "Milly's Harvest", "hash": "b7c26a3d3f9af590", "src": "db2@1.60.1.71139"}
 {"id": 11120, "field": "name", "en": "Belgrom's Hammer", "hash": "561c34a686d7eb33", "src": "db2@1.60.1.71139"}
 {"id": 11121, "field": "name", "en": "Darkwater Talwar", "hash": "634bbb3663c1932c", "src": "db2@1.60.1.71139"}
@@ -559,6 +560,7 @@
 {"id": 11822, "field": "name", "en": "Omnicast Boots", "hash": "81a5fb5b15a42bf5", "src": "db2@1.60.1.71139"}
 {"id": 11823, "field": "name", "en": "Luminary Kilt", "hash": "3766c0f7f232474b", "src": "db2@1.60.1.71139"}
 {"id": 11824, "field": "name", "en": "Cyclopean Band", "hash": "5090d13da6986ff8", "src": "db2@1.60.1.71139"}
+{"id": 11824, "field": "description", "en": "Equip: Increases damage and healing done by magical spells and effects by up to 9.", "hash": "48243e427fa927e4", "src": "collector@1.60.1.71037"}
 {"id": 11825, "field": "name", "en": "Pet Bombling", "hash": "789e67a00fcc771f", "src": "db2@1.60.1.71139"}
 {"id": 11825, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71139"}
 {"id": 11826, "field": "name", "en": "Lil' Smoky", "hash": "cb63b4dcf48f6d46", "src": "db2@1.60.1.71139"}
@@ -671,6 +673,7 @@
 {"id": 11931, "field": "name", "en": "Dreadforge Retaliator", "hash": "9c1d1e5b706629c8", "src": "db2@1.60.1.71139"}
 {"id": 11932, "field": "name", "en": "Guiding Stave of Wisdom", "hash": "fc7695cb1c237326", "src": "db2@1.60.1.71139"}
 {"id": 11933, "field": "name", "en": "Imperial Jewel", "hash": "368d8bfdd6435cdf", "src": "db2@1.60.1.71139"}
+{"id": 11933, "field": "description", "en": "Equip: +32 Attack Power.", "hash": "242dc008db6763d2", "src": "collector@1.60.1.71037"}
 {"id": 11934, "field": "name", "en": "Emperor's Seal", "hash": "a7ecf56f8bf55446", "src": "db2@1.60.1.71139"}
 {"id": 11935, "field": "name", "en": "Magmus Stone", "hash": "9edc738ab3b7acf3", "src": "db2@1.60.1.71139"}
 {"id": 11936, "field": "name", "en": "Relic Hunter Belt", "hash": "9f66ebb91eef890e", "src": "db2@1.60.1.71139"}
@@ -732,6 +735,7 @@
 {"id": 11986, "field": "name", "en": "Thallium Hoop", "hash": "b91524f2f2524f6f", "src": "db2@1.60.1.71139"}
 {"id": 11986, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71037"}
 {"id": 11987, "field": "name", "en": "Iridium Circle", "hash": "7a6e379aef8f4425", "src": "db2@1.60.1.71139"}
+{"id": 11987, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71091"}
 {"id": 11988, "field": "name", "en": "Tellurium Band", "hash": "11bb81ff6aa5da73", "src": "db2@1.60.1.71139"}
 {"id": 11989, "field": "name", "en": "Vanadium Loop", "hash": "328f87aaa5c974ed", "src": "db2@1.60.1.71139"}
 {"id": 11990, "field": "name", "en": "Selenium Loop", "hash": "1f0b434dbac5185e", "src": "db2@1.60.1.71139"}
@@ -742,6 +746,7 @@
 {"id": 11994, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.70938"}
 {"id": 11995, "field": "name", "en": "Ivory Band", "hash": "e98925856059213c", "src": "db2@1.60.1.71139"}
 {"id": 11996, "field": "name", "en": "Basalt Ring", "hash": "3be847da97dffa61", "src": "db2@1.60.1.71139"}
+{"id": 11996, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71139"}
 {"id": 11997, "field": "name", "en": "Greenstone Circle", "hash": "6aca9c73f247baa3", "src": "db2@1.60.1.71139"}
 {"id": 11998, "field": "name", "en": "Jet Loop", "hash": "0545bc853805367f", "src": "db2@1.60.1.71139"}
 {"id": 11999, "field": "name", "en": "Lodestone Hoop", "hash": "1af579f7b4ffaf56", "src": "db2@1.60.1.71139"}

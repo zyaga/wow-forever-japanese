@@ -953,6 +953,7 @@
 {"id": "COMPAT_SETTING_CMDLIST_MULTITHREADING", "field": "text", "en": "Multithreaded Rendering", "hash": "6ade7f60ecf9e894", "src": "db2@1.60.1.71139"}
 {"id": "COMPAT_SETTING_DEVICE_MULTITHREADING", "field": "text", "en": "Async Resource Creation", "hash": "222acc7e01ad0b76", "src": "db2@1.60.1.71139"}
 {"id": "COMPAT_SETTING_OPTIONAL_GPU_FEATURES", "field": "text", "en": "Optional GPU Features", "hash": "7d0793158d718de4", "src": "db2@1.60.1.71139"}
+{"id": "COMPLAINT_ADDED", "field": "text", "en": "Complaint Registered.", "hash": "d39f1623420ae939", "src": "db2@1.60.1.71139"}
 {"id": "COMPLETE", "field": "text", "en": "Complete", "hash": "7018251d4dd88a91", "src": "db2@1.60.1.71139"}
 {"id": "COMPLETE_QUEST", "field": "text", "en": "Complete Quest", "hash": "1972de08a89437f5", "src": "db2@1.60.1.71139"}
 {"id": "COMPUTE_EFFECTS", "field": "text", "en": "Compute Effects", "hash": "c708934c96ccaeac", "src": "db2@1.60.1.71139"}

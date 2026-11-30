@@ -11,10 +11,12 @@
 {"id": 12007, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.70959"}
 {"id": 12008, "field": "name", "en": "Savannah Ring", "hash": "aded6c69558fbd07", "src": "db2@1.60.1.71139"}
 {"id": 12009, "field": "name", "en": "Tundra Ring", "hash": "9f9b38c3513b9bd2", "src": "db2@1.60.1.71139"}
-{"id": 12009, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.70938"}
+{"id": 12009, "field": "description", "en": "Equip: Restores 3 Mana per 5 sec.", "hash": "1eb36457ec4acac4", "src": "collector@1.60.1.71139"}
 {"id": 12010, "field": "name", "en": "Fen Ring", "hash": "43322a9fb1c52404", "src": "db2@1.60.1.71139"}
+{"id": 12010, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71037"}
 {"id": 12011, "field": "name", "en": "Forest Hoop", "hash": "ec0b221b0736b663", "src": "db2@1.60.1.71139"}
 {"id": 12012, "field": "name", "en": "Marsh Ring", "hash": "66faf9d0f612d97a", "src": "db2@1.60.1.71139"}
+{"id": 12012, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71139"}
 {"id": 12013, "field": "name", "en": "Desert Ring", "hash": "9e2e926166f76b03", "src": "db2@1.60.1.71139"}
 {"id": 12014, "field": "name", "en": "Arctic Ring", "hash": "edf2ffcbf1bcdd63", "src": "db2@1.60.1.71139"}
 {"id": 12015, "field": "name", "en": "Swamp Ring", "hash": "358aa81965726d62", "src": "db2@1.60.1.71139"}
@@ -24,7 +26,7 @@
 {"id": 12019, "field": "name", "en": "Cerulean Talisman", "hash": "09aced4a2f2ffa56", "src": "db2@1.60.1.71139"}
 {"id": 12019, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.70938"}
 {"id": 12020, "field": "name", "en": "Thallium Choker", "hash": "a5f4036df75ac614", "src": "db2@1.60.1.71139"}
-{"id": 12020, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.70938"}
+{"id": 12020, "field": "description", "en": "Equip: Increased Defense +2.$B$BEquip: Increases damage and healing done by magical spells and effects by up to 3.", "hash": "63e1a090980ac2a3", "src": "collector@1.60.1.71139"}
 {"id": 12021, "field": "name", "en": "Shieldplate Sabatons", "hash": "34e832530ae9ead1", "src": "db2@1.60.1.71139"}
 {"id": 12022, "field": "name", "en": "Iridium Chain", "hash": "d7bebd65f2e97696", "src": "db2@1.60.1.71139"}
 {"id": 12023, "field": "name", "en": "Tellurium Necklace", "hash": "a026c1f3999e04b7", "src": "db2@1.60.1.71139"}
@@ -34,7 +36,7 @@
 {"id": 12026, "field": "name", "en": "Quicksilver Pendant", "hash": "2bd16a9091faf710", "src": "db2@1.60.1.71139"}
 {"id": 12027, "field": "name", "en": "Vermilion Necklace", "hash": "cd5e97ded368392c", "src": "db2@1.60.1.71139"}
 {"id": 12028, "field": "name", "en": "Basalt Necklace", "hash": "0eb8c1c0ba8cf327", "src": "db2@1.60.1.71139"}
-{"id": 12028, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.70938"}
+{"id": 12028, "field": "description", "en": "Equip: Increases healing done by up to 5 and damage done by up to 2 for all magical spells and effects.", "hash": "5ae31b9de18af451", "src": "collector@1.60.1.71139"}
 {"id": 12029, "field": "name", "en": "Greenstone Talisman", "hash": "963126cbd1e292a2", "src": "db2@1.60.1.71139"}
 {"id": 12029, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.70938"}
 {"id": 12030, "field": "name", "en": "Jet Chain", "hash": "13c0425ef2840262", "src": "db2@1.60.1.71139"}
@@ -82,6 +84,7 @@
 {"id": 12083, "field": "name", "en": "Valconian Sash", "hash": "f31f8f0cd2d30d21", "src": "db2@1.60.1.71139"}
 {"id": 12102, "field": "name", "en": "Ring of the Aristocrat", "hash": "eabbfa5a18e75051", "src": "db2@1.60.1.71139"}
 {"id": 12103, "field": "name", "en": "Star of Mystaria", "hash": "24de8f4d78e0e4a8", "src": "db2@1.60.1.71139"}
+{"id": 12103, "field": "description", "en": "Equip: Improves your chance to hit by 1.3%.", "hash": "76a1d6013f3e3c88", "src": "collector@1.60.1.71037"}
 {"id": 12104, "field": "name", "en": "Brindlethorn Tunic", "hash": "afabae459475e3b0", "src": "db2@1.60.1.71139"}
 {"id": 12104, "field": "description", "en": "+$s1 Attack Power.", "hash": "ff5c97b29bc1954f", "src": "wago@1.15.9.69722"}
 {"id": 12105, "field": "name", "en": "Pridemail Leggings", "hash": "6c9dd006648355cf", "src": "db2@1.60.1.71139"}
@@ -417,6 +420,7 @@
 {"id": 12546, "field": "name", "en": "Aristocratic Cuffs", "hash": "5279c82f984e172b", "src": "db2@1.60.1.71139"}
 {"id": 12547, "field": "name", "en": "Mar Alom's Grip", "hash": "b7958cdda0dc7dab", "src": "db2@1.60.1.71139"}
 {"id": 12548, "field": "name", "en": "Magni's Will", "hash": "8857f9319d7001f6", "src": "db2@1.60.1.71139"}
+{"id": 12548, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%.", "hash": "b355c6b108703cc3", "src": "collector@1.60.1.71037"}
 {"id": 12549, "field": "name", "en": "Braincage", "hash": "6d6d042035141947", "src": "db2@1.60.1.71139"}
 {"id": 12550, "field": "name", "en": "Runed Golem Shackles", "hash": "5a38c305f182f5c7", "src": "db2@1.60.1.71139"}
 {"id": 12551, "field": "name", "en": "Stoneshield Cloak", "hash": "85a36982afcfee49", "src": "db2@1.60.1.71139"}
@@ -831,10 +835,12 @@
 {"id": 12924, "field": "description", "en": "A ritual candle from the depths of Jaedenar, new home of the Shadow Council.", "hash": "5bfe76147953092b", "src": "db2@1.60.1.71139"}
 {"id": 12925, "field": "name", "en": "Arikara Serpent Skin", "hash": "263f0d150fd0b7c2", "src": "db2@1.60.1.71139"}
 {"id": 12926, "field": "name", "en": "Flaming Band", "hash": "f2776174b1e135eb", "src": "db2@1.60.1.71139"}
+{"id": 12926, "field": "description", "en": "Equip: Increases damage done by Fire spells and effects by up to 24.", "hash": "305561e8ad3aa8e4", "src": "collector@1.60.1.71091"}
 {"id": 12927, "field": "name", "en": "Truestrike Shoulders", "hash": "8e155abc2327e67f", "src": "db2@1.60.1.71139"}
 {"id": 12928, "field": "name", "en": "Umi's Mechanical Yeti", "hash": "42b439f191aa0164", "src": "db2@1.60.1.71139"}
 {"id": 12928, "field": "description", "en": "Select Umi's friend and click to release the Mechanical Yeti.", "hash": "d542b508259e298c", "src": "db2@1.60.1.71139"}
 {"id": 12929, "field": "name", "en": "Emberfury Talisman", "hash": "8152f82b3d9d086e", "src": "db2@1.60.1.71139"}
+{"id": 12929, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%.$B$BEquip: Increases damage and healing done by magical spells and effects by up to 6.", "hash": "d25b7d791f1a1815", "src": "collector@1.60.1.71091"}
 {"id": 12930, "field": "name", "en": "Briarwood Reed", "hash": "732d3bf5a12daa01", "src": "db2@1.60.1.71139"}
 {"id": 12930, "field": "description", "en": "Increases damage and healing done by magical spells and effects by up to $s1. This effect is doubled in Marsh and Swamp areas.\nUnable to be tracked.", "hash": "59eab699c1e64907", "src": "db2@1.60.1.71139"}
 {"id": 12931, "field": "name", "en": "Monster - Shield, Scarlet Crusade A01/A02 Model", "hash": "1437c630996454eb", "src": "db2@1.60.1.71139"}
@@ -876,7 +882,9 @@
 {"id": 12965, "field": "name", "en": "Spiritshroud Leggings", "hash": "53887f782a5fe4ea", "src": "db2@1.60.1.71139"}
 {"id": 12966, "field": "name", "en": "Blackmist Armguards", "hash": "d0a04b21310ee032", "src": "db2@1.60.1.71139"}
 {"id": 12967, "field": "name", "en": "Bloodmoon Cloak", "hash": "beb16ff763b8bd43", "src": "db2@1.60.1.71139"}
+{"id": 12967, "field": "description", "en": "Equip: Increased Defense +3 (+0.12% Crit Avoid, Avoid).", "hash": "723a0c65ace0fd3f", "src": "collector@1.60.1.70938"}
 {"id": 12968, "field": "name", "en": "Frostweaver Cape", "hash": "8047a731e7abccf7", "src": "db2@1.60.1.71139"}
+{"id": 12968, "field": "description", "en": "Equip: Increases damage done by Frost spells and effects by up to 13.", "hash": "36f0b509b6292f7f", "src": "collector@1.60.1.71037"}
 {"id": 12969, "field": "name", "en": "Seeping Willow", "hash": "c3302c52e211605d", "src": "db2@1.60.1.71139"}
 {"id": 12969, "field": "description", "en": "Deals $s1 Nature damage every $t1 sec to all enemies within an $a1 yard radius of the caster for $d.", "hash": "e50cd452844116f7", "src": "db2@1.60.1.71139"}
 {"id": 12970, "field": "name", "en": "General's Ceremonial Plate", "hash": "9a1039ff8c69e991", "src": "db2@1.60.1.71139"}

@@ -2,6 +2,7 @@
 {"id": "5b05df1b7af91251", "field": "text", "en": "Used by the Barov family of the Scholomance as a mirror into the souls that they no longer possess. A valuable keepsake.", "hash": "5b05df1b7af91251", "src": "vmangos@13b49dc"}
 {"id": "5b07011dc83fff01", "field": "text", "en": "Look, just at the water's surface!", "hash": "5b07011dc83fff01", "src": "vmangos@13b49dc"}
 {"id": "5b17de1874ac4f9d", "field": "text", "en": "Let us leave Nighthaven, hero. Seek me out at the grove.", "hash": "5b17de1874ac4f9d", "src": "vmangos@13b49dc"}
+{"id": "5b26b230903ffbc1", "field": "text", "en": "<The haggard-looking man mutters to himself incoherently.>", "hash": "5b26b230903ffbc1", "src": "collector@1.60.1.71139", "npcs": [277311]}
 {"id": "5b293be3e4cbb2a2", "field": "text", "en": "<Nod>.", "hash": "5b293be3e4cbb2a2", "src": "vmangos@13b49dc"}
 {"id": "5b2efd33f8a25eb0", "field": "text", "en": "Come to train with the Theramore guard have you?", "hash": "5b2efd33f8a25eb0", "src": "vmangos@13b49dc"}
 {"id": "5b2fb74d0a555f5b", "field": "text", "en": "You will pay for that...", "hash": "5b2fb74d0a555f5b", "src": "vmangos@13b49dc"}
