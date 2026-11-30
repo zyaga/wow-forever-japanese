@@ -37,6 +37,7 @@
 {"id": "0ecdff26e0399c02", "field": "text", "en": "I believe I noticed a new shipment of mail being delivered not too long ago.  You'll find the mailbox just outside the Thunder Bluff Bank on the lower rise.", "hash": "0ecdff26e0399c02", "src": "vmangos@13b49dc"}
 {"id": "0ed841a149622da7", "field": "text", "en": "Thank you for helping me. I know my way back from here.", "hash": "0ed841a149622da7", "src": "vmangos@13b49dc"}
 {"id": "0edead8039ca1667", "field": "text", "en": "Be on your guard, $n!", "hash": "0edead8039ca1667", "src": "vmangos@13b49dc"}
+{"id": "0edf6ec79a9a09db", "field": "text", "en": "Nothin' like a good view of the port so you can call first dibs on shipments.", "hash": "0edf6ec79a9a09db", "src": "collector@1.60.1.71091", "npcs": [260857]}
 {"id": "0ee1dc59a551b570", "field": "text", "en": "A staple of the Thorium Brotherhood.$B$BArcanite crystals are harvested from rich thorium lodes. Through the alchemical prowess of powerful alchemists, arcanite bars are born.$B$BSeek out a miner, if you aren't one... and find a good alchemist! You'll need both.", "hash": "0ee1dc59a551b570", "src": "vmangos@13b49dc"}
 {"id": "0ee4efaa2a2e9e69", "field": "text", "en": "The good doctor saves the day! HOORAY!", "hash": "0ee4efaa2a2e9e69", "src": "vmangos@13b49dc"}
 {"id": "0ee6d6682fe61ba1", "field": "text", "en": "If tailoring is your thing, Vizzklick will most definitely have your supplies. Take a look around, $n, and let me know if you wish to purchase something!", "hash": "0ee6d6682fe61ba1", "src": "vmangos@13b49dc"}
