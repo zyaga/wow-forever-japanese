@@ -9,6 +9,8 @@ an old setting stops working). A release moves those lines under its version num
 
 ## Unreleased
 
+## 0.16.1 - 2026-12-01
+
 ### Fixed
 - Thousands of Lua errors in battlegrounds and dungeons with the word status marks on chat turned on ("attempt to compare ... a secret string value", issue #244). Where the game hides a chat line, or its size, from addons, that line now simply gets no marks until the game shows it again.
 - Lua errors from the popup dictionary after a word was looked up in chat there ("attempt to perform arithmetic on a secret number value"), from saving a word from such a chat line, and from Ctrl+F on a tooltip the game keeps from addons (the minimap's hover tooltip, some tooltips in combat). The addon now skips what it cannot measure instead of throwing: no card, no save, no frozen copy for that one thing. Every size and place the addon reads now goes through the same check.
