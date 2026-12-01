@@ -12,7 +12,10 @@ already has that addon: Dialogue UI's ([ADR-073](../adr/073-dialogue-ui-windows-
 is shipped or required, and without it that code does nothing. And when another addon has loaded the shared font
 registry (LibSharedMedia-3.0), the addon offers its Japanese font to it, so a player can pick that font in an addon
 that restyles the game's windows ([ADR-080](../adr/080-our-font-in-the-shared-font-registry.md)). Nothing of the
-registry is shipped or required either, and nothing is read back from it.
+registry is shipped or required either, and nothing is read back from it. With Japanese names chosen, names on
+another addon's nameplates and on Ellesmere UI's unit frames show their Japanese after that addon writes them, and
+Ellesmere UI's Show Friendly NPC Nameplates is turned on once
+([ADR-115](../adr/115-names-on-other-addons-frames.md)). Nothing of those addons is shipped or required either.
 
 ## 2. Names stay in English
 

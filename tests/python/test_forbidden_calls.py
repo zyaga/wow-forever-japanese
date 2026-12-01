@@ -50,7 +50,9 @@ FRAME_OWNERS = {"Main.lua", "UI/Options.lua", "UI/OptionsWidgets.lua", "UI/KeyCa
                 # the copy icon, the phrase button and card with their rows, the own-words window's fields
                 "UI/ChatLines.lua", "UI/ChatCopy.lua", "UI/PhraseBook.lua", "UI/ChatWordsWindow.lua",
                 # the word status marks on chat script only their own timer frame
-                "UI/ChatMarks.lua"}
+                "UI/ChatMarks.lua",
+                # names on other addons' frames and Ellesmere's friendly NPC option: only their own event frames
+                "UI/OtherAddonNames.lua", "UI/EllesmereFriendlyPlates.lua"}
 
 PATTERNS = {
     "PanelTemplates_SetTab": re.compile(r"\bPanelTemplates_SetTab\s*\("),

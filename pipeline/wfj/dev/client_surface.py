@@ -1127,7 +1127,8 @@ end
 
 -- How a tooltip's rows are judged, by the tooltip read below and by the hover read: the same rules for both.
 local function readable(text)
-  return type(text) == "string" and text ~= "" and not (issecretvalue and issecretvalue(text))
+  -- the secret test first: comparing a secret string with "" raises
+  return type(text) == "string" and not (issecretvalue and issecretvalue(text)) and text ~= ""
 end
 -- Latin abbreviations Japanese text keeps as they are, as Japanese players write them
 local ABBREVIATIONS = { NPC = true, GM = true, PvP = true, PvE = true, DND = true, CC = true, ID = true,
@@ -2779,6 +2780,59 @@ local function WFJScanNamesRead(done)
     if type(ZoneText_OnEvent) == "function" and ZoneTextFrame and ZoneTextString then
       ZoneText_OnEvent(ZoneTextFrame, "ZONE_CHANGED_NEW_AREA")
       keep("zone", GetZoneText(), ZoneTextString:GetText())
+    end
+    -- texts another addon draws for a creature: on its nameplates (under the client's nameplate, outside the
+    -- client's own UnitFrame) and on Ellesmere UI's unit frames. Every shown text is kept with its unit's English;
+    -- the result keeps those that hold the name, in English or in its Japanese.
+    local function creature(unit)
+      if type(unit) ~= "string" or not UnitExists(unit) then return nil end
+      if UnitIsPlayer(unit) ~= false or UnitPlayerControlled(unit) ~= false then return nil end
+      local name = UnitName(unit)
+      return readable(name) and name or nil
+    end
+    local function texts(kind, frame, english, skip, depth)
+      -- past the rows the other reads may fill
+      if depth > 6 or frame == skip or #record.rows >= NAMES_MAX + 300 then return end
+      if frame.IsForbidden and frame:IsForbidden() then return end
+      for _, region in ipairs({ frame:GetRegions() }) do
+        if region.GetObjectType and region:GetObjectType() == "FontString" and region:IsVisible() then
+          local text = region:GetText()
+          if readable(text) then
+            record.rows[#record.rows + 1] = { kind = kind, english = english, shown = text }
+          end
+        end
+      end
+      for _, child in ipairs({ frame:GetChildren() }) do texts(kind, child, english, skip, depth + 1) end
+    end
+    record.otherPlates = 0
+    for i = 1, 40 do
+      local token = "nameplate" .. i
+      local plate = C_NamePlate.GetNamePlateForUnit(token)
+      if plate and not (plate.IsForbidden and plate:IsForbidden()) then
+        local english = creature(token)
+        if english then
+          record.otherPlates = record.otherPlates + 1
+          texts("otherplate", plate, english, rawget(plate, "UnitFrame"), 0)
+        end
+      end
+    end
+    record.otherFrames = 0
+    record.otherAddon = type(_G.EllesmereUIUnitFrames_Target) == "table"
+    -- with no friendly NPC nameplate the client draws an NPC's English name over its head, where no addon writes.
+    -- Ellesmere's own option, not the client's setting: Ellesmere turns that setting off in every instance.
+    local eui = rawget(_G, "EllesmereUI")
+    local mods = type(eui) == "table" and rawget(eui, "_ModuleNS") or nil
+    local plates = type(mods) == "table" and mods.EllesmereUINameplates or nil
+    local profile = type(plates) == "table" and type(plates.db) == "table" and plates.db.profile or nil
+    record.friendlyPlates = type(profile) == "table" and (profile.showFriendlyNPCs == true and "1" or "0") or "none"
+    for _, frameName in ipairs({ "EllesmereUIUnitFrames_Target", "EllesmereUIUnitFrames_Focus",
+        "EllesmereUIUnitFrames_TargetTarget", "EllesmereUIUnitFrames_FocusTarget" }) do
+      local frame = _G[frameName]
+      local english = type(frame) == "table" and frame:IsVisible() and creature(frame:GetAttribute("unit")) or nil
+      if english then
+        record.otherFrames = record.otherFrames + 1
+        texts("otherframe", frame, english, nil, 0)
+      end
     end
   end)
   if not ok then record.refused = tostring(err) end
@@ -5725,6 +5779,9 @@ def read_names(text: str) -> dict[str, Any] | None:
     rows = record.get("rows")
     return {
         "on": bool(record.get("on")), "refused": str(record.get("refused") or ""),
+        "other_addon": bool(record.get("otherAddon")),
+        "friendly_plates": str(record.get("friendlyPlates") or ""),
+        "other_read": int(record.get("otherPlates") or 0) + int(record.get("otherFrames") or 0),
         "rows": [(str(r.get("kind")), str(r.get("english")), str(r.get("shown")))
                  for r in (rows.positional() if rows is not None else [])],
     }
@@ -6437,6 +6494,33 @@ def _suffixed_name(english: str, japanese: Mapping[str, str]) -> str | None:
     return None
 
 
+OTHER_ADDON_KINDS = ("otherplate", "otherframe")  # texts another addon drew: its nameplates, its unit frames
+
+
+def _other_addon_problems(record: dict[str, Any], japanese: Mapping[str, str]) -> list[str]:
+    """The names read's lines for another addon's nameplates and unit frames: friendly NPC plates off (the client
+    then draws friendly NPC names over heads, in English), nothing read while such an addon is loaded, and a name or
+    a title ("<Guild Master>") still English where the name list has its Japanese. A text that holds neither (health,
+    a level) is not a name text and says nothing."""
+    out = []
+    if record.get("other_addon") and record.get("friendly_plates") == "0":
+        out.append("friendly NPC nameplates are off with Japanese names on: friendly NPC names over heads stay "
+                   "English (Ellesmere UI's Show Friendly NPC Nameplates)")
+    if record.get("other_addon") and not record.get("other_read"):
+        out.append("names not read on another addon's nameplates or unit frames: none showed a creature (stand near "
+                   "NPCs, target one, then run it again)")
+    for kind, english, shown in record["rows"]:
+        if kind not in OTHER_ADDON_KINDS:
+            continue
+        want = japanese.get(english) or _joined_name(english, japanese) or _suffixed_name(english, japanese)
+        if want is not None and english in shown:
+            out.append(f"name left English: {kind} {english} shows {shown} (its Japanese is {want})")
+        title = shown[1:-1] if shown.startswith("<") and shown.endswith(">") else None
+        if title and japanese.get(title):
+            out.append(f"title left English: {kind} {english} shows {shown} (its Japanese is {japanese[title]})")
+    return out
+
+
 def names_problems(record: dict[str, Any] | None, japanese: Mapping[str, str]) -> list[str]:
     """What the names read found wrong, one line each, held to the name list (`japanese`: English name → its
     Japanese). A name the list has a line for must show that Japanese; a name it has none for stays the client's
@@ -6451,8 +6535,10 @@ def names_problems(record: dict[str, Any] | None, japanese: Mapping[str, str]) -
                 "again)"]
     if not record["rows"]:
         return ["names not read: nothing with a name could be read"]
-    out = []
+    out = _other_addon_problems(record, japanese)
     for kind, english, shown in record["rows"]:
+        if kind in OTHER_ADDON_KINDS:
+            continue
         want = japanese.get(english) or _joined_name(english, japanese) or _suffixed_name(english, japanese)
         if kind == "player":
             if shown != english:
