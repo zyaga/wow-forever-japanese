@@ -9,6 +9,8 @@ an old setting stops working). A release moves those lines under its version num
 
 ## Unreleased
 
+## 0.16.0 - 2026-12-01
+
 ### Added
 - Japanese for what Forever 1.60.1.71139 added and for what players sent with the English Collector in 37 sends: 171 NPC lines, 264 quest progress and turn-in texts, new quest titles with their objectives and descriptions (with word cards), and item and spell tooltips.
 - More game messages in chat are in Japanese: the `/help` lines, the `/who` results and total, "You are now Friendly with …", your pet starting to eat, and the line after you send a report. Three lines found earlier (another player's pet eating or being dismissed, a guild news kill) now show their Japanese in chat too.
