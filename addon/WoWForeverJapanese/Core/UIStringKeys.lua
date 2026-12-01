@@ -87,7 +87,8 @@ UIStrings.ARGS = {
   DRUNK_MESSAGE_ITEM_OTHER3 = { [1] = "text", [2] = "name" },
   DRUNK_MESSAGE_ITEM_OTHER4 = { [1] = "text", [2] = "name" },
   -- the food and the creature a guild defeated are game names; a player, and a pet a player named, as written
-  FEEDPET_LOG_THIRDPERSON = { [1] = "text", [2] = "name" }, FEEDPET_LOG_FIRSTPERSON = { [1] = "name" },
+  FEEDPET_LOG_THIRDPERSON = { [1] = "text", [2] = "name" },
+  FEEDPET_LOG_FIRSTPERSON = { [1] = "name" },
   SPELLDISMISSPETOTHER = { [1] = "text", [2] = "text" },
   GUILD_NEWS_FORMAT2 = { [1] = "text", [2] = "name" },
   -- the standing is a dictionary word; the faction a game name (a guild's name has none and stays as written)

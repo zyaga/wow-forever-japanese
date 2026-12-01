@@ -1,6 +1,7 @@
 """Interface strings seen in chat: the collector kind that holds a string's name and no text, its way through
 a dump file and a send string, and the tracked list the import writes."""
 
+import json
 import re
 from pathlib import Path
 
@@ -9,7 +10,7 @@ from test_collector_dump import dump, entry
 from test_collector_send import body, pack
 from test_collector_send import entry as packed
 
-from wfj.cmd import collector
+from wfj.cmd import collector, validate
 from wfj.cmd.import_ import run as import_run
 from wfj.io import ui_keys_seen, wago
 from wfj.io.collector_dump import UiKey, check_entry, read_dump
@@ -157,10 +158,6 @@ def test_every_listed_template_seen_in_chat_is_a_chat_key(root):
     """A name seen in chat whose English takes values (`%s`, `%d`) is matched in chat only by key: it must be an
     error key or in a `UIStrings.CHAT_FAMILIES` family, or the chat line stays English even though it is listed and
     translated. A plain sentence needs neither: chat finds it by its exact English."""
-    import json
-
-    from wfj.cmd import validate
-
     _, names = ui_keys_seen.read(root / ui_keys_seen.PATH)
     keys = set(wago.read_keys(root / "pipeline/ui_keys.txt"))
     english = {}
