@@ -31,9 +31,9 @@ adds up; for the 877 creatures VMaNGOS also has, 860 first displays are one of V
 with one to twelve displays each; for the 659 creatures VMaNGOS also has, 645 first displays are one of
 VMaNGOS's four.
 
-1.60.1.71139: the same layout. All 15,588 records of the client's cache after a creature pass of 15,979 ids read
-this way; two hold more looks than any earlier cache (18 and 76), each list adding up to its stated total. For
-the 10,129 creatures VMaNGOS also has, 10,052 first displays are one of VMaNGOS's four.
+1.60.1.71139: the same layout. All 15,588 records of the client's cache after a creature pass of 15,979 ids
+read this way; two hold more looks than any earlier cache (18 and 76), each list adding up to its stated
+total. For the 10,129 creatures VMaNGOS also has, 10,052 first displays are one of VMaNGOS's four.
 """
 
 from __future__ import annotations
@@ -49,7 +49,7 @@ LOCALE_ENUS = b"SUne"
 HEADER_SIZE = 24
 RECORD_HEADER = struct.Struct("<II")
 DISPLAY = struct.Struct("<Iff")
-MAX_DISPLAYS = 128  # the most measured is 76 (a creature of many random looks); a wilder count means a misread
+MAX_DISPLAYS = 128  # the most measured is 76 (a creature of many random looks); more means a misread
 
 
 class CreatureCacheError(ValueError):

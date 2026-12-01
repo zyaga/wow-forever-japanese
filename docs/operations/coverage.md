@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Japanese
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-11-30 at commit `50a8cadff`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-11-30 at commit `763e641cb`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -401,10 +401,10 @@ outnumber lines.
 
 | Kind | Lines | Files | In step | Stale | Not made | Read by the narrator |
 |---|---|---|---|---|---|---|
-| Quest offer | 4,466 | 4,543 | 4,477 | 9 | 57 | 318 |
-| Quest progress | 3,437 | 3,461 | 3,391 | 7 | 63 | 138 |
-| Quest turn-in | 4,675 | 4,702 | 4,586 | 19 | 97 | 223 |
-| NPC talk (greetings, gossip, quest text keyed by its English) | 2,528 | 3,137 | 3,071 | 3 | 63 | 3 |
+| Quest offer | 4,481 | 4,558 | 4,477 | 10 | 71 | 318 |
+| Quest progress | 3,449 | 3,473 | 3,391 | 9 | 73 | 138 |
+| Quest turn-in | 4,692 | 4,719 | 4,586 | 22 | 111 | 223 |
+| NPC talk (greetings, gossip, quest text keyed by its English) | 2,549 | 3,158 | 3,071 | 3 | 84 | 3 |
 | Book and letter pages | 1,102 | 1,102 | 1,102 | 0 | 0 | 1,039 |
 | The character's error lines (one file per race and sex, and per NPC voice) | 50 | 3,600 | 3,600 | 0 | 0 | 0 |
 
@@ -417,8 +417,8 @@ Shipped Japanese the voice does not read, by reason.
 | Why | Lines |
 |---|---|
 | NPC speech in chat, or other NPC text no voiced window shows (from VMaNGOS) | 8,855 |
-| No speaker found for the quest | 880 |
-| Collected in game with no known speaker | 628 |
+| No speaker found for the quest | 836 |
+| Collected in game with no known speaker | 608 |
 | HTML book page (keeps the client's layout) | 38 |
-| A quest log line (the completion text the tracker shows) | 29 |
+| A quest log line (the completion text the tracker shows) | 28 |
 | NPC text with no known speaker | 2 |
