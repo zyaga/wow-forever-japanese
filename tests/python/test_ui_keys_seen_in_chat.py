@@ -151,3 +151,25 @@ def test_the_check_fails_on_a_name_nobody_decided_about(root, tmp_path: Path):
     keys = set(wago.read_keys(root / "pipeline/ui_keys.txt"))
     excluded = (root / "pipeline/ui_exclusions.txt").read_text(encoding="utf-8")
     assert [n for n in names if n not in keys and not re.search(rf"^{n}\s+#", excluded, re.M)] == names
+
+
+def test_every_listed_template_seen_in_chat_is_a_chat_key(root):
+    """A name seen in chat whose English takes values (`%s`, `%d`) is matched in chat only by key: it must be an
+    error key or in a `UIStrings.CHAT_FAMILIES` family, or the chat line stays English even though it is listed and
+    translated. A plain sentence needs neither: chat finds it by its exact English."""
+    import json
+
+    from wfj.cmd import validate
+
+    _, names = ui_keys_seen.read(root / ui_keys_seen.PATH)
+    keys = set(wago.read_keys(root / "pipeline/ui_keys.txt"))
+    english = {}
+    for path in (root / "data/english/ui").glob("*.jsonl"):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            row = json.loads(line)
+            if "id" in row:
+                english[row["id"]] = row.get("en", "")
+    chat = validate.ui_chat_families(root / "addon" / "WoWForeverJapanese")
+    unmatched = [n for n in names if n in keys and "%" in english.get(n, "")
+                 and not validate.is_error_key(n) and not any(p.search(n) for p in chat)]
+    assert unmatched == [], f"listed chat templates no chat family takes: {unmatched}"
