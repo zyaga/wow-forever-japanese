@@ -1264,6 +1264,7 @@
 {"creature": 6771, "voice": "qhumanmalewarrior", "row": "set humanmalewarriornpc", "female": "qhumanfemalestandard", "female_row": "set humanfemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 6774, "voice": "qhumanmalestandard", "row": "set humanmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 6775, "voice": "qtaurenfemalestandard", "row": "set taurenfemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
+{"creature": 6777, "voice": "qgnomemalestandard", "row": "set gnomemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-01"}}
 {"creature": 6780, "voice": "qnightelfmaleofficial", "row": "set nightelfmaleofficialnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 6782, "voice": "qgnomemaleyoung", "row": "set gnomemaleyoungnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 6784, "voice": "qundeadmalestandard", "row": "set undeadmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
