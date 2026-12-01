@@ -271,7 +271,12 @@ function W.hoverLabel(owner, text)
   owner:SetScript("OnEnter", function()
     tip.text:SetText(text())
     WFJ.Font.set(tip.text, WFJ.Font.PATH, 12, "")
-    tip:SetSize(tip.text:GetStringWidth() + 18, tip.text:GetStringHeight() + 12)
+    -- the owner can sit on a chat line (the copy icon), and a label anchored through it to a line stacked on
+    -- secret text measures secret; such a label is not shown
+    local w = WFJ.Compat.measure(tip.text, "GetStringWidth")
+    local h = WFJ.Compat.measure(tip.text, "GetStringHeight")
+    if not w or not h then return end
+    tip:SetSize(w + 18, h + 12)
     tip:Show()
   end)
   owner:SetScript("OnLeave", function() tip:Hide() end)

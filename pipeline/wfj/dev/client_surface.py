@@ -3756,6 +3756,15 @@ end
 -- that follow the mouse took, `marks` the chat marks' looks; the try waits for both (three seconds at most).
 local SECRET_TRY_TOOLS = { { "marks.enabled", true }, { "marks.chat", false }, { "chat.cards", true },
   { "chat.copy", true } }
+-- The addon answers a setting it is given with a line in chat, and the client's print always runs untrusted
+-- (forceinsecure, blizzard_printhandler.lua), so that line would leave the chat frame's scroll bar marked as changed
+-- by the addon. The test's own switches print nothing.
+local function quietly(slash, line)
+  local handler = type(getprinthandler) == "function" and getprinthandler() or nil
+  if handler and type(setprinthandler) == "function" then setprinthandler(function() end) end
+  pcall(slash, line)
+  if handler then setprinthandler(handler) end
+end
 local function WFJScanSecretLine(done)
   local db = probeDb()
   db.chat = db.chat or {}
@@ -3809,12 +3818,12 @@ local function WFJScanSecretLine(done)
       local was = saved[tool[1]]
       if was == nil then was = tool[2] end
       if was ~= true then
-        pcall(slash, tool[1] .. " on")
+        quietly(slash, tool[1] .. " on")
         putBack[#putBack + 1] = tool[1] .. " off"
       end
     end
     if saved["words.saveClick"] == "off" then
-      pcall(slash, "words.saveClick ctrl")
+      quietly(slash, "words.saveClick ctrl")
       putBack[#putBack + 1] = "words.saveClick off"
     end
   end
@@ -3850,7 +3859,7 @@ local function WFJScanSecretLine(done)
     end
     _G[NAME] = nil
     holder:Hide()
-    for _, line in ipairs(putBack) do pcall(slash, line) end
+    for _, line in ipairs(putBack) do quietly(slash, line) end
     done()
   end
   C_Timer.After(0.1, wait)

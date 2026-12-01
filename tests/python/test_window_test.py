@@ -871,8 +871,12 @@ def test_the_secret_chat_line_try_puts_secret_lines_where_the_chat_tools_look_an
     assert 'stacked:SetPoint("TOPLEFT", real, "BOTTOMLEFT")' in body
     # every chat tool on through the addon's own command, and each setting it changed put back after the wait
     assert '{ "marks.chat", false }' in lua and '{ "chat.cards", true }' in lua
-    assert 'pcall(slash, tool[1] .. " on")' in body
-    assert body.index("for _, line in ipairs(putBack) do pcall(slash, line) end") > body.index("table.remove(CHAT_FRAMES, i)")
+    assert 'quietly(slash, tool[1] .. " on")' in body
+    assert body.index("for _, line in ipairs(putBack) do quietly(slash, line) end") > body.index("table.remove(CHAT_FRAMES, i)")
+    # the addon's answer to each switch is not printed: any print runs untrusted and marks the chat scroll bar
+    quiet = lua[lua.index("local function quietly"):lua.index("local function WFJScanSecretLine")]
+    assert "setprinthandler(function() end)" in quiet and quiet.index("pcall(slash, line)") < quiet.index(
+        "if handler then setprinthandler(handler) end")
     # not shown to the client's own per-frame walk of the chat frames, visible to the chat tools
     assert "frame.IsShown = function() return false end" in body
     assert "frame.IsVisible = function()" in body and "return true" in body
