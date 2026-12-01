@@ -115,7 +115,6 @@ WFJ.Data.add("gloss", {
   [110112] = "絶滅\tぜつめつ\textinction",
   [110113] = "絶滅する\tぜつめつする\tbecome extinct",
   [110114] = "絶滅する\tぜつめつする\tdie out (go extinct)",
-  [110115] = "絶滅する\tぜつめつする\twouldn't want them to become extinct",
   [110116] = "絶滅寸前\tぜつめつすんぜん\tnear extinction",
   [110117] = "絹\tきぬ\tsilk",
   [110118] = "絹\tきぬ\tsilk (silky)",

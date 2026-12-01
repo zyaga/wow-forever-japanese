@@ -20,6 +20,7 @@ WFJ.Data.add("english", {
   ["gossip:89470707bbacada5"] = { text = "prepares=1" },
   ["gossip:894e010f6b140893"] = { text = "air=8 breathing=9 bring=3 came=6 district=12 expertise=2 filled=7 find=17 his=15 house=16 hunting=1 if=11 mind=10 northeast=13 way=5" },
   ["gossip:89582086aa735f18"] = { text = "home=3 welcome=1" },
+  ["gossip:895b3ac38362a4f3"] = { text = "allies=2 before=22 bit=26 dull=1 even=4 gets=24 got=19 him=23 if=9 information=25 keep=7 king=13 knows=16 lets=21 man=11 other=5 really=12 secrets=6 she=18 this=10 want=28 what=20" },
   ["gossip:8961ca8934e85fba"] = { text = "go=4 north=3 one=1 talk=7 there's=2" },
   ["gossip:896333d916d247f3"] = { text = "mine=3" },
   ["gossip:8965394305f1b4af"] = { text = "dumb=5 more=7 not=6 reasonable=8 well=1" },

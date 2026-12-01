@@ -31,7 +31,6 @@ WFJ.Data.add("english", {
   ["gossip:5a9fbddaf36d2b2c"] = { text = "deepening=2 join=8 now=6 our=1 ranks=9 shadow=3 stop=4 us=7" },
   ["gossip:5aa83e08c7187ddc"] = { text = "bit=1 getting=5 powder=4 traitor=2" },
   ["gossip:5ab87d03a1215215"] = { text = "everywhere=3 sudden=1 they=2" },
-  ["gossip:5ab8db6b4f5c5622"] = { text = "good=7 got=6 patrol=1 quite=5 signed=3 started=2" },
   ["gossip:5aba764c9c6b66d0"] = { text = "aid=14 kind=5 perhaps=15 place=2 spirits=3 this=1 tower=12 win=13 you=8 your=4" },
   ["gossip:5abd49cbd79b4c96"] = { text = "ability=34 continue=27 cursed=25 cut=8 ensure=20 existence=26 failed=29 fall=21 fleeing=6 i=1 learned=32 light=13 our=24 peasants=9 prayer=35 protect=41 save=10 spell=36 tested=37 towards=14 walk=15 what=3 while=7 will=38 you=4" },
   ["gossip:5abe50285d25a593"] = { text = "how=1 use=2" },

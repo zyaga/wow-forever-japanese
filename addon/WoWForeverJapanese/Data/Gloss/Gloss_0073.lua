@@ -906,7 +906,6 @@ WFJ.Data.add("gloss", {
   [73906] = "思いを馳せる\tおもいをはせる\treflect upon",
   [73907] = "思い上がる\tおもいあがる\tdo not be so arrogant",
   [73908] = "思い上がる\tおもいあがる\tdo not let it go to your head",
-  [73909] = "思い上がる\tおもいあがる\tdon't let it get to your head",
   [73910] = "思い出\tおもいで\tMemories",
   [73911] = "思い出\tおもいで\tmemories",
   [73912] = "思い出\tおもいで\tmemory",

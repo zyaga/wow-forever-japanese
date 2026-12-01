@@ -39,4 +39,5 @@ WFJ.Data.add("english", {
   ["gossip:ebe5f1442d53de72"] = { text = "gimme=2 hatchling=1" },
   ["gossip:ebe6ad8601976d7d"] = { text = "repairs=1 require=2" },
   ["gossip:ebee92b9619d6131"] = { text = "battleground=2 interested=3 which=1" },
+  ["gossip:ebf5375a225f1c7f"] = { text = "find=4 found=3 kingdom=1 looming=7 north=5 see=10 spires=8 sure=9 travel=6 west=2" },
 })

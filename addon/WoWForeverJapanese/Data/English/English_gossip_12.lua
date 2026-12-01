@@ -34,6 +34,7 @@ WFJ.Data.add("english", {
   ["gossip:12a57a982bf1f1bd"] = { text = "bottles=2 hip=1 shoots=3" },
   ["gossip:12a912c59161c319"] = { text = "approaches=3 end=1 eternal=6 rapidly=2 spared=8 suffering=7 surrender=5 yourselves=4" },
   ["gossip:12af60e3a096907c"] = { text = "coming=5 dirtbag=3 finally=4 got=6 intolerant=2 riddance=7 that=1" },
+  ["gossip:12be16ef5841b3ee"] = { text = "rest=4 tired=2 travels=1 while=5" },
   ["gossip:12bee1b0bfcbaca9"] = { text = "arrives=3 help=2 last=1" },
   ["gossip:12e7911a31886398"] = { text = "advised=1 beloved=22 comment=8 cute=3 funny=6 here=13 i=12 mood=10 my=21 orders=19 planned=17 research=16 serve=23 weed=28" },
   ["gossip:12e9f5b954eca93a"] = { text = "base=21 best=33 desert=26 dispatched=28 doubt=12 formed=5 he=23 head=13 his=15 hold=18 holds=14 last=19 listening=1 no=2 piece=20 possible=31 relentless=29 seekers=30 seen=25 splinters=17 staff=4 stay=32 uncovered=22 underlings=16 undoubtedly=34 we=6 world=27" },

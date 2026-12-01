@@ -38,6 +38,7 @@ WFJ.Data.add("english", {
   ["gossip:8dae7099749d21a3"] = { text = "please=1" },
   ["gossip:8db761e6dc39b029"] = { text = "adventurers=5 battle=8 challenge=9 enchanting=1 think=4 tune=11 work=3" },
   ["gossip:8dbb03fccb017b63"] = { text = "crates=2 those=1 what=3" },
+  ["gossip:8dbdd58767862c4b"] = { text = "all=8 bite=3 brings=9 enter=6 next=1 only=12 reign=11 second=4 terror=10" },
   ["gossip:8dc0f925464aa4ff"] = { text = "possessed=2 what=1" },
   ["gossip:8dd16d39e7857c93"] = { text = "graveyards=1 tell=4" },
   ["gossip:8dd1a4b3e11125f4"] = { text = "battle=6 but=7 fighting=8 hard=5 humans=1 retake=3 sworn=4 worth=9" },

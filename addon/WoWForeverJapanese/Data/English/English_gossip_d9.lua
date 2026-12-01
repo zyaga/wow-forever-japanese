@@ -20,6 +20,7 @@ WFJ.Data.add("english", {
   ["gossip:d96a8830a71d7a6f"] = { text = "all=16 answer=11 beer=14 branch=25 call=10 danger=20 duty=9 face=21 home=3 if=24 meat=15 name=18 nice=7 outside=26 place=6 those=12 welcome=1" },
   ["gossip:d96d5fbb7c46420a"] = { text = "against=3 and=14 attack=13 cities=2 each=1 following=11 forces=5 lands=12 only=6 periodically=10 small=4 their=8" },
   ["gossip:d96ef658fd86937e"] = { text = "call=6 masquerade=1 name=5 or=3 true=4" },
+  ["gossip:d970189a72337b41"] = { text = "sure=2 time=1 work=4" },
   ["gossip:d970a2277ff57082"] = { text = "investigated=2" },
   ["gossip:d977b9599217d5f0"] = { text = "feed=4 fortuitous=2 how=1 lair=6 leave=7 order=5 usually=3" },
   ["gossip:d980642e88d6dc93"] = { text = "bit=1 fire=3 nippy=2 pint=5 twelve=6 warm=4" },

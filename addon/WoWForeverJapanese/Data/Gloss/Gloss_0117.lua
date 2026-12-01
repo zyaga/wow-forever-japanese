@@ -952,7 +952,6 @@ WFJ.Data.add("gloss", {
   [117952] = "見た目\tみため\tlooking (appearance)",
   [117953] = "見た目\tみため\tlooks",
   [117954] = "見た目\tみため\tmeets the eye (appearance)",
-  [117955] = "見た目\tみため\toutside (looks)",
   [117956] = "見た目\tみため\tpresentation (look)",
   [117957] = "見た目どおり\tみためどおり\tas they appear",
   [117958] = "見つかり始める\tみつかりはじめる\tbegan to be discovered",

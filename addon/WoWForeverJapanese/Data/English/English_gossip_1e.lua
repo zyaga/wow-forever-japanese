@@ -34,6 +34,7 @@ WFJ.Data.add("english", {
   ["gossip:1ea910a1213c2f6f"] = { text = "also=33 authority=55 awaits=3 caused=42 choice=2 civilians=40 claiming=58 close=24 convicted=35 crimes=37 day=28 deaths=41 execution=16 executioner=8 framed=56 friend=26 higher=54 individual=32 innocent=39 know=46 liege=5 life=51 man=15 many=38 mysteriously=29 next=1 one=14 people=10 seeing=48 sent=20 supposedly=43 that=21 traitor=12 vanished=30 virtuous=25 you=4 your=23" },
   ["gossip:1eac6ed903b236ca"] = { text = "saving=6 something=4 special=3 spot=2 think=11 this=1" },
   ["gossip:1eacc8c1c8a261c2"] = { text = "ah=1 call=21 cousins=15 elves=12 fierce=17 fighting=13 finding=39 friend=20 glad=18 good=7 half=16 heard=3 home=27 hope=40 know=8 like=5 meetin'=6 my=9 need=37 now=4 people=10 save=36 so=32 travels=22 we=25 well=23 what=38 wishin'=24 years=11 you=14 your=33 yours=35" },
+  ["gossip:1eadef20d0d8908e"] = { text = "that=1 what=2" },
   ["gossip:1eb67700b64b967d"] = { text = "doom=4 here=1 only=6 speeds=5 victory=2" },
   ["gossip:1ec104d55c91550a"] = { text = "eat=3 food=4 hungry=1 making=5" },
   ["gossip:1ec761e057dade22"] = { text = "cackles=2" },

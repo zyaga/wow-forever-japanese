@@ -33,6 +33,7 @@ WFJ.Data.add("english", {
   ["gossip:809e98e4cb6a439e"] = { text = "name=1 number=3 rank=2 soldier=5" },
   ["gossip:80a00226fc2fba8f"] = { text = "found=9 he=8 improve=5 now=1 only=7 renowned=6 skill=3 your=2" },
   ["gossip:80a5448c7843fd4b"] = { text = "elementals=2 luck=7 path=4 thieving=1 this=3" },
+  ["gossip:80a67c177f4cf0c6"] = { text = "dig=2 say=4 talk=1" },
   ["gossip:80ac03a1d4109483"] = { text = "binds=7 cursed=1 go=4 longer=5 past=3 spirits=2 you=6" },
   ["gossip:80ac0871afed9441"] = { text = "all=1 dead=2" },
   ["gossip:80ac7b04a28e83c2"] = { text = "come=4 here=3" },

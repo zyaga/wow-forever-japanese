@@ -31,6 +31,7 @@ WFJ.Data.add("english", {
   ["gossip:88bc1a022ac36a2b"] = { text = "service=3 what=2 yes=1" },
   ["gossip:88c9fbe1382e2ad2"] = { text = "construct=2 focused=5 intently=4 seems=6 wind=1 work=3" },
   ["gossip:88d4aed9e81555e1"] = { text = "actually=9 boss=3 eat=18 frowns=26 get=20 gets=20 hey=1 involved=12 mean=28 most=5 perceptive=6 really=11 servants=17 so=16 sometimes=23 suffer=30 work=10 you=29" },
+  ["gossip:88d54ad1de2f68a5"] = { text = "like=3 said=2" },
   ["gossip:88e0c485f95125db"] = { text = "tell=1" },
   ["gossip:88e6ea0c1bd6d4df"] = { text = "get=3 looking=2 this=1" },
   ["gossip:88e99a84064c4fe4"] = { text = "beasts=15 forge=2 little=5 men=13 my=1 one=10 secret=6 share=7 this=17 trust=12 welcome=3 women=14 world=9" },

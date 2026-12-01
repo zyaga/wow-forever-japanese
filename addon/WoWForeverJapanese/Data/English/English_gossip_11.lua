@@ -31,6 +31,7 @@ WFJ.Data.add("english", {
   ["gossip:119e0cf7b7d7dc72"] = { text = "require=2 training=1" },
   ["gossip:119e6bd3e0aa8b02"] = { text = "assessing=4 detected=3 forms=2 unknown=1" },
   ["gossip:11a112eefd03c467"] = { text = "actually=1 believed=4 chance=2 stood=3" },
+  ["gossip:11b3d3e3ac9fa9ce"] = { text = "believe=24 business=45 came=39 coming=22 dispatched=14 enormous=9 excuse=41 guide=36 high=19 hills=18 hire=37 hoping=38 how=30 i=1 investigate=12 just=15 knowledgeable=35 leading=26 light=7 loss=32 most=42 mountains=2 navigate=31 northeast=17 paths=29 reports=11 riding=16 saw=23 seems=6 sky=4 somewhere=3 stone=10 treacherous=28 urgent=44 winding=27 wreathed=8" },
   ["gossip:11b4817fcc8e4a35"] = { text = "laughs=3 maniacally=1" },
   ["gossip:11bbdc90f74a228d"] = { text = "afterlife=5 challenges=3 me=2 mere=1 prepare=6" },
   ["gossip:11bcafa88b8444b6"] = { text = "according=24 bandits=13 compensation=49 complete=41 creatures=15 damned=17 deal=37 delivery=8 each=7 efficient=9 every=21 find=28 handle=50 inevitably=20 kind=42 label=29 logistics=48 look=30 lost=2 mistakes=36 orders=3 plan=23 recently=1 responsibility=39 rise=5 rowdy=14 safe=10 sharp=4 shipment=27 shipments=27 should=33 strive=12 these=26 wagon=45 we=6 what=32 your=38" },

@@ -34,6 +34,7 @@ WFJ.Data.add("english", {
   ["gossip:b47df300f859831f"] = { text = "all=14 analyzing=33 arrive=11 assembled=16 awaiting=25 days=9 difference=30 efforts=29 end=1 even=3 forward=34 gates=22 gong=23 make=31 nigh=2 order=15 our=6 preparatory=28 ringing=24 shipped=8 should=12 speak=4 start=20 supplies=7 sure=17 war=19 whether=32 will=26 within=10" },
   ["gossip:b483657db02e2621"] = { text = "drink=1 last=3 might=6" },
   ["gossip:b486c54b048a318a"] = { text = "crush=1" },
+  ["gossip:b48927ed88d6e013"] = { text = "alright=1 buddy=2 showtime=3" },
   ["gossip:b4a3929ea49ff5d0"] = { text = "achieved=4 dwarf=5 fame=3 go=14 he=10 heard=7 help=11 hunting=1 see=13 should=15 skill=2 there's=6" },
   ["gossip:b4a8c64674b9040a"] = { text = "how=1 summon=2" },
   ["gossip:b4aaa662c4d506ce"] = { text = "ready=2 vessels=1" },

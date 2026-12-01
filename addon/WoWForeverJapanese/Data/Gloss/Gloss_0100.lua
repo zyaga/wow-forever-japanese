@@ -621,7 +621,6 @@ WFJ.Data.add("gloss", {
   [100618] = "王子\tおうじ\tson (prince)",
   [100619] = "王宮\tおうきゅう\troyal court",
   [100620] = "王家\tおうけ\troyal",
-  [100621] = "王座\tおうざ\tthrone",
   [100622] = "王族\tおうぞく\troyals",
   [100623] = "王族\tおうぞく\troyalty",
   [100624] = "王朝\tおうちょう\tdynasty",

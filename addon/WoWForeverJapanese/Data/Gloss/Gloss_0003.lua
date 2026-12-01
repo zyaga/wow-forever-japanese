@@ -654,7 +654,6 @@ WFJ.Data.add("gloss", {
   [3652] = "いる\tいる\taway (not here)",
   [3653] = "いる\tいる\tback in (are)",
   [3654] = "いる\tいる\tbe",
-  [3655] = "いる\tいる\tbe (am)",
   [3656] = "いる\tいる\tbe (at)",
   [3657] = "いる\tいる\tbe (found)",
   [3658] = "いる\tいる\tbe (in)",

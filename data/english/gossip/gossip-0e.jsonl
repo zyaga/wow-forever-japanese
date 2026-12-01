@@ -16,6 +16,7 @@
 {"id": "0e6b07ab0fcac51d", "field": "text", "en": "Elder Bronzebeard can be found in the ancestral home of the Bronzebeards, Ironforge.", "hash": "0e6b07ab0fcac51d", "src": "vmangos@13b49dc"}
 {"id": "0e74d0bfb73b4136", "field": "text", "en": "Aaahhh... Another glorious victory for The Horde! ", "hash": "0e74d0bfb73b4136", "src": "vmangos@13b49dc"}
 {"id": "0e751740f689b1db", "field": "text", "en": "Oh, I will, my friend. I will indeed. You, too, be safe.", "hash": "0e751740f689b1db", "src": "vmangos@13b49dc"}
+{"id": "0e798a0aaeb3ce12", "field": "text", "en": "Oi! That'll be nice to uncork later!", "hash": "0e798a0aaeb3ce12", "src": "collector@1.60.1.70938"}
 {"id": "0e87d25f5c43a30d", "field": "text", "en": "The Sandfury reign supreme!", "hash": "0e87d25f5c43a30d", "src": "vmangos@13b49dc"}
 {"id": "0e88a2ffae0bf6f3", "field": "text", "en": "Ah, to be pulled from the dreaded nightmare! I thank you, my loyal Disciple, along with your brave companions.", "hash": "0e88a2ffae0bf6f3", "src": "vmangos@13b49dc"}
 {"id": "0e895246a20cfcee", "field": "text", "en": "They will live, if only to see the fruits of their labor: the destruction and chaos that will surely ensue as the legion of Blackrock invade the gorge.", "hash": "0e895246a20cfcee", "src": "vmangos@13b49dc"}
@@ -37,6 +38,7 @@
 {"id": "0ecdff26e0399c02", "field": "text", "en": "I believe I noticed a new shipment of mail being delivered not too long ago.  You'll find the mailbox just outside the Thunder Bluff Bank on the lower rise.", "hash": "0ecdff26e0399c02", "src": "vmangos@13b49dc"}
 {"id": "0ed841a149622da7", "field": "text", "en": "Thank you for helping me. I know my way back from here.", "hash": "0ed841a149622da7", "src": "vmangos@13b49dc"}
 {"id": "0edead8039ca1667", "field": "text", "en": "Be on your guard, $n!", "hash": "0edead8039ca1667", "src": "vmangos@13b49dc"}
+{"id": "0edf6ec79a9a09db", "field": "text", "en": "Nothin' like a good view of the port so you can call first dibs on shipments.", "hash": "0edf6ec79a9a09db", "src": "collector@1.60.1.71091", "npcs": [260857]}
 {"id": "0ee1dc59a551b570", "field": "text", "en": "A staple of the Thorium Brotherhood.$B$BArcanite crystals are harvested from rich thorium lodes. Through the alchemical prowess of powerful alchemists, arcanite bars are born.$B$BSeek out a miner, if you aren't one... and find a good alchemist! You'll need both.", "hash": "0ee1dc59a551b570", "src": "vmangos@13b49dc"}
 {"id": "0ee4efaa2a2e9e69", "field": "text", "en": "The good doctor saves the day! HOORAY!", "hash": "0ee4efaa2a2e9e69", "src": "vmangos@13b49dc"}
 {"id": "0ee6d6682fe61ba1", "field": "text", "en": "If tailoring is your thing, Vizzklick will most definitely have your supplies. Take a look around, $n, and let me know if you wish to purchase something!", "hash": "0ee6d6682fe61ba1", "src": "vmangos@13b49dc"}

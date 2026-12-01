@@ -409,7 +409,6 @@ WFJ.Data.add("gloss", {
   [86409] = "文句\tもんく\tcomplaint",
   [86410] = "文句\tもんく\tcomplaint (problem)",
   [86411] = "文句\tもんく\tcomplaints",
-  [86412] = "文句\tもんく\tnothin' against (complaint)",
   [86413] = "文句\tもんく\tproblem (complaint)",
   [86414] = "文句を言う\tもんくをいう\tcomplain",
   [86415] = "文句を言う\tもんくをいう\tcomplaining",

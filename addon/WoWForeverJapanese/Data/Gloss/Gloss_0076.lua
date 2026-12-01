@@ -623,7 +623,6 @@ WFJ.Data.add("gloss", {
   [76624] = "成し遂げる\tなしとげる\tsucceed (accomplished)",
   [76625] = "成し遂げる\tなしとげる\tsucceed (if you accomplish it)",
   [76626] = "成し遂げる\tなしとげる\tsuccessful (accomplishing)",
-  [76627] = "成し遂げる\tなしとげる\tsuccessful (having succeeded)",
   [76628] = "成し遂げる\tなしとげる\tto accomplish",
   [76629] = "成し遂げる\tなしとげる\tundertook (accomplished)",
   [76630] = "成し遂げる\tなしとげる\twant to accomplish",

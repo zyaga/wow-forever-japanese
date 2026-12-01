@@ -2,7 +2,6 @@
 local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:d8007068d6ce4f9a"] = { text = "most=1 pleased=2" },
-  ["gossip:d804d26a428b14f6"] = { text = "bear=40 brews=23 burden=41 calls=19 carve=11 closer=30 crumble=8 earth=3 envy=36 finest=4 horizon=20 lad=1 may=37 mountains=7 now=16 others=32 patience=2 return=25 rivers=9 seen=12 slow=13 step=29 stubborn=14 successful=24 their=39 trouble=22 true=15 valleys=10 virtue=5 whole=27 wisdom=35 ye=18 yer=34" },
   ["gossip:d805d55fd1573d9c"] = { text = "against=3 fight=5 idea=4 ready=7 what=2" },
   ["gossip:d80942942c68aafb"] = { text = "all=1 lost=2" },
   ["gossip:d8104e33ff3ebea9"] = { text = "hands=3 her=1 pack=2" },
@@ -31,6 +30,7 @@ WFJ.Data.add("english", {
   ["gossip:d8772bb58a5c34a0"] = { text = "advanced=11 all=5 learned=6 more=10 return=8 teach=3 time=1 train=14 ways=13 when=9 you=2" },
   ["gossip:d8839eeed63ebb51"] = { text = "ah=1 air=4 fresh=3 last=2 moment=5" },
   ["gossip:d883c07081fedc08"] = { text = "'special'=7 army=22 better=3 call=13 didn't=16 friend=20 him=23 his=18 kill=25 know=4 missy=2 one=9 peoples=8 probably=26 sight=24 that=21 them=12 think=10 we=11 you=5" },
+  ["gossip:d88ba21be5cc8eab"] = { text = "caravan=2 members=5 other=3 surviving=4 your=1" },
   ["gossip:d89488162d014d92"] = { text = "back=7 days=17 everyone=4 flying=11 good=16 gripping=14 happened=19 oh=1 ride=6 saddle=12 sky=10 tram=2" },
   ["gossip:d89712a49110970c"] = { text = "and=5 hand=3 needlework=1 patience=6 requires=4 steady=2" },
   ["gossip:d8a1a5542ade9a8b"] = { text = "come=15 destroyed=2 good=7 guess=8 help=1 home=14 mentioned=4 reactivate=13 replace=10 sure=11 that=9 what=5 wrong=6 you=3" },

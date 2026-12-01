@@ -1,5 +1,6 @@
 {"id": "fe00367add8bafe7", "field": "text", "en": "Greetings, Lady Windrunner. I am a member of the Windshapers and I've been sent by Thrall to speak with you.", "hash": "fe00367add8bafe7", "src": "collector@1.60.1.70790", "npcs": [10181]}
 {"id": "fe03921642f6fd32", "field": "text", "en": "Watch out for the $n!", "hash": "fe03921642f6fd32", "src": "vmangos@13b49dc"}
+{"id": "fe0660d7b59f1968", "field": "text", "en": "Enough distractions. Back to work!", "hash": "fe0660d7b59f1968", "src": "collector@1.60.1.70938"}
 {"id": "fe0699d652a34bc1", "field": "text", "en": "I promise you an eternity of dung clean up duty for that failure!", "hash": "fe0699d652a34bc1", "src": "vmangos@13b49dc"}
 {"id": "fe0eccd4d36f5e89", "field": "text", "en": "It may look simple, a large stick with a huge weight on the end. But when swung with the might of a tauren behind it, this stick can break stone walls.", "hash": "fe0eccd4d36f5e89", "src": "vmangos@13b49dc"}
 {"id": "fe14e0379d624305", "field": "text", "en": "If additional support is not soon sent to the Burning Steppes, I fear the Scourge will establish a base of operations there. If you can, you should go there to aid the defenders.$B$BNumber of Necropolises remaining: $2281W", "hash": "fe14e0379d624305", "src": "vmangos@13b49dc"}
@@ -13,7 +14,9 @@
 {"id": "fe4ba8b6cb28f779", "field": "text", "en": "Ok, who pushed me down? Was it you, $n? Someone turn the lights back on. Hiccup!", "hash": "fe4ba8b6cb28f779", "src": "vmangos@13b49dc"}
 {"id": "fe4e1ed75e7425fd", "field": "text", "en": "I would suggest looking in the Cathedral of Light in Cathedral Square.", "hash": "fe4e1ed75e7425fd", "src": "vmangos@13b49dc"}
 {"id": "fe5b8003e7b4d513", "field": "text", "en": "Gosh, I'm sorry. I don't have anything new to teach you. How about you go talk to Simon Tanner in the Old Town section of Stormwind? He's a human with big muscles and dreamy red hair.", "hash": "fe5b8003e7b4d513", "src": "vmangos@13b49dc"}
+{"id": "fe5db32cb33f2f93", "field": "text", "en": "Thank you, friend.", "hash": "fe5db32cb33f2f93", "src": "collector@1.60.1.71139"}
 {"id": "fe61e2b57b5ca103", "field": "text", "en": "Ram Riders, REGULATE!", "hash": "fe61e2b57b5ca103", "src": "vmangos@13b49dc"}
+{"id": "fe685d62ad955f5f", "field": "text", "en": "Be wary of anyone you meet with grey robes and a shaved head. They call themselves the Al'Aketh, and they are a menace.$B$BI even heard that they've been doing things to the anchor pylons around the island.$B$BIf the Windshapers are to be believed, those pylons are the only thing keeping Zephras afloat here in the elemental plane. It would be madness to tamper with them!", "hash": "fe685d62ad955f5f", "src": "collector@1.60.1.71037", "npcs": [254100]}
 {"id": "fe753413db9afb9c", "field": "text", "en": "You'll find Elder Starglade outside the gates to Zul'Gurub in Stranglethorn Vale.", "hash": "fe753413db9afb9c", "src": "vmangos@13b49dc"}
 {"id": "fe757cd44dde39c5", "field": "text", "en": "All I need now is a golden lasso.", "hash": "fe757cd44dde39c5", "src": "vmangos@13b49dc"}
 {"id": "fe75e938357cdb33", "field": "text", "en": "If a hunter is whom you seek, then it is Dazalar that you should visit.  He can usually be found just outside the Inn in Dolanaar.", "hash": "fe75e938357cdb33", "src": "vmangos@13b49dc"}

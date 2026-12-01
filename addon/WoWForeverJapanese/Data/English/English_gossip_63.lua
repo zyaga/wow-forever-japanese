@@ -16,6 +16,7 @@ WFJ.Data.add("english", {
   ["gossip:635d1cf61926684f"] = { text = "big=9 got=4 help=14 me=6 orc=11 questions=3 too=8 words=12 you=1" },
   ["gossip:635e9436140580a6"] = { text = "longer=1 seems=4 spells=2 working=5" },
   ["gossip:6362329550d11bb9"] = { text = "and=3 belongings=27 captain=2 chest=43 coast=32 days=9 doomed=6 drove=20 elf=35 fearing=30 i=1 island=38 knew=24 last=8 left=44 log=10 loss=28 most=25 my=5 old=34 precious=26 return=22 ruins=36 sailing=15 ship=7 shipment=14 sides=16 steered=39 stormed=17 supplies=13 them=19 there=41 this=4 we=12" },
+  ["gossip:63667943338d23ed"] = { text = "all=3 deny=1 fools=4" },
   ["gossip:636b9a885815d2b9"] = { text = "get=5 inside=4 right=2 see=1" },
   ["gossip:636e2ca25052dde6"] = { text = "begins=2 summon=1" },
   ["gossip:637660accaa947cd"] = { text = "against=13 barrels=2 can=14 delivering=4 depending=9 powder=6 site=3 there=7 these=1 what=15 work=5" },

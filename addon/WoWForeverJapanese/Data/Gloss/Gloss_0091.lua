@@ -395,7 +395,6 @@ WFJ.Data.add("gloss", {
   [91392] = "構う\tかまう\tno matter (I don't mind)",
   [91393] = "構う\tかまう\tno reason you can't (it's fine)",
   [91394] = "構う\tかまう\tthat is acceptable (don't mind)",
-  [91395] = "構う\tかまう\tthat's fine",
   [91396] = "構う\tかまう\twithout (minding)",
   [91397] = "構う\tかまう\twouldn't mind",
   [91398] = "構う\tかまう\tyou're welcome (it's fine)",

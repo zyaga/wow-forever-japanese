@@ -24,6 +24,7 @@ WFJ.Data.add("english", {
   ["gossip:3c6b0d4ac3004df1"] = { text = "action=5 druids=1 shapeshifting=4 silly=3 your=2" },
   ["gossip:3c6f43ff5bdd4ac8"] = { text = "but=2 embarrassing=12 enchanting=7 flattered=1 interested=4 know=10 learn=8 not=5 oh=11 really=3 see=17 sure=15 um=18 well=13 what=6 where=9 yes=19 you=14" },
   ["gossip:3c717724dff46365"] = { text = "drains=3 mana=2 stone=4 turns=5 your=1" },
+  ["gossip:3c74e157b64d3dad"] = { text = "afraid=4 alone=5 continue=6 i=1 return=3 secrecy=8 such=7 task=2" },
   ["gossip:3c7a1a4d568c2f59"] = { text = "bank=3 easy=8 find=9 leading=5 opened=2 path=6 should=10 take=7" },
   ["gossip:3c7f8fb3e95d1eba"] = { text = "all=17 and=12 come=30 covers=6 dominates=4 executioners=14 field=27 grown=25 influence=3 judges=10 jury=11 know=20 lands=2 mission=32 much=24 next=31 police=9 prepared=34 protectorates=8 see=18 send=28 service=21 these=1 time=22 ultimately=13 undertake=33 veil=7 we=5 you=23" },
   ["gossip:3c7fe1a48c7f29f7"] = { text = "bit=2 hit=5 oops=1 target=4" },

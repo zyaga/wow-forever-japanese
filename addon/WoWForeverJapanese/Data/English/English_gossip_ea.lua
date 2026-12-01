@@ -34,6 +34,7 @@ WFJ.Data.add("english", {
   ["gossip:ea6809cd554445a1"] = { text = "alert=1 area=3 numerous=4 this=2" },
   ["gossip:ea6f3c131e96e1cf"] = { text = "begone=9 command=4 dare=5 elf=11 insignificant=10 me=3 mortal=1 no=6 think=7" },
   ["gossip:ea7b8e4c8960f808"] = { text = "sure=1 that=4 train=3 whatever=7" },
+  ["gossip:ea7e4ca9808e9477"] = { text = "absorbed=22 afraid=28 bringing=30 crystal=2 decorated=8 demons=11 destroy=27 during=10 energy=21 fel=20 his=6 holds=26 mountain=12 now=23 once=5 power=25 recognize=3 shrine=7 side=13 statue=4 this=1 unfortunate=16 unwholesome=24 war=9" },
   ["gossip:ea8b6f1f7d62b8e3"] = { text = "another=4 good=7 lesson=9 my=1 perhaps=8 see=6 shop=2 welcome=3" },
   ["gossip:ea8c62887c49ced3"] = { text = "amulet=1 return=2 stolen=3 what=4" },
   ["gossip:ea8e8790634a0f7c"] = { text = "care=3 day=1 help=7 perhaps=8 some=5 things=4" },
@@ -56,5 +57,6 @@ WFJ.Data.add("english", {
   ["gossip:eadde088653f7dc7"] = { text = "blacksmith=12 cheers=14 dedication=8 denizens=2 exalted=3 hear=1 honor=7 infinite=9 known=6 member=4 patience=10" },
   ["gossip:eae5b0529361e224"] = { text = "me=1" },
   ["gossip:eaf5d7b612a775cb"] = { text = "brash=1 like=4" },
+  ["gossip:eaff521f0eb86ea1"] = { text = "delight=3 howls=4 lunch=1 sight=2" },
   ["gossip:eaff9284e1e3663c"] = { text = "better=11 blast=1 done=9 forth=4 just=21 learn=16 mining=14 need=20 new=18 nothing=13 or=17 techniques=15 them=3 tools=19 way=5 well=10 work=7" },
 })

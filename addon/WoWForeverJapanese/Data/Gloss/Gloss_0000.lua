@@ -713,7 +713,6 @@ WFJ.Data.add("gloss", {
   [713] = "あまり\tあまり\tsheer (excessive)",
   [714] = "あまり\tあまり\tso (much that)",
   [715] = "あまり\tあまり\tso (much)",
-  [716] = "あまり\tあまり\tso much",
   [717] = "あまり\tあまり\tso much (excess of)",
   [718] = "あまり\tあまり\tso much that",
   [719] = "あまり\tあまり\tsuch",

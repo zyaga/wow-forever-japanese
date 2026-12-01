@@ -995,5 +995,4 @@ WFJ.Data.add("gloss", {
   [133997] = "防御的\tぼうぎょてき\tdefensive",
   [133998] = "防御網\tぼうぎょもう\tdefenses (defensive network)",
   [133999] = "防御設備\tぼうぎょせつび\tdefenses",
-  [134000] = "防柵\tぼうさく\tbarricade",
 })

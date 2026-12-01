@@ -23,6 +23,7 @@ WFJ.Data.add("english", {
   ["gossip:915320a733b71b20"] = { text = "gots=4 right=3 yeah=1" },
   ["gossip:9156f376b1a4ea22"] = { text = "appalling=3 feast=7 fool=4 insolence=2 soul=6 your=1" },
   ["gossip:915a24da15243540"] = { text = "help=2 those=1" },
+  ["gossip:915dd8e30bfc5dcd"] = { text = "artillery=11 ears=14 hear=5 if=6 me=3 missy=2 speak=10 what=1 word=4 years=12" },
   ["gossip:916dd3f774f6090c"] = { text = "present=2 you=1" },
   ["gossip:91719c8e0ce5cd81"] = { text = "and=10 great=12 guide=7 he=5 honor=13 luck=9 near=3 thank=1 the=11 thee=11 trainers=2 way=6 will=8" },
   ["gossip:9173a1f0c2d936d7"] = { text = "fear=2 lost=1 replacement=3" },

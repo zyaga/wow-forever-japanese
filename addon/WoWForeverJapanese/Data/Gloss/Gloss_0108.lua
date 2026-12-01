@@ -591,7 +591,6 @@ WFJ.Data.add("gloss", {
   [108591] = "粘り強さ\tねばりづよさ\tperseverance",
   [108592] = "粘り強さ\tねばりづよさ\tpersistence",
   [108593] = "粘り強さ\tねばりづよさ\tresilience",
-  [108594] = "粘り強さ\tねばりづよさ\tstamina (tenacity)",
   [108595] = "粘り強さ\tねばりづよさ\ttenacity",
   [108596] = "粘り気\tねばりけ\tstickiness",
   [108597] = "粘土板\tねんどばん\tclay tablet",

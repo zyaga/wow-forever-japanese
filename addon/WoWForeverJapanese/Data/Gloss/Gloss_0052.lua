@@ -322,7 +322,6 @@ WFJ.Data.add("gloss", {
   [52322] = "効き始める\tききはじめる\ttake hold (start working)",
   [52323] = "効き目\tききめ\teffect",
   [52324] = "効き目\tききめ\teffect (how it worked)",
-  [52325] = "効き目\tききめ\teffect (potency)",
   [52326] = "効き目\tききめ\tpotency (effect)",
   [52327] = "効き続ける\tききつづける\twill keep affecting",
   [52329] = "効く\tきく\tact (take effect)",

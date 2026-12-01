@@ -92,7 +92,6 @@ WFJ.Data.add("gloss", {
   [50089] = "分ける\tわける\tseparate",
   [50090] = "分ける\tわける\tshare",
   [50091] = "分ける\tわける\tshare (with you)",
-  [50092] = "分ける\tわける\tshares",
   [50093] = "分ける\tわける\tsplit",
   [50094] = "分ける\tわける\tsplit (parting)",
   [50095] = "分ける\tわける\tsplit up",

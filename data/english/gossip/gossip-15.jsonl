@@ -7,6 +7,7 @@
 {"id": "1519e9eb13729256", "field": "text", "en": "You must hear my story before we may continue, $n. It will be of great use to you in the future.", "hash": "1519e9eb13729256", "src": "vmangos@13b49dc"}
 {"id": "15226e286cc122e2", "field": "text", "en": "I love pie.", "hash": "15226e286cc122e2", "src": "vmangos@13b49dc"}
 {"id": "1530573a248303b9", "field": "text", "en": "When we use the hides of the animals we must fell for food or protection we give honor to the Earth Mother and respect to the animal.  Chaw Stronghide can teach you of such things.  You will find him in the great tent at the northwest corner of Bloodhoof Village.", "hash": "1530573a248303b9", "src": "vmangos@13b49dc"}
+{"id": "1535c806dbb93ece", "field": "text", "en": "Mmm. Tasty.", "hash": "1535c806dbb93ece", "src": "collector@1.60.1.71037"}
 {"id": "15364d243cea3be5", "field": "text", "en": "The Stormpike Graveyard was taken by the Alliance!", "hash": "15364d243cea3be5", "src": "vmangos@13b49dc"}
 {"id": "153da91d6dd16c15", "field": "text", "en": "Nuttin' be 'fraid of. Come.", "hash": "153da91d6dd16c15", "src": "vmangos@13b49dc"}
 {"id": "1543d731752923d7", "field": "text", "en": "The Snowfall Graveyard was taken by the Alliance!", "hash": "1543d731752923d7", "src": "vmangos@13b49dc"}
@@ -21,6 +22,7 @@
 {"id": "156ee335d5bf510c", "field": "text", "en": "Be on your guard here in the highlands, citizen. There are many dangers between the beasts roaming the wild, murderous bandits, and the looming threat of the Al'Aketh.", "hash": "156ee335d5bf510c", "src": "collector@1.60.1.70205", "npcs": [253474]}
 {"id": "157327a3e570b7b3", "field": "text", "en": "I don't need the full story, just give me my assignment.", "hash": "157327a3e570b7b3", "src": "collector@1.60.1.70888", "npcs": [260271]}
 {"id": "1581be8f2f519a2e", "field": "text", "en": "Don't make me get my pappy to catch you! He likes to catch bunnies using his rifle!", "hash": "1581be8f2f519a2e", "src": "vmangos@13b49dc"}
+{"id": "158b648a093afd8f", "field": "text", "en": "Biscuit!? Well I'll be!", "hash": "158b648a093afd8f", "src": "collector@1.60.1.71037"}
 {"id": "1590342b0d7a5efc", "field": "text", "en": "Clothing the tribe is as important a job as any other.  You should look for Tepa inside Thunder Bluff Armorers.  She has a natural way with the needle.", "hash": "1590342b0d7a5efc", "src": "vmangos@13b49dc"}
 {"id": "159192a60cfd7faf", "field": "text", "en": "The Sons of Arugal will rise against all who challenge the power of the Moonrage!", "hash": "159192a60cfd7faf", "src": "vmangos@13b49dc"}
 {"id": "15946e3787d9b85a", "field": "text", "en": "I am the hand of the Lich King!", "hash": "15946e3787d9b85a", "src": "vmangos@13b49dc"}

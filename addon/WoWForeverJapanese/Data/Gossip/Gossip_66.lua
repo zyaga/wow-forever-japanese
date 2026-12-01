@@ -16,6 +16,7 @@ WFJ.Data.add("gossip", {
   ["6627ff465d91cdbf"] = { "そいつ名前、Grizzle Halfmane。そいつ、Royal QuarterでBanshee QueenとDread Lordと一緒にいる。", "." },
   ["66306e06def4f901"] = { "何が起きている？見ろ！", "." },
   ["6641e5b5db2a4c78"] = { "<ほかのドルイドたちの世話をしに立ち去る。>", "." },
+  ["6648704b647ba6e8"] = { "私はここで少し休んでいきます。先にTalrendis Pointへ行き、Commander Truesongに私が救出されたことを伝えてください。きっと感謝してくれるはずです。", "." },
   ["665b05720ec29e2e"] = { "Al'Aketh教団は大きな問題になりつつあるのに、peacekeeperたちには止める力がないようだ。WindshapersとHigh Orderが言い争いをやめて、peacekeeperたちと協力して私たちを守ってくれることを願うばかりだよ。\n\n教団なんかに入りたくはないからね！", "." },
   ["6664313dd507885a"] = { "北の桟橋では、Rut'theran VillageとDarnassusへ向かう船に乗れます。南の桟橋からは、Great Seaを渡ってKhaz ModanのMenethil Harborへ、さらにその先のHillsbrad FoothillsのSouthshoreへ行く便があります。西の桟橋に向かえば、Stormwindへ出航する船に乗れます。\n\nよい旅を！", "." },
   ["66677624f2ce9454"] = { "<衣装だんすの陰に隠れて、教団員たちの会話を盗み聞きしてみる。>", "." },

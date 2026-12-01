@@ -36,6 +36,7 @@ WFJ.Data.add("english", {
   ["gossip:9bb76531cc1edd6a"] = { text = "heads=2 your=1" },
   ["gossip:9bb7aafc3a30f77c"] = { text = "and=2 aye=1 carry=8 hand=6 night=4 own=5 priests=9 thanks=13 that=3" },
   ["gossip:9bb815a7157aaf91"] = { text = "assistance=3 fight=1 find=9 he=7 help=10 need=4 praised=13 way=8 will=11 your=2" },
+  ["gossip:9bba7c98b235d308"] = { text = "dark=2 growing=4 learn=7 powers=3 snuff=10 them=6 then=9 we=5 within=1" },
   ["gossip:9bbb92ac446aac42"] = { text = "finding=2 help=3 need=4 something=1" },
   ["gossip:9bc3a601b0e6a746"] = { text = "alchemy=1 business=7 me=5 need=3 or=4 other=6 supplies=2" },
   ["gossip:9bdca097df2feb19"] = { text = "kill=5 waiting=3" },

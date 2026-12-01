@@ -19,6 +19,7 @@
 {"id": "ba63556b41816bc1", "field": "text", "en": "I have survived the poisons of the Forsaken, $n, and I know now what must be done.", "hash": "ba63556b41816bc1", "src": "vmangos@13b49dc"}
 {"id": "ba69630a3240e9ea", "field": "text", "en": "%s shifts uncomfortably.", "hash": "ba69630a3240e9ea", "src": "vmangos@13b49dc"}
 {"id": "ba71fe0a2a891920", "field": "text", "en": "Where's My Bacon?", "hash": "ba71fe0a2a891920", "src": "vmangos@13b49dc"}
+{"id": "ba75c2d65b3a6adc", "field": "text", "en": "Old Gods master! You die!", "hash": "ba75c2d65b3a6adc", "src": "collector@1.60.1.71139"}
 {"id": "ba7790d67a72d63b", "field": "text", "en": "Be alert!  The orcs and their allies are close!", "hash": "ba7790d67a72d63b", "src": "vmangos@13b49dc"}
 {"id": "ba817b7fa05125b7", "field": "text", "en": "Intruders have assaulted our lair.  Be on your guard!", "hash": "ba817b7fa05125b7", "src": "vmangos@13b49dc"}
 {"id": "ba8bbae2185cd1fe", "field": "text", "en": "Look at that view, would ya? Don't get much better than this.", "hash": "ba8bbae2185cd1fe", "src": "collector@1.60.1.70938", "npcs": [260559]}

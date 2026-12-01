@@ -7,6 +7,7 @@ WFJ.Data.add("english", {
   ["gossip:e91e6e1bd2587f11"] = { text = "loose=6 round=5 something=2 there's=3 warning=4" },
   ["gossip:e91f8b6fa5e6ca69"] = { text = "i=1 protecting=3 sanctity=2 tasked=4" },
   ["gossip:e92068a733db8688"] = { text = "death=3 defy=6 live=7 none=9 serve=5 this=1 warning=4" },
+  ["gossip:e92b773303b6a6b3"] = { text = "full=3 learn=6 surprises=2 tauren=1 what=5 you=4" },
   ["gossip:e92e0178f7d3c036"] = { text = "after=15 ago=6 familiar=3 important=12 long=5 maybe=9 my=1 name=2 named=2 other=8 someone=11 think=17 we=7" },
   ["gossip:e92f74220b253c91"] = { text = "combined=2 destroy=4 might=1 them=3" },
   ["gossip:e93191b0cb736259"] = { text = "charge=3 corrupted=5 failed=4 knows=9 my=6 peace=8 soul=7 temple=1 watch=2" },

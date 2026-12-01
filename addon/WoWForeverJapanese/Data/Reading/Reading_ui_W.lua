@@ -43,6 +43,7 @@ WFJ.Data.add("reading", {
   ["ui:WHO_LIST"] = { text = "プレイヤー=プレイヤー=34799 検索=けんさく=91125" },
   ["ui:WHO_LIST_LEVEL_TOOLTIP"] = { text = "レベル=レベル=35510" },
   ["ui:WHO_LIST_SEARCH_INSTRUCTIONS"] = { text = "名前=なまえ=57204 ギルド=ギルド=32628 レベル=レベル=35512 検索=けんさく=91125" },
+  ["ui:WHO_NUM_RESULTS"] = { text = "合計=ごうけい=56708 人=にん=39873" },
   ["ui:WHO_PARTY_BUTTON_TOOLTIP"] = { text = "グループ=グループ=32812 招待=しょうたい=80915" },
   ["ui:WHO_SORT_ASCENDING_LABEL"] = { text = "昇順=しょうじゅん=87349" },
   ["ui:WHO_SORT_DESCENDING_LABEL"] = { text = "降順=こうじゅん=134160" },

@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:a103213413e3b0c4"] = { text = "coming=4 dark=2 fear=5 something=1" },
+  ["gossip:a103b70d591a55fc"] = { text = "both=1 especially=4 luck=2" },
   ["gossip:a1065ac42f4f0683"] = { text = "choice=7 dungeon=2 going=3 group=4 join=5 meetingstone=9 place=11 queue=10 this=1" },
   ["gossip:a109d7b9158efdb9"] = { text = "bonds=3 free=1 last=2" },
   ["gossip:a10a988922243366"] = { text = "another=2 lost=1 need=3" },
@@ -54,7 +55,9 @@ WFJ.Data.add("english", {
   ["gossip:a1b8347a468c71db"] = { text = "and=13 anything=30 arcanite=21 build=24 buoy=22 clothes=33 during=36 eclipse=35 entrusted=6 force=18 hiding=17 incur=28 making=10 me=20 minnow=11 miss=31 now=14 ok=1 own=9 perhaps=32 potentially=29 scepter=7 shard=8 something=23 straight=3 this=2 without=34 wrath=27 year=37 you=4 your=5" },
   ["gossip:a1bb0a9ca31ec3b7"] = { text = "fruit=1 plants=3 seeds=2" },
   ["gossip:a1bbaddf51e96718"] = { text = "ah=1 hello=2 look=8 me=4 question=3 though=9" },
+  ["gossip:a1bc7ade22944c11"] = { text = "allowed=9 and=39 attempt=2 disappointed=6 discuss=16 eliminate=40 escape=1 extremely=5 failure=13 fortunately=22 hear=4 i=14 island=19 killed=3 king=27 leave=37 longer=26 need=29 never=8 next=24 no=30 now=18 oh=38 phase=25 plan=23 presence=34 prisoners=31 purpose=43 return=15 should=10 there=33 time=17 trace=35 withdraw=20 your=12" },
   ["gossip:a1bf13b43157a5aa"] = { text = "denizens=4 fortitude=7 hostile=3 hot=1 perfect=9 place=10 strength=6 sun=2 test=8 your=5" },
+  ["gossip:a1c3ee8f1bf96f1c"] = { text = "offering=2 what=1" },
   ["gossip:a1c856836e5784eb"] = { text = "box=3 gnome=6 open=4 smart=8 stupid=1 you=2" },
   ["gossip:a1ef3baeb9b0e807"] = { text = "'scuse=31 about=28 blood=7 craftier=23 dripping=9 getting=4 guts=8 he=6 hear=18 hic=30 little=22 orcs=21 prepared=25 shows=14 slow=1 standing=11 tall=10 that=3 they=24 those=20 who=13 word=17" },
   ["gossip:a1fc4a83c10df844"] = { text = "friend=3 hello=4 little=2 my=1" },

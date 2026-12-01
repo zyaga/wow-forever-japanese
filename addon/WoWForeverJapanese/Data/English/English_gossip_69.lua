@@ -6,6 +6,7 @@ WFJ.Data.add("english", {
   ["gossip:690ecdf1599e443b"] = { text = "again=6 assistance=7 assure=5 certainly=12 deeds=26 donations=15 fantastic=1 future=17 i=29 lost=13 made=16 me=23 process=21 right=3 sure=22 thank=8 these=2 use=4 without=10 you=9 your=25" },
   ["gossip:69104cf592eea807"] = { text = "boss=2 get=5 got=1 har=11 how=3 i=7 promise=16 smart=8 though=6 time=9 watch=10" },
   ["gossip:691b0dc1f683eadc"] = { text = "bear=1 tell=3" },
+  ["gossip:691b240fad728050"] = { text = "check=4 flats=1 raceway=3 that=2" },
   ["gossip:691fd87b4d9d820d"] = { text = "further=10 help=6 his=3 interested=8 master=4 time=1 use=7 your=5" },
   ["gossip:69240c5612381780"] = { text = "ah=1 cleansing=3 impurities=7 just=2 soul=6 time=4 wax=8 your=5" },
   ["gossip:692452f7eaaf864a"] = { text = "acting=14 attempting=21 before=22 control=11 creature=2 demonic=9 difficult=20 doubt=7 equines=10 faster=17 however=18 long=12 mount=13 much=5 occasion=4 ready=23 see=3 such=1 sure=25 these=8 travels=15" },

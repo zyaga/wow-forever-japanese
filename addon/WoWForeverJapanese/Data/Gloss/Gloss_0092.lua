@@ -11,7 +11,6 @@ WFJ.Data.add("gloss", {
   [92008] = "欲しがる\tほしがる\twould like (want)",
   [92009] = "欲しがる\tほしがる\twould like (wants)",
   [92010] = "欲しがる\tほしがる\twould want",
-  [92011] = "欲する\tほっする\tare ready for (want)",
   [92012] = "欲する\tほっする\tdesire",
   [92013] = "欲する\tほっする\tdesires",
   [92014] = "欲する\tほっする\twant",

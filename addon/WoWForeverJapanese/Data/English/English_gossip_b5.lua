@@ -18,6 +18,7 @@ WFJ.Data.add("english", {
   ["gossip:b551408db60f9ad3"] = { text = "employs=5 finest=1 look=8 one=4 over=7 shop=6 tailors=3" },
   ["gossip:b55a5eba4e976e28"] = { text = "huh=1 what=2" },
   ["gossip:b560f5a632c115dd"] = { text = "all=18 come=11 full=16 help=17 ho=1 larders=15 like=8 me=9 new=5 preparing=12 settled=6 town=4 traveler=2 work=7 working=7" },
+  ["gossip:b56388419cbd05f8"] = { text = "get=3 luck=4 so=1 uh=2" },
   ["gossip:b5697bba55446afe"] = { text = "all=1 interesting=3 very=2 want=7 what=6 you=5" },
   ["gossip:b56a90f9f33a4981"] = { text = "gathered=2 near=4 resources=1 victory=3" },
   ["gossip:b56dffb1eeee67b3"] = { text = "aid=23 assure=14 bids=9 can=20 equal=2 i=7 me=1 my=5 place=17 proper=11 queen=6 reason=27 respect=12 show=13 speak=4 suitable=16 though=3 wish=24 words=26 you=15" },

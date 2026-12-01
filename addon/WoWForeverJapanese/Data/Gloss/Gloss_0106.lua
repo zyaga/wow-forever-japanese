@@ -731,7 +731,6 @@ WFJ.Data.add("gloss", {
   [106729] = "秘密結社\tひみつけっしゃ\tsecretive sect (secret society)",
   [106730] = "秘密裏\tひみつり\tsecretive; in secret",
   [106731] = "秘書\tひしょ\tsecretary",
-  [106732] = "秘蔵\tひぞう\tpersonal stock (treasured)",
   [106733] = "秘蔵\tひぞう\tprivate (treasured)",
   [106734] = "秘蔵\tひぞう\ttreasured",
   [106735] = "秘薬\tひやく\telixir",

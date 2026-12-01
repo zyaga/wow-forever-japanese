@@ -175,6 +175,12 @@ LAYOUTS = (
         pad_bits=(32, 96),
         evidence="Forever 1.60.1.71037, 5,727 of 5,727 records (4 with 96 after the string lengths)",
     ),
+    replace(
+        _FOREVER_69913,
+        build=71139,
+        pad_bits=(32, 96),
+        evidence="Forever 1.60.1.71139, 5,714 of 5,714 records (4 with 96 after the string lengths)",
+    ),
 )
 # The layout a new Forever pin starts from: the newest one, so a value a later build's records carry stays
 # allowed.

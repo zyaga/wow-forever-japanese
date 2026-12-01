@@ -3,8 +3,10 @@
 {"id": "550ab79ca6ee69fd", "field": "text", "en": "Who knows? Anyhow, that was the last I saw of her. Maybe Frankal can give you better information.$B$BNot to steer off topic here as I'm sure the work you're doing for the Commander is important, but we're onto something huge here. HUGE! Our requests to Ironforge for an army have so far fallen on deaf ears. Apparently we're stretched too thin in protecting the realm or some such nonsense. Once you take your report back to the Commander, come back down here with some friends. We need your help!", "hash": "550ab79ca6ee69fd", "src": "vmangos@13b49dc"}
 {"id": "55133b87269f9e0c", "field": "text", "en": "A miner?  Ye don't need to ask if $glad : lass;, only where!  Yarr is who yer looking for, and I think ye can find him hiding out over in Steelgrill's Depot.", "hash": "55133b87269f9e0c", "src": "vmangos@13b49dc"}
 {"id": "552aa8673321ac58", "field": "text", "en": "I would like to enter the secret code to receive my Murloc pet.", "hash": "552aa8673321ac58", "src": "vmangos@13b49dc"}
+{"id": "552cf3f727ffc6d0", "field": "text", "en": "Grom'Gol's safety is my highest priority.", "hash": "552cf3f727ffc6d0", "src": "collector@1.60.1.71037", "npcs": [2464]}
 {"id": "553a49013b35439c", "field": "text", "en": "Well done, soldier. A few more and our stables will be overflowing with mounts for the cavalry to ride into combat!", "hash": "553a49013b35439c", "src": "vmangos@13b49dc"}
 {"id": "553fc8849097a676", "field": "text", "en": "You have learned much, more than I can teach. Go to James Van Brunt, he will teach you what I cannot.", "hash": "553fc8849097a676", "src": "vmangos@13b49dc"}
+{"id": "55421dc40ee4d825", "field": "text", "en": "Waiting on you.", "hash": "55421dc40ee4d825", "src": "collector@1.60.1.71037"}
 {"id": "5545c28a8f3fd120", "field": "text", "en": "Meow!", "hash": "5545c28a8f3fd120", "src": "vmangos@13b49dc"}
 {"id": "55463d22b5917413", "field": "text", "en": "And... do you expect to defeat the Primal Gods?", "hash": "55463d22b5917413", "src": "vmangos@13b49dc"}
 {"id": "5558120f02fd1e8a", "field": "text", "en": "Hail. Be brief, for we both have much to do.", "hash": "5558120f02fd1e8a", "src": "collector@1.60.1.70959", "npcs": [3142]}
@@ -22,6 +24,7 @@
 {"id": "558cdfc772f1b895", "field": "text", "en": "You've reclaimed a few paltry territories. Pathetic. In short order they will again be ours!", "hash": "558cdfc772f1b895", "src": "vmangos@13b49dc"}
 {"id": "558f449a26ee1585", "field": "text", "en": "That is wonderous, Rimblat! Even this foul, sundered earth is not beyond healing.", "hash": "558f449a26ee1585", "src": "vmangos@13b49dc"}
 {"id": "5596b5611514f7cb", "field": "text", "en": "So, $n, I'm ready to tell you what happened in the Swamp of Sorrows. Hiccup!", "hash": "5596b5611514f7cb", "src": "vmangos@13b49dc"}
+{"id": "559b9013eb620bbe", "field": "text", "en": "The worldporter machine makes emits a low hum as you approach it.", "hash": "559b9013eb620bbe", "src": "collector@1.60.1.71139"}
 {"id": "55a41b2750f7d066", "field": "text", "en": "This war has been an enormous drain upon our people and resources. Even here on Teldrassil, we cannot escape its repercussions. Forgive me for asking it of you, but would you perform a task for me?", "hash": "55a41b2750f7d066", "src": "vmangos@13b49dc"}
 {"id": "55b27e71fc9183b5", "field": "text", "en": "I come for you, puny Alliance!", "hash": "55b27e71fc9183b5", "src": "vmangos@13b49dc"}
 {"id": "55b59eed0506d3b0", "field": "text", "en": "Get back here!", "hash": "55b59eed0506d3b0", "src": "vmangos@13b49dc"}
