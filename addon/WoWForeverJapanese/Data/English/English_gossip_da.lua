@@ -41,6 +41,7 @@ WFJ.Data.add("english", {
   ["gossip:dadc3f253d7a1ea3"] = { text = "bye=3 home=2 now=1" },
   ["gossip:dadc4c6b58e63ffd"] = { text = "all=5 brief=16 care=23 dining=10 dishes=20 dozen=19 each=22 find=11 finer=9 food=1 matters=13 other=12 please=15 preparation=21 welcome=4 you're=2" },
   ["gossip:dadf5582827764f7"] = { text = "abominations=1 craftsmen=5 extremely=9 highly=6 nearly=11 resilient=10 sought=7 threads=3 together=2" },
+  ["gossip:dae175c4b6fe1bb9"] = { text = "burning=9 carry=5 concerns=12 cracked=7 dry=1 eyes=10 least=14 salt=4 sea=3 skin=8 winds=2" },
   ["gossip:dae2555bd5dd6e8d"] = { text = "certain=7 druid=1 he=6 moonwell=2 often=3 provide=11 require=9 spends=5 time=4 training=10 you=8" },
   ["gossip:dae5130969d3a336"] = { text = "beard=1 slay=4 them=3" },
   ["gossip:daedae9f508fe377"] = { text = "aged=19 ago=1 all=44 amulet=14 bark=18 branches=26 burn=53 bushes=22 choice=47 dark=40 died=59 elven=11 enchanted=13 failed=66 flowers=9 further=56 gardens=3 gift=43 grow=64 i=2 movement=28 myself=49 passed=16 people=31 planted=10 plucked=6 quiet=39 retaliated=21 set=51 shrubbery=7 slow=29 smiled=32 spread=57 stead=35 stiff=27 still=60 stopped=37 suddenly=36 taken=45 tended=4 they=34 trimmed=8 valley=38 weeds=5 wilted=23 withered=25 woman=12" },

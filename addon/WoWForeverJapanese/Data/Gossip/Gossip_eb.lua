@@ -40,4 +40,5 @@ WFJ.Data.add("gossip", {
   ["ebe5f1442d53de72"] = { "hippogryphの雛をよこせ！", "." },
   ["ebe6ad8601976d7d"] = { "Rin'wosho、修理を頼む。", "." },
   ["ebee92b9619d6131"] = { "どの戦場に興味がある?", "." },
+  ["ebf5375a225f1c7f"] = { "Dalaranの王国はAlterac Mountainsの西にあります。Hillsbrad Fieldsを見つけて北へ向かえば、Kirin Torのそびえ立つ尖塔がきっと見えるでしょう。", "." },
 })

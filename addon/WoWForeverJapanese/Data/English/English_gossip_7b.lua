@@ -22,6 +22,7 @@ WFJ.Data.add("english", {
   ["gossip:7b4f8173efbdb30f"] = { text = "city=2 consumed=8 hatred=6 lies=4 madness=7 ruins=3" },
   ["gossip:7b5003550be4455f"] = { text = "animal=2 confused=3 looks=4" },
   ["gossip:7b5441d14e73b729"] = { text = "find=3 north=2 see=1" },
+  ["gossip:7b5bcc7a28d8bc3a"] = { text = "ain't=7 better=5 coast=10 free=13 get=1 guaranteed=15 my=3 nearly=14 pirate=12 port=9 ships=4 straight=11 this=8 way=6" },
   ["gossip:7b5e140b74a77a0b"] = { text = "hurry=1" },
   ["gossip:7b5ee9d512123753"] = { text = "find=3 peace=2" },
   ["gossip:7b660fc8deeac5ca"] = { text = "pass=2 thought=1" },

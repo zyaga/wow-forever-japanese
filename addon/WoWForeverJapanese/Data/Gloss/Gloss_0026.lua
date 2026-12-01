@@ -115,7 +115,6 @@ WFJ.Data.add("gloss", {
   [26112] = "ほど\tほど\tas (much)",
   [26113] = "ほど\tほど\tas (much) as",
   [26114] = "ほど\tほど\tas (skilled)",
-  [26115] = "ほど\tほど\tas (so fine as)",
   [26116] = "ほど\tほど\tas (the more)",
   [26117] = "ほど\tほど\tas (to the degree)",
   [26118] = "ほど\tほど\tas (to the extent)",

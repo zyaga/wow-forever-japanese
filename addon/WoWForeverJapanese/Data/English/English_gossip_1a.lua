@@ -3,6 +3,8 @@ local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:1a0adf723c86e47d"] = { text = "earned=4 my=2 power=3 you=1" },
   ["gossip:1a13412892690e5c"] = { text = "acclimate=19 another=10 chance=11 come=15 fellow=2 given=12 greetings=1 help=20 light=8 me=13 new=17 raised=7 reality=18 serve=9 shock=4 this=16 with=14 you=6" },
+  ["gossip:1a138e6c75e14187"] = { text = "one=1" },
+  ["gossip:1a14db07c5319f46"] = { text = "fighter=2 heard=10 inflicting=8 mastering=6 next=1 pain=9 trained=4 uh=7 years=3" },
   ["gossip:1a1a96cd7a7419b5"] = { text = "get=3 hey=1 that=2" },
   ["gossip:1a1ec46941144445"] = { text = "appease=9 defenses=13 encampment=8 global=12 lower=14 magistrate=2 order=10 our=11 paranoid=1 probably=3 raff=7 stroke=4 suffering=5" },
   ["gossip:1a29e24c7eed9805"] = { text = "city=11 district=12 him=6 immediately=5 master=2 report=8 summoned=4 warlock=1 well=9" },

@@ -38,6 +38,7 @@
 {"id": "8fcf7b6936c95e2f", "field": "text", "en": "Stay close, $n. I'll need all the help I can get to break out of here. Let's go!", "hash": "8fcf7b6936c95e2f", "src": "vmangos@13b49dc"}
 {"id": "8fd148b6bb3d0739", "field": "text", "en": "I need another set of thieves' tools.", "hash": "8fd148b6bb3d0739", "src": "vmangos@13b49dc"}
 {"id": "8fd57e1cba8336fe", "field": "text", "en": "I am ready, as are my forces. Let us end this masquerade!", "hash": "8fd57e1cba8336fe", "src": "vmangos@13b49dc"}
+{"id": "8fd5f05cdcf23527", "field": "text", "en": "I can't chat for long, $C. My subjects require constant observation.", "hash": "8fd5f05cdcf23527", "src": "collector@1.60.1.70938", "npcs": [217412]}
 {"id": "8fd63912ac50b32f", "field": "text", "en": "$n, we have enough supplies to launch ground assaults.  If your standing with the Stormpike Guard is high enough, then speak with Corporal Noreg Stormpike.", "hash": "8fd63912ac50b32f", "src": "vmangos@13b49dc"}
 {"id": "8fdd728817b47e41", "field": "text", "en": "Yes, I have. Teach me.", "hash": "8fdd728817b47e41", "src": "vmangos@13b49dc"}
 {"id": "8fddcd20587941d8", "field": "text", "en": "Presumed to exist. Only a greater chromatic dragonkin or dragon could possess such a carapace.", "hash": "8fddcd20587941d8", "src": "vmangos@13b49dc"}

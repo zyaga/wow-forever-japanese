@@ -137,7 +137,6 @@ WFJ.Data.add("gloss", {
   [10134] = "さばく\tさばく\tstart cleaning (fish)",
   [10135] = "さほど\tさほど\t(not) much",
   [10136] = "さほど\tさほど\t(not) very",
-  [10137] = "さほど\tさほど\tgreatly (not so)",
   [10138] = "さほど\tさほど\tmuch (not so much)",
   [10139] = "さほど\tさほど\tnot much",
   [10140] = "さほど\tさほど\tnot so (far)",

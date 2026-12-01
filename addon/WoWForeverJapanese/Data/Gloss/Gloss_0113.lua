@@ -787,7 +787,6 @@ WFJ.Data.add("gloss", {
   [113789] = "自己紹介する\tじこしょうかいする\tlet me introduce myself",
   [113790] = "自己責任\tじこせきにん\tyour own responsibility",
   [113791] = "自惚れる\tうぬぼれる\tbecame conceited (and)",
-  [113792] = "自惚れる\tうぬぼれる\tthink highly of oneself",
   [113793] = "自慢\tじまん\t(pride of)",
   [113794] = "自慢\tじまん\tbeautiful (pride)",
   [113795] = "自慢\tじまん\tboast",

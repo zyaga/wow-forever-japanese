@@ -440,7 +440,6 @@ WFJ.Data.add("gloss", {
   [159437] = "動き\tうごき\tmoving (movement)",
   [159438] = "動き出す\tうごきだす\tcomes to life (starts moving) and",
   [159439] = "動き回る\tうごきまわる\tallows to move around",
-  [159440] = "動き回る\tうごきまわる\tcan sneak around (move around)",
   [159441] = "動き続ける\tうごきつづける\tkeeps moving (perpetual motion)",
   [159442] = "動く\tうごく\tare moving",
   [159443] = "動く\tうごく\tbecome immobilized",

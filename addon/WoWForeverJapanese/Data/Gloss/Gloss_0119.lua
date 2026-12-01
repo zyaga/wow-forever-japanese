@@ -263,7 +263,6 @@ WFJ.Data.add("gloss", {
   [119262] = "見受ける\tみうける\thave seen (can be seen)",
   [119263] = "見合う\tみあう\taccordingly (match)",
   [119264] = "見合う\tみあう\tare worth",
-  [119265] = "見合う\tみあう\tas payment (matching)",
   [119266] = "見合う\tみあう\tback up (match)",
   [119267] = "見合う\tみあう\tbe worth",
   [119268] = "見合う\tみあう\tbe worth (match)",

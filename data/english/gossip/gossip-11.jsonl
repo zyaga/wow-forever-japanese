@@ -27,6 +27,7 @@
 {"id": "119e0cf7b7d7dc72", "field": "text", "en": "I require training, Zamja.", "hash": "119e0cf7b7d7dc72", "src": "vmangos@13b49dc"}
 {"id": "119e6bd3e0aa8b02", "field": "text", "en": "Unknown life forms detected....assessing...", "hash": "119e6bd3e0aa8b02", "src": "vmangos@13b49dc"}
 {"id": "11a112eefd03c467", "field": "text", "en": "You actually believed that you stood a chance?", "hash": "11a112eefd03c467", "src": "vmangos@13b49dc"}
+{"id": "11b3d3e3ac9fa9ce", "field": "text", "en": "I am Ardelle Dralta of the Argent Dawn. I've just been dispatched from Chillwind Camp to investigate reports we've received of an enormous light-wreathed stone that seems to have fallen from the sky somewhere in the mountains of Alterac.$B$BI believe I saw the light coming from high in the hills just northeast of Tarren Mill as I was riding by, but I'm at a loss as to how to navigate the winding and treacherous paths leading to it. I came here hoping to hire a knowledgeable guide.$B$BPlease, you must excuse me while I set about on my most urgent business.", "hash": "11b3d3e3ac9fa9ce", "src": "collector@1.60.1.70938", "npcs": [214530]}
 {"id": "11b4817fcc8e4a35", "field": "text", "en": "%s laughs maniacally.", "hash": "11b4817fcc8e4a35", "src": "vmangos@13b49dc"}
 {"id": "11b99a823fc237f9", "field": "text", "en": "Icebane Bracers.", "hash": "11b99a823fc237f9", "src": "vmangos@13b49dc"}
 {"id": "11bbdc90f74a228d", "field": "text", "en": "A mere $C challenges me?  Prepare for the afterlife!", "hash": "11bbdc90f74a228d", "src": "vmangos@13b49dc"}

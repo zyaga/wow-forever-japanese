@@ -91,7 +91,6 @@ WFJ.Data.add("gloss", {
   [70088] = "弓\tゆみ\tbows",
   [70089] = "弓\tゆみ\tthey (bows)",
   [70090] = "弓弦\tゆみづる\tbow string",
-  [70091] = "弓持ち\tゆみもち\twith a bow (bow-carrier)",
   [70092] = "弔い\tとむらい\tmemorial (mourning)",
   [70093] = "弔う\tとむらう\tbe mourned (given last rites)",
   [70094] = "弔う\tとむらう\tmourning",

@@ -61,6 +61,7 @@ Data\Quest\Quest_0096.lua
 Data\Quest\Quest_0097.lua
 Data\Quest\Quest_0098.lua
 Data\Quest\Quest_0099.lua
+Data\Quest\Quest_0100.lua
 Data\Item\Item_0000.lua
 Data\Item\Item_0001.lua
 Data\Item\Item_0002.lua
@@ -461,6 +462,7 @@ Data\Spell\Spell_1328.lua
 Data\Spell\Spell_1329.lua
 Data\Spell\Spell_1330.lua
 Data\Spell\Spell_1331.lua
+Data\Spell\Spell_1334.lua
 Data\Objective\Objective_0380.lua
 Data\Objective\Objective_0381.lua
 Data\Objective\Objective_0382.lua
@@ -1601,6 +1603,7 @@ Data\English\English_quest_0096.lua
 Data\English\English_quest_0097.lua
 Data\English\English_quest_0098.lua
 Data\English\English_quest_0099.lua
+Data\English\English_quest_0100.lua
 Data\English\English_ui_A.lua
 Data\English\English_ui_B.lua
 Data\English\English_ui_C.lua
@@ -2292,6 +2295,7 @@ Data\Reading\Reading_quest_0096.lua
 Data\Reading\Reading_quest_0097.lua
 Data\Reading\Reading_quest_0098.lua
 Data\Reading\Reading_quest_0099.lua
+Data\Reading\Reading_quest_0100.lua
 Data\Reading\Reading_spell_0000.lua
 Data\Reading\Reading_spell_0001.lua
 Data\Reading\Reading_spell_0002.lua
@@ -2572,6 +2576,7 @@ Data\Reading\Reading_spell_1328.lua
 Data\Reading\Reading_spell_1329.lua
 Data\Reading\Reading_spell_1330.lua
 Data\Reading\Reading_spell_1331.lua
+Data\Reading\Reading_spell_1334.lua
 Data\Reading\Reading_ui_A.lua
 Data\Reading\Reading_ui_B.lua
 Data\Reading\Reading_ui_C.lua
@@ -2766,6 +2771,8 @@ Data\Gloss\Gloss_0164.lua
 Data\Gloss\Gloss_0165.lua
 Data\Gloss\Gloss_0166.lua
 Data\Gloss\Gloss_0167.lua
+Data\Gloss\Gloss_0168.lua
+Data\Gloss\Gloss_0169.lua
 Data\Chat\Chat_en_00.lua
 Data\Chat\Chat_en_01.lua
 Data\Chat\Chat_en_02.lua

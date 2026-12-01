@@ -17,10 +17,10 @@ WFJ.Data.add("english", {
   ["gossip:f639fde295d16043"] = { text = "answers=10 burning=14 comes=7 dark=12 find=16 freedom=22 hope=15 know=2 life=3 look=11 places=13 short=4 steps=23 take=24 time=6 trapped=8 we=1" },
   ["gossip:f6404eaceb0e4c80"] = { text = "continue=4 history=6 knowledge=2 learned=5 search=3 well=1" },
   ["gossip:f64128a29785627b"] = { text = "careful=5 damage=2 specimen=1" },
+  ["gossip:f64517108ea5750a"] = { text = "another=1 bring=2 running=4 time=3" },
   ["gossip:f64a38d679891c06"] = { text = "and=6 anything=4 busy=8 chasing=10 danger=1 like=2 our=7 reports=3 stories=9 time=11" },
   ["gossip:f64af4a53ee70a4c"] = { text = "command=3 day=1 deem=13 dream=7 me=10 my=6 serve=5 that=11 under=4 worthy=12 your=2" },
   ["gossip:f64cfee276a1a590"] = { text = "challenge=2 failed=3 your=1" },
-  ["gossip:f6510123edb3c379"] = { text = "approaching=12 foot=8 heard=13 mesa=7 need=5 set=9 skills=3 soon=10 stealth=2 work=4 you=1" },
   ["gossip:f652f6b91595bf6e"] = { text = "believers=6 come=3 death=7 only=2 righteous=1 saved=5 what=4" },
   ["gossip:f653239efcfa4c0e"] = { text = "get=4 know=12 lot=8 me=5 that=7 water=1 weren't=6 what=10" },
   ["gossip:f662e235a69ab910"] = { text = "acquire=3" },
@@ -46,4 +46,5 @@ WFJ.Data.add("english", {
   ["gossip:f6e3f75ac95dce5f"] = { text = "better=8 fight=5 long=1 nothing=10 reload=2 starting=7 takes=4 used=3" },
   ["gossip:f6f3fc2231b4166d"] = { text = "crazy=3 customers=11 drunken=7 enough=5 few=10 going=13 oh=1 scare=12 stories=8 swimmers=6 talk=4 that=2" },
   ["gossip:f6f5b95ae5b636a5"] = { text = "cave=4 come=13 cordial=1 dwelling=5 give=3 here=12 merely=8 path=11 reason=21 salutations=2 someone=6 speak=7 strange=16 trust=23 unforeseen=18 visit=20 yes=24 yet=17 you=9" },
+  ["gossip:f6fb03d8b69e394e"] = { text = "moving=2 way=1" },
 })

@@ -43,6 +43,7 @@ WFJ.Data.add("gossip", {
   ["0ba8503d292d0349"] = { "私ほど長く生きていると、何年も愛を忘れてしまいがちになる。思い出させてもらえるのは、いつだって良いことだ。", "." },
   ["0bb34fb1bab2eacf"] = { "%sはMaury's Clubbed Footを開けようとしている……", "." },
   ["0bb55601c5ae0151"] = { "|cffffff00Northpass TowerがAllianceに奪われた！|r", "." },
+  ["0bc449ace8afbae4"] = { "そいつをここから連れ出せ。", "." },
   ["0bc5ad9ac7082151"] = { "わあ！", "." },
   ["0bc5ada7c708215e"] = { "わあ。", "." },
   ["0bcf6c8c4bd2f4a5"] = { "{name}、Silverwing Sentinelsを叩き潰さねばならん！Warsong Gulchへ行く準備はできているか？", "." },

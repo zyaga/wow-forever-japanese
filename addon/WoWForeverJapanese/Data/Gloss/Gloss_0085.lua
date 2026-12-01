@@ -936,7 +936,6 @@ WFJ.Data.add("gloss", {
   [85937] = "敬意\tけいい\ttribute (respect)",
   [85938] = "敬意を払う\tけいいをはらう\tdeserving respect (of reverence)",
   [85939] = "敬意を払う\tけいいをはらう\tgotta respect",
-  [85940] = "敬意を払う\tけいいをはらう\tif (you) show respect",
   [85941] = "敬意を払う\tけいいをはらう\tif ya treat (her) wit respect",
   [85942] = "敬意を払う\tけいいをはらう\tif you honor (pay respect to) (him)",
   [85943] = "敬意を払う\tけいいをはらう\tpay homage (pay respect)",

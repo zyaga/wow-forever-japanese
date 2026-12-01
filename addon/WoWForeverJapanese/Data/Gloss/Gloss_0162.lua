@@ -347,7 +347,6 @@ WFJ.Data.add("gloss", {
   [162344] = "持続回復\tじぞくかいふく\thealing over time",
   [162345] = "持続回復効果\tじぞくかいふくこうか\theal-over-time effect",
   [162346] = "持続回復効果\tじぞくかいふくこうか\tperiodic healing effect",
-  [162347] = "持続型\tじぞくがた\tnon-periodic (not over-time)",
   [162348] = "持続型\tじぞくがた\tperiodic (sustained type)",
   [162349] = "持続性\tじぞくせい\tnon-periodic",
   [162350] = "持続性\tじぞくせい\tperiodic (lasting)",

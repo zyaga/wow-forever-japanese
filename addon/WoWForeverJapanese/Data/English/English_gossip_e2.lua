@@ -11,6 +11,7 @@ WFJ.Data.add("english", {
   ["gossip:e224216677008c70"] = { text = "pill=2 taken=3 translucent=1" },
   ["gossip:e22587f076d8f42d"] = { text = "attack=1" },
   ["gossip:e229564f1ba180dd"] = { text = "box=1 open=4 stupid=2" },
+  ["gossip:e22ae8892164faeb"] = { text = "business=2 eh=1" },
   ["gossip:e241c2b3c011d615"] = { text = "oh=1 quite=2 succulent=3 thanks=4" },
   ["gossip:e2471546603c3d02"] = { text = "already=19 always=7 burning=21 but=40 come=39 desire=23 destruction=37 earth=32 easily=38 eyes=18 fire=13 hand=43 hmmm=1 know=44 me=3 mean=16 more=28 next=12 now=27 part=14 patience=31 power=25 ready=15 remember=35 see=20 sent=5 so=10 still=41 tasted=26 taught=33 trusted=8 what=34 when=42 you=2 your=17" },
   ["gossip:e24c70965b0d4e50"] = { text = "face=5 miles=6 pie=2 put=9 smile=8 some=3 this=1 try=4 wide=7" },

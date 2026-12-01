@@ -10,6 +10,7 @@ WFJ.Data.add("english", {
   ["gossip:df25832767fdf3ea"] = { text = "blade=3 feasting=4 me=2 this=1 yeargh=5" },
   ["gossip:df2faa33dc6ecf96"] = { text = "where=1" },
   ["gossip:df486a358ff59a52"] = { text = "ago=1 don't=24 during=3 i=4 it=12 know=21 man=6 means=17 met=7 really=23 still=22 suppose=18 that=8 then=20 this=10 told=11 travels=2" },
+  ["gossip:df50f6302eca9a4a"] = { text = "'em=1" },
   ["gossip:df590779c98c3a63"] = { text = "breed=18 but=7 creature=14 i=21 intelligence=9 interested=19 introduce=30 laughable=2 learned=24 loyalty=10 many=6 match=15 pet=3 situations=12 talents=25 tell=4 years=22 you=27 your=28" },
   ["gossip:df62a86015a240f7"] = { text = "farmer=7 like=2 me=4 old=6 visiting=8 you=1 young=3" },
   ["gossip:df6d0e3f3f539572"] = { text = "awakening=1 before=4 begin=3 make=7 me=8 necessary=5 preparations=6 protect=9 ritual=2" },
@@ -46,5 +47,4 @@ WFJ.Data.add("english", {
   ["gossip:dff95d62bc69e5d2"] = { text = "fitting=6 life=2 master=4 my=3 sacrifice=5 your=1" },
   ["gossip:dff971ea33b91653"] = { text = "i=3 magic=2 need=4 potent=1" },
   ["gossip:dffabc3924b2b31d"] = { text = "attack=1 destroy=4 unchecked=3" },
-  ["gossip:dffc89ab72c3c546"] = { text = "returned=2 totems=1" },
 })

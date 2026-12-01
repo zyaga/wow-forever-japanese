@@ -465,7 +465,6 @@ WFJ.Data.add("gloss", {
   [103463] = "目を向ける\tめをむける\tlook",
   [103464] = "目を向ける\tめをむける\tlook (turn eyes towards)",
   [103465] = "目を向ける\tめをむける\tlook (turn your eyes)",
-  [103466] = "目を向ける\tめをむける\tlookin' to",
   [103467] = "目を向ける\tめをむける\tshift our focus to",
   [103468] = "目を向ける\tめをむける\tturn attention to",
   [103469] = "目を向ける\tめをむける\tturned my eyes toward",

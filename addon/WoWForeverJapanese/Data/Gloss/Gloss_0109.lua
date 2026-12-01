@@ -531,7 +531,6 @@ WFJ.Data.add("gloss", {
   [109528] = "組み直す\tくみなおす\treassemble",
   [109529] = "組み直す\tくみなおす\treassembled",
   [109530] = "組み直す\tくみなおす\treassembling",
-  [109531] = "組み直す\tくみなおす\treconstructed",
   [109532] = "組み立て\tくみたて\tassembly",
   [109533] = "組み立てる\tくみたてる\tassemble",
   [109534] = "組み立てる\tくみたてる\tassembled",

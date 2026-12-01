@@ -15,6 +15,7 @@
 {"id": "7e38af6f71a16552", "field": "text", "en": "I am a treasure hunter in search of powerful artifacts. Give them to me and you will not be harmed.", "hash": "7e38af6f71a16552", "src": "vmangos@13b49dc"}
 {"id": "7e3fe2ba4487d1b0", "field": "text", "en": "%s belches out a disgusting Bile Slime!", "hash": "7e3fe2ba4487d1b0", "src": "vmangos@13b49dc"}
 {"id": "7e4522c484f31c81", "field": "text", "en": "I heard that, after the fireworks show, goblets will be brought to the tables.  Fine toasts we shall raise!", "hash": "7e4522c484f31c81", "src": "vmangos@13b49dc"}
+{"id": "7e453d328be5de5f", "field": "text", "en": "Ah, $N. It's good to see you. After all your help, you're a welcome guest in our halls.$B$BPlease, make yourself at home. Dalaran owes you at least that much.", "hash": "7e453d328be5de5f", "src": "collector@1.60.1.71037", "npcs": [276235]}
 {"id": "7e46bb6badc55b59", "field": "text", "en": "%s cheers!", "hash": "7e46bb6badc55b59", "src": "vmangos@13b49dc"}
 {"id": "7e4716e4447f5e8d", "field": "text", "en": "WHO DARES SUMMON LOKHOLAR?", "hash": "7e4716e4447f5e8d", "src": "vmangos@13b49dc"}
 {"id": "7e47bdff6ae31741", "field": "text", "en": "You'll want to learn from Zamja.  Head to Borstan's Firepit on the upper level of The Drag by taking the stairs on the left as you enter from the Valley of Strength.", "hash": "7e47bdff6ae31741", "src": "vmangos@13b49dc"}
@@ -25,6 +26,7 @@
 {"id": "7e6011ef27b57e5d", "field": "text", "en": "Feel the power of the Dark Iron Dwarves!", "hash": "7e6011ef27b57e5d", "src": "vmangos@13b49dc"}
 {"id": "7e680987ad9ca6ff", "field": "text", "en": "I am honored to share my knowledge with you, $n. See that you use it well.", "hash": "7e680987ad9ca6ff", "src": "vmangos@13b49dc"}
 {"id": "7e6896cf0a36ec99", "field": "text", "en": "ACHOO!", "hash": "7e6896cf0a36ec99", "src": "vmangos@13b49dc"}
+{"id": "7e71042d47ee195a", "field": "text", "en": "I have seen eternity!", "hash": "7e71042d47ee195a", "src": "collector@1.60.1.71139"}
 {"id": "7e76540e70080d26", "field": "text", "en": "They hand the corpses to me, I toss them in the pit.", "hash": "7e76540e70080d26", "src": "vmangos@13b49dc"}
 {"id": "7e792e4aa9897e95", "field": "text", "en": "You show some worth after all. Lysta summon a surprise for our young recruits.", "hash": "7e792e4aa9897e95", "src": "vmangos@13b49dc"}
 {"id": "7e7aa75fe890a604", "field": "text", "en": "Watch your step making the climb up the ridge. It can be quite treacherous.", "hash": "7e7aa75fe890a604", "src": "collector@1.60.1.70862"}

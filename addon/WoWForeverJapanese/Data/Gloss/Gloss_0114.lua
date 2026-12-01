@@ -800,7 +800,6 @@ WFJ.Data.add("gloss", {
   [114799] = "荒らす\tあらす\twas disturbed",
   [114800] = "荒らす\tあらす\twas infested (ravaged)",
   [114801] = "荒らす\tあらす\twas overrun (ravaged)",
-  [114802] = "荒らす\tあらす\twere infested (ravaged)",
   [114803] = "荒らす\tあらす\twon't let (you) ruin",
   [114804] = "荒れる\tあれる\t(been) wild",
   [114805] = "荒れる\tあれる\trough",

@@ -86,3 +86,12 @@ def test_a_creature_cached_twice_is_reported(fixture, tmp_path):
     path.write_bytes(buf[:24] + first + buf[24:])
     with pytest.raises(CreatureCacheError, match="creature 6119 is cached twice"):
         read_displays(path)
+
+
+def test_a_creature_with_many_looks_reads(root):
+    # two records cut from the Forever 1.60.1.71139 cache after its creature pass: Ashen Acolyte with 18 looks
+    # and Goblin Friend with 76, each list adding up to its stated total
+    build, displays = read_displays(root / "tests/fixtures/wdb-creature/creaturecache-71139.wdb")
+    assert build == 71139
+    assert len(displays[260422]) == 18
+    assert len(displays[229047]) == 76

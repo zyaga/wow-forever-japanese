@@ -12,7 +12,6 @@ WFJ.Data.add("english", {
   ["gossip:c831ef185946328b"] = { text = "city=5 halt=1 lockdown=6 order=2 restored=3" },
   ["gossip:c8341f87bd1a7647"] = { text = "power=2 summon=3 void=1 who=4" },
   ["gossip:c83421eee372e977"] = { text = "bad=12 cell=7 door=2 doors=2 haphazardly=10 just=4 locked=11 open=3 so=9 spell=5 this=1" },
-  ["gossip:c8358e3ef6331f46"] = { text = "charge=6 i=3 myself=4 stands=7 stead=10 trap=5 well=11 you=8" },
   ["gossip:c838607d71a1ad57"] = { text = "anymore=1 even=5 grave=3 peace=4" },
   ["gossip:c83dfbc641e7bce3"] = { text = "don't=2 please=1" },
   ["gossip:c840dda31e78cf1c"] = { text = "light=1 with=3 you=2" },
@@ -47,6 +46,7 @@ WFJ.Data.add("english", {
   ["gossip:c8e7347a73961a60"] = { text = "bluff=3 ears=5 everywhere=6 eyes=4 fun=21 ha=1 here=8 interest=26 just=14 know=16 over=25 party=24 pay=28 poor=2 putting=20 recruits=18 scrawny=12 stranger=13 this=11 time=29 weaker=17 with=27 you=10" },
   ["gossip:c8ea54a9a7b6d52e"] = { text = "begone=14 both=3 find=8 here=4 judgement=16 know=12 later=17 myself=18 now=13 safe=20 serious=1 together=5 us=2 what=10 your=15" },
   ["gossip:c8f47f457aa6eb58"] = { text = "and=25 artifact=10 available=22 come=1 exotic=9 far=7 found=12 future=26 hungry=16 lands=8 luck=18 lucky=13 one=14 recommend=24 refreshments=19 right=6 run=29 seek=27 thirsty=17 walk=28 wash=23 welcome=3 word=15 yourself=11" },
+  ["gossip:c8fc3caf6d755b21"] = { text = "able=2 find=8 know=6 please=1 when=3" },
   ["gossip:c8fc9407be25d4d8"] = { text = "another=3 bomb=1 buy=4 cleaner=2" },
   ["gossip:c8fd282844930669"] = { text = "find=6 huge=3 look=1 middle=2 tree=4 west=5" },
 })

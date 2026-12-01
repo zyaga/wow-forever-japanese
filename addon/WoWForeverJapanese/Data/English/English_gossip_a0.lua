@@ -15,6 +15,7 @@ WFJ.Data.add("english", {
   ["gossip:a03b334a3a149b46"] = { text = "ago=10 charm=13 disaster=21 done=26 dust=12 flew=4 fly=7 happy=41 huzzah=2 kick=38 knew=17 like=14 little=9 mount=35 really=6 saved=22 something=30 special=33 stables=3 thank=23 think=40 want=29 well=19 what=27 worked=15 yes=5 you=18" },
   ["gossip:a04184dd5d7b3ebb"] = { text = "capable=4 desire=8 enough=3 first=22 fulfilling=16 guide=24 hmm=1 hope=20 if=9 learn=7 long=15 nothing=13 path=17 seem=5 stand=11 steps=23 truly=6 way=10 well=2" },
   ["gossip:a044fb85be44cb8e"] = { text = "here's=1 list=3 my=2 stuff=5 usual=4" },
+  ["gossip:a04b96d3e37cc576"] = { text = "alone=3 breath=2 end=5 enemies=4 enough=6 his=1" },
   ["gossip:a04ece07b5a68841"] = { text = "but=18 carefree=14 days=15 displaced=10 families=7 home=5 homes=5 how=16 long=17 lost=8 our=4 roam=1 save=25 scattered=11 stand=24 stands=6 those=19 we=23" },
   ["gossip:a0528f04af1f8a18"] = { text = "controls=6 currently=5 far=2 north=3 road=1" },
   ["gossip:a056da986371dfb0"] = { text = "able=11 barrier=7 close=10 defenses=3 dragon=13 enough=9 forces=2 my=1 overcome=4 place=8 precious=6 your=5" },

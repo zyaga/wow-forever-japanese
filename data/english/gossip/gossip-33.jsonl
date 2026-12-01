@@ -38,6 +38,7 @@
 {"id": "339bd1324a2d0303", "field": "text", "en": "The fish is exquisite, Jessica.", "hash": "339bd1324a2d0303", "src": "vmangos@13b49dc"}
 {"id": "33aad5e6a20c50ce", "field": "text", "en": "The Council of Duskwood must take action.  Evil lingers in the air.", "hash": "33aad5e6a20c50ce", "src": "vmangos@13b49dc"}
 {"id": "33ab2c82af0f9a56", "field": "text", "en": "%s tosses fitfully in troubled sleep.", "hash": "33ab2c82af0f9a56", "src": "vmangos@13b49dc"}
+{"id": "33ab9997b3092ae3", "field": "text", "en": "Ishnu-alah, traveler, and welcome to Nighthaven.$B$BWould you like to browse my selection of fine dresses?", "hash": "33ab9997b3092ae3", "src": "collector@1.60.1.71037", "npcs": [4184]}
 {"id": "33aca3db81161a47", "field": "text", "en": "I guess your first exercise is going to be to mine your way down to the Undercity.  Heh, get it?  Mine... nevermind.  To get to the Undercity go to the rear of the Ruins of Lordaeron south of Brill, and take the elevator down.  Ask one of the Undercity Guardians there for further assistance.", "hash": "33aca3db81161a47", "src": "vmangos@13b49dc"}
 {"id": "33b2019434d59be4", "field": "text", "en": "Time to bash!", "hash": "33b2019434d59be4", "src": "vmangos@13b49dc"}
 {"id": "33b2ccf80a4f2820", "field": "text", "en": "Let's start a new battle, and beat the Horde this time!", "hash": "33b2ccf80a4f2820", "src": "vmangos@13b49dc"}

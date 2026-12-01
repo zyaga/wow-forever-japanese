@@ -16,6 +16,7 @@ WFJ.Data.add("english", {
   ["gossip:6627ff465d91cdbf"] = { text = "he=3 him=1 name=2 with=4" },
   ["gossip:66306e06def4f901"] = { text = "happening=2 look=3 what=1" },
   ["gossip:6641e5b5db2a4c78"] = { text = "druids=2 other=1 tend=3" },
+  ["gossip:6648704b647ba6e8"] = { text = "ahead=5 go=6 grateful=11 here=2 inform=9 moment=3 rescue=8 rest=4 sure=10" },
   ["gossip:665b05720ec29e2e"] = { text = "aside=11 becoming=4 bickering=10 cult=1 hope=15 join=18 major=2 problem=3 protect=14 seem=9 stop=6 us=13 work=12" },
   ["gossip:6664313dd507885a"] = { text = "across=8 board=5 carry=3 dock=2 find=13 head=16 journeys=21 northern=1 onwards=10 passage=12 sail=17 ship=4 southern=6 western=14" },
   ["gossip:66677624f2ce9454"] = { text = "behind=2 conversation=5 cultists'=4 listen=6 wardrobe=1" },

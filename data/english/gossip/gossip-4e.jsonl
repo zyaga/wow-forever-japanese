@@ -10,6 +10,7 @@
 {"id": "4e34684cde53714f", "field": "text", "en": "Praise be to Egan!", "hash": "4e34684cde53714f", "src": "vmangos@13b49dc"}
 {"id": "4e3bb93a6c74f863", "field": "text", "en": "We need adventurers to assist us, $n. Will you help?", "hash": "4e3bb93a6c74f863", "src": "vmangos@13b49dc"}
 {"id": "4e4f86b7669c3cee", "field": "text", "en": "The Hunter Trainer's name is Thotar.  Seek him out inside the burrow on the southwest corner of Razor Hill.", "hash": "4e4f86b7669c3cee", "src": "vmangos@13b49dc"}
+{"id": "4e5917d35c508f7c", "field": "text", "en": "Who says Orcs aren't smart? It takes a lot of brains to be an engineer!", "hash": "4e5917d35c508f7c", "src": "collector@1.60.1.70938", "npcs": [2857]}
 {"id": "4e5d3804b8530835", "field": "text", "en": "Darianna shows promise, but she is so full of energy that it is hard for her to stay still and listen. With her strength and agility, I fear it won't be long before she is called to fight. We must teach her quickly.", "hash": "4e5d3804b8530835", "src": "vmangos@13b49dc"}
 {"id": "4e5e67ddfa4e8762", "field": "text", "en": "Time to join us, $c.", "hash": "4e5e67ddfa4e8762", "src": "vmangos@13b49dc"}
 {"id": "4e6d648598cd04a8", "field": "text", "en": "Bank of Ironforge", "hash": "4e6d648598cd04a8", "src": "vmangos@13b49dc"}

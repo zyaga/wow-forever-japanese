@@ -149,7 +149,6 @@ WFJ.Data.add("gloss", {
   [84147] = "握る\tにぎる\thold (grip)",
   [84148] = "握る\tにぎる\tholding",
   [84149] = "握る\tにぎる\tholds",
-  [84150] = "握る\tにぎる\tin (your hand) (gripping)",
   [84151] = "握る\tにぎる\tis clutched",
   [84152] = "握る\tにぎる\tkeep from grasping",
   [84153] = "握る\tにぎる\ttake (grip)",

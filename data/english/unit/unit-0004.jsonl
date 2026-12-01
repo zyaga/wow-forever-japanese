@@ -32,6 +32,7 @@
 {"id": 4488, "field": "name", "en": "Parqual Fintallas", "hash": "52a51a4eb2f8b822", "src": "collector@1.60.1.70959"}
 {"id": 4489, "field": "name", "en": "Braug Dimspirit", "hash": "66cf6934d3c8cf1e", "src": "collector@1.60.1.70959"}
 {"id": 4495, "field": "name", "en": "Gnome Pit Boss", "hash": "5fa3eacc76d5e340", "src": "collector@1.60.1.70888"}
+{"id": 4498, "field": "name", "en": "Maurin Bonesplitter", "hash": "3f9fc6ac0f04024f", "src": "collector@1.60.1.71037"}
 {"id": 4503, "field": "name", "en": "Mudcrush Durtfeet", "hash": "f75ea88d22a856fa", "src": "collector@1.60.1.70888"}
 {"id": 4521, "field": "name", "en": "Treshala Fallowbrook", "hash": "18abb67dd6c9e19f", "src": "collector@1.60.1.70938"}
 {"id": 4551, "field": "name", "en": "Michael Garrett", "hash": "30ec3f6acecb039b", "src": "collector@1.60.1.70790"}
@@ -43,6 +44,7 @@
 {"id": 4618, "field": "name", "en": "Martek the Exiled", "hash": "8475249c143c40b8", "src": "collector@1.60.1.70862"}
 {"id": 4629, "field": "name", "en": "Trackmaster Zherin", "hash": "745c6c20c4861306", "src": "collector@1.60.1.70888"}
 {"id": 4630, "field": "name", "en": "Pozzik", "hash": "4642d38b6a9a1499", "src": "collector@1.60.1.70888"}
+{"id": 4631, "field": "name", "en": "Wharfmaster Lozgil", "hash": "ea982288e2c06d0d", "src": "collector@1.60.1.71037"}
 {"id": 4706, "field": "name", "en": "Razzeric", "hash": "024d3fb5afacbf0e", "src": "collector@1.60.1.70862"}
 {"id": 4708, "field": "name", "en": "Shreev", "hash": "bcd7cb99882fe7e7", "src": "collector@1.60.1.70888"}
 {"id": 4709, "field": "name", "en": "Zamek", "hash": "38ee3f42a395b515", "src": "collector@1.60.1.70862"}
@@ -54,8 +56,10 @@
 {"id": 4786, "field": "name", "en": "Dawnwatcher Shaedlass", "hash": "db237a3468636971", "src": "collector@1.60.1.70862"}
 {"id": 4791, "field": "name", "en": "Nazeer Bloodpike", "hash": "fd248f7b20a86707", "src": "collector@1.60.1.70938"}
 {"id": 4792, "field": "name", "en": "\"Swamp Eye\" Jarl", "hash": "fbda46d3644f7e9d", "src": "collector@1.60.1.70888"}
+{"id": 4794, "field": "name", "en": "Morgan Stern", "hash": "9691be75a37cf40d", "src": "collector@1.60.1.71037"}
 {"id": 4877, "field": "name", "en": "Jandia", "hash": "69c7af445857dc8c", "src": "collector@1.60.1.70938"}
 {"id": 4880, "field": "name", "en": "\"Stinky\" Ignatz", "hash": "88f11bd947626c41", "src": "collector@1.60.1.70959"}
+{"id": 4883, "field": "name", "en": "Krak", "hash": "0a2ac879320ebf2e", "src": "collector@1.60.1.71037"}
 {"id": 4921, "field": "name", "en": "Guard Byron", "hash": "6eddad66e45c56a5", "src": "collector@1.60.1.70888"}
 {"id": 4926, "field": "name", "en": "Krog", "hash": "0a2acf9f32107d78", "src": "collector@1.60.1.70938"}
 {"id": 4941, "field": "name", "en": "Caz Twosprocket", "hash": "2936807d7b5a0ce8", "src": "collector@1.60.1.70888"}

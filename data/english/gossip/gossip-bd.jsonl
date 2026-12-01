@@ -5,6 +5,7 @@
 {"id": "bd27ad5f391ee9e3", "field": "text", "en": "If you ask me, the best part about fishing is its slow pace.  It gives one time to think, to reflect on past events and to plan for future ones.$B$BOh, and it's also a great excuse to drink.  Heavily.", "hash": "bd27ad5f391ee9e3", "src": "vmangos@13b49dc"}
 {"id": "bd2cfa8479bf8a8c", "field": "text", "en": "I want to buy another stink bomb!", "hash": "bd2cfa8479bf8a8c", "src": "vmangos@13b49dc"}
 {"id": "bd2e13f7403af080", "field": "text", "en": "You seek someone who cares for animals?  Then you should look for Seriadne outside the Inn in Dolanaar.  She is the one that you seek.", "hash": "bd2e13f7403af080", "src": "vmangos@13b49dc"}
+{"id": "bd3c22c3f8d84728", "field": "text", "en": "Ah, are you looking perhaps to change your markings, or prepare for a hunt? There is no better place.$B$BYou will find the barber in the Tradesman's Terrace, near the auction house.", "hash": "bd3c22c3f8d84728", "src": "collector@1.60.1.71037", "npcs": [4262]}
 {"id": "bd46e33987a797bd", "field": "text", "en": "I can not train you. You need to talk to your class trainer.", "hash": "bd46e33987a797bd", "src": "vmangos@13b49dc"}
 {"id": "bd4a8c1d1c0c2956", "field": "text", "en": "%s Takes a Deep Beath", "hash": "bd4a8c1d1c0c2956", "src": "vmangos@13b49dc"}
 {"id": "bd56adb0f660095d", "field": "text", "en": "My life means nothing!  Our sacred task is all!", "hash": "bd56adb0f660095d", "src": "vmangos@13b49dc"}

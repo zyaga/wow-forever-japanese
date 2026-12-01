@@ -900,7 +900,6 @@ WFJ.Data.add("gloss", {
   [38903] = "久しぶり\tひさしぶり\tlong time (no see)",
   [38904] = "久しぶり\tひさしぶり\tsome time (long time no see)",
   [38905] = "久しぶり\tひさしぶり\tsome time (long while)",
-  [38906] = "久しぶり\tひさしぶり\tsome time since",
   [38907] = "乏しい\tとぼしい\tare running low",
   [38908] = "乏しい\tとぼしい\tlittle (scant)",
   [38909] = "乏しい\tとぼしい\tlow (scarce)",

@@ -28,6 +28,7 @@
 {"id": "59810b7792a2dc46", "field": "text", "en": "Are you a student of the medical sciences?", "hash": "59810b7792a2dc46", "src": "vmangos@13b49dc"}
 {"id": "598625864ffdcea7", "field": "text", "en": "Ras Frostwhat? Who is that?", "hash": "598625864ffdcea7", "src": "vmangos@13b49dc"}
 {"id": "598ab44a6e827f9b", "field": "text", "en": "The Frostwolf Relief Hut was taken by the Horde!", "hash": "598ab44a6e827f9b", "src": "vmangos@13b49dc"}
+{"id": "598ba850b545006e", "field": "text", "en": "May I have the globe I brought you? I believe it can help me with something relating to the Highborne in the area.", "hash": "598ba850b545006e", "src": "collector@1.60.1.70959", "npcs": [12736]}
 {"id": "599379901fa08888", "field": "text", "en": "I thank the Light for this blessing. May it be used for justice and to defend all good creatures.", "hash": "599379901fa08888", "src": "vmangos@13b49dc"}
 {"id": "59962272ec22cd17", "field": "text", "en": "I'm afraid that the blade which you hold in your hands is beyond saving. The hatred runs too deep. But do not lose hope, $c. Where one chapter has ended, a new one begins.$B$BFind his son - a more devout and pious man you may never meet. It is rumored that he is able to build the Ashbringer anew, without requiring the old, tainted blade.", "hash": "59962272ec22cd17", "src": "vmangos@13b49dc"}
 {"id": "599bcfdc037e4c94", "field": "text", "en": "Hey Fizzer, I ever tell you the time I was riding through the canals and some goblins in shredder suits tried to ambush me?", "hash": "599bcfdc037e4c94", "src": "vmangos@13b49dc"}

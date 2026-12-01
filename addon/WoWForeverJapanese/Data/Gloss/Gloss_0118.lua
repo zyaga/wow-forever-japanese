@@ -33,7 +33,6 @@ WFJ.Data.add("gloss", {
   [118030] = "見つかる\tみつかる\tdid (you) find",
   [118031] = "見つかる\tみつかる\tdid (you) find (was found)",
   [118032] = "見つかる\tみつかる\tdid (you) find (were found)",
-  [118033] = "見つかる\tみつかる\tdid (you) manage to find",
   [118034] = "見つかる\tみつかる\tdid you find",
   [118035] = "見つかる\tみつかる\tdid you find (was found)",
   [118036] = "見つかる\tみつかる\tdid you find (was it found)",

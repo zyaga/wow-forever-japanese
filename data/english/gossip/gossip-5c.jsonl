@@ -17,6 +17,7 @@
 {"id": "5c6da2001668cbbf", "field": "text", "en": "I shall take great pleasure in taking this poor wretch's life!  It's not too late, she needn't suffer in vain.  Turn back and her death shall be merciful!", "hash": "5c6da2001668cbbf", "src": "vmangos@13b49dc"}
 {"id": "5c6f688c42ade84c", "field": "text", "en": "Yet? Yet what??", "hash": "5c6f688c42ade84c", "src": "vmangos@13b49dc"}
 {"id": "5c738ebfc71c1a28", "field": "text", "en": "Let me try! You too stupid!", "hash": "5c738ebfc71c1a28", "src": "vmangos@13b49dc"}
+{"id": "5c76f2b0a1b91956", "field": "text", "en": "Interesting. I was just musing about how few distractions there are around here. $N, your timing is impeccable!", "hash": "5c76f2b0a1b91956", "src": "collector@1.60.1.70959", "npcs": [259585]}
 {"id": "5c7f28b1d408b240", "field": "text", "en": "What if we used three focuses in Tyrean pattern? That should solve it.", "hash": "5c7f28b1d408b240", "src": "vmangos@13b49dc"}
 {"id": "5c804a792ecdc88f", "field": "text", "en": "Happy Hallow's End!  Do you like my mask?  Very scary!", "hash": "5c804a792ecdc88f", "src": "vmangos@13b49dc"}
 {"id": "5c885eed0ec0db01", "field": "text", "en": "The Iceblood Tower protects the Iceblood Garrison from the southeast.$B$BIt is controlled by the Alliance.", "hash": "5c885eed0ec0db01", "src": "vmangos@13b49dc"}
@@ -29,6 +30,7 @@
 {"id": "5cb2c03ae8d2d095", "field": "text", "en": "Welcome to the Farstrider Lodge, $n!", "hash": "5cb2c03ae8d2d095", "src": "vmangos@13b49dc"}
 {"id": "5cb36dfc8bf96399", "field": "text", "en": "Good night, gents. Sleep well.", "hash": "5cb36dfc8bf96399", "src": "vmangos@13b49dc"}
 {"id": "5cb73eac68008573", "field": "text", "en": "It... It is over, Lord Staghelm. We are victorious. Albeit the cost for this victory was great.", "hash": "5cb73eac68008573", "src": "vmangos@13b49dc"}
+{"id": "5cc04b9e545651af", "field": "text", "en": "What did I just eat?", "hash": "5cc04b9e545651af", "src": "collector@1.60.1.71037"}
 {"id": "5cc2d9e1bd040315", "field": "text", "en": "Your errand must mean much, $c, to draw you so deep into the marsh...", "hash": "5cc2d9e1bd040315", "src": "vmangos@13b49dc"}
 {"id": "5cc4b3e5168bc593", "field": "text", "en": "I do not enjoy conversation.", "hash": "5cc4b3e5168bc593", "src": "vmangos@13b49dc"}
 {"id": "5cc6dd5765352abf", "field": "text", "en": "Captain is dead.", "hash": "5cc6dd5765352abf", "src": "vmangos@13b49dc"}

@@ -795,6 +795,7 @@ WFJ.Data.add("english", {
   ["ui:COMPAT_SETTING_CMDLIST_MULTITHREADING"] = { text = "multithreaded=1" },
   ["ui:COMPAT_SETTING_DEVICE_MULTITHREADING"] = { text = "async=1" },
   ["ui:COMPAT_SETTING_OPTIONAL_GPU_FEATURES"] = { text = "optional=1" },
+  ["ui:COMPLAINT_ADDED"] = { text = "complaint=1" },
   ["ui:COMPLETE"] = { text = "complete=1" },
   ["ui:COMPLETE_QUEST"] = { text = "complete=2" },
   ["ui:COMPUTE_EFFECTS"] = { text = "compute=1" },

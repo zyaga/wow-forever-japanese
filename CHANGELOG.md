@@ -13,6 +13,15 @@ an old setting stops working). A release moves those lines under its version num
 - With Japanese names on, names also show in Japanese on Ellesmere UI's nameplates, and should on other addons that draw their own nameplates: a creature's name and its title ("<Guild Master>"), with the level and colours the other addon writes around them kept. Ellesmere UI's target, focus, target-of-target and boss frames show the name in Japanese too. Players' and pets' names stay as they are, and holding the reveal key shows the English. A name the other addon shortens itself (initials, the first word) stays English.
 - With Ellesmere UI, choosing Japanese names turns on its Show Friendly NPC Nameplates once, so friendly NPCs get a nameplate and their names over their heads are Japanese. Turn it off again in Ellesmere UI's nameplate options (`/eui`) and it stays off; choosing English names puts your old setting back. With another nameplate addon, turn on that addon's friendly NPC nameplates if names over friendly NPCs stay English.
 
+## 0.16.0 - 2026-12-01
+
+### Added
+- Japanese for what Forever 1.60.1.71139 added and for what players sent with the English Collector in 37 sends: 171 NPC lines, 264 quest progress and turn-in texts, new quest titles with their objectives and descriptions (with word cards), and item and spell tooltips.
+- More game messages in chat are in Japanese: the `/help` lines, the `/who` results and total, "You are now Friendly with …", your pet starting to eat, and the line after you send a report. Three lines found earlier (another player's pet eating or being dismissed, a guild news kill) now show their Japanese in chat too.
+
+### Changed
+- Quest texts and item and spell tooltips the game reworded on 1.60.1.71139 follow the new wording. Old hand-written tooltip lines that described a stat an item no longer has are gone: those items show their own text, in Japanese where it is written.
+
 ## 0.15.1 - 2026-11-28
 
 ### Fixed

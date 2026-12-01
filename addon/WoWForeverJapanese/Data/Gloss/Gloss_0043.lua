@@ -374,7 +374,6 @@ WFJ.Data.add("gloss", {
   [43372] = "何本か\tなんぼんか\tsome bottles",
   [43373] = "何杯\tなんばい\ta few (drinks) (several cups)",
   [43374] = "何杯\tなんばい\ta few (how many glasses)",
-  [43375] = "何杯\tなんばい\ta few mugs (several cups)",
   [43376] = "何杯か\tなんばいか\ta couple (some cups)",
   [43377] = "何杯か\tなんばいか\ta few (drinks)",
   [43378] = "何杯か\tなんばいか\ta few (glasses)",

@@ -29,13 +29,13 @@ or Japanese)
 
 | | In Japanese |
 |---|---|
-| Quests | 5,850 |
-| NPC dialogue lines | 11,872 |
+| Quests | 5,856 |
+| NPC dialogue lines | 12,043 |
 | Book pages | 923 |
 | Letter pages | 209 |
-| Item tooltips | 11,259 |
-| Spell tooltips | 20,360 |
-| UI | 16,232 |
+| Item tooltips | 11,237 |
+| Spell tooltips | 20,366 |
+| UI | 16,255 |
 
 ## Install
 
@@ -344,13 +344,13 @@ Discord: [foreverjapanese.com/discord](https://foreverjapanese.com/discord)（�
 
 | | 日本語化済み |
 |---|---|
-| クエスト | 5,850 |
-| NPC の会話 | 11,872 行 |
+| クエスト | 5,856 |
+| NPC の会話 | 12,043 行 |
 | 本 | 923 ページ |
 | 手紙 | 209 ページ |
-| アイテムのツールチップ | 11,259 |
-| 呪文のツールチップ | 20,360 |
-| UI | 16,232 |
+| アイテムのツールチップ | 11,237 |
+| 呪文のツールチップ | 20,366 |
+| UI | 16,255 |
 
 ### インストール
 

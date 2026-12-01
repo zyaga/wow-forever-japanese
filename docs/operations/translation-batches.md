@@ -452,6 +452,64 @@ display id. The new lines were drafted with their word lists; three turn-in text
 merge had dropped were drafted again. A creature pass in game answered 428 of 428 NPCs the voice had no model for;
 their displays, races and sexes come from the client's creature cache.
 
+### 1.60.1.71037 → 1.60.1.71139, with thirty-seven players' sends (2026-11-30)
+
+Read from the caches the client saved at its exit on 2026-11-29, after the WFJScan sweep and its slow recheck
+(finished 2026-11-26) and the creature pass. The tables were extracted with that exit's hotfix cache.
+
+Quest cache: 5,714 records, read with 71037's layout and pinned again for 71139 (four records carry 96 after their
+string lengths); 23 quest ids it holds that 71037's cache did not (820, 988, 5521, 6003, 7508, 8379, 8381, 8382, 8869,
+9007 to 9014, 9031, 96601, 96915, 97267, 98917, 100282), and 36 that 71037's held and this build did not answer (534,
+612, 856, 1662 to 1664, 3023, 3401, 3404, 3405, 3581, 5520, 5523, 5686, 5687, 5691 to 5693, 5704 to 5706, 8484, 8999
+to 9002, 9004 to 9006, 9362, 82060, 82081, 84550, 93173, 93733, 96020); their English stays at the build that last
+answered them. Client tables: the wago.tools cross-check finds no value that differs; the rows wago has and ours lacks
+are the encrypted sections again (ItemSparse 26, Spell and SpellName 356, ItemEffect 24, QuestV2 12, GlobalStrings 1,
+SpellItemEnchantment 1); QuestV2's highest id 99,670. The UI extract: 9 files differ from 71037 (the mail window
+enables Cash on Delivery in a nested check, controller support on the world map footer and the PvP ready dialog, the
+profession recipe list's craftable count, the shop's product cards, the character copy and account reactivation
+screens); none moves a window the addon hooks and none adds text. The creature cache: 15,588 records, a new layout
+pinned for 71139 (two creatures carry 18 and 76 looks, so a creature may now hold up to 128). Served text: no new
+column. Client-table rows: 67 new NPC lines (shipped by the gossip surface) and two achievement criteria the
+developers use.
+
+The import order of 70888 (`make import-shared-english`, `make import-client CLIENT=forever`, `make import-served`):
+no line fell back to Classic Era's English.
+
+The English Collector: the maintainer's file and thirty-seven players' sends, issues #201 to #206, #208, #210 to
+#214, #221, #224, #226 to #231, #233, #234, #236, #237, #239 to #243, #245 and #247 to #253. Against main, English
+added: 172 NPC lines, 291 quest texts (266 from the sends, 13 from the quest cache, 12 from pfQuest), 2 objectives, 29
+item and 23 spell tooltips, 23 interface lines and 213 creature names; changed: 25 quest texts, 5 item and 14 spell
+tooltips and 1 interface line. No send was rejected. 1,603 quest NPC records were added (who speaks a quest line).
+
+The sends named 22 interface strings the game wrote into chat untranslated (the `/help` lines, the `/who` results, a
+reputation standing reached, a pet fed, a report sent). Each is listed in `pipeline/ui_keys.txt`; the ones with
+values (`FEEDPET_LOG_*`, `FACTION_STANDING_CHANGED*`, `WHO_LIST_FORMAT`, `WHO_LIST_GUILD_FORMAT`, `WHO_NUM_RESULTS`)
+joined `UIStrings.CHAT_FAMILIES` with their argument kinds, and so did the three found in the 71037 round that had
+been listed but never matched in chat (`FEEDPET_LOG_THIRDPERSON`, `SPELLDISMISSPETOTHER`, `GUILD_NEWS_FORMAT2`).
+`tests/python/test_ui_keys_seen_in_chat.py` now fails while a listed chat string that takes values is in no chat
+family.
+
+What was drafted (`draft-r71139-q-sg12` and `-qrd-` for quest text, `-npc-` for NPC lines, `-tip-`, `-tiprd-` and
+`-rev-` for tooltips, `-ui-` for interface lines): 171 NPC lines, 107 progress and 157 turn-in texts, 6 quest titles
+with 5 objectives and 5 descriptions, 2 objectives, 11 item and 10 spell tooltips and 23 interface lines, each with
+its word list; and redrafts of 18 progress and turn-in texts (five of them because a send replaced their English), 6 item and 17 spell tooltips and 1 interface line whose
+English changed. Ordinary "warriors" (fighters, not the class) on four turn-ins are 戦士, each with a not-names line.
+
+The stale review of the 56 hand-written lines whose English moved (3 from this build, 53 left stale by earlier
+builds): 4 kept (quests 2951, 5921, 5929, 6621), 5 corrected (items 12548, 17772, 18500; quests 153 and 8229), 47
+ruled `reject`. Of those 47, 33 items have no description on Forever any more and now ship nothing; the other 14
+describe another stat and were redrafted (`-rev-`), each machine winner with an accept ruling. Five earlier accept
+rulings (items 5525 to 5527 and 16766, spell 24858) moved to their redrafts.
+
+Left English, with the reason: two NPC lines written wholly in an in-game language (one already listed, the other added to `pipeline/gossip_left_english.txt`), ten
+book pages that hold only a picture and a memorial page of a name and two years (nothing to translate); tooltip lines
+`cut` drops (an included spell the client has no text for, more than 16 variants, `$@auracaster`), listed on the
+coverage page.
+
+Names: 18 new name words spelled. Voice: speakers matched to the newest Spoken, and the 37 new speakers and 4 that gained a race on this build given an age (82 creatures with no known race or gender stay silent); the 417 voice
+files the round changed or added were remade in the same change, 34 of them for lines whose speaker DonData's newest
+quest files name (8 new speakers profiled, one of them with a known race and so a voice), and nothing is owed.
+
 ### 1.60.1.70959 → 1.60.1.71037, with five players' sends (2026-11-22)
 
 Read from the caches the client saved at its exit on 2026-11-22, after the WFJScan sweep and its slow recheck. The

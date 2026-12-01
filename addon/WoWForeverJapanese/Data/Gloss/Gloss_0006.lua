@@ -790,7 +790,6 @@ WFJ.Data.add("gloss", {
   [6791] = "からして\tからして\tbased on",
   [6792] = "からすると\tからすると\tbased on",
   [6793] = "からすると\tからすると\tby (judging from)",
-  [6794] = "からすると\tからすると\tfor (judging by)",
   [6795] = "からすると\tからすると\tfrom",
   [6796] = "からすると\tからすると\tfrom (judging by)",
   [6797] = "からすると\tからすると\tfrom (judging from)",

@@ -130,7 +130,6 @@ WFJ.Data.add("gloss", {
   [77127] = "戦う\tたたかう\tbattle (fight)",
   [77128] = "戦う\tたたかう\tbattle against",
   [77129] = "戦う\tたたかう\tbattled",
-  [77130] = "戦う\tたたかう\tbattled (fight)",
   [77131] = "戦う\tたたかう\tbattled (were fighting)",
   [77132] = "戦う\tたたかう\tbattled; fought",
   [77133] = "戦う\tたたかう\tbattles",

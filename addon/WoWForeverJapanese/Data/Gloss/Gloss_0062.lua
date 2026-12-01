@@ -415,7 +415,6 @@ WFJ.Data.add("gloss", {
   [62415] = "大事\tだいじ\timportant (you need to know)",
   [62416] = "大事\tだいじ\timportantly (important)",
   [62417] = "大事\tだいじ\tmatters (important)",
-  [62418] = "大事\tだいじ\tnot least (important)",
   [62419] = "大事\tだいじ\tof importance",
   [62420] = "大事\tだいじ\tprecious",
   [62421] = "大事\tだいじ\tprecious (important)",

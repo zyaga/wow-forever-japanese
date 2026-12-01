@@ -31,6 +31,7 @@ WFJ.Data.add("gossip", {
   ["b26678fe3a7a13c3"] = { "Skinningだって？お前が皮を剥げそうなのは自分の膝くらいのものだ！ハッ！Balthus Stoneflayerに会いに行くといい。動物の皮の正しい剥ぎ方を教えてくれる。奴はThe Great Forgeの北側にあるFinespindle's Leather Goodsにいる。", "." },
   ["b26ce58a29567893"] = { "さてと、ギルドを作るには書類が必要でな、Jondor Steelbrowがその手続きを始める手助けをしてくれる。始める準備ができたら、Ironforge Visitor's Centerにいる彼を訪ねるといい。", "." },
   ["b274d66176cdc9f3"] = { "Echo Islesに何の用だ、{class}？", "." },
+  ["b277581a8bb2d4a3"] = { "ごきげんよう、迷える者よ！私はChurch of the Holy Lightの名において来ました。", "." },
   ["b27a12ca5eac02a2"] = { "逃げ道はない。", "." },
   ["b27b004e0924c762"] = { "石の中から微かな囁きが聞こえる……\n\nごきげんよう、小さき者よ。テンプル騎士に伝える知らせはあるか？", "." },
   ["b280f0fca835d403"] = { "Rogues' QuarterがScourgeに襲われている！助けてくれ！", "." },

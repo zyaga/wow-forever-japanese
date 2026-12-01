@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:f3064ca7d7baf46d"] = { text = "dead=1" },
   ["gossip:f307b115424e88c1"] = { text = "forest=1 here=6 presence=3 so=10 told=4 why=5 your=2" },
+  ["gossip:f30c3b17b713467f"] = { text = "believe=12 bow=2 bumped=10 couldn't=21 even=17 issue=5 name=19 nothing=16 once=7 particular=13 peculiar=23 place=20 pretty=3 said=22 seems=6 standard=4 stood=14 this=1 twice=8" },
   ["gossip:f3142bcd242ba0fe"] = { text = "feel=2 power=1 time=4" },
   ["gossip:f31a2ab2697a03fa"] = { text = "children=1 master=2 once=4 protect=3 rise=5" },
   ["gossip:f31ca8128d4d928d"] = { text = "clutch=2 insolence=7 lure=4 me=3 my=1 pay=8 seek=5 your=6" },
@@ -31,6 +32,7 @@ WFJ.Data.add("english", {
   ["gossip:f39e9704e3e2a096"] = { text = "offering=1 ritual=2 uses=3" },
   ["gossip:f3a8a795ce9dad33"] = { text = "job=7 stuff=5 thinking=3 this=4 wait=1 what=2" },
   ["gossip:f3adb522cc558157"] = { text = "all=5 collecting=3 done=6 everything=14 final=10 gathering=7 heya=1 know=2 preparations=11 ship=15 then=13 wait=8 war=16 while=9" },
+  ["gossip:f3ae21be2a103326"] = { text = "good=9 home=12 hunter=10 know=16 land=7 like=15 look=5 own=13 plains=4 prey=11 stay=3 take=8" },
   ["gossip:f3b2b7fe89458036"] = { text = "accomplishment=9 animals=26 attacked=27 believe=5 clanging=39 course=28 day=2 feels=14 filthy=25 grunts=37 he=11 hear=36 kidding=17 middle=21 monumental=8 orcs=29 ornery=4 particularly=3 rushed=34 steel=38 talking=30 telling=15 that=1 they=33 well=16 when=23" },
   ["gossip:f3b2d3b0045b3a44"] = { text = "abilities=8 ability=8 again=43 came=21 choices=49 days=14 free=39 great=2 here=29 i=1 informing=25 learned=6 learning=6 leave=44 mage=5 make=48 me=17 memory=12 mind=11 my=22 night=16 now=26 once=46 only=31 perfecting=28 pertains=10 power=3 required=24 retention=9 services=23 short=32 soon=41 spent=15 stuck=50 studies=13 studying=13 talents=38 that=35 time=33 voices=20 will=51 you=45 your=37" },
   ["gossip:f3b83033829912ce"] = { text = "calculations=2 correct=3 my=1 obsolete=6 soon=5 wheel=4" },

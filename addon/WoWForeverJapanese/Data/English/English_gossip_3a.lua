@@ -21,6 +21,7 @@ WFJ.Data.add("english", {
   ["gossip:3a6077ad29cd845f"] = { text = "afterward=12 anyone=23 armed=17 astounding=3 combat=19 dummy=14 end=7 felt=16 him=5 hours=6 practice=10 simply=2 sorry=15 stamina=1 suited=22 techniques=9 think=24 train=20 watching=11 weapon=8" },
   ["gossip:3a6b119242748e4d"] = { text = "intrusion=5 now=2 pay=7 puny=3 worms=4" },
   ["gossip:3a6ca1bf81cf18ec"] = { text = "battle=1 begun=2" },
+  ["gossip:3a7cb0832aa0ef7a"] = { text = "brothers=2 kill=4 now=1" },
   ["gossip:3a7e847ff4f2e004"] = { text = "back=6 once=3 report=5 soldier=2" },
   ["gossip:3a88434a6a6a3751"] = { text = "feed=4 himself=3 souls=2 your=1" },
   ["gossip:3a89125f5f1c0876"] = { text = "again=14 before=4 contraption=3 designed=19 heralding=10 items=13 looking=1 machine=12 make=17 name=9 new=16 plaque=7 seems=20 shiny=15 simple=6 stands=5" },

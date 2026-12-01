@@ -36,6 +36,7 @@ WFJ.Data.add("english", {
   ["ui:WHO_FRAME_TOTAL_TEMPLATE"] = { text = "people=2" },
   ["ui:WHO_LIST_LEVEL_TOOLTIP"] = { text = "level=1" },
   ["ui:WHO_LIST_SEARCH_INSTRUCTIONS"] = { text = "search=4" },
+  ["ui:WHO_NUM_RESULTS"] = { text = "player=2 players=2 total=1" },
   ["ui:WHO_PARTY_BUTTON_TOOLTIP"] = { text = "invite=2" },
   ["ui:WHO_SORT_ASCENDING_LABEL"] = { text = "ascending=1" },
   ["ui:WHO_SORT_DESCENDING_LABEL"] = { text = "descending=1" },

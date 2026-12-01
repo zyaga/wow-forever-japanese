@@ -33,6 +33,7 @@ WFJ.Data.add("english", {
   ["gossip:b67e9b03805d87af"] = { text = "assistance=11 attack=1 communications=9 establishing=5 fly=7 forces=23 ground=22 killing=24 necropolises=8 only=17 other=10 overhead=6 places=2 points=4 receiving=12 root=16 small=3 surround=21 tell=14 them=15 way=18 we=13" },
   ["gossip:b68491d4fce35f98"] = { text = "end=3 our=1 suffering=2" },
   ["gossip:b686a7e4833a3756"] = { text = "detonator=1 get=2 normal=3 one=4 simply=5 won't=6" },
+  ["gossip:b689ef4763517e82"] = { text = "allies=10 change=18 checking=20 disbursement=11 few=14 friends=9 greetings=1 i=2 items=13 logistics=4 manage=5 often=19 present=7 stock=16 suggest=22 supply=3 time=17 useful=12" },
   ["gossip:b6955ea75d11017d"] = { text = "get=1 monster=2" },
   ["gossip:b695ffafa64ff0b3"] = { text = "dry=4 find=11 head=8 hides=3 one=10 see=12 skinners=1 take=6 there=7 usually=2" },
   ["gossip:b696c3d3f3f2f884"] = { text = "aid=5 allies=3 fail=8 group=4 ready=2 sure=1 surely=1 we=6" },

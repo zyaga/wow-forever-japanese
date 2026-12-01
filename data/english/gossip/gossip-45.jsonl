@@ -9,6 +9,7 @@
 {"id": "45289c55e39e21fe", "field": "text", "en": "I am ready, Anachronos. Please grant me the Scepter of the Shifting Sands.", "hash": "45289c55e39e21fe", "src": "vmangos@13b49dc"}
 {"id": "453313f0c474ea31", "field": "text", "en": "Hmm...", "hash": "453313f0c474ea31", "src": "vmangos@13b49dc"}
 {"id": "4534fadfe674fb7e", "field": "text", "en": "I thank you, $n.  And my brother thanks you.", "hash": "4534fadfe674fb7e", "src": "vmangos@13b49dc"}
+{"id": "45398672db46611e", "field": "text", "en": "%s thanks you with a special dance.", "hash": "45398672db46611e", "src": "collector@1.60.1.70862"}
 {"id": "454270c99b799a3e", "field": "text", "en": "Private Thorsen returning from patrol.  Nothing new to report - it's pretty quiet out there...", "hash": "454270c99b799a3e", "src": "vmangos@13b49dc"}
 {"id": "4548b9009f849540", "field": "text", "en": "Yeah, I'll show you a few things. We'll see how you do, maybe you'll surprise me!", "hash": "4548b9009f849540", "src": "vmangos@13b49dc"}
 {"id": "4549d64f04b60996", "field": "text", "en": "Thank you, Keldric. See you later.", "hash": "4549d64f04b60996", "src": "vmangos@13b49dc"}
@@ -25,6 +26,7 @@
 {"id": "4574447295f03db0", "field": "text", "en": "Bah, rogues have done nothing but make our job here in Stormwind harder. I wish I could drag both Osborne and Mathias both out of Old Town and right to the Stockade.", "hash": "4574447295f03db0", "src": "vmangos@13b49dc"}
 {"id": "45745e4fd411422a", "field": "text", "en": "Doomed... we are... doomed...", "hash": "45745e4fd411422a", "src": "collector@1.60.1.70790"}
 {"id": "457e66ce58fa3c51", "field": "text", "en": "Find the Wind Rider Master at the top of The Sky Tower in the Valley of Strength. Doras will make sure you find your way to the battle you seek.", "hash": "457e66ce58fa3c51", "src": "vmangos@13b49dc"}
+{"id": "4589fb877e5087f5", "field": "text", "en": "Let us rest for just a moment.", "hash": "4589fb877e5087f5", "src": "collector@1.60.1.71037"}
 {"id": "4590b956e921e27c", "field": "text", "en": "You merely prolong the inevitable, $r. Succumb. She will free your misguided soul.", "hash": "4590b956e921e27c", "src": "vmangos@13b49dc"}
 {"id": "4592898f0c67bbdd", "field": "text", "en": "Can you point me to the overlook?", "hash": "4592898f0c67bbdd", "src": "collector@1.60.1.70938", "npcs": [246848]}
 {"id": "45980b4f981becdd", "field": "text", "en": "%s lowers the sound of his voice to a whisper.", "hash": "45980b4f981becdd", "src": "vmangos@13b49dc"}
