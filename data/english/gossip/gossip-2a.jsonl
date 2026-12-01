@@ -1,10 +1,13 @@
+{"id": "2a0bfd7ba9185fb3", "field": "text", "en": "Yuck!", "hash": "2a0bfd7ba9185fb3", "src": "collector@1.60.1.71037"}
 {"id": "2a192cae2a48f5f0", "field": "text", "en": "Aye, ye will be fine, once we get ya warm!", "hash": "2a192cae2a48f5f0", "src": "collector@1.60.1.70790"}
 {"id": "2a20483171a8907c", "field": "text", "en": "I'd like to change the appearance of my equipment.", "hash": "2a20483171a8907c", "src": "collector@1.60.1.70790", "npcs": [270581, 270582]}
+{"id": "2a207b487d5abf1b", "field": "text", "en": "I would like to gain alchemy knowledge from you.", "hash": "2a207b487d5abf1b", "src": "collector@1.60.1.70959", "npcs": [259585]}
 {"id": "2a231c2886453838", "field": "text", "en": "Welcome to the Grim Guzzler!", "hash": "2a231c2886453838", "src": "vmangos@13b49dc"}
 {"id": "2a2639f04f58896a", "field": "text", "en": "Ms. Pomeroy gathers herbs for an Alchemist who lives up in the hills between Northshire and Stormwind.  Check for her at his cottage and see if she'll show you the profession.", "hash": "2a2639f04f58896a", "src": "vmangos@13b49dc"}
 {"id": "2a266cf6a0c2cde6", "field": "text", "en": "So you see fit to toy with the Lich King's creations? Ramstein, be sure to give the intruders a proper greeting.", "hash": "2a266cf6a0c2cde6", "src": "vmangos@13b49dc"}
 {"id": "2a2dcafdb269f1df", "field": "text", "en": "There is not much more to tell. Dalaran was nearly wholly destroyed by Archimonde, the staff lost, presumably shattered by the barrier's fail-safe mechanisms.$B$BThere are those that believe the staff to be the cause of Archimonde's reprisal.", "hash": "2a2dcafdb269f1df", "src": "vmangos@13b49dc"}
 {"id": "2a384e6987d9518f", "field": "text", "en": "There, $N.  You may speak now speak to the Bloodscalp chief and his witchdoctor.", "hash": "2a384e6987d9518f", "src": "vmangos@13b49dc"}
+{"id": "2a3951696b3bd7c6", "field": "text", "en": "I will try my best.", "hash": "2a3951696b3bd7c6", "src": "collector@1.60.1.71139"}
 {"id": "2a39be37e83cf87c", "field": "text", "en": "What is Plagueheart armor?", "hash": "2a39be37e83cf87c", "src": "vmangos@13b49dc"}
 {"id": "2a406c610e55e72e", "field": "text", "en": "The path of those who undertake a profession is long and rewarding.  Which path do you choose to walk?", "hash": "2a406c610e55e72e", "src": "vmangos@13b49dc"}
 {"id": "2a4bf1990ab8376e", "field": "text", "en": "The Order of the Shattered Hand existed before Thrall and shall exist after Thrall. ", "hash": "2a4bf1990ab8376e", "src": "vmangos@13b49dc"}
@@ -24,6 +27,7 @@
 {"id": "2aa76945285608a0", "field": "text", "en": "Indeed it does, Leonid. I've enjoyed our correspondence, but it pleases me that you finally made the trip out to Bandarion Keep in person.", "hash": "2aa76945285608a0", "src": "collector@1.60.1.70790"}
 {"id": "2aad6ea2b3767b9d", "field": "text", "en": "My studies take me far from the Under City, but to truly learn one must be near to the source of knowledge.", "hash": "2aad6ea2b3767b9d", "src": "collector@1.60.1.70938", "npcs": [2410]}
 {"id": "2ab2a5caf1be3cc4", "field": "text", "en": "Rouse and to arms, citizens of Darkshire! An abomination of the undead approaches along the road!", "hash": "2ab2a5caf1be3cc4", "src": "vmangos@13b49dc"}
+{"id": "2abd0c51c97d4550", "field": "text", "en": "Clugfist traitor! Me crush you!", "hash": "2abd0c51c97d4550", "src": "collector@1.60.1.71139"}
 {"id": "2ac02f87f082ae3e", "field": "text", "en": "After you get his attention - and you can be certain that if he sees you near the tower, you'll have his undue attention - face him and perform the Shattered /Salute. Let me demonstrate....", "hash": "2ac02f87f082ae3e", "src": "vmangos@13b49dc"}
 {"id": "2ac130a9488da4fb", "field": "text", "en": "Next time, bring friends.", "hash": "2ac130a9488da4fb", "src": "vmangos@13b49dc"}
 {"id": "2ac661a89812ecda", "field": "text", "en": "Josetta has been a blessing to this town with her aid of the local guards.  If you seek her for training in the ways of a priest, you can find her in the Lion's Pride Inn.", "hash": "2ac661a89812ecda", "src": "vmangos@13b49dc"}

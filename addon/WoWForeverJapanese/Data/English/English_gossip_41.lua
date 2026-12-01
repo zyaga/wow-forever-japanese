@@ -54,5 +54,6 @@ WFJ.Data.add("english", {
   ["gossip:41edfcd55e90ace4"] = { text = "welcome=1" },
   ["gossip:41f46cb4b9c62073"] = { text = "death=1 learn=5 offer=3 only=2 sanctuary=4 will=7" },
   ["gossip:41f59cfe906685ed"] = { text = "ah=1 post=5 return=6 time=4 up=8" },
+  ["gossip:41f9424f83d8b29f"] = { text = "all=36 allies=37 arcane=29 blossom=44 borders=38 cast=24 city=11 even=22 extending=51 fate=7 flourishing=2 fulfilled=33 glory=13 hand=50 help=45 inhabitants=27 its=26 kingdom=4 looming=17 mages=10 majesty=42 met=8 mighty=9 mountain=21 once=1 open=39 pause=15 proud=3 purpose=32 returning=14 shadow=23 shielded=28 spires=18 tallest=19 those=47 ward=30 welcoming=49 while=40 willing=46 with=6 yet=35" },
   ["gossip:41fa5c689eb6df14"] = { text = "alone=4 it's=2 oh=1 thought=5" },
 })

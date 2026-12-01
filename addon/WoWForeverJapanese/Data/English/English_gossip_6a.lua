@@ -38,6 +38,7 @@ WFJ.Data.add("english", {
   ["gossip:6ac8f298506b0909"] = { text = "days=17 freeing=25 glorious=2 hardly=21 holds=6 insides=4 left=22 might've=8 my=9 noticed=7 pores=14 skin=1 used=13 very=24 way=23 well=12 worry=16" },
   ["gossip:6ad8546fe7c37fa8"] = { text = "assistant=4 days=1 himself=3" },
   ["gossip:6adac1bfdb09581e"] = { text = "eye=2 look=5 lost=4 our=1 say=6 you=3" },
+  ["gossip:6adf0c94d4890a11"] = { text = "move=2 nearly=1" },
   ["gossip:6ae0fe469ee558a0"] = { text = "feel=2 power=1" },
   ["gossip:6ae33a6f62505abf"] = { text = "create=3 crest=2 guild=1" },
   ["gossip:6aeee7790083880c"] = { text = "intruders=1" },

@@ -867,7 +867,6 @@ WFJ.Data.add("gloss", {
   [16868] = "ちゃんと\tちゃんと\tmake sure (properly)",
   [16869] = "ちゃんと\tちゃんと\tproper",
   [16870] = "ちゃんと\tちゃんと\tproper (properly)",
-  [16871] = "ちゃんと\tちゃんと\tproper(ly)",
   [16872] = "ちゃんと\tちゃんと\tproperly",
   [16873] = "ちゃんと\tちゃんと\tproperly (better)",
   [16874] = "ちゃんと\tちゃんと\tproperly (does)",

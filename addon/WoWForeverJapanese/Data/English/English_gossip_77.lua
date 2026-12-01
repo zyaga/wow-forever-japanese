@@ -43,6 +43,7 @@ WFJ.Data.add("english", {
   ["gossip:779fde1907aa1f52"] = { text = "bravely=1 fought=2 get=4 time=3" },
   ["gossip:77b00f24b14f2449"] = { text = "default=7 greeting=8 i=1 my=6 tailor=3 this=5 trainer=4 troll=2" },
   ["gossip:77b1591306410d00"] = { text = "aid=27 all=4 also=42 army=53 blood=20 burdens=9 but=33 compassion=37 defend=30 demon=18 duty=32 equal=5 eyes=2 foe=35 freewill=49 friend=34 given=38 honor=12 know=40 lack=50 life=29 many=8 members=3 my=1 new=48 or=17 our=28 people=24 quarter=36 spawned=52 suffered=10 tainted=21 this=47 way=15 we=6 well=45 when=39 while=22 wisdom=11 would=26 your=31" },
+  ["gossip:77b1e3527751546f"] = { text = "believe=1 get=5 here=4 overstayed=2" },
   ["gossip:77b1fb92b96417b8"] = { text = "acting=9 baby=1 end=12 forces=6 like=8 part=7 quit=4 such=2 time=10" },
   ["gossip:77b3acaff9fd8786"] = { text = "all=2 arrives=17 assembles=24 collections=1 completed=3 day=18 gates=31 gathered=7 gong=25 goods=11 heard=4 herald=35 last=15 open=32 prepared=8 process=14 right=5 ring=26 scepter=23 see=27 sent=13 suppose=29 that=22 war=9 we=6 which=30 who=21" },
   ["gossip:77b7bdd21b4efd5b"] = { text = "need=1" },

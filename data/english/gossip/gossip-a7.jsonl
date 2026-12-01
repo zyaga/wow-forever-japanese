@@ -9,6 +9,7 @@
 {"id": "a7370b86067de9ff", "field": "text", "en": "Nethergarde keep always needs more supplies - supplies to help our mages in their research, and supplies to keep our defenders in top fighting shape.", "hash": "a7370b86067de9ff", "src": "vmangos@13b49dc"}
 {"id": "a7372c04315d0679", "field": "text", "en": "No reason, thank you, Alvarion. I'd like to ask you something else.", "hash": "a7372c04315d0679", "src": "collector@1.60.1.70959", "npcs": [252448]}
 {"id": "a737bdadcacfef5c", "field": "text", "en": "Let me install these Gyromechanic Gears and Restabilization Cogs and we'll fire up The Recombobulator.", "hash": "a737bdadcacfef5c", "src": "vmangos@13b49dc"}
+{"id": "a746f2a4d45abb4d", "field": "text", "en": "<The horse whinnies softly as you approach it.>", "hash": "a746f2a4d45abb4d", "src": "collector@1.60.1.70959", "npcs": [276789]}
 {"id": "a747f3db4f0edd9d", "field": "text", "en": "Thank you, $n.  May the Light bless you, $Gbrother:sister;, and guide your path.", "hash": "a747f3db4f0edd9d", "src": "vmangos@13b49dc"}
 {"id": "a748415fa65fae51", "field": "text", "en": "Barnil, I seem to have misplaced Chapter I.", "hash": "a748415fa65fae51", "src": "vmangos@13b49dc"}
 {"id": "a7538374408b1397", "field": "text", "en": "$n, may your death stand as an example to all who challenge the Defias Brotherhood!", "hash": "a7538374408b1397", "src": "vmangos@13b49dc"}

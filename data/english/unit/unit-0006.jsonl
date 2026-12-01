@@ -1,10 +1,13 @@
+{"id": 6015, "field": "name", "en": "Torta", "hash": "d17d8ea139a141a8", "src": "collector@1.60.1.71139"}
 {"id": 6019, "field": "name", "en": "Hornizz Brimbuzzle", "hash": "33b1468887ba9188", "src": "collector@1.60.1.70938"}
+{"id": 6030, "field": "name", "en": "Thorvald Deepforge", "hash": "b2ca0d254e57c52f", "src": "collector@1.60.1.70888"}
 {"id": 6031, "field": "name", "en": "Tormus Deepforge", "hash": "9d447a97ef89128b", "src": "collector@1.60.1.70862"}
 {"id": 6034, "field": "name", "en": "Lotherias", "hash": "0fbbc7d38a58ea62", "src": "collector@1.60.1.70862"}
 {"id": 6089, "field": "name", "en": "Harry Burlguard", "hash": "1ca578b40493d274", "src": "collector@1.60.1.70450"}
 {"id": 6090, "field": "name", "en": "Bartleby", "hash": "46ad25003d8b6ee2", "src": "collector@1.60.1.70450"}
 {"id": 6094, "field": "name", "en": "Byancie", "hash": "2d2369675d78467e", "src": "collector@1.60.1.70790"}
 {"id": 6114, "field": "name", "en": "Muren Stormpike", "hash": "d9ddd0b2c5a8385d", "src": "collector@1.60.1.70862"}
+{"id": 6120, "field": "name", "en": "Lago Blackwrench", "hash": "a4c5322b6a63513a", "src": "collector@1.60.1.70862"}
 {"id": 6121, "field": "name", "en": "Remen Marcot", "hash": "75261419edd3c707", "src": "collector@1.60.1.70790"}
 {"id": 6122, "field": "name", "en": "Gakin the Darkbinder", "hash": "8d05dcb543fcc5ef", "src": "collector@1.60.1.70959"}
 {"id": 6142, "field": "name", "en": "Mathiel", "hash": "a9224821b8d19265", "src": "collector@1.60.1.70862"}
@@ -22,6 +25,9 @@
 {"id": 6236, "field": "name", "en": "Klannoc Macleod", "hash": "4c2655705ca48783", "src": "collector@1.60.1.70888"}
 {"id": 6244, "field": "name", "en": "Takar the Seer", "hash": "d7da587372031d68", "src": "collector@1.60.1.70959"}
 {"id": 6247, "field": "name", "en": "Doan Karhan", "hash": "03970f1709cfc9c3", "src": "collector@1.60.1.70959"}
+{"id": 6251, "field": "name", "en": "Strahad Farsan", "hash": "057a017b9600ad11", "src": "collector@1.60.1.71037"}
+{"id": 6254, "field": "name", "en": "Acolyte Wytula", "hash": "f8108e6920754275", "src": "collector@1.60.1.71037"}
+{"id": 6266, "field": "name", "en": "Menara Voidrender", "hash": "e5b2b4e2476fde53", "src": "collector@1.60.1.71037"}
 {"id": 6286, "field": "name", "en": "Zarrin", "hash": "22994a3bde26025a", "src": "collector@1.60.1.70205"}
 {"id": 6287, "field": "name", "en": "Radnaal Maneweaver", "hash": "013125d2128e8e8d", "src": "collector@1.60.1.71037"}
 {"id": 6289, "field": "name", "en": "Rand Rhobart", "hash": "50377bb271493b2e", "src": "collector@1.60.1.70862"}
@@ -35,12 +41,16 @@
 {"id": 6467, "field": "name", "en": "Mennet Carkad", "hash": "e1e85fb2d4112e4e", "src": "collector@1.60.1.70790"}
 {"id": 6522, "field": "name", "en": "Andron Gant", "hash": "86b11dc9cdd37115", "src": "collector@1.60.1.70790"}
 {"id": 6546, "field": "name", "en": "Tabetha", "hash": "5daa544ae6e61ccd", "src": "collector@1.60.1.70888"}
+{"id": 6548, "field": "name", "en": "Magus Tirth", "hash": "322a08b0f1a2287b", "src": "collector@1.60.1.70959"}
 {"id": 6569, "field": "name", "en": "Gnoarn", "hash": "5b8e97ae37239f37", "src": "collector@1.60.1.70790"}
 {"id": 6577, "field": "name", "en": "Bingles Blastenheimer", "hash": "62a1154a873eeef2", "src": "collector@1.60.1.70862"}
 {"id": 6579, "field": "name", "en": "Shoni the Shilent", "hash": "27160bb385ce336d", "src": "collector@1.60.1.70862"}
 {"id": 6667, "field": "name", "en": "Gelkak Gyromast", "hash": "29e3bd39b65d9d55", "src": "collector@1.60.1.70888"}
+{"id": 6707, "field": "name", "en": "Fahrad", "hash": "7aec558bf9543196", "src": "collector@1.60.1.70862"}
 {"id": 6736, "field": "name", "en": "Innkeeper Keldamyr", "hash": "d2f085e2081c294c", "src": "collector@1.60.1.70205"}
+{"id": 6740, "field": "name", "en": "Innkeeper Allison", "hash": "6e513e2e130b5a95", "src": "collector@1.60.1.71139"}
 {"id": 6747, "field": "name", "en": "Innkeeper Kauth", "hash": "2fef436b0de40bf7", "src": "collector@1.60.1.70790"}
+{"id": 6766, "field": "name", "en": "Ravenholdt Guard", "hash": "d61bb4c89d3b1436", "src": "collector@1.60.1.70862"}
 {"id": 6774, "field": "name", "en": "Falkhaan Isenstrider", "hash": "3bd144167735b8c6", "src": "collector@1.60.1.70205"}
 {"id": 6775, "field": "name", "en": "Antur Fallow", "hash": "44a9b29818167f26", "src": "collector@1.60.1.70790"}
 {"id": 6780, "field": "name", "en": "Porthannius", "hash": "20ca60c89faa7961", "src": "collector@1.60.1.70205"}
@@ -52,3 +62,6 @@
 {"id": 6868, "field": "name", "en": "Jarkal Mossmeld", "hash": "3d8e0d35b02f86cf", "src": "collector@1.60.1.71037"}
 {"id": 6886, "field": "name", "en": "Onin MacHammar", "hash": "475182532b0a0cc3", "src": "collector@1.60.1.71037"}
 {"id": 6928, "field": "name", "en": "Innkeeper Grosk", "hash": "ebfdfeb7de4f8c2f", "src": "collector@1.60.1.70790"}
+{"id": 6946, "field": "name", "en": "Renzik \"The Shiv\"", "hash": "80c866d9a64bc9ba", "src": "collector@1.60.1.71139"}
+{"id": 6966, "field": "name", "en": "Lucius", "hash": "be6a849766207b26", "src": "collector@1.60.1.71139"}
+{"id": 6986, "field": "name", "en": "Dran Droffers", "hash": "5b14479f0abf866d", "src": "collector@1.60.1.71037"}

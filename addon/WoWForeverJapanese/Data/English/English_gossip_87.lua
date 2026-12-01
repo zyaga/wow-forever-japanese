@@ -50,6 +50,7 @@ WFJ.Data.add("english", {
   ["gossip:87c249787898ccff"] = { text = "hand=3 help=1 myself=2 only=4" },
   ["gossip:87c3a21341a8a7f1"] = { text = "eternal=3 mortal=5 my=1 watch=2" },
   ["gossip:87cb4a1a4e054519"] = { text = "day=4 fish=11 fishing=11 go=12 help=2 here=5 hired=3 like=9 rather=10 sell=8 selling=8 sitting=6 supplies=7" },
+  ["gossip:87ce29431c6a7d37"] = { text = "ancient=4 feel=2 i=8 invincible=9 power=3 returning=6 yes=1" },
   ["gossip:87d575f53a0864ba"] = { text = "crystal=1 here=2 now=4" },
   ["gossip:87dc1007c8dfcbe6"] = { text = "courtesy=8 frown=5 learned=10 little=6 lockpicking=4 parts=2 people=3 professional=7 these=1 tricks=11" },
   ["gossip:87e1d7667c3e68d8"] = { text = "alliance=12 anything=17 ask=22 carried=15 craftsmen=4 finest=2 growing=11 hand=14 humans=10 land=9 made=6 people=7 require=18 sign=13 this=8" },

@@ -5,6 +5,7 @@ WFJ.Data.add("english", {
   ["gossip:5b05df1b7af91251"] = { text = "family=1 keepsake=11 longer=2 mirror=6 possess=3 souls=4 used=8 valuable=10" },
   ["gossip:5b07011dc83fff01"] = { text = "just=3 look=1 surface=2" },
   ["gossip:5b17de1874ac4f9d"] = { text = "grove=3 hero=2 leave=1 me=4" },
+  ["gossip:5b26b230903ffbc1"] = { text = "haggard=1 incoherently=4 looking=2 man=3 mutters=6" },
   ["gossip:5b2efd33f8a25eb0"] = { text = "guard=1 train=2" },
   ["gossip:5b2fb74d0a555f5b"] = { text = "pay=3" },
   ["gossip:5b3d485a56d471a8"] = { text = "another=3 thing=1" },

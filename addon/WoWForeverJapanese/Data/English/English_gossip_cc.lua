@@ -18,6 +18,7 @@ WFJ.Data.add("english", {
   ["gossip:cc5126f85da048b3"] = { text = "attack=1 destroy=3 unchecked=2" },
   ["gossip:cc5da71a897f73ff"] = { text = "carry=3 enter=4 prepare=5 taint=2 you=1" },
   ["gossip:cc5e57da6633e521"] = { text = "dead=5 elf=6 fall=8 queen=7 rabble=3 their=4 these=1 undead=2" },
+  ["gossip:cc6063fd558477a3"] = { text = "congratulations=1 expanded=4 mind=3 your=2" },
   ["gossip:cc6546153926753d"] = { text = "believe=18 blame=17 dark=8 hearts=6 into=7 leaving=15 many=3 mirror=9 spirits=12 symptom=2 they=5 this=1 us=10 ways=4 we=16" },
   ["gossip:cc6714e6229cdfd6"] = { text = "die=7 hope=1 land=5 soul=2 this=4 wither=6" },
   ["gossip:cc72a531f6edb265"] = { text = "ah=1 answer=5 ask=6 correct=10 i=7 lightly=2 name=4 uttered=3" },

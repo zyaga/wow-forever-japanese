@@ -804,7 +804,6 @@ WFJ.Data.add("gloss", {
   [59804] = "困る\tこまる\t(would be) a problem",
   [59805] = "困る\tこまる\tI need (be in trouble)",
   [59806] = "困る\tこまる\tam in a bind",
-  [59807] = "困る\tこまる\tam in trouble",
   [59808] = "困る\tこまる\tare having trouble",
   [59809] = "困る\tこまる\tare in need",
   [59810] = "困る\tこまる\tare in trouble",

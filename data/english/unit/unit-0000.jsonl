@@ -40,6 +40,7 @@
 {"id": 311, "field": "name", "en": "Sven Yorgen", "hash": "f86479b508060189", "src": "collector@1.60.1.70862"}
 {"id": 313, "field": "name", "en": "Theocritus", "hash": "6f6811c5fe57b34e", "src": "collector@1.60.1.70888"}
 {"id": 332, "field": "name", "en": "Master Mathias Shaw", "hash": "49359f231edfa704", "src": "collector@1.60.1.70862"}
+{"id": 338, "field": "name", "en": "Mazen Mac'Nadir", "hash": "872e1e2fbd8a7b1c", "src": "collector@1.60.1.70938"}
 {"id": 341, "field": "name", "en": "Foreman Oslow", "hash": "2efa94330eb28a96", "src": "collector@1.60.1.70862"}
 {"id": 342, "field": "name", "en": "Martie Jainrose", "hash": "38da9d09e1c26098", "src": "collector@1.60.1.70888"}
 {"id": 343, "field": "name", "en": "Chef Breanna", "hash": "cfb2151c529827e3", "src": "collector@1.60.1.70888"}
@@ -57,6 +58,8 @@
 {"id": 392, "field": "name", "en": "Captain Grayson", "hash": "2b31115de1e617de", "src": "collector@1.60.1.70862"}
 {"id": 415, "field": "name", "en": "Verner Osgood", "hash": "3e1df666b4e3e35a", "src": "collector@1.60.1.70862"}
 {"id": 459, "field": "name", "en": "Drusilla La Salle", "hash": "13a69ef84745b866", "src": "collector@1.60.1.70790"}
+{"id": 460, "field": "name", "en": "Alamar Grimm", "hash": "3df64fd0d37b3468", "src": "collector@1.60.1.71037"}
+{"id": 461, "field": "name", "en": "Demisette Cloyce", "hash": "ec568fb334a543ef", "src": "collector@1.60.1.71037"}
 {"id": 464, "field": "name", "en": "Guard Parker", "hash": "d761b71b63513191", "src": "collector@1.60.1.70862"}
 {"id": 466, "field": "name", "en": "General Marcus Jonathan", "hash": "901e03f048939a82", "src": "collector@1.60.1.70888"}
 {"id": 467, "field": "name", "en": "The Defias Traitor", "hash": "b2581e52b2e459ba", "src": "collector@1.60.1.70862"}
@@ -96,12 +99,15 @@
 {"id": 878, "field": "name", "en": "Scout Galiaan", "hash": "0e5f226223fe78c4", "src": "collector@1.60.1.70862"}
 {"id": 888, "field": "name", "en": "Watcher Dodds", "hash": "dcf20fac7c5c9abc", "src": "collector@1.60.1.70862"}
 {"id": 893, "field": "name", "en": "Lars", "hash": "0a48ab367bfc5155", "src": "collector@1.60.1.70862"}
+{"id": 895, "field": "name", "en": "Thorgas Grimson", "hash": "ac082c90c604fea0", "src": "collector@1.60.1.71037"}
 {"id": 900, "field": "name", "en": "Bailiff Conacher", "hash": "c3d938200cb20abe", "src": "collector@1.60.1.70888"}
 {"id": 903, "field": "name", "en": "Guard Howe", "hash": "d0c8fe6faaa2aaa9", "src": "collector@1.60.1.70862"}
 {"id": 911, "field": "name", "en": "Llane Beshere", "hash": "73e720b95120bac7", "src": "collector@1.60.1.70374"}
 {"id": 912, "field": "name", "en": "Thran Khorman", "hash": "de78fb04dccc1766", "src": "collector@1.60.1.71037"}
 {"id": 913, "field": "name", "en": "Lyria Du Lac", "hash": "5abfce4897786564", "src": "collector@1.60.1.70425"}
 {"id": 915, "field": "name", "en": "Jorik Kerridan", "hash": "80a9ee06c9ffd01e", "src": "collector@1.60.1.70205"}
+{"id": 916, "field": "name", "en": "Solm Hargrin", "hash": "ca97acdbdccf186d", "src": "collector@1.60.1.71139"}
+{"id": 917, "field": "name", "en": "Keryn Sylvius", "hash": "c64610e0c4ccee89", "src": "collector@1.60.1.71091"}
 {"id": 925, "field": "name", "en": "Brother Sammuel", "hash": "7af8183e26c7ee92", "src": "collector@1.60.1.70205"}
 {"id": 926, "field": "name", "en": "Bromos Grummner", "hash": "4e2f38c3fbd0cc98", "src": "collector@1.60.1.70790"}
 {"id": 927, "field": "name", "en": "Brother Wilhelm", "hash": "17a7d93f27f9f331", "src": "collector@1.60.1.71037"}

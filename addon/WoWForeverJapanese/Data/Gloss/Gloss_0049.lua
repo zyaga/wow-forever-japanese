@@ -867,7 +867,6 @@ WFJ.Data.add("gloss", {
   [49873] = "分かる\tわかる\tknow (understood)",
   [49874] = "分かる\tわかる\tknow (what I mean)",
   [49875] = "分かる\tわかる\tknow not",
-  [49876] = "分かる\tわかる\tknow what I mean",
   [49877] = "分かる\tわかる\tknow; understood",
   [49878] = "分かる\tわかる\tknowing",
   [49879] = "分かる\tわかる\tknowing (if I knew)",

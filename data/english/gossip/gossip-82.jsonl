@@ -1,6 +1,7 @@
 {"id": "820416bc52658acb", "field": "text", "en": "I'm going to have to kill something, aren't I?", "hash": "820416bc52658acb", "src": "vmangos@13b49dc"}
 {"id": "8204cbeafc364eac", "field": "text", "en": "I know these forests as if they were a part of me... but know that there is still much to be learned from them, and much danger still hidden.", "hash": "8204cbeafc364eac", "src": "vmangos@13b49dc"}
 {"id": "820a964421c70800", "field": "text", "en": "Unfortunately, we're here to deal with the ancient. Drop the barrier.", "hash": "820a964421c70800", "src": "collector@1.60.1.70938"}
+{"id": "820bc1effbc22090", "field": "text", "en": "If you're lookin' to catch a ride to Steamwheedle over in Tanaris, you've come to the right place.", "hash": "820bc1effbc22090", "src": "collector@1.60.1.71037", "npcs": [260359]}
 {"id": "821d4c7de8bddf8a", "field": "text", "en": "Hello Sovik, I wish to browse your goods.", "hash": "821d4c7de8bddf8a", "src": "vmangos@13b49dc"}
 {"id": "821fc9d6d8ed9b12", "field": "text", "en": "Tell me about faith, Father.", "hash": "821fc9d6d8ed9b12", "src": "vmangos@13b49dc"}
 {"id": "821ffd56adfef25d", "field": "text", "en": "I wish to fight!", "hash": "821ffd56adfef25d", "src": "vmangos@13b49dc"}
@@ -14,6 +15,7 @@
 {"id": "825d0b4b887a29c4", "field": "text", "en": "Where is everyone?", "hash": "825d0b4b887a29c4", "src": "vmangos@13b49dc"}
 {"id": "825f95924040288b", "field": "text", "en": "$R flesh... must feed!", "hash": "825f95924040288b", "src": "vmangos@13b49dc"}
 {"id": "82642bb5bd8bbc64", "field": "text", "en": "Ya man, you be wantin Jandi's Arboretum.  Did I just say that?  Glok'tar I must be tired!  Follow the wooden steps behind Asoran's Market in the Valley of Wisdom up into The Drag and you'll find Jandi's there on the upper level.", "hash": "82642bb5bd8bbc64", "src": "vmangos@13b49dc"}
+{"id": "8268b0b319bb7d01", "field": "text", "en": "Let's keep moving.", "hash": "8268b0b319bb7d01", "src": "collector@1.60.1.71037"}
 {"id": "827033a445b67c60", "field": "text", "en": "Tell me about the iCoke promotion.", "hash": "827033a445b67c60", "src": "vmangos@13b49dc"}
 {"id": "8270374f7c9ea48c", "field": "text", "en": "Scourge will prevail!", "hash": "8270374f7c9ea48c", "src": "vmangos@13b49dc"}
 {"id": "82797109b01101b0", "field": "text", "en": "Use staff, tell Raze what do! Show Raze poacher! Raze smash!", "hash": "82797109b01101b0", "src": "vmangos@13b49dc"}
@@ -27,6 +29,7 @@
 {"id": "82a4f7d115bdd829", "field": "text", "en": "Um, hello!  If you are here about fee collection and/or a summons, then you must have me mistaken for someone else.  Terribly sorry!", "hash": "82a4f7d115bdd829", "src": "vmangos@13b49dc"}
 {"id": "82a9e9692b1c8b02", "field": "text", "en": "Well hello again, $n!  I don't know how much longer I'm going to keep on trying to set up a shop out in the middle of nowhere.  Still, since you've helped me out in the past, I'll show you some stuff you may find interesting!", "hash": "82a9e9692b1c8b02", "src": "vmangos@13b49dc"}
 {"id": "82aadc52e64e93ff", "field": "text", "en": "The Scourge will not prevail!", "hash": "82aadc52e64e93ff", "src": "vmangos@13b49dc"}
+{"id": "82b4c66d8932a498", "field": "text", "en": "Nothing like a soft breeze and good company for fishing.", "hash": "82b4c66d8932a498", "src": "collector@1.60.1.71037", "npcs": [270545]}
 {"id": "82b4e7cd60337d61", "field": "text", "en": "We ride on your command!", "hash": "82b4e7cd60337d61", "src": "vmangos@13b49dc"}
 {"id": "82bd005e48caf422", "field": "text", "en": "Deal with this $n! I need to prepare to awake Naralex!", "hash": "82bd005e48caf422", "src": "vmangos@13b49dc"}
 {"id": "82c34c447a4d9aa1", "field": "text", "en": "My son, Taelan, was only a child when I was found guilty of treason and banished from the Alliance to live a life in exile. I chose to remain here so that I could watch over him; to somehow insure that he would grow up an honorable man.$B$BAs I had hoped, he took my place as lord of Mardenholde; but in a cruel twist of fate, joined the ranks of the Scarlet Crusade. He is now their Highlord, $r.", "hash": "82c34c447a4d9aa1", "src": "vmangos@13b49dc"}

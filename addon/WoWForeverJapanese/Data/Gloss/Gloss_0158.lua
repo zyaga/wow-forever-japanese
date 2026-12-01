@@ -639,7 +639,6 @@ WFJ.Data.add("gloss", {
   [158636] = "使う\tつかう\tbecome able to use",
   [158637] = "使う\tつかう\tbecome usable",
   [158638] = "使う\tつかう\tcan be used (with しか: only)",
-  [158639] = "使う\tつかう\tcan no longer use",
   [158640] = "使う\tつかう\tcan now be cast (used)",
   [158641] = "使う\tつかう\tcan't use",
   [158642] = "使う\tつかう\tcast (use)",

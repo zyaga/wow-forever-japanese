@@ -34,7 +34,6 @@ WFJ.Data.add("gloss", {
   [25031] = "ひく\tひく\tpiques (drew)",
   [25032] = "ひげ\tひげ\tbarbels (whiskers)",
   [25033] = "ひげ\tひげ\tbeard",
-  [25034] = "ひげ\tひげ\tbeard (whiskers)",
   [25035] = "ひげ\tひげ\twhisker",
   [25036] = "ひげ\tひげ\twhiskers",
   [25037] = "ひげ付き\tひげつき\tbearded",

@@ -25,6 +25,7 @@
 {"id": "71a5c7bcc28b338d", "field": "text", "en": "I will freeze the blood in your veins!", "hash": "71a5c7bcc28b338d", "src": "vmangos@13b49dc"}
 {"id": "71b064ba5d4854fd", "field": "text", "en": "Tell me about the Cult of the Damned.", "hash": "71b064ba5d4854fd", "src": "vmangos@13b49dc"}
 {"id": "71b17c15c95edf55", "field": "text", "en": "Don't worry about me!  Slay this dreadful beast and cleanse this world of his foul taint!", "hash": "71b17c15c95edf55", "src": "vmangos@13b49dc"}
+{"id": "71b843a6ae158d5c", "field": "text", "en": "No, I get it. It's fine. You don't need to say any more.$B$BPlease don't say anything else. Just... forget this ever happened, okay?", "hash": "71b843a6ae158d5c", "src": "collector@1.60.1.71037", "npcs": [2913]}
 {"id": "71b8faa8fe9ce3ae", "field": "text", "en": "Don't stir the potion like that, you ham-handed farmer! No, don't stop stirring it, either! Forget it--just give me that ladle before you start a fire. I'll salvage what I can. Now, pay attention.", "hash": "71b8faa8fe9ce3ae", "src": "vmangos@13b49dc"}
 {"id": "71bdbaf0ded81376", "field": "text", "en": "Take a stone from the table, $n.  You will need it for your quest.", "hash": "71bdbaf0ded81376", "src": "vmangos@13b49dc"}
 {"id": "71ccb961415c068a", "field": "text", "en": "%s grabs the rabbit and pours the fluid down it's throat, then sets it back inside the cage.", "hash": "71ccb961415c068a", "src": "vmangos@13b49dc"}

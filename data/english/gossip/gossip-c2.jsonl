@@ -36,6 +36,7 @@
 {"id": "c2b11ab89e569b14", "field": "text", "en": "Prepare yourself, $n.  I go to open the rift...", "hash": "c2b11ab89e569b14", "src": "vmangos@13b49dc"}
 {"id": "c2b2b65fe03b6a67", "field": "text", "en": "I shall scour the earth for this Earthshaper. What of the essence?", "hash": "c2b2b65fe03b6a67", "src": "vmangos@13b49dc"}
 {"id": "c2b83e86400d097a", "field": "text", "en": "%s listens as $n tells him of $ghis:her; adventures in the Badlands.", "hash": "c2b83e86400d097a", "src": "vmangos@13b49dc"}
+{"id": "c2c20b10defbcbec", "field": "text", "en": "What you lookin' at?", "hash": "c2c20b10defbcbec", "src": "collector@1.60.1.71139", "npcs": [260995]}
 {"id": "c2c28cc3f5e65b30", "field": "text", "en": "Grimclaw?! Easy there, my friend... where is your master Volcor?", "hash": "c2c28cc3f5e65b30", "src": "vmangos@13b49dc"}
 {"id": "c2c60260e03140da", "field": "text", "en": "Arrrgh!", "hash": "c2c60260e03140da", "src": "vmangos@13b49dc"}
 {"id": "c2c66f9fc6665c7e", "field": "text", "en": "Three cheers for $n -- Admiral o' the Bloodsail Bucaneer Navy!", "hash": "c2c66f9fc6665c7e", "src": "vmangos@13b49dc"}

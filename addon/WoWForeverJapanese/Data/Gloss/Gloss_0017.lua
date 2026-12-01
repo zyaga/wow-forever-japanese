@@ -632,7 +632,6 @@ WFJ.Data.add("gloss", {
   [17632] = "つける\tつける\tthrow in (add)",
   [17633] = "つける\tつける\tthrow in (attach)",
   [17634] = "つける\tつける\tthrow on (put on)",
-  [17635] = "つける\tつける\tto get (稽古をつける: give a lesson)",
   [17636] = "つける\tつける\ttrain (you) (稽古をつける)",
   [17637] = "つける\tつける\ttry (these) on",
   [17638] = "つける\tつける\tturn on",

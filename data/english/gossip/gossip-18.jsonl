@@ -29,6 +29,7 @@
 {"id": "188d55c3847a7427", "field": "text", "en": "ssSSLIMES!! Rrraagh...", "hash": "188d55c3847a7427", "src": "collector@1.60.1.70938", "npcs": [4612]}
 {"id": "188e9130c0a2e877", "field": "text", "en": "Anu therador mali $c.  Where can I guide you to?", "hash": "188e9130c0a2e877", "src": "vmangos@13b49dc"}
 {"id": "1891f964e2b192a6", "field": "text", "en": "Chapter on Arcane Crystals and Arcanite.", "hash": "1891f964e2b192a6", "src": "vmangos@13b49dc"}
+{"id": "189c8c8d8d7caa4d", "field": "text", "en": "Oh, $N! It's you! I wasn't sure when you'd come back.$B$BWhat did Tarrel say? Did he... say anything?", "hash": "189c8c8d8d7caa4d", "src": "collector@1.60.1.71037", "npcs": [2913]}
 {"id": "18a307ae9775aedf", "field": "text", "en": "%s leans down to examine his shot.", "hash": "18a307ae9775aedf", "src": "vmangos@13b49dc"}
 {"id": "18b7ed96c13d58c9", "field": "text", "en": "$n, it's good to see you again!  Are you having fun at the Faire?$B$BWant to arm wrestle?  No, of course not... you want to keep your arm!", "hash": "18b7ed96c13d58c9", "src": "vmangos@13b49dc"}
 {"id": "18bf4d2f3b414839", "field": "text", "en": "Your kind?", "hash": "18bf4d2f3b414839", "src": "vmangos@13b49dc"}

@@ -5,8 +5,13 @@
 {"id": 10181, "field": "name", "en": "Lady Sylvanas Windrunner", "hash": "4a0aad2a0fd0b301", "src": "collector@1.60.1.70862"}
 {"id": 10216, "field": "name", "en": "Gubber Blump", "hash": "dd25b418ddf013af", "src": "collector@1.60.1.70840"}
 {"id": 10219, "field": "name", "en": "Gwennyth Bly'Leggonde", "hash": "2434e8e7fe48afff", "src": "collector@1.60.1.70840"}
+{"id": 10301, "field": "name", "en": "Jaron Stoneshaper", "hash": "b25f5decba7d48b5", "src": "collector@1.60.1.71139"}
+{"id": 10302, "field": "name", "en": "Krakle", "hash": "8df8fc3764f6d325", "src": "collector@1.60.1.71139"}
+{"id": 10307, "field": "name", "en": "Witch Doctor Mau'ari", "hash": "5c809e3255a893e3", "src": "collector@1.60.1.71139"}
 {"id": 10377, "field": "name", "en": "Elu", "hash": "0012492611f7b677", "src": "collector@1.60.1.70888"}
+{"id": 10427, "field": "name", "en": "Pao'ka Swiftmountain", "hash": "2b43f074049a9ecf", "src": "collector@1.60.1.70938"}
 {"id": 10428, "field": "name", "en": "Motega Firemane", "hash": "edaac946ac23860a", "src": "collector@1.60.1.70938"}
+{"id": 10431, "field": "name", "en": "Gregor Greystone", "hash": "1ca9b752325b5f6c", "src": "collector@1.60.1.71139"}
 {"id": 10460, "field": "name", "en": "Prospector Ironboot", "hash": "af1094165cd4d081", "src": "collector@1.60.1.70938"}
 {"id": 10537, "field": "name", "en": "Cliffwatcher Longhorn", "hash": "a28da6740d7ae5eb", "src": "collector@1.60.1.70888"}
 {"id": 10539, "field": "name", "en": "Hagar Lightninghoof", "hash": "78c8b0f633616b04", "src": "collector@1.60.1.70888"}
@@ -16,6 +21,14 @@
 {"id": 10646, "field": "name", "en": "Lakota Windsong", "hash": "af8dcc506397ccd9", "src": "collector@1.60.1.70938"}
 {"id": 10665, "field": "name", "en": "Junior Apothecary Holland", "hash": "8b4bf3db29f2df8e", "src": "collector@1.60.1.70790"}
 {"id": 10666, "field": "name", "en": "Gordo", "hash": "ed4b445de7b6ca78", "src": "collector@1.60.1.70790"}
+{"id": 10778, "field": "name", "en": "Janice Felstone", "hash": "71a7500fc390a933", "src": "collector@1.60.1.71139"}
+{"id": 10838, "field": "name", "en": "Commander Ashlam Valorfist", "hash": "2967f910c4c5f233", "src": "collector@1.60.1.71139"}
+{"id": 10840, "field": "name", "en": "Argent Officer Pureheart", "hash": "039d63a487d7e815", "src": "collector@1.60.1.71139"}
+{"id": 10877, "field": "name", "en": "Courier Hammerfall", "hash": "54f1503d50ad5063", "src": "collector@1.60.1.71139"}
+{"id": 10878, "field": "name", "en": "Herald Moonstalker", "hash": "25c9083602d5133a", "src": "collector@1.60.1.71139"}
 {"id": 10880, "field": "name", "en": "Warcaller Gorlach", "hash": "e8ea32cb168fe0be", "src": "collector@1.60.1.70862"}
 {"id": 10881, "field": "name", "en": "Bluff Runner Windstrider", "hash": "606edb6895713080", "src": "collector@1.60.1.70862"}
+{"id": 10920, "field": "name", "en": "Kelek Skykeeper", "hash": "1d838743117df6f9", "src": "collector@1.60.1.71139"}
+{"id": 10921, "field": "name", "en": "Taronn Redfeather", "hash": "f892005491a8c5cb", "src": "collector@1.60.1.71139"}
+{"id": 10922, "field": "name", "en": "Greta Mosshoof", "hash": "d43a013fe69f4428", "src": "collector@1.60.1.70959"}
 {"id": 10941, "field": "name", "en": "Wizlo Bearingshiner", "hash": "954ecca0d6116eb6", "src": "collector@1.60.1.70938"}

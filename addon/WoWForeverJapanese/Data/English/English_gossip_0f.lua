@@ -26,6 +26,7 @@ WFJ.Data.add("english", {
   ["gossip:0f7c5f1d8219b0ec"] = { text = "apply=3 bursts=5 crystal=1 hatchery=4 lure=2" },
   ["gossip:0f7c71d6d556a7e1"] = { text = "day=10 end=11 injustice=9 life=1 son=6 whelp=5 whimper=2 will=3 years=8" },
   ["gossip:0f7cb30fed405453"] = { text = "always=3 farewell=1 may=7 with=5 you=4" },
+  ["gossip:0f8915d1be59b7c8"] = { text = "aptitude=28 ever=7 fading=13 give=35 harsher=8 hunter=1 hunters=1 island=10 keep=23 like=19 magic=12 me=18 needed=4 never=3 our=9 people=20 rangers=2 safe=22 survive=32 sustains=11 tools=34 wild=17 wilds=14 winds=6" },
   ["gossip:0f91c665aef0bafa"] = { text = "bring=2 fingers=1 show=4 treasure=3" },
   ["gossip:0f93f67c80f380ce"] = { text = "accepts=5 armor=31 blue=3 can=43 created=12 crystals=4 damage=18 defenses=23 effects=16 energy=13 focuses=15 green=2 increase=20 increases=20 lower=41 main=10 one=21 power=11 protection=19 pylon=7 red=1 requires=29 specific=38 target=39 this=6 weakens=24" },
   ["gossip:0f9a5148bda05fac"] = { text = "around=2 behind=10 blade=3 check=11 mood=16 new=13 see=18 skilled=5 smithy=9 something=12 teach=15" },

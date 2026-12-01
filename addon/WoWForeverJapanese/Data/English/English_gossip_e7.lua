@@ -38,5 +38,6 @@ WFJ.Data.add("english", {
   ["gossip:e7ccb48d4c5277db"] = { text = "attack=1 destroy=4 unchecked=3" },
   ["gossip:e7d152ae28460455"] = { text = "before=4 code=10 familiar=2 gift=15 give=16 given=11 hail=1 if=6 look=3 met=5 secret=9 surely=8 tell=14" },
   ["gossip:e7e95f422aef9215"] = { text = "anyhow=19 chip=13 dwarves=1 hard=15 he=22 leave=2 mine=3 mining=3 name=23 one=21 pick=10 resides=24 rock=12 see=20 send=9 since=17 specialist=8 take=11 tell=5 well=16" },
+  ["gossip:e7e9af573f0209a5"] = { text = "clearly=7 grumble=3 lets=4 low=2 nap=5 pleased=8 saber=1 woken=6" },
   ["gossip:e7e9cd7b6a3e1dc4"] = { text = "anyone=8 caution=10 courtyards=19 decaying=5 find=15 if=14 kingdom=2 lands=6 now=4 old=1 perilous=3 seek=17 upper=18 urge=11 venture=7 you=16" },
 })

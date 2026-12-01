@@ -894,7 +894,6 @@ WFJ.Data.add("gloss", {
   [57900] = "吹っ飛ばす\tふっとばす\tbe blown up",
   [57901] = "吹っ飛ばす\tふっとばす\tblow up",
   [57902] = "吹っ飛ばす\tふっとばす\tblowing up",
-  [57903] = "吹っ飛ばす\tふっとばす\tgot themselves blown out",
   [57904] = "吹っ飛ばす\tふっとばす\tmight blow up",
   [57905] = "吹っ飛ばす\tふっとばす\tneed (want) blown up",
   [57906] = "吹っ飛ぶ\tふっとぶ\texplode (blow up)",

@@ -17,6 +17,7 @@ WFJ.Data.add("english", {
   ["gossip:fb3f50efc7c7e9a9"] = { text = "eye=7 feet=4 good=16 horizon=1 hound=2 lass=13 moving=5 only=11 question=6 right=12 second=3 that=15" },
   ["gossip:fb513acd63589748"] = { text = "all=7 already=6 ask=1 but=3 check=15 collectors=13 good=2 here=10 need=5 other=12 perhaps=9 something=18 sure=16 war=4" },
   ["gossip:fb52c47ce12aba33"] = { text = "lost=2 piece=1" },
+  ["gossip:fb69cba2e7c688cd"] = { text = "future=5 if=3 isn't=2 maybe=8 now=1 someday=4" },
   ["gossip:fb6cb65e34b664ed"] = { text = "beast=20 believe=6 creature=8 culture=2 forced=7 its=11 learn=25 nothing=3 proper=22 sacrifice=12 seek=27 skin=21 slain=19 slay=9 take=15 vain=13 waste=4 way=24 we=1 what=16 when=10" },
   ["gossip:fb70539fecdfa3b6"] = { text = "ago=3 hour=2 hungry=4 time=1" },
   ["gossip:fb71e752003f5645"] = { text = "adventure=5 ask=14 complete=19 far=1 first=16 folks=9 if=15 lands=2 me=12 near=3 odd=7 queer=8 question=13 simple=17 task=18" },
@@ -47,5 +48,6 @@ WFJ.Data.add("english", {
   ["gossip:fbe92b7ebd9933a5"] = { text = "all=3 arrive=10 assembled=5 brave=16 collections=2 completed=4 days=11 done=15 foolish=17 gates=20 gong=23 our=1 outside=22 process=8 rest=9 right=21 rings=24 should=13 someone=18 start=26 take=12 that=14 transported=7" },
   ["gossip:fbf11a330733f673"] = { text = "and=11 believe=10 done=18 forfeit=8 job=17 lives=2 medallion=5 mentioned=12 our=1 reward=21 stupid=4 sure=14" },
   ["gossip:fbf61df45afcd861"] = { text = "ceiling=5 comfortable=8 granite=4 head=1 just=7 over=2 shivers=13 stars=11 sturdy=3 without=6" },
+  ["gossip:fbf8470fca705341"] = { text = "axes=2 blood=3 find=6 my=1 opening=5 strike=8 thirst=4 vengeance=7" },
   ["gossip:fbfd46688195b090"] = { text = "not=5 oh=3 pint=1 take=2" },
 })

@@ -26,6 +26,7 @@
 {"id": "986df701b08f52a6", "field": "text", "en": "Put your back into it, $glad:lass;. Hard work and determination--that's the way! Don't let anyone tell you book learnin' is all ye need.", "hash": "986df701b08f52a6", "src": "vmangos@13b49dc"}
 {"id": "9874d1927de38b2f", "field": "text", "en": "It wasn't me! I swear!", "hash": "9874d1927de38b2f", "src": "vmangos@13b49dc"}
 {"id": "9878dcf121514972", "field": "text", "en": "Are you mad? Do you know what manner of beast inhabit that place? The worst that can happen is that we'll have to scoop up your remains with a shovel. We've lost some good dwarves to those awful monsters.$B$BSo the answer is no. If you're bent on getting to the Searing Gorge, you'll have to find another way.", "hash": "9878dcf121514972", "src": "vmangos@13b49dc"}
+{"id": "987aacd721aa6738", "field": "text", "en": "These plains will run red with $R blood!", "hash": "987aacd721aa6738", "src": "collector@1.60.1.70938"}
 {"id": "987f4f82472ea873", "field": "text", "en": "Well, alright then $n. I can tell that you've seen the error of your ways and rejoined the engineering fold.$B$BHave fun with your yeti!!!", "hash": "987f4f82472ea873", "src": "vmangos@13b49dc"}
 {"id": "9881ac00cd0d1c6b", "field": "text", "en": "Where is Elder Grimtotem?", "hash": "9881ac00cd0d1c6b", "src": "vmangos@13b49dc"}
 {"id": "9882698b5d57dd19", "field": "text", "en": "I got some great samples, Hornizz. I'm going to get to work on them. Can you take care of the rest?", "hash": "9882698b5d57dd19", "src": "vmangos@13b49dc"}
@@ -39,6 +40,7 @@
 {"id": "9896b038b64c1e30", "field": "text", "en": "Jin'rokh, I have lost my Zandalar Freethinker's Belt. Can you help?", "hash": "9896b038b64c1e30", "src": "vmangos@13b49dc"}
 {"id": "989a5805b147ac12", "field": "text", "en": "Look for Innkeeper Grishka in the Valley of Strength.  Her inn is on the east side, north of the main city gates.", "hash": "989a5805b147ac12", "src": "vmangos@13b49dc"}
 {"id": "98a0f8ddbfb8483d", "field": "text", "en": "Bah! Now pet eat you!", "hash": "98a0f8ddbfb8483d", "src": "vmangos@13b49dc"}
+{"id": "98a1b0895f3d641e", "field": "text", "en": "Quickly, $C, I'm expecting someone.", "hash": "98a1b0895f3d641e", "src": "collector@1.60.1.70959", "npcs": [205153]}
 {"id": "98a679d7103f5b90", "field": "text", "en": "It shall NEVER happen. We are legion. We are united. Where are your heroes? Vol'jin sits in sanctuary at the side of the young Warchief, unaware. Zul'jin missing, probably dead.", "hash": "98a679d7103f5b90", "src": "vmangos@13b49dc"}
 {"id": "98a9eb16489cd4e9", "field": "text", "en": "Wait... did you hear that? Something approaches from the west!", "hash": "98a9eb16489cd4e9", "src": "vmangos@13b49dc"}
 {"id": "98aaa6ce83f285f1", "field": "text", "en": "I need a second head like I need to lose my first one.", "hash": "98aaa6ce83f285f1", "src": "vmangos@13b49dc"}

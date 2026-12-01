@@ -132,3 +132,26 @@ FEEDPET_LOG_THIRDPERSON  # a chat line the C client writes itself when a player 
 GUILD_NEWS_FORMAT2  # a guild news chat line the C client writes itself; found by the English Collector, no scanned file names it
 IDLE_MESSAGE  # the idle logout warning the C client shows itself; found by the English Collector, no scanned file names it
 SPELLDISMISSPETOTHER  # a chat line the C client writes itself when a player dismisses a pet; found by the English Collector, no scanned file names it
+FEEDPET_LOG_FIRSTPERSON  # a chat line the C client writes itself when the character feeds a pet; found by the English Collector, no scanned file names it
+FACTION_STANDING_CHANGED  # a reputation chat line the C client writes itself when a standing is reached; found by the English Collector, no scanned file names it
+FACTION_STANDING_CHANGED_GUILDNAME  # the guild reputation form of the same chat line; found by the English Collector, no scanned file names it
+COMPLAINT_ADDED  # the system line after a report is sent; the client names it only as a table value (eventimplementation.lua:14), which the inventory does not scan; found by the English Collector
+HELP_TEXT_LINE1  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE2  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE3  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE4  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE5  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE6  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE7  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE8  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE9  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE10  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE11  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE12  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE13  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE14  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE15  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+HELP_TEXT_LINE16  # a line of the /help text the C client writes into chat itself; found by the English Collector, no scanned file names it
+WHO_LIST_FORMAT  # a /who result line the C client writes into chat itself; found by the English Collector, no scanned file names it
+WHO_LIST_GUILD_FORMAT  # the /who result line of a player in a guild, the same chat line as WHO_LIST_FORMAT; no scanned file names it
+WHO_NUM_RESULTS  # the /who total the C client writes into chat itself; found by the English Collector, no scanned file names it

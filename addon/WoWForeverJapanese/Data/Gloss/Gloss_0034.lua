@@ -163,7 +163,6 @@ WFJ.Data.add("gloss", {
   [34162] = "ハゲタカ\tハゲタカ\tvulture",
   [34163] = "ハゲタカ\tハゲタカ\tvultures",
   [34164] = "ハゲワシ\tハゲワシ\tbuzzard (vulture)",
-  [34165] = "ハゲワシ\tハゲワシ\tbuzzards (vultures)",
   [34166] = "ハゲワシ\tハゲワシ\tvulture",
   [34167] = "ハゲワシ\tハゲワシ\tvultures",
   [34168] = "ハサミ\tハサミ\tshears",

@@ -803,7 +803,6 @@ WFJ.Data.add("gloss", {
   [63803] = "奴\tやつ\tnobody (guy)",
   [63804] = "奴\tやつ\tof their kind (those guys)",
   [63805] = "奴\tやつ\tof them",
-  [63806] = "奴\tやつ\tof us (guys)",
   [63807] = "奴\tやつ\tol' (fellow)",
   [63808] = "奴\tやつ\tol' (that guy)",
   [63809] = "奴\tやつ\told (fellow)",

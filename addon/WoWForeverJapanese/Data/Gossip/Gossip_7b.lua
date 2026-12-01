@@ -25,6 +25,7 @@ WFJ.Data.add("gossip", {
   ["7b53fb83061b43fd"] = { "Deeprun Tram", "." },
   ["7b5441d14e73b729"] = { "会うべきはBrandur Ironhammerだな。Ironforgeの門の北にあるHall of Mysteriesにいるよ。", "." },
   ["7b58d92700a36350"] = { "仰せのままに。", "." },
+  ["7b5bcc7a28d8bc3a"] = { "Eastern Kingdomsへ行くなら、俺の船より良い方法はないぜ。この港からRiverglades沿岸のPowderfuse Portへ直行だ。海賊なしはほぼ保証付きさ！", "." },
   ["7b5e140b74a77a0b"] = { "急いで！お願い、急いでぇ！！", "." },
   ["7b5ee9d512123753"] = { "死んでも安らぎは得られんぞ。", "." },
   ["7b660fc8deeac5ca"] = { "考え直してみると……やめておくよ。", "." },

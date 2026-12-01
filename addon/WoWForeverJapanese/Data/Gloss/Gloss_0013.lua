@@ -111,7 +111,6 @@ WFJ.Data.add("gloss", {
   [13108] = "そいつ\tそいつ\tthe node (that)",
   [13109] = "そいつ\tそいつ\tthe stuff",
   [13110] = "そいつ\tそいつ\tthe thing",
-  [13111] = "そいつ\tそいつ\ttheir (those folks)",
   [13112] = "そいつ\tそいつ\tthem",
   [13113] = "そいつ\tそいつ\tthem (that one)",
   [13114] = "そいつ\tそいつ\tthem (that person)",

@@ -66,7 +66,6 @@ WFJ.Data.add("gloss", {
   [122063] = "許可する\tきょかする\tauthorize",
   [122064] = "許可する\tきょかする\tauthorizes",
   [122065] = "許可する\tきょかする\tdoes not grant (permit)",
-  [122066] = "許可する\tきょかする\tgive leave (permit)",
   [122067] = "許可する\tきょかする\tgrant (permit)",
   [122068] = "許可する\tきょかする\tgranted",
   [122069] = "許可する\tきょかする\thas been authorized",

@@ -1,4 +1,6 @@
+{"id": 3001, "field": "name", "en": "Brek Stonehoof", "hash": "7a88fa9077067568", "src": "collector@1.60.1.70959"}
 {"id": 3024, "field": "name", "en": "Tah Winterhoof", "hash": "b79f77c420106993", "src": "collector@1.60.1.70862"}
+{"id": 3049, "field": "name", "en": "Thurston Xane", "hash": "71f2550137cb511b", "src": "collector@1.60.1.71037"}
 {"id": 3050, "field": "name", "en": "Veren Tallstrider", "hash": "e9a1c0d586ddd12e", "src": "collector@1.60.1.70790"}
 {"id": 3052, "field": "name", "en": "Skorn Whitecloud", "hash": "afbdee463fb402d7", "src": "collector@1.60.1.70938"}
 {"id": 3054, "field": "name", "en": "Zarlman Two-Moons", "hash": "7b975a661c91148e", "src": "collector@1.60.1.70790"}
@@ -11,6 +13,7 @@
 {"id": 3065, "field": "name", "en": "Yaw Sharpmane", "hash": "1aa3081537e9263d", "src": "collector@1.60.1.70790"}
 {"id": 3066, "field": "name", "en": "Narm Skychaser", "hash": "09c6647ec1c9d088", "src": "collector@1.60.1.70938"}
 {"id": 3067, "field": "name", "en": "Pyall Silentstride", "hash": "44833ed8f8c207b8", "src": "collector@1.60.1.70790"}
+{"id": 3134, "field": "name", "en": "Kzixx", "hash": "34f9224353206093", "src": "collector@1.60.1.70938"}
 {"id": 3139, "field": "name", "en": "Gar'Thok", "hash": "510e657b463bbe23", "src": "collector@1.60.1.70959"}
 {"id": 3140, "field": "name", "en": "Lar Prowltusk", "hash": "9eaf2cb8f579ed78", "src": "collector@1.60.1.70959"}
 {"id": 3142, "field": "name", "en": "Orgnil Soulscar", "hash": "d01c37c0a98654bd", "src": "collector@1.60.1.70959"}
@@ -24,10 +27,12 @@
 {"id": 3175, "field": "name", "en": "Krunn", "hash": "33e9d4af1782ae8f", "src": "collector@1.60.1.70790"}
 {"id": 3188, "field": "name", "en": "Master Gadrin", "hash": "0f15b87638f631eb", "src": "collector@1.60.1.70959"}
 {"id": 3191, "field": "name", "en": "Cook Torka", "hash": "d39e8ad00d932052", "src": "collector@1.60.1.70790"}
+{"id": 3193, "field": "name", "en": "Misha Tor'kren", "hash": "a2b764e8713cc8d5", "src": "collector@1.60.1.71037"}
 {"id": 3194, "field": "name", "en": "Vel'rin Fang", "hash": "bf9ae09783e05183", "src": "collector@1.60.1.70959"}
 {"id": 3209, "field": "name", "en": "Brave Windfeather", "hash": "c6935c84354eaff0", "src": "collector@1.60.1.70790"}
 {"id": 3216, "field": "name", "en": "Neeru Fireblade", "hash": "868b3608d150a7d7", "src": "collector@1.60.1.70790"}
 {"id": 3222, "field": "name", "en": "Brave Wildrunner", "hash": "6ea11a0a61d267b3", "src": "collector@1.60.1.70790"}
+{"id": 3230, "field": "name", "en": "Nazgrel", "hash": "c7074e93de399223", "src": "collector@1.60.1.71037"}
 {"id": 3233, "field": "name", "en": "Lorekeeper Raintotem", "hash": "96eba4d2fae47fcf", "src": "collector@1.60.1.70938"}
 {"id": 3287, "field": "name", "en": "Hana'zua", "hash": "ce871d9362ce9a86", "src": "collector@1.60.1.70205"}
 {"id": 3292, "field": "name", "en": "Brewmaster Drohn", "hash": "1ffc4a67ff0c38b6", "src": "collector@1.60.1.70790"}
@@ -43,6 +48,7 @@
 {"id": 3347, "field": "name", "en": "Yelmak", "hash": "6c7cb2f5a3fc4c2c", "src": "collector@1.60.1.70790"}
 {"id": 3348, "field": "name", "en": "Kor'geld", "hash": "13252ff73ce9efda", "src": "collector@1.60.1.70790"}
 {"id": 3368, "field": "name", "en": "Borstan", "hash": "8511841e022d5ddc", "src": "collector@1.60.1.70790"}
+{"id": 3373, "field": "name", "en": "Arnok", "hash": "845ee0c1468ff969", "src": "collector@1.60.1.71037"}
 {"id": 3387, "field": "name", "en": "Jorn Skyseer", "hash": "4d1b9bdc7c17663f", "src": "collector@1.60.1.70862"}
 {"id": 3388, "field": "name", "en": "Mahren Skyseer", "hash": "7d6a1f65f028928e", "src": "collector@1.60.1.70938"}
 {"id": 3389, "field": "name", "en": "Regthar Deathgate", "hash": "1e8becbf71c91343", "src": "collector@1.60.1.70862"}
@@ -52,6 +58,7 @@
 {"id": 3402, "field": "name", "en": "Zando'zan", "hash": "b5f8d527207a3b52", "src": "collector@1.60.1.70790"}
 {"id": 3404, "field": "name", "en": "Jandi", "hash": "20131cb1b8e5e165", "src": "collector@1.60.1.70959"}
 {"id": 3412, "field": "name", "en": "Nogg", "hash": "0a90eb3dce5e8f3b", "src": "collector@1.60.1.70862"}
+{"id": 3418, "field": "name", "en": "Kirge Sternhorn", "hash": "e88da2e4adc079bf", "src": "collector@1.60.1.71037"}
 {"id": 3419, "field": "name", "en": "Apothecary Zamah", "hash": "e9931e98c780b807", "src": "collector@1.60.1.70790"}
 {"id": 3421, "field": "name", "en": "Feegly the Exiled", "hash": "e0cd95624be2a6ce", "src": "collector@1.60.1.70938"}
 {"id": 3428, "field": "name", "en": "Korran", "hash": "5b98d03647e704f2", "src": "collector@1.60.1.70862"}
@@ -111,16 +118,22 @@
 {"id": 3694, "field": "name", "en": "Sentinel Selarin", "hash": "a69e2fbc863c3e8a", "src": "collector@1.60.1.70862"}
 {"id": 3701, "field": "name", "en": "Tharnariun Treetender", "hash": "02fb38ebfea0dd16", "src": "collector@1.60.1.70840"}
 {"id": 3702, "field": "name", "en": "Alanndarian Nightsong", "hash": "7a8aa096c34d5525", "src": "collector@1.60.1.70862"}
+{"id": 3836, "field": "name", "en": "Mountaineer Pebblebitty", "hash": "9f89a31d0975a456", "src": "collector@1.60.1.71139"}
 {"id": 3838, "field": "name", "en": "Vesprystus", "hash": "5872073aa2cdce90", "src": "collector@1.60.1.70840"}
 {"id": 3845, "field": "name", "en": "Shindrell Swiftfire", "hash": "e9bc64e640586125", "src": "collector@1.60.1.70862"}
 {"id": 3846, "field": "name", "en": "Talen", "hash": "cf9bb651661e7486", "src": "collector@1.60.1.70888"}
 {"id": 3847, "field": "name", "en": "Orendil Broadleaf", "hash": "739e143e1cc3dc0f", "src": "collector@1.60.1.70862"}
 {"id": 3848, "field": "name", "en": "Kayneth Stillwind", "hash": "9dc5369f03f2531e", "src": "collector@1.60.1.70938"}
+{"id": 3880, "field": "name", "en": "Sentinel Melyria Frostshadow", "hash": "a46856023bfbf7a5", "src": "collector@1.60.1.71037"}
 {"id": 3885, "field": "name", "en": "Sentinel Velene Starstrike", "hash": "1fdd8545633348d8", "src": "collector@1.60.1.70888"}
 {"id": 3891, "field": "name", "en": "Teronis' Corpse", "hash": "6d6981bbf0dd5436", "src": "collector@1.60.1.70862"}
 {"id": 3894, "field": "name", "en": "Pelturas Whitemoon", "hash": "3748fdb586eb7139", "src": "collector@1.60.1.70862"}
 {"id": 3897, "field": "name", "en": "Krolg", "hash": "33e8416cffb0d82f", "src": "collector@1.60.1.70938"}
+{"id": 3901, "field": "name", "en": "Illiyana", "hash": "aa01b6f2c1fd5e7f", "src": "collector@1.60.1.71037"}
 {"id": 3916, "field": "name", "en": "Shael'dryn", "hash": "4ce70f12f8a810c0", "src": "collector@1.60.1.70862"}
+{"id": 3920, "field": "name", "en": "Anilia", "hash": "75a9dd072923b4f5", "src": "collector@1.60.1.71037"}
+{"id": 3936, "field": "name", "en": "Shandris Feathermoon", "hash": "525f6ef900a0043c", "src": "collector@1.60.1.71037"}
+{"id": 3945, "field": "name", "en": "Caravaneer Ruzzgot", "hash": "ab2351e92376dd13", "src": "collector@1.60.1.71037"}
 {"id": 3955, "field": "name", "en": "Shandrina", "hash": "0f83634d63cc31b2", "src": "collector@1.60.1.70938"}
 {"id": 3961, "field": "name", "en": "Maliynn", "hash": "1cdb18618e6ae5a9", "src": "collector@1.60.1.70938"}
 {"id": 3970, "field": "name", "en": "Llana", "hash": "44a47c9d56982aab", "src": "collector@1.60.1.70888"}

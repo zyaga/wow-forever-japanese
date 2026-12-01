@@ -33,6 +33,7 @@ WFJ.Data.add("english", {
   ["gossip:d7881cdde48aefee"] = { text = "where=1" },
   ["gossip:d78dc987aefed72a"] = { text = "assist=4 what=3 yes=1" },
   ["gossip:d797b8f55a7b0500"] = { text = "free=1 now=3 together=4" },
+  ["gossip:d79a9b7192c25bc2"] = { text = "get=3 how=2 you=1" },
   ["gossip:d79bd56b53aacca5"] = { text = "bar=18 bloody=2 bravery=20 but=9 collection=24 come=16 courage=21 death=7 full=8 hear=34 just=35 lass=27 life=12 make=30 mention=17 messy=3 new=13 or=31 ordeal=4 pain=5 respect=14 so=25 stories=23 suffering=6 survive=10 tell=19 those=11 war=1 with=15 you=28" },
   ["gossip:d79cd13e91baba32"] = { text = "free=2 thank=1" },
   ["gossip:d79e417dae9a4c65"] = { text = "again=1 good=3 report=4 what=5" },

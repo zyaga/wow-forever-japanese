@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:fe00367add8bafe7"] = { text = "greetings=1 i=2 member=3 sent=7 speak=5 you=4" },
   ["gossip:fe03921642f6fd32"] = { text = "watch=1" },
+  ["gossip:fe0660d7b59f1968"] = { text = "distractions=1 enough=3 work=4" },
   ["gossip:fe0699d652a34bc1"] = { text = "clean=7 dung=6 duty=8 eternity=5 failure=2 that=1" },
   ["gossip:fe0eccd4d36f5e89"] = { text = "break=17 but=10 end=4 huge=5 large=8 look=1 may=3 might=12 simple=2 stick=9 swung=13 tauren=11 this=14 walls=16 weight=6 with=7" },
   ["gossip:fe14e0379d624305"] = { text = "aid=14 can=9 defenders=13 establish=6 fear=8 go=12 if=10 operations=5 remaining=15 sent=3 soon=1 support=2 there=4" },
@@ -16,6 +17,8 @@ WFJ.Data.add("english", {
   ["gossip:fe4ba8b6cb28f779"] = { text = "hiccup=9 lights=7 me=3 ok=1 pushed=4 someone=6 turn=8 who=2 you=5" },
   ["gossip:fe4e1ed75e7425fd"] = { text = "looking=2 suggest=4" },
   ["gossip:fe5b8003e7b4d513"] = { text = "anything=7 big=13 don't=8 dreamy=15 gosh=1 hair=17 human=19 muscles=14 new=4 red=16 section=9 sorry=2 talk=12 teach=5 with=18" },
+  ["gossip:fe5db32cb33f2f93"] = { text = "friend=2 thank=1" },
+  ["gossip:fe685d62ad955f5f"] = { text = "afloat=34 anchor=16 anyone=6 around=15 believed=27 doing=20 even=23 grey=1 head=4 heard=24 island=14 madness=40 meet=7 menace=12 only=35 plane=33 pylons=17 robes=2 shaved=5 tamper=19 that=21 themselves=11 they=10 thing=18 things=18 those=29 wary=9" },
   ["gossip:fe753413db9afb9c"] = { text = "find=4 gates=2 outside=3" },
   ["gossip:fe757cd44dde39c5"] = { text = "golden=2 lasso=3 need=4 now=1" },
   ["gossip:fe75e938357cdb33"] = { text = "found=10 he=5 hunter=1 if=3 just=8 outside=9 seek=2 usually=6 visit=4" },

@@ -37,6 +37,7 @@ WFJ.Data.add("english", {
   ["gossip:a2b01da73756fef9"] = { text = "him=1" },
   ["gossip:a2b23d8a5bf0abb1"] = { text = "haste=9 incredible=4 met=1 my=3 sale=8 short=6 time=7 travelers=2 wares=5" },
   ["gossip:a2b4c01388511582"] = { text = "all=10 and=1 brave=19 comin'=5 day=14 done=16 gates=22 gong=24 goods=8 left=6 near=23 now=2 open=27 ringin'=25 some=18 soon=4 soul=20 start=29 that=13 then=17 these=7 those=21 war=3 weapons=9 within=15" },
+  ["gossip:a2ba33d59909e699"] = { text = "me=2 need=4 so=1 what=3" },
   ["gossip:a2bc248a107c6922"] = { text = "adventurers=14 business=9 coming=16 good=12 lately=8 lot=15 new=13 now=4 pretty=11 running=7 shop=3 this=2 yes=1" },
   ["gossip:a2ccae0f96491199"] = { text = "lead=5 my=1 now=3 path=2 where=4" },
   ["gossip:a2d1d95379ac1750"] = { text = "bad=35 become=15 body=28 can=49 control=31 died=20 draining=29 drones=24 employees=13 fallen=7 feel=32 have=41 i=5 immediately=21 information=47 just=16 lifeforce=27 listen=38 mine=22 myself=30 near=10 other=12 patrollers=18 plagues=4 position=42 power=40 privies=48 sick=14 something=1 taking=34 this=2 tower=3 two=19 urges=33 week=17 work=11 yet=37" },

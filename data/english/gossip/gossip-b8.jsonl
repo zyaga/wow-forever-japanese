@@ -29,6 +29,7 @@
 {"id": "b8a3f9bb4792fec2", "field": "text", "en": "%s finds a truffle.", "hash": "b8a3f9bb4792fec2", "src": "vmangos@13b49dc"}
 {"id": "b8ae34df26099419", "field": "text", "en": "Look for the Zeppelin Landing Tower outside of the city to the southeast.", "hash": "b8ae34df26099419", "src": "vmangos@13b49dc"}
 {"id": "b8aea88810eb6fbc", "field": "text", "en": "Can you help me with some directions?", "hash": "b8aea88810eb6fbc", "src": "vmangos@13b49dc"}
+{"id": "b8b2b672a4e975a3", "field": "text", "en": "Those humans got what they deserved.$B$B<Vrang spits on the ground.>", "hash": "b8b2b672a4e975a3", "src": "collector@1.60.1.71037", "npcs": [261371]}
 {"id": "b8b3714a35e17b6c", "field": "text", "en": "Hello? ", "hash": "b8b3714a35e17b6c", "src": "vmangos@13b49dc"}
 {"id": "b8bd3f9f24a64ed3", "field": "text", "en": "Where is Elder Starsong?", "hash": "b8bd3f9f24a64ed3", "src": "vmangos@13b49dc"}
 {"id": "b8c27d15ec1e33a1", "field": "text", "en": "While you may try to make it work, in the end, you will go your separate ways.", "hash": "b8c27d15ec1e33a1", "src": "vmangos@13b49dc"}

@@ -1,3 +1,4 @@
+{"id": "860053110ec7b695", "field": "text", "en": "Nandige Eloderung, mod. A melka agol gloin va se regen se ru bor ko vassild A bur algos nud va i vil skilde vastrungen.", "hash": "860053110ec7b695", "src": "collector@1.60.1.71037", "npcs": [257021]}
 {"id": "8601f6c2a68134ce", "field": "text", "en": "Steel yourselves! Summoning a being this powerful is seldom done with positive results.", "hash": "8601f6c2a68134ce", "src": "vmangos@13b49dc"}
 {"id": "860686181a0757d0", "field": "text", "en": "%s is destroyed. Aerial assault unable to confirm strike point. Mission aborted.", "hash": "860686181a0757d0", "src": "vmangos@13b49dc"}
 {"id": "860abe61dafa378f", "field": "text", "en": "Have you seen all the wonderful things here in Ungoro Crater, $n? It's simply amazing. Not as amazing as some of the things I can make with my skill at engineering, but for it being all natural here... it's not too bad.$B$BMy uncle Remtravel loves old stuff like this place. I'm following in his footsteps kinda--I want to discover new things from lost cultures too!", "hash": "860abe61dafa378f", "src": "vmangos@13b49dc"}
@@ -16,6 +17,7 @@
 {"id": "86463319cbb3367d", "field": "text", "en": "Our champion units are leaving the field.  We need more supplies!", "hash": "86463319cbb3367d", "src": "vmangos@13b49dc"}
 {"id": "8651a47757186178", "field": "text", "en": "<Copy the schematic into your engineering notebook.>", "hash": "8651a47757186178", "src": "vmangos@13b49dc"}
 {"id": "86533a1b31ea249f", "field": "text", "en": "The abomination has overrun the Night Watch camp! Quickly, we must intercept it before it reaches town!", "hash": "86533a1b31ea249f", "src": "vmangos@13b49dc"}
+{"id": "865aa82b4c861bb5", "field": "text", "en": "I stand ready.", "hash": "865aa82b4c861bb5", "src": "collector@1.60.1.71037"}
 {"id": "86647f4dbae8d1ce", "field": "text", "en": "Show your appreciation for the arts and drop some coins in my hat!", "hash": "86647f4dbae8d1ce", "src": "vmangos@13b49dc"}
 {"id": "8664db2ac2f53bf8", "field": "text", "en": "Now there is only one way out- to walk the lonely path of the damned.", "hash": "8664db2ac2f53bf8", "src": "vmangos@13b49dc"}
 {"id": "866c6d50320d030a", "field": "text", "en": "That the fates should be so cruel as to permit us only this after a thousand years apart...", "hash": "866c6d50320d030a", "src": "vmangos@13b49dc"}
