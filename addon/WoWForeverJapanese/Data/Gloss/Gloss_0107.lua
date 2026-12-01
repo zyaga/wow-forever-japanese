@@ -91,7 +91,6 @@ WFJ.Data.add("gloss", {
   [107088] = "稼業\tかぎょう\ttrade (line of work)",
   [107089] = "稽古\tけいこ\texercise (practice)",
   [107090] = "稽古\tけいこ\tlesson (practice)",
-  [107091] = "稽古\tけいこ\tlesson (training)",
   [107092] = "稽古\tけいこ\tlessons (稽古をつける: train)",
   [107093] = "稽古\tけいこ\ttraining",
   [107094] = "穀倉地帯\tこくそうちたい\tbreadbasket",

@@ -34,6 +34,7 @@ WFJ.Data.add("english", {
   ["gossip:5e8f87f8889d08e9"] = { text = "aid=2 forces=5 leads=6 section=3 slain=7 trusted=1" },
   ["gossip:5e93d407a32faae9"] = { text = "and=8 assist=15 free=4 if=9 inside=5 rest=6 some=13 spare=11 tasks=14 time=10 travels=2 weary=3 welcome=1 yourself=7" },
   ["gossip:5e9e58d798f9d8aa"] = { text = "altering=9 and=14 completely=19 he=5 helpless=20 her=11 here=16 i=15 now=2 powerful=7 resides=4 she=1 side=3 sit=17 sort=6 spell=10 thought=8" },
+  ["gossip:5ea856d7940ac38f"] = { text = "game=4 my=3 name=1" },
   ["gossip:5ea8de58627aa9af"] = { text = "all=5 middle=7 nature=1 need=3 provides=6 rise=8 speak=10" },
   ["gossip:5eab45f079ccf746"] = { text = "bring=21 bugs=7 day=15 go=19 goods=13 honor=20 if=6 last=12 magic=3 our=11 relish=10 sands=2 scepter=4 should=18 someone=1 soon=9 together=5 war=8 way=14 within=16" },
   ["gossip:5ead1ead49db9a13"] = { text = "ask=10 before=3 begin=2 beginning=2 hunt=1 looking=4 someone=9 what=6 wise=11" },

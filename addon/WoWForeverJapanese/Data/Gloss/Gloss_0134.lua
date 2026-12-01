@@ -579,7 +579,6 @@ WFJ.Data.add("gloss", {
   [134578] = "隠す\tかくす\tobfuscates (hides)",
   [134579] = "隠す\tかくす\tpossibly being hidden",
   [134580] = "隠す\tかくす\tstashed",
-  [134581] = "隠す\tかくす\tstashed (hid)",
   [134582] = "隠す\tかくす\ttucked (hidden)",
   [134583] = "隠す\tかくす\twas hidden",
   [134584] = "隠す\tかくす\twas hiding",

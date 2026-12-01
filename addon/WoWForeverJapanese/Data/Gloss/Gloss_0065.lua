@@ -502,7 +502,6 @@ WFJ.Data.add("gloss", {
   [65500] = "守護者\tしゅごしゃ\tprotectors",
   [65501] = "守護者\tしゅごしゃ\twarden (guardian)",
   [65502] = "安い\tやすい\t(neither) cheap",
-  [65503] = "安い\tやすい\tare not cheap",
   [65504] = "安い\tやすい\tbetter (cheaper)",
   [65505] = "安い\tやすい\tcheap",
   [65506] = "安い\tやすい\tcheaper",

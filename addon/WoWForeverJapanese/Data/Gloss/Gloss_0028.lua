@@ -378,7 +378,6 @@ WFJ.Data.add("gloss", {
   [28375] = "もの\tもの\tit (thing)",
   [28376] = "もの\tもの\titem (thing)",
   [28377] = "もの\tもの\titems",
-  [28378] = "もの\tもの\titems (thing)",
   [28379] = "もの\tもの\titems (things)",
   [28380] = "もの\tもの\tmess (thing)",
   [28381] = "もの\tもの\tmine (thing owned)",

@@ -346,7 +346,6 @@ WFJ.Data.add("gloss", {
   [78343] = "手に入る\tてにはいる\twhen I have (obtain)",
   [78344] = "手に入る\tてにはいる\twill be made available (obtainable)",
   [78345] = "手に入る\tてにはいる\twill be rewarded with (obtain)",
-  [78346] = "手に入る\tてにはいる\twill come (be obtained)",
   [78347] = "手に入る\tてにはいる\twill come (obtain)",
   [78348] = "手に入る\tてにはいる\twill provide (we get)",
   [78349] = "手に入る\tてにはいる\twould have had (was supposed to get)",

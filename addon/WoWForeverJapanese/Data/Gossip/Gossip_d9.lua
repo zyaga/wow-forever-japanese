@@ -20,6 +20,7 @@ WFJ.Data.add("gossip", {
   ["d96a8830a71d7a6f"] = { "Thelsamarへようこそ。ここLoch Modanの、我が家のようにくつろげる場所だ！\n\nThelsamarは良いところだが、義務の呼び声に応える者にとっては、ビールと塩漬け肉ばかりというわけにはいかん！Allianceの名のもとに危険に立ち向かう覚悟があるなら、Explorers' LeagueのThelsamar支部の外にある掲示を読んでみろ。", "." },
   ["d96d5fbb7c46420a"] = { "Scourgeは、Azerothの各首都に対しては小規模な部隊しか差し向けていないが、その主力は定期的に次の地を襲っている。\n\nAzshara、Blasted Lands、Burning Steppes、Tanaris Desert、Eastern Plaguelands、そしてWinterspringだ。", "." },
   ["d96ef658fd86937e"] = { "茶番は終わりだ、Lady Prestor。それとも真の名で呼ぶべきか……Onyxiaと……", "." },
+  ["d970189a72337b41"] = { "次こそは絶対うまくいく！", "." },
   ["d970a2277ff57082"] = { "KiblerはG.E.T.A.の調査を受けている。", "." },
   ["d977b9599217d5f0"] = { "なんと好都合な。いつもは食事のために巣を出ねばならんのだがな。", "." },
   ["d980642e88d6dc93"] = { "ちょっと冷えてきたな。焚き火で温まって、一杯か十二杯やってこよう。", "." },

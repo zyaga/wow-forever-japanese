@@ -736,7 +736,6 @@ WFJ.Data.add("gloss", {
   [128736] = "送る\tおくる\tcan be sent",
   [128737] = "送る\tおくる\tcan port (send) you",
   [128738] = "送る\tおくる\tcan send",
-  [128739] = "送る\tおくる\tcan send off",
   [128740] = "送る\tおくる\tcan transport (send)",
   [128741] = "送る\tおくる\tcan't send",
   [128742] = "送る\tおくる\tcannot send",

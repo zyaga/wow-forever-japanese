@@ -375,7 +375,6 @@ WFJ.Data.add("gloss", {
   [132374] = "金銭\tきんせん\tmonetary",
   [132375] = "金銭\tきんせん\tmoney",
   [132376] = "金銭的\tきんせんてき\tfinancial",
-  [132377] = "金銭的\tきんせんてき\tfinancially",
   [132378] = "金額\tきんがく\tamount",
   [132379] = "金額\tきんがく\tamount (of money)",
   [132380] = "金額\tきんがく\tamount (price)",

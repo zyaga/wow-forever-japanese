@@ -22,6 +22,7 @@ WFJ.Data.add("english", {
   ["gossip:ba59c4d32b9d9da9"] = { text = "business=3 me=1 some=2" },
   ["gossip:ba63556b41816bc1"] = { text = "and=5 done=8 i=1 know=9 now=6 poisons=2 survived=3 what=7" },
   ["gossip:ba69630a3240e9ea"] = { text = "shifts=2 uncomfortably=1" },
+  ["gossip:ba75c2d65b3a6adc"] = { text = "die=3 master=1 you=2" },
   ["gossip:ba7790d67a72d63b"] = { text = "alert=1 allies=4 close=5 orcs=2 their=3" },
   ["gossip:ba817b7fa05125b7"] = { text = "assaulted=4 guard=5 intruders=1 lair=3 our=2" },
   ["gossip:ba8589170c895aa2"] = { text = "believe=7 book=13 copy=18 entire=11 family=3 folk=9 good=8 hands=26 happy=25 heard=5 make=19 related=23 see=24 sure=15 them=22 this=1 tome=2 travels=20" },

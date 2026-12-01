@@ -20,6 +20,7 @@ WFJ.Data.add("english", {
   ["gossip:2875be427c4e9207"] = { text = "and=1 married=3 safety=7 spirited=9 this=2 weeks=5 wife=6" },
   ["gossip:287f1b3c3c42fa79"] = { text = "create=6 day=3 design=5 fine=2 new=4 what=1" },
   ["gossip:2886b5292add5ad5"] = { text = "feel=3 fury=2 sands=1" },
+  ["gossip:2890032408010b99"] = { text = "this=1" },
   ["gossip:28a6c6bfe0c56b13"] = { text = "aid=2 cases=30 common=20 compared=13 composition=42 compounds=40 core=39 desired=14 dwarf=22 elements=15 exceeds=34 however=35 inherent=26 initiating=5 many=16 matrix=6 nomenclature=21 none=43 number=4 physical=41 powers=33 representation=3 resultant=8 retains=17 second=7 stamina=28 standard=10 stone=38 strength=27 subterranean=11 this=18 variance=9 variant=19 various=37 visual=1" },
   ["gossip:28a711d5c98be072"] = { text = "better=2 much=1 thank=3" },
   ["gossip:28a75f2116480794"] = { text = "now=1 power=3 time=2" },

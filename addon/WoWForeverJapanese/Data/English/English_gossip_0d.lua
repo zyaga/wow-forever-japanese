@@ -27,6 +27,7 @@ WFJ.Data.add("english", {
   ["gossip:0d8e76428eb754ac"] = { text = "'crazy=3 excuse=1 i=2 speak=4" },
   ["gossip:0d8f8c0b643f2c24"] = { text = "death=6 dies=3 flinch=1 flinches=1 how=10 look=8 teach=11 warrior=2" },
   ["gossip:0d92c0b55573fc7b"] = { text = "aptitude=3 choose=7 detected=4 engineering=2 following=5 may=9 option=6 your=1" },
+  ["gossip:0d9935e6a43fe6f0"] = { text = "against=16 and=18 any=13 become=25 body=23 both=29 call=31 cause=10 element=15 end=28 evil=14 fight=20 friend=2 i=3 known=4 member=8 mercilessly=19 met=1 one=24 organization=6 political=22 proud=7 simple=11 sister=40 stamping=33 surfaces=12 swiftly=17 we=9 wide=5 wish=26" },
   ["gossip:0d998f9b7f2aaeb5"] = { text = "all=10 anew=12 becomes=20 break=11 difficult=19 expensive=26 i=4 increasingly=18 learned=8 many=5 perform=16 previously=7 reason=21 retraining=2 rigorous=1 service=15 students=6 talents=30 through=3 time=17 you=28" },
   ["gossip:0d9e6c59bd6e5386"] = { text = "begins=4 feast=2 now=3 souls=1" },
   ["gossip:0da2ca4136fe84ee"] = { text = "anywhere=5 better=2 else=4 equipment=3 find=6" },

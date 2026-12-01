@@ -66,7 +66,6 @@ WFJ.Data.add("gloss", {
   [121063] = "言う\tいう\tsuggest (am saying)",
   [121064] = "言う\tいう\tsuggests (said)",
   [121065] = "言う\tいう\tswears (says)",
-  [121066] = "言う\tいう\ttake it from (let me say)",
   [121067] = "言う\tいう\ttalk",
   [121068] = "言う\tいう\ttalking (say)",
   [121069] = "言う\tいう\ttaught (said)",

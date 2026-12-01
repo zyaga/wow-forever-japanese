@@ -16,6 +16,7 @@ WFJ.Data.add("english", {
   ["gossip:e65a12c1620c41dd"] = { text = "additional=20 ancient=25 area=19 ashes=11 circulate=29 city=8 controlled=24 evil=26 fortifications=21 into=5 kingdom=23 know=2 known=18 made=22 mountain=4 nation=14 new=13 rebuilding=9 rose=15 survive=3 their=7 then=10 way=6 we=1 within=12" },
   ["gossip:e65ee30121a94f77"] = { text = "claws=6 know=4 speak=1 this=3 tiger=5 use=7" },
   ["gossip:e660bd8352ababe0"] = { text = "help=3 they're=1" },
+  ["gossip:e661bb62446bdcbe"] = { text = "money=1 where=2" },
   ["gossip:e668361fd41c67f2"] = { text = "alchemical=8 i=1 other=7 reagents=9 relics=6 required=4 supply=10 various=5" },
   ["gossip:e670c8391602c750"] = { text = "acquire=37 and=34 anything=38 apologies=12 biomass=29 cannibalism=41 chronological=6 comparison=4 composition=16 compounds=15 considered=46 consumes=40 core=14 data=2 default=32 including=36 loss=20 other=35 per=30 power=19 process=9 procreates=31 recording=3 reference=8 retains=18 some=17 standard=28 stone=33 this=1 unable=11 unacceptable=26 variant=23 various=13 your=5" },
   ["gossip:e674cd8657d241c3"] = { text = "befallen=5 find=14 near=12 poor=2 reflecting=13 sad=9 souls=4 think=7 those=1 undead=3 under=11 very=8 what=6" },

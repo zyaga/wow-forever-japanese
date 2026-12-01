@@ -9,6 +9,7 @@ WFJ.Data.add("english", {
   ["gossip:6b14352f1e6b9619"] = { text = "boss=5 extra=11 good=19 how=2 i=1 idea=20 magic=9 maybe=17 mighty=8 mojo=10 now=6 self=14 show=4 smart=3 use=16 you=7" },
   ["gossip:6b148598ce29323d"] = { text = "come=3 long=1 one=9 perform=7 task=8 traveler=5 way=2 you=6" },
   ["gossip:6b1d1e9344009a68"] = { text = "bones=8 desert=1 gigantic=7 like=6 littered=9 my=2 one=5 right=3 that=11 thing=12" },
+  ["gossip:6b23dc8cb493d44b"] = { text = "bear=43 brews=25 burden=44 calls=21 carve=12 closer=33 crumble=9 earth=3 envy=39 finest=4 horizon=22 lass=6 like=17 may=40 mountains=8 now=18 one=32 patience=1 return=27 rivers=10 seen=13 slow=14 step=30 stubborn=15 successful=26 trouble=24 true=16 valleys=11 virtue=5 whole=31 wisdom=38" },
   ["gossip:6b25e19553d6f32d"] = { text = "attacks=3 new=1 target=2" },
   ["gossip:6b2860dc9533c56e"] = { text = "beyond=5 conquering=8 i=12 lies=6 luck=10 once=13 open=1 report=14 what=7 wide=2" },
   ["gossip:6b2d8e6107cc1e81"] = { text = "train=2 unable=4 you=1" },

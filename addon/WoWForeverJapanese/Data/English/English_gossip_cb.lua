@@ -43,6 +43,7 @@ WFJ.Data.add("english", {
   ["gossip:cbc1e83ae6203520"] = { text = "fellow=2 my=7 students=3 time=4 wasting=5" },
   ["gossip:cbcc136a5c6ab52f"] = { text = "east=9 gates=8 just=11 och=1 paces=7 seek=5 training=4 warrior=2 way=3" },
   ["gossip:cbd585a35d7d7541"] = { text = "battle=1 captain=4 claim=16 deep=12 defeat=14 dwarf=11 enemy=5 hides=13 leads=10 now=8 our=3 rages=2 slain=7 us=9 victory=15" },
+  ["gossip:cbd86e14b61ce7f1"] = { text = "arts=2 disciple=3 fellow=4 perhaps=8 something=5 subtle=1 teach=6" },
   ["gossip:cbe001a430164a46"] = { text = "across=8 apples=5 crate=6 easy=4 heard=13 involved=12 kid=1 logistics=11 sea=7 shipped=9 simple=10 spin=14" },
   ["gossip:cbe36745a181a856"] = { text = "crybaby=1" },
   ["gossip:cbebe5a9504cf573"] = { text = "all=8 but=4 cataloging=10 endeavor=16 goal=3 greetings=1 help=17 history=6 knowledge=9 my=2 one=5 perhaps=14 recording=12 related=7" },

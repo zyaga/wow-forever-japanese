@@ -734,7 +734,6 @@ WFJ.Data.add("gloss", {
   [19739] = "ところ\tところ\t(I'd) (like to)",
   [19740] = "ところ\tところ\t(I'd) ... but",
   [19741] = "ところ\tところ\t(I'd) be about to",
-  [19742] = "ところ\tところ\t(I'd) like to",
   [19743] = "ところ\tところ\t(I'd) like to (but)",
   [19744] = "ところ\tところ\t(I) could (feel like)",
   [19745] = "ところ\tところ\t(a) spot",

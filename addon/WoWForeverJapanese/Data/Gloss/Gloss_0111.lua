@@ -367,7 +367,6 @@ WFJ.Data.add("gloss", {
   [111368] = "考える\tかんがえる\tI'll consider",
   [111369] = "考える\tかんがえる\tI'll rest on it (think)",
   [111370] = "考える\tかんがえる\tI'll see (think about)",
-  [111371] = "考える\tかんがえる\tI'll see (think it over)",
   [111372] = "考える\tかんがえる\tI'll see (think)",
   [111373] = "考える\tかんがえる\tIt is thought",
   [111374] = "考える\tかんがえる\tThink",

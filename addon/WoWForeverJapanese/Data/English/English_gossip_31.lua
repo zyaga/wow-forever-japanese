@@ -11,6 +11,7 @@ WFJ.Data.add("english", {
   ["gossip:311fd46ea2263353"] = { text = "all=3 given=5 knowledge=2 luck=6 with=7 you=4" },
   ["gossip:3121a4c3d26a0e1a"] = { text = "pleasure=1 stink=3 things=2" },
   ["gossip:3121c9fea56a2549"] = { text = "eyes=3 father=5 heavy=4 mmh=1 now=2 out=6 play=7" },
+  ["gossip:3127e626b912c9fe"] = { text = "news=1 what=2" },
   ["gossip:31301e9b3de8d9aa"] = { text = "directly=16 friend=2 journey=4 north=6 one=9 seek=11 takes=5 then=1 there=7 where=14 whom=13 wisdom=10 your=3" },
   ["gossip:313878e302450a6a"] = { text = "accept=8 believe=5 challenge=7 task=3 this=2 you=1" },
   ["gossip:3148413f53eb50d3"] = { text = "about=4 more=5 recipes=3 teach=2 tell=6 you=1" },

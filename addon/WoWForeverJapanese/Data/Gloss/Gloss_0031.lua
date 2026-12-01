@@ -418,7 +418,6 @@ WFJ.Data.add("gloss", {
   [31417] = "わけにはいかない\tわけにはいかない\tmust not",
   [31418] = "わけにはいかない\tわけにはいかない\tmust not (can't afford to)",
   [31419] = "わけにはいかない\tわけにはいかない\tmust not (cannot)",
-  [31420] = "わけにはいかない\tわけにはいかない\tnever let (can't allow)",
   [31421] = "わけにはいかない\tわけにはいかない\twe don't need (can't allow)",
   [31422] = "わけにはいかない\tわけにはいかない\twe don't want to (can't afford to)",
   [31423] = "わけにはいかない\tわけにはいかない\twill not",

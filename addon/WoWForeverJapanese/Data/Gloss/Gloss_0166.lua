@@ -192,7 +192,6 @@ WFJ.Data.add("gloss", {
   [166189] = "起こす\tおこす\tcause to create",
   [166190] = "起こす\tおこす\tcauses",
   [166191] = "起こす\tおこす\tcreates (raise)",
-  [166192] = "起こす\tおこす\tcreates (stirs up)",
   [166193] = "起こす\tおこす\tcreating (raise)",
   [166194] = "起こす\tおこす\tstarting (raise)",
   [166195] = "起こす\tおこす\twakes up",

@@ -18,6 +18,7 @@ WFJ.Data.add("english", {
   ["gossip:cf3ebe5ee6da773e"] = { text = "hello=1 sister=2 what=4" },
   ["gossip:cf4063812aa63eaa"] = { text = "city=21 drunk=2 dwarves=1 figure=14 just=6 little=4 missy=3 sloppy=5 somewhere=12 unedumecated=16 you=17" },
   ["gossip:cf42dbda5bc85551"] = { text = "follow=3 ready=1" },
+  ["gossip:cf4fed1b61bcfe3f"] = { text = "alive=5 focus=6 later=3 mourn=2 right=4 ship=1" },
   ["gossip:cf50f8c4dbf167d0"] = { text = "dropped=1" },
   ["gossip:cf5ce97b4d8f9f0e"] = { text = "another=5 before=4 great=2 long=6 look=7 now=1 way=3" },
   ["gossip:cf658ce11a5e1a2d"] = { text = "account=5 accounts=5 already=8 boxes=6 items=3 ma'am=12 offer=7 us=9 valuable=2 welcome=1" },

@@ -515,7 +515,6 @@ WFJ.Data.add("gloss", {
   [156512] = "なる\tなる\tbecome (be worth)",
   [156513] = "なる\tなる\tbecome (command)",
   [156514] = "なる\tなる\tbecome (destabilize)",
-  [156515] = "なる\tなる\tbecome (enter)",
   [156516] = "なる\tなる\tbecome (feel)",
   [156517] = "なる\tなる\tbecome (grant)",
   [156518] = "なる\tなる\tbecome (grow up)",

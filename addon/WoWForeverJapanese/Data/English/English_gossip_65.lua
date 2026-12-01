@@ -41,6 +41,7 @@ WFJ.Data.add("english", {
   ["gossip:65d7094e82e3a089"] = { text = "controls=1 who=2" },
   ["gossip:65d8b0a519fdc9a4"] = { text = "cure=2 go=8 hides=3 leather=1 north=7 one=9 tell=12 way=11 will=13 work=4" },
   ["gossip:65e5099c3720c671"] = { text = "'adventurer'=5 advice=20 between=14 career=28 circumstance=10 citizenry=12 course=1 drama=16 else=22 enough=33 girl=3 heroes=31 new=27 not=2 often=9 royalty=13 seek=24 something=21 specifically=26 subject=17 then=18 types=7 unfold=15 victims=11 world=30 you=4" },
+  ["gossip:65e54f4bc1b3b4ad"] = { text = "belly=1 bread=2 get=3" },
   ["gossip:65e9eccafd53802a"] = { text = "arrogant=8 bastard=9 but=12 deserve=10 face=20 fright=5 get=3 ha=14 head=2 his=19 it=16 show=17 sure=4 that=1 wait=21 when=18 you=15" },
   ["gossip:65ebe1dcc258ce8b"] = { text = "desire=2 this=1" },
   ["gossip:65eea82a01ff00ad"] = { text = "believer=2 die=1" },

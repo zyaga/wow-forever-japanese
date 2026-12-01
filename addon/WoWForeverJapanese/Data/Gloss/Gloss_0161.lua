@@ -714,7 +714,6 @@ WFJ.Data.add("gloss", {
   [161711] = "得る\tえる\tgain; get",
   [161712] = "得る\tえる\tgained (contribution)",
   [161713] = "得る\tえる\tgained (have)",
-  [161714] = "得る\tえる\tgained (obtain)",
   [161715] = "得る\tえる\tgained (obtainable)",
   [161716] = "得る\tえる\tgains",
   [161717] = "得る\tえる\tgains (grant)",
