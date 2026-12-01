@@ -506,7 +506,7 @@ book pages that hold only a picture and a memorial page of a name and two years 
 `cut` drops (an included spell the client has no text for, more than 16 variants, `$@auracaster`), listed on the
 coverage page.
 
-Names: 18 new name words spelled. Voice: speakers matched to the newest Spoken, and the 37 new speakers given an age (82 creatures with no known race or gender stay silent); 383 voice files are owed
+Names: 18 new name words spelled. Voice: speakers matched to the newest Spoken, and the 37 new speakers and 4 that gained a race on this build given an age (82 creatures with no known race or gender stay silent); 383 voice files are owed
 (`pipeline/voice-owed.txt`) until they are remade.
 
 ### 1.60.1.70959 → 1.60.1.71037, with five players' sends (2026-11-22)
