@@ -53,6 +53,15 @@ local UI = {
   VOICE_CHAT_SERVICE_LEGACY = { "Legacy", "レガシー" },
   VOICE_CHAT_TTS_STT_ENABLED = { "Text-to-Speech and Speech-to-Text enabled", "読み上げと音声入力を有効にしました" },
   DEATH_RECAP_TEXT = { "You died.", "死亡しました。" }, -- the label of DEATH_RECAP_LINK's death: link
+  -- lines the C client writes itself that players' English Collectors found in chat
+  FACTION_STANDING_CHANGED = { "You are now %s with %s.", "%2$sとの評判が%1$sになりました。" },
+  FACTION_STANDING_LABEL5 = { "Friendly", "友好" },
+  FEEDPET_LOG_FIRSTPERSON = { "Your pet begins eating the %s.", "あなたのペットが%sを食べ始めた。" },
+  WHO_LIST_FORMAT = { "|Hplayer:%s|h[%s]|h: Level %d %s %s - %s", "|Hplayer:%s|h[%s]|h: レベル %d %s %s - %s" },
+  WHO_LIST_GUILD_FORMAT = { "|Hplayer:%s|h[%s]|h: Level %d %s %s <%s> - %s",
+    "|Hplayer:%s|h[%s]|h: レベル %d %s %s <%s> - %s" },
+  WHO_NUM_RESULTS = { "%d |4player:players; total", "合計%d人" },
+  HELP_TEXT_LINE2 = { "- 'x' to sit/stand", "- 'x'で座る・立つ" },
 }
 local NAMES = { "CHAT_FRAMES", "ChatTypeInfo", "ChatFrame1", "ChatFrame2", "FCF_OpenTemporaryWindow",
   "issecretvalue" }
@@ -154,6 +163,24 @@ describe("SYSTEM chat lines", function()
     local f = _G.ChatFrame1
     system(f, "Yezs Qt has defeated Towelmulakek Abbatiello in a duel")
     assert.are.equal("Yezs Qtが決闘でTowelmulakek Abbatielloを倒しました", f:Last())
+  end)
+
+  it("the chat lines players' Collectors found are Japanese, their values kept as the client wrote them", function()
+    local f = _G.ChatFrame1
+    f:AddMessage("You are now Friendly with Darnassus.", 0.5, 0.5, 1, FACTION)
+    assert.are.equal("Darnassusとの評判が友好になりました。", f:Last())
+    system(f, "Your pet begins eating the Tough Jerky.")
+    assert.are.equal("あなたのペットがTough Jerkyを食べ始めた。", f:Last())
+    system(f, "|Hplayer:Reyn|h[Reyn]|h: Level 12 Night Elf Druid - Teldrassil")
+    assert.are.equal("|Hplayer:Reyn|h[Reyn]|h: レベル 12 Night Elf Druid - Teldrassil", f:Last())
+    system(f, "|Hplayer:Reyn|h[Reyn]|h: Level 12 Night Elf Druid <Sleepy Owls> - Teldrassil")
+    assert.are.equal("|Hplayer:Reyn|h[Reyn]|h: レベル 12 Night Elf Druid <Sleepy Owls> - Teldrassil", f:Last())
+    system(f, "3 players total")
+    assert.are.equal("合計3人", f:Last())
+    system(f, "1 player total")
+    assert.are.equal("合計1人", f:Last())
+    system(f, "- 'x' to sit/stand")
+    assert.are.equal("- 'x'で座る・立つ", f:Last())
   end)
 
   it("a server notice is its ServerMessages row, the time kept as the client wrote it", function()

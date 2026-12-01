@@ -1,4 +1,4 @@
-- **Forever 1.60.1.71139 in Japanese:** 171 NPC lines, 264 quest progress and turn-in texts, new quests and tooltips, with word cards. Thanks to everyone who sent 37 English Collector sends.
+- **Forever 1.60.1.71139 in Japanese:** 171 NPC lines, 264 quest progress and turn-in texts, new quests and tooltips, with word cards. Thanks to everyone behind the 37 English Collector sends.
 - **More chat in Japanese:** `/help`, `/who` results, "You are now Friendly with …", pets eating and report confirmations.
 - **Reworded text follows the game:** quest texts and tooltips Forever changed show the new wording.
 - **Old tooltip lines removed:** hand-written lines that described stats an item no longer has are gone.
