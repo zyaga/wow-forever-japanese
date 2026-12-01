@@ -60,7 +60,7 @@ local function clear(overlay)
   overlay:Hide()
 end
 
-local function draw(line, text)
+local function draw(line, text, width)
   local overlay = overlays[line]
   if not overlay then
     overlay = CreateFrame("Frame", nil, Compat.resolve("UIParent"))
@@ -69,7 +69,7 @@ local function draw(line, text)
   end
   overlay:ClearAllPoints()
   overlay:SetAllPoints(line)
-  overlay.text, overlay.width = text, line:GetWidth()
+  overlay.text, overlay.width = text, width
   local english = WFJ.State.direction == "en"
   local words, list = {}, {}
   for _, w in ipairs(ChatMarks.words(text, english)) do
@@ -109,12 +109,14 @@ function ChatMarks.look()
       for _, line in ipairs(f.visibleLines) do
         local alpha = WFJ.ChatLines.showing(line)
         local text = alpha and line:GetText() or nil
-        if type(text) == "string" and text ~= "" and not WFJ.ChatLines.secret(text) then
+        -- a line stacked on one holding secret text measures secret itself: no marks on it while it does
+        local width = Compat.readable(text) and Compat.measure(line, "GetWidth") or nil
+        if width then
           live[line] = true
           local overlay = overlays[line]
           -- drawn again for other text, and for the same text laid out at another width
-          if redraw or not overlay or overlay.text ~= text or overlay.width ~= line:GetWidth() then
-            draw(line, text)
+          if redraw or not overlay or overlay.text ~= text or overlay.width ~= width then
+            draw(line, text, width)
             drawn = drawn + 1
           end
           overlays[line]:SetAlpha(alpha) -- the marks fade with their line

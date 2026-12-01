@@ -99,11 +99,10 @@ local function refitOf(row)
   if fn then return fn end
   fn = function()
     local label, detail = row.Label, get("detail")
-    if type(label) ~= "table" or type(label.GetStringHeight) ~= "function" or type(row.GetHeight) ~= "function"
-        or type(row.SetHeight) ~= "function" then
+    if type(label) ~= "table" or type(row.SetHeight) ~= "function" then
       return
     end
-    local h, now = label:GetStringHeight(), row:GetHeight()
+    local h, now = Compat.measure(label, "GetStringHeight"), Compat.measure(row, "GetHeight")
     if type(h) ~= "number" or type(now) ~= "number" or h <= now then return end
     row:SetHeight(h)
     local content = type(detail) == "table" and detail.Content or nil

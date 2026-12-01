@@ -23,7 +23,7 @@ Render.BLANK = " " -- what a companion line shows while its primary is applied
 
 -- The client's secret test, for the record machine (which reads no global itself).
 SS.secret = function(v)
-  return WFJ.Compat ~= nil and WFJ.Compat.secret(v)
+  return WFJ.Compat and WFJ.Compat.secret(v) or false
 end
 
 function Render.init(T)

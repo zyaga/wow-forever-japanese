@@ -61,10 +61,8 @@ end
 -- the same height rule, applied to the line now shown.
 local function refitShard()
   local shard, fs = get("shard"), get("shardText")
-  if type(shard) == "table" and type(shard.SetHeight) == "function" and type(fs) == "table"
-      and type(fs.GetStringHeight) == "function" then
-    shard:SetHeight(fs:GetStringHeight() + 20)
-  end
+  local h = Compat.measure(fs, "GetStringHeight")
+  if type(shard) == "table" and type(shard.SetHeight) == "function" and h then shard:SetHeight(h + 20) end
 end
 
 -- HookScript target (ShardTransferImminentFrame's OnUpdate). → 1 | 0

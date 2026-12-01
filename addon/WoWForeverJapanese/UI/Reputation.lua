@@ -104,7 +104,7 @@ local function settleAll()
   settling = false
   local list = unsettled
   unsettled = {}
-  for _, fs in ipairs(list) do pcall(fs.GetWidth, fs) end
+  for _, fs in ipairs(list) do pcall(Compat.measure, fs, "GetWidth") end
 end
 local function settle(widget)
   local fs = WFJ.Labels.widget(widget)
@@ -219,11 +219,10 @@ local function refitOf(row)
   if fn then return fn end
   fn = function()
     local label, d = row.Label, detail()
-    if type(label) ~= "table" or type(label.GetStringHeight) ~= "function" or type(row.GetHeight) ~= "function"
-        or type(row.SetHeight) ~= "function" then
+    if type(label) ~= "table" or type(row.SetHeight) ~= "function" then
       return
     end
-    local h, now = label:GetStringHeight(), row:GetHeight()
+    local h, now = Compat.measure(label, "GetStringHeight"), Compat.measure(row, "GetHeight")
     if type(h) ~= "number" or type(now) ~= "number" or h <= now then return end
     row:SetHeight(h)
     local content = type(d) == "table" and d.Content or nil

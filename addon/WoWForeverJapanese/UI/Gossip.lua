@@ -114,7 +114,8 @@ end
 local function resize(row)
   if type(row) ~= "table" then return end
   if row.GreetingText then
-    if row.SetSize then row:SetSize(GREETING_WIDTH, row.GreetingText:GetHeight()) end
+    local height = Compat.measure(row.GreetingText, "GetHeight")
+    if row.SetSize and height then row:SetSize(GREETING_WIDTH, height) end
   elseif type(row.Resize) == "function" then
     row:Resize()
   end

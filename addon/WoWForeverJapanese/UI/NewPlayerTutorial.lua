@@ -74,22 +74,22 @@ end
 
 -- the client's own measure of a prompt's text (mainframe.lua:96–99)
 local function fitText(text)
-  if type(text) ~= "table" or type(text.GetStringWidth) ~= "function" or type(text.GetStringHeight) ~= "function"
-      or type(text.SetSize) ~= "function" then
-    return
-  end
+  if type(text) ~= "table" or type(text.SetSize) ~= "function" then return end
   text:SetSize(0, 0)
-  text:SetWidth(text:GetStringWidth())
-  text:SetHeight(text:GetStringHeight())
+  local width, height = Compat.measure(text, "GetStringWidth"), Compat.measure(text, "GetStringHeight")
+  if not (width and height) then return end
+  text:SetWidth(width)
+  text:SetHeight(height)
 end
 
 -- The keyboard and mouse window's refit: the Skip button's anchor as its OnShow sets it, for the prompt shown now.
 function NewPlayerTutorial.refitKeyboardMouse()
   local skip, prompt, okay = get("skip"), get("prompt"), get("okay")
-  if type(skip) == "table" and type(prompt) == "table" and type(prompt.GetStringWidth) == "function"
-      and type(skip.ClearAllPoints) == "function" and type(skip.SetPoint) == "function" then
+  local promptWidth = Compat.measure(prompt, "GetStringWidth")
+  if type(skip) == "table" and promptWidth and type(skip.ClearAllPoints) == "function"
+      and type(skip.SetPoint) == "function" then
     skip:ClearAllPoints()
-    skip:SetPoint("TOP", okay, "BOTTOM", (prompt:GetStringWidth() + SKIP_GAP) / 2, SKIP_Y)
+    skip:SetPoint("TOP", okay, "BOTTOM", (promptWidth + SKIP_GAP) / 2, SKIP_Y)
   end
   markDirty(get("kbm"))
 end
@@ -125,8 +125,9 @@ local function refitOf(frame)
       fitText(container.Text)
       local box = container.KeyBind
       local key = type(box) == "table" and box.KeyBind or nil
-      if type(key) == "table" and type(key.GetStringWidth) == "function" and type(box.SetWidth) == "function" then
-        box:SetWidth(key:GetStringWidth() + KEY_BIND_PADDING)
+      local keyWidth = Compat.measure(key, "GetStringWidth")
+      if keyWidth and type(box) == "table" and type(box.SetWidth) == "function" then
+        box:SetWidth(keyWidth + KEY_BIND_PADDING)
       end
       markDirty(container)
     end

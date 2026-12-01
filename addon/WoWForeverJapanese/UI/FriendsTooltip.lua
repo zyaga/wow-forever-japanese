@@ -27,8 +27,8 @@ local heights = setmetatable({}, { __mode = "k" }) -- line → the height the to
 local function refitFor(line)
   return function()
     local tip = get("tooltip")
-    if type(tip) ~= "table" or type(line.GetHeight) ~= "function" then return end
-    local h, old = line:GetHeight(), heights[line]
+    if type(tip) ~= "table" then return end
+    local h, old = Compat.measure(line, "GetHeight"), heights[line]
     heights[line] = h
     local margin = get("margin")
     margin = type(margin) == "number" and margin or 0
@@ -37,10 +37,10 @@ local function refitFor(line)
       if type(tip.SetHeight) == "function" then tip:SetHeight(tip.height + margin) end
     end
     local maxWidth = get("maxWidth")
-    if type(line.GetStringWidth) == "function" and type(tip.GetWidth) == "function" and type(tip.SetWidth) == "function"
-        and type(maxWidth) == "number" then
-      local want = math.min(maxWidth, line:GetStringWidth() + margin * 2)
-      if want > tip:GetWidth() then tip:SetWidth(want) end
+    local lineWidth, tipWidth = Compat.measure(line, "GetStringWidth"), Compat.measure(tip, "GetWidth")
+    if lineWidth and tipWidth and type(tip.SetWidth) == "function" and type(maxWidth) == "number" then
+      local want = math.min(maxWidth, lineWidth + margin * 2)
+      if want > tipWidth then tip:SetWidth(want) end
     end
   end
 end
@@ -56,7 +56,7 @@ local function showLine(line, recKey, keys)
   end
   local rec = WFJ.SurfaceState.get(SURFACE, recKey)
   if not (rec and rec.applied ~= nil and rec.applied == line:GetText()) then
-    heights[line] = type(line.GetHeight) == "function" and line:GetHeight() or nil
+    heights[line] = Compat.measure(line, "GetHeight")
   end
   return WFJ.Labels.show(SURFACE, recKey, line, refitFor(line), { only = keys })
 end

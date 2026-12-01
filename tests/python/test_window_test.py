@@ -405,7 +405,9 @@ def test_forevers_own_group_finder_is_opened_page_by_page_the_clients_way(root):
 
 def test_closed_windows_are_read_without_being_shown_and_listed_to_read():
     lua = client_surface.TEXT_LUA
-    read = lua[lua.index("local function WFJScanClosedRead(done)"):lua.index("local characterReader")]
+    # the read alone: from its start to the next definition after it
+    start = lua.index("local function WFJScanClosedRead(done)")
+    read = lua[start:lua.index("\nlocal COLLECTOR = ", start)]
     assert ":Show(" not in read and ":Click(" not in read  # nothing is shown or clicked
     assert "not tested[top]" in read  # a window the live sweep opened was judged open
     saved = """
@@ -778,7 +780,9 @@ def test_the_word_status_read_fails_english_in_the_window_marks_left_behind_and_
 
 # a chat tools read with nothing wrong
 CHAT = ('["chat"] = { ["topics"] = 9, ["phrases"] = 132, ["words"] = 12, ["list"] = 9, ["expect"] = true, ["blank"] = { }, '
-        '["secretTry"] = { ["looks"] = 7, ["answers"] = { "GetText", "IsVisible" } }, '
+        '["secretTry"] = { ["looks"] = 7, ["marks"] = 2, ["answers"] = { "GetText", "IsVisible" }, '
+        '["stacked"] = { "GetWidth" } }, '
+        '["secretFreeze"] = { ["copied"] = false, ["secretSize"] = true }, '
         '["copy"] = "WFJ テスト", '
         '["sizes"] = { "592x380" }, ["english"] = { } },')
 
@@ -845,7 +849,7 @@ def test_the_chat_tools_read_counts_secret_chat_lines_and_what_they_answer_with_
             "WFJScanDB = {\n[\"probe\"] = {\n" + record + "\n},\n}\n"))
 
     made = ("the chat tools looked 7 times at the test's own secret chat lines (a text region holding secret "
-            "text answers GetText, IsVisible with a secret); ")
+            "text answers GetText, IsVisible with a secret; one stacked under it answers GetWidth with a secret); ")
     assert note(CHAT) == made + "no secret chat line of the game's own was on screen"
     seen = CHAT.replace('["expect"] = true',
                         '["expect"] = true, ["secretLines"] = 3, ["secretAnswers"] = { "IsMouseOver", "IsVisible" }')
@@ -857,17 +861,27 @@ def test_the_chat_tools_read_counts_secret_chat_lines_and_what_they_answer_with_
 def test_the_secret_chat_line_try_puts_secret_lines_where_the_chat_tools_look_and_takes_them_away():
     lua = client_surface.probe_lua({"entries": []}, walk=True, english=["Friends"], keys=["FRIENDS"])
     body = lua[lua.index("local function WFJScanSecretLine"):lua.index("local function WFJScanFreezeRead")]
-    assert '{ "chat", function(nxt) WFJScanChatRead() WFJScanSecretLine(nxt) end },' in lua
+    assert ('{ "chat", function(nxt) WFJScanChatRead() WFJScanSecretLine(function() WFJScanSecretFreeze(nxt) end) '
+            'end },') in lua
     # a real text region given secret text, and a line whose every answer is a secret
     assert 'real:SetText(secretwrap("WFJ secret line"))' in body
     assert "every[method] = function() return secretwrap(plain) end" in body
-    assert "visibleLines = { real, every }" in body
+    assert "visibleLines = { real, stacked, every }" in body
+    # a readable line stacked under the secret one, as a chat frame stacks its lines
+    assert 'stacked:SetPoint("TOPLEFT", real, "BOTTOMLEFT")' in body
+    # every chat tool on through the addon's own command, and each setting it changed put back after the wait
+    assert '{ "marks.chat", false }' in lua and '{ "chat.cards", true }' in lua
+    assert 'quietly(slash, tool[1] .. " on")' in body
+    assert body.index("for _, line in ipairs(putBack) do quietly(slash, line) end") > body.index("table.remove(CHAT_FRAMES, i)")
+    # the addon's answer to each switch is not printed: any print runs untrusted and marks the chat scroll bar
+    quiet = lua[lua.index("local function quietly"):lua.index("local function WFJScanSecretLine")]
+    assert "setprinthandler(function() end)" in quiet and quiet.index("pcall(slash, line)") < quiet.index(
+        "if handler then setprinthandler(handler) end")
     # not shown to the client's own per-frame walk of the chat frames, visible to the chat tools
     assert "frame.IsShown = function() return false end" in body
-    assert "frame.IsVisible = function() return true end" in body
+    assert "frame.IsVisible = function()" in body and "return true" in body
     # listed in CHAT_FRAMES only for the wait, then taken out again with its global
     # it waits for the chat tools' looks, not a fixed time: a slow frame of a whole run is longer than any wait
-    assert "if try.looks < 3 and GetTime() - started < 3 then return C_Timer.After(0.1, wait) end" in body
     steps = ["CHAT_FRAMES[#CHAT_FRAMES + 1] = NAME", "local function wait()", "table.remove(CHAT_FRAMES, i)",
              "_G[NAME] = nil"]
     assert [body.index(step) for step in steps] == sorted(body.index(step) for step in steps)
@@ -876,15 +890,49 @@ def test_the_secret_chat_line_try_puts_secret_lines_where_the_chat_tools_look_an
         return client_surface.chat_problems(client_surface.read_chat(
             "WFJScanDB = {\n[\"probe\"] = {\n" + record + "\n},\n}\n"))
 
-    tried = '["secretTry"] = { ["looks"] = 7, ["answers"] = { "GetText", "IsVisible" } }, '
+    tried = ('["secretTry"] = { ["looks"] = 7, ["marks"] = 2, ["answers"] = { "GetText", "IsVisible" }, '
+             '["stacked"] = { "GetWidth" } }, ')
     assert run(CHAT) == []
     assert run(CHAT.replace(tried, "")) == [
         "secret chat line not tried: this run's test addon has no such try (make scan-install, then run it again)"]
     assert run(CHAT.replace(tried, '["secretTry"] = { ["looks"] = 0, ["refused"] = "no secretwrap" }, ')) == [
         "secret chat line not tried: no secretwrap"]
+    # the chat marks look on their own timer and ask no mouse question: their looks are waited for and counted
+    assert "try.marks = visible - try.looks" in body
+    assert "if (try.looks < 3 or try.marks < 2) and GetTime() - started < 3 then" in body
+    assert run(CHAT.replace('["marks"] = 2', '["marks"] = 0')) == [
+        "secret chat line not tried by the chat marks: they never looked at the test's chat frame (word status "
+        "marks off, or translation is off)"]
     assert run(CHAT.replace('["looks"] = 7', '["looks"] = 0')) == [
         "secret chat line not tried: the chat tools never looked at the test's chat frame (chat word cards and "
         "the copy icon are both off, or translation is off)"]
+
+
+def test_the_frozen_tooltip_of_a_tooltip_with_a_secret_line_makes_no_copy_and_raises_nothing():
+    lua = client_surface.probe_lua({"entries": []}, walk=True, english=["Friends"], keys=["FRIENDS"])
+    body = lua[lua.index("local function WFJScanSecretFreeze"):lua.index("local function WFJScanFreezeRead")]
+    # a secret line in GameTooltip, then the freeze as the key runs it; its error is kept, not thrown on
+    assert 'GameTooltip:AddLine(secretwrap("WFJ secret tooltip line"))' in body
+    assert "local ok, err = pcall(WFJ_FreezeTooltip)" in body
+    assert "try.secretSize = issecretvalue(GameTooltip:GetWidth()) and true or false" in body
+
+    def run(record: str) -> list[str]:
+        return client_surface.chat_problems(client_surface.read_chat(
+            "WFJScanDB = {\n[\"probe\"] = {\n" + record + "\n},\n}\n"))
+
+    froze = '["secretFreeze"] = { ["copied"] = false, ["secretSize"] = true }, '
+    assert run(CHAT) == []
+    assert run(CHAT.replace(froze, "")) == [
+        "frozen tooltip with a secret line not tried: this run's test addon has no such try (make scan-install, "
+        "then run it again)"]
+    assert run(CHAT.replace(froze, '["secretFreeze"] = { ["refused"] = "no secretwrap" }, ')) == [
+        "frozen tooltip with a secret line not tried: no secretwrap"]
+    assert run(CHAT.replace(froze, '["secretFreeze"] = { ["copied"] = true, ["secretSize"] = true, '
+                                   '["error"] = "attempt to compare a secret number value" }, ')) == [
+        "frozen tooltip with a secret line raised: attempt to compare a secret number value",
+        "frozen tooltip with a secret line: a copy was made of a tooltip whose size is secret"]
+    # a tooltip the client sizes readably may be copied
+    assert run(CHAT.replace(froze, '["secretFreeze"] = { ["copied"] = true, ["secretSize"] = false }, ')) == []
 
 
 # a frozen tooltip read with nothing wrong
@@ -1008,7 +1056,7 @@ WFJScanDB = {
 ["test"] = { ["started"] = "2026-11-22 18:00:00", ["finished"] = "2026-11-22 18:05:00", ["build"] = "70959" },
 ["names"] = { ["on"] = true, ["rows"] = { { ["kind"] = "player", ["english"] = "Reyn", ["shown"] = "Reyn" } } },
 ["freeze"] = { ["items"] = 3, ["lines"] = 4, ["cards"] = 4, ["bound"] = "CTRL-F", ["expect"] = true, ["missing"] = { }, ["stuck"] = { } },
-["chat"] = { ["topics"] = 9, ["phrases"] = 132, ["words"] = 12, ["list"] = 9, ["expect"] = true, ["blank"] = { }, ["copy"] = "WFJ テスト", ["sizes"] = { "592x380" }, ["english"] = { }, ["secretTry"] = { ["looks"] = 7, ["answers"] = { "IsMouseOver" } } },
+["chat"] = { ["topics"] = 9, ["phrases"] = 132, ["words"] = 12, ["list"] = 9, ["expect"] = true, ["blank"] = { }, ["copy"] = "WFJ テスト", ["sizes"] = { "592x380" }, ["english"] = { }, ["secretTry"] = { ["looks"] = 7, ["marks"] = 2, ["answers"] = { "IsMouseOver" } }, ["secretFreeze"] = { ["copied"] = false, ["secretSize"] = true } },
 ["marks"] = { ["window"] = 9, ["frames"] = 3, ["shown"] = 14, ["texts"] = 2, ["bare"] = false, ["quest"] = 783, ["on"] = true, ["expect"] = true, ["english"] = { }, ["stale"] = { }, ["tags"] = { } },
 ["bagclick"] = { ["checked"] = 412, ["ours"] = { }, ["others"] = { } },
 ["craft"] = { ["checked"] = 2600, ["ours"] = { }, ["others"] = { }, ["own"] = 0, ["shown"] = true, ["line"] = 164 },

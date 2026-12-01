@@ -84,12 +84,10 @@ end
 local function rowRefit(detail, row)
   return function()
     local label = row.Label
-    if type(row.SetHeight) == "function" and type(label) == "table" and type(label.GetStringHeight) == "function" then
-      local height = label:GetStringHeight()
-      local slot = row.IconSlot
-      if type(slot) == "table" and type(slot.GetHeight) == "function" then
-        height = math.max(slot:GetHeight(), height)
-      end
+    local height = Compat.measure(label, "GetStringHeight")
+    if type(row.SetHeight) == "function" and height then
+      local slot = Compat.measure(row.IconSlot, "GetHeight")
+      if slot then height = math.max(slot, height) end
       row:SetHeight(math.max(1, height))
     end
     if type(detail.LayoutRows) == "function" then pcall(detail.LayoutRows, detail) end

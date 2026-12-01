@@ -1,0 +1,12 @@
+# The addon's own windows, which measure their own frames directly: they hold no client text and are anchored to
+# nothing that can hold any, so nothing they measure can be secret (tests/python/test_measure.py).
+# <file under addon/WoWForeverJapanese/>\t<why its measured frames can hold no secret>
+UI/CollectorReminder.lua	the collector reminder popup: the addon's own lines in its own frame on UIParent
+UI/FixWindow.lua	the fix window: the addon's own buttons and captions on UIParent
+UI/IntroWindow.lua	the welcome window: the addon's own copy on UIParent
+UI/MinimapButton.lua	the minimap button and its menu: the addon's own button and labels, placed by the minimap's frame, which holds no text
+UI/OptionsWidgets.lua	the settings pages: the addon's own captions and tips on its own pages
+UI/PhraseBook.lua	the phrase book card and button: the addon's own phrases and tabs; its own frames' saved place
+UI/ReportWindow.lua	the report window: the addon's own buttons on UIParent
+UI/StudyWindow.lua	the study card and tab: the saved word list's Japanese in the addon's own frames on UIParent
+UI/VoicePanelText.lua	the voice panel's whole-text window: the shipped Japanese in the addon's own frame

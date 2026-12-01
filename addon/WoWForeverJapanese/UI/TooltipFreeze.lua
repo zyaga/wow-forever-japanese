@@ -36,8 +36,20 @@ local pool = {} -- [i] = { frame, strings = {}, used = n }: one per tooltip fram
 local signature -- what the tooltip the copy was made from belongs to, and its first line
 local closing = false
 
+-- The tooltip's place and size, or nil while any of them is secret: a tooltip holding a secret line (the minimap's
+-- hover line, any line in combat) is sized from it, and measures secret as a whole (Core/Compat.measure).
+local function rectOf(tip)
+  local left, bottom = Compat.measure(tip, "GetLeft"), Compat.measure(tip, "GetBottom")
+  local top = Compat.measure(tip, "GetTop")
+  local width, height = Compat.measure(tip, "GetWidth"), Compat.measure(tip, "GetHeight")
+  if not (left and bottom and top and width and height) then return nil end
+  return { left = left, bottom = bottom, top = top, width = width, height = height }
+end
+
+-- → the tooltip's rect (rectOf) when it shows lines that may be measured, else nil
 local function showing(tip)
-  return type(tip) == "table" and tip:IsShown() and tip:GetLeft() ~= nil and (tip:NumLines() or 0) > 0
+  if type(tip) ~= "table" or not tip:IsShown() or (tip:NumLines() or 0) == 0 then return nil end
+  return rectOf(tip)
 end
 
 -- In combat the client hands out a tooltip's texts, colours and sizes as values an addon may pass on but never
@@ -92,8 +104,9 @@ local function fontString(s)
   return fs
 end
 
--- `fs` laid out as `src` is, in the copy's own coordinates, holding `text`
-local function layLike(s, fs, tip, src, text)
+-- `fs` laid out as `src` is (`at`: its place, from placeOf), in the copy's own coordinates (`rect`: the tooltip's),
+-- holding `text`
+local function layLike(s, fs, rect, at, src, text)
   local path, size, flags = src:GetFont()
   if path and not secret(path) and not secret(size) and not secret(flags) then
     WFJ.Font.set(fs, path, WFJ.Font.size(size) or WFJ.Font.DEFAULT_SIZE, flags)
@@ -102,20 +115,30 @@ local function layLike(s, fs, tip, src, text)
   if fs.SetSpacing and src.GetSpacing then fs:SetSpacing(src:GetSpacing()) end
   if fs.SetNonSpaceWrap and src.CanNonSpaceWrap then fs:SetNonSpaceWrap(src:CanNonSpaceWrap()) end
   fs:SetWordWrap(true)
-  fs:SetWidth(src:GetWidth())
+  fs:SetWidth(at.width)
   fs:ClearAllPoints()
-  fs:SetPoint("TOPLEFT", s.frame, "TOPLEFT", src:GetLeft() - tip:GetLeft(), src:GetTop() - tip:GetTop())
+  fs:SetPoint("TOPLEFT", s.frame, "TOPLEFT", at.left - rect.left, at.top - rect.top)
   fs:SetText(text)
   fs:Show()
 end
 
--- → the line's text when `src` is a line the tooltip shows, else nil; and whether the text may not be read
+-- A line's place and width, or nil when it has none or any of them is secret: such a line is left out of the copy.
+local function placeOf(src)
+  local left, top = Compat.measure(src, "GetLeft"), Compat.measure(src, "GetTop")
+  local width = Compat.measure(src, "GetWidth")
+  if not (left and top and width) then return nil end
+  return { left = left, top = top, width = width }
+end
+
+-- → the line's text when `src` is a line the tooltip shows, else nil; whether the text may not be read; its place
 local function shownText(src)
-  if type(src) ~= "table" or not src:IsShown() or not src:GetLeft() or not src:GetTop() then return nil end
+  if type(src) ~= "table" or not src:IsShown() then return nil end
+  local at = placeOf(src)
+  if not at then return nil end
   local text = src:GetText()
-  if secret(text) then return text, true end
+  if secret(text) then return text, true, at end
   if type(text) ~= "string" or text == "" then return nil end
-  return text, false
+  return text, false, at
 end
 
 -- ── Word cards ────────────────────────────────────────────────────────────
@@ -147,7 +170,7 @@ local function cardLine(src, text)
   return rec, plain
 end
 
-local function attachCards(s, entry, tip, src, text)
+local function attachCards(s, entry, rect, at, src, text)
   local live, plain = cardLine(src, text)
   if not live then return end
   local kind, id = live.meta.kind, live.meta.id
@@ -159,7 +182,7 @@ local function attachCards(s, entry, tip, src, text)
   if kind ~= "name" then words = WFJ.Readings.lookup(kind, id, plain) end
   if not nameCard and not names and not (words and words[1]) then return end
   local twin = fontString(s)
-  layLike(s, twin, tip, src, plain)
+  layLike(s, twin, rect, at, src, plain)
   if twin.SetAlpha then twin:SetAlpha(0) end
   local rec = { fs = twin, applied = plain, surface = SURFACE, spans = kind ~= "name" and (words or {}) or nil,
     names = names, nameCard = nameCard, meta = { kind = kind, id = id } }
@@ -180,14 +203,15 @@ local function colours(tip, frame)
   if from.GetBorderColor and to.SetBorderColor then pcall(function() to:SetBorderColor(from:GetBorderColor()) end) end
 end
 
-local function copyOf(i, tip, cards)
+local function copyOf(i, tip, rect, cards)
   local s = slot(i)
   local frame, ui = s.frame, Compat.resolve("UIParent")
   -- the copy takes the tooltip's own scale, so its lengths and positions carry over as they are
-  if frame.SetScale then frame:SetScale(tip:GetEffectiveScale() / ui:GetEffectiveScale()) end
-  frame:SetSize(tip:GetWidth(), tip:GetHeight())
+  local scale, uiScale = tip:GetEffectiveScale(), ui:GetEffectiveScale()
+  if frame.SetScale and not Compat.anySecret(scale, uiScale) then frame:SetScale(scale / uiScale) end
+  frame:SetSize(rect.width, rect.height)
   frame:ClearAllPoints()
-  frame:SetPoint("BOTTOMLEFT", ui, "BOTTOMLEFT", tip:GetLeft(), tip:GetBottom())
+  frame:SetPoint("BOTTOMLEFT", ui, "BOTTOMLEFT", rect.left, rect.bottom)
   colours(tip, frame)
   frame:Show()
   local copy = { frame = frame, lines = {} }
@@ -195,13 +219,13 @@ local function copyOf(i, tip, cards)
   for n = 1, tip:NumLines() or 0 do
     for _, side in ipairs({ "Left", "Right" }) do
       local src = Compat.resolve(name .. "Text" .. side .. n)
-      local text, unreadable = shownText(src)
+      local text, unreadable, at = shownText(src)
       if text then
         local fs = fontString(s)
-        layLike(s, fs, tip, src, text)
+        layLike(s, fs, rect, at, src, text)
         fs:SetTextColor(src:GetTextColor())
         local entry = { fs = fs }
-        if cards and not unreadable then attachCards(s, entry, tip, src, text) end
+        if cards and not unreadable then attachCards(s, entry, rect, at, src, text) end
         copy.lines[#copy.lines + 1] = entry
       end
     end
@@ -242,7 +266,8 @@ function Freeze.show()
   local ok, err = pcall(function()
     for _, name in ipairs(FRAMES) do
       local tip = Compat.resolve(name)
-      if showing(tip) then copies[#copies + 1] = copyOf(#copies + 1, tip, cards) end
+      local rect = showing(tip)
+      if rect then copies[#copies + 1] = copyOf(#copies + 1, tip, rect, cards) end
     end
   end)
   Freeze.copies = copies

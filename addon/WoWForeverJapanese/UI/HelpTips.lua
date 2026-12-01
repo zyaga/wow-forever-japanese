@@ -180,9 +180,8 @@ end
 function HelpTips.onPlateInit(frame)
   if type(frame) ~= "table" or type(frame.Text) ~= "table" then return 0 end
   local function refit()
-    if type(frame.SetHeight) == "function" and type(frame.Text.GetHeight) == "function" then
-      frame:SetHeight(frame.Text:GetHeight() + PLATE_PAD)
-    end
+    local height = Compat.measure(frame.Text, "GetHeight")
+    if type(frame.SetHeight) == "function" and height then frame:SetHeight(height + PLATE_PAD) end
   end
   local n = WFJ.Labels.show(SURFACE, "plate", frame.Text, refit, { only = HelpTips.PLATE_KEYS })
   refit() -- Alt held or released later re-renders through the record's refit
@@ -201,11 +200,12 @@ function HelpTips.onPointer(pointers, content0, _direction, _anchor, _x, _y, _re
   if text:GetText() ~= content0 then return 0 end -- not the frame this call wrote (a Show that stored nothing)
   local maxWidth = overrideWidth or POINTER_WIDTH
   local function refit()
-    if type(text.GetStringWidth) ~= "function" or type(content.SetWidth) ~= "function" then return end
+    if type(content.SetWidth) ~= "function" then return end
     text:SetWidth(maxWidth)
-    local width = text:GetStringWidth()
+    local width, height = Compat.measure(text, "GetStringWidth"), Compat.measure(text, "GetHeight")
+    if not (width and height) then return end
     if width > maxWidth then width = maxWidth end
-    content:SetHeight(text:GetHeight() + POINTER_PAD)
+    content:SetHeight(height + POINTER_PAD)
     content:SetWidth(width + POINTER_PAD)
   end
   local shown = pointerText(text)

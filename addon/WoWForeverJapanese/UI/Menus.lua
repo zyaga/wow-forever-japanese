@@ -251,7 +251,7 @@ function Menus.showElement(tag, frame, name)
   end
   local fs = textOf(frame)
   local en = fs and fs:GetText() or nil
-  if (#spec.keys == 0 and not spec.show) or secret(en) or type(en) ~= "string" or en == "" then return 0 end
+  if secret(en) or (#spec.keys == 0 and not spec.show) or type(en) ~= "string" or en == "" then return 0 end
   if name ~= nil and en == name then return 0 end
   -- one record per text widget: frames are pooled, and two entries may share one English
   local n = WFJ.Labels.show(SURFACE, menuKey(fs), fs, nil, { only = spec.keys })
@@ -292,10 +292,9 @@ local function entriesOf(menuFrame)
   return out
 end
 
-local function num(v) return type(v) == "number" and not secret(v) and v or nil end
 local function call(obj, method)
-  if type(obj) ~= "table" or type(obj[method]) ~= "function" then return nil end
-  return num(obj[method](obj))
+  local v = Compat.measure(obj, method)
+  return type(v) == "number" and v or nil
 end
 
 -- Widens what the Japanese needs, with SetWidth alone (no client layout runs). A label's widget is set to its whole

@@ -417,7 +417,8 @@ def test_the_span_call_has_exactly_one_call_site_in_the_addon(root):
             sites.append(
                 (path.relative_to(root / "addon/WoWForeverJapanese").as_posix(), n)
             )
-    # one call (pcall(fs.CalculateScreenAreaFromCharacterSpan, …)) and one capability check in `eligible`
+    # one call (pcall(Compat.measure, fs, "CalculateScreenAreaFromCharacterSpan", …)) and one capability check in
+    # `eligible`
     assert sites == [("UI/Readings.lua", 2)]
 
 

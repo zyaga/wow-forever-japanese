@@ -105,7 +105,7 @@ function Env.setup()
     _G[name] = nil -- the stub keeps named frames from an earlier test
   end
   Env.secrets, Env.down, Env.ctrl, Env.card, Env.filters, Env.opened = {}, false, true, nil, {}, nil
-  _G.issecretvalue = function(v) return Env.secrets[v] == true end
+  _G.issecretvalue = function(v) return Env.secrets[v] == true or H.issecretvalue(v) end
   _G.IsMouseButtonDown = function() return Env.down end
   _G.IsControlKeyDown = function() return Env.ctrl end
   _G.IsShiftKeyDown, _G.IsMetaKeyDown = function() return false end, function() return false end

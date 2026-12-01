@@ -115,37 +115,40 @@ function Labels.scrolling(sf)
   if not ok or type(fs) ~= "table" then return nil end
   local function refit()
     local okC, container = pcall(sf.GetFontStringContainer, sf)
-    if not okC or type(container) ~= "table" or type(container.SetHeight) ~= "function"
-        or type(fs.GetStringHeight) ~= "function" then
-      return
-    end
-    local now = type(container.GetHeight) == "function" and container:GetHeight() or nil
+    if not okC or type(container) ~= "table" or type(container.SetHeight) ~= "function" then return end
+    local now = Compat.measure(container, "GetHeight")
     if type(now) == "number" and type(fs.GetFont) == "function" and type(fs.SetFont) == "function" then
       local path, size, flags = fs:GetFont()
       local fit = scrollingFit[sf]
       -- a height other than the one set here last is the client's, measured for a new English text
-      if not fit or math.abs(now - fit.set) > 0.5 then
+      -- a fit whose last height was secret has no `set`: measured again as new
+      if not fit or type(fit.set) ~= "number" or math.abs(now - fit.set) > 0.5 then
         fit = { room = now, size = fit and fit.size or size }
         scrollingFit[sf] = fit
       end
       if type(path) == "string" and type(size) == "number" and type(fit.size) == "number" then
         local okB, box = pcall(sf.GetScrollBox, sf)
-        local shown = okB and type(box) == "table" and type(box.GetHeight) == "function" and box:GetHeight() or 0
-        local room = math.max(fit.room, type(shown) == "number" and shown or 0)
+        local shown = okB and Compat.measure(box, "GetHeight") or 0
+        local room = math.max(fit.room, shown)
         if size ~= fit.size then -- the size a shorter text before this one was drawn at
           size = fit.size
           fs:SetFont(path, size, flags)
         end
-        while size > Labels.SCROLLING_MIN_SIZE and fs:GetStringHeight() > room + 0.5 do
+        while size > Labels.SCROLLING_MIN_SIZE do
+          local h = Compat.measure(fs, "GetStringHeight")
+          if not h or h <= room + 0.5 then break end
           size = size - 1
           fs:SetFont(path, size, flags)
         end
       end
-      container:SetHeight(fs:GetStringHeight())
-      fit.set = container:GetHeight()
+      local h = Compat.measure(fs, "GetStringHeight")
+      if not h then return end -- a text the client measures secret keeps the height laid out for it
+      container:SetHeight(h)
+      fit.set = Compat.measure(container, "GetHeight") or h
       return
     end
-    container:SetHeight(fs:GetStringHeight())
+    local h = Compat.measure(fs, "GetStringHeight")
+    if h then container:SetHeight(h) end
   end
   return fs, refit
 end

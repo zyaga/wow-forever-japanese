@@ -257,6 +257,32 @@ describe("UI/TooltipFreeze", function()
       assert.is_nil(copy())
     end)
 
+    it("makes no copy of a tooltip whose place or size is secret, and raises nothing", function()
+      write(tip, { "Frostbolt", "Deals damage." })
+      for _, method in ipairs({ "GetLeft", "GetTop", "GetBottom", "GetWidth", "GetHeight" }) do
+        local was = tip[method]
+        tip[method] = function() return H.secret("number") end
+        _G.issecretvalue = H.issecretvalue
+        assert.has_no.errors(function() F.toggle() end, method)
+        assert.is_nil(copy(), method)
+        _G.issecretvalue = nil
+        tip[method] = was
+      end
+      F.toggle()
+      assert.are.equal(2, #copy().lines) -- readable again: copied as before
+    end)
+
+    it("leaves out a line of the copy whose place is secret", function()
+      write(tip, { "Frostbolt", "Deals damage.", "Cooldown 8 sec" })
+      _G.GameTooltipTextLeft2.GetLeft = function() return H.secret("number") end
+      _G.issecretvalue = H.issecretvalue
+      assert.has_no.errors(function() F.toggle() end)
+      _G.issecretvalue = nil
+      local texts = {}
+      for _, l in ipairs(copy().lines) do texts[#texts + 1] = l.fs:GetText() end
+      assert.are.same({ "Frostbolt", "Cooldown 8 sec" }, texts)
+    end)
+
     it("takes its frames down again when drawing it fails", function()
       write(tip, { "Hearthstone", "Use: returns you." })
       local real = _G.GameTooltipTextLeft2.GetTextColor

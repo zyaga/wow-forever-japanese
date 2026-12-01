@@ -65,6 +65,8 @@ local keyedJa = {}
 local ready = false
 
 local function secret(value) return Compat.secret(value) end
+-- equal, where neither side is secret: a history entry from chat messaging lockdown is never compared
+local function same(a, b) return not secret(a) and not secret(b) and a == b end
 
 -- All system chat: the chat types the event handler adds as the bare text, no sender
 -- prefix: self:AddMessage(arg1, info.r, info.g, info.b, info.id) (chatframeoverrides.lua:408–424): system, loot,
@@ -328,9 +330,7 @@ local function onPlayerLine(frame, message, typeId, eventArgs)
   if not ja or ja == message or not remember(ja, message) then return 0 end
   local lineID = eventArgs[11]
   frame:TransformMessages(function(text, _, _, _, lineType, _, _, _, args)
-    -- a history entry from chat messaging lockdown is secret: never compared (an addon may not)
-    return lineType == typeId and type(args) == "table" and not secret(args[11]) and args[11] == lineID
-      and not secret(text) and text == message
+    return same(lineType, typeId) and same(text, message) and type(args) == "table" and same(args[11], lineID)
   end, function(_, ...)
     return ja, ...
   end)
@@ -425,8 +425,8 @@ local function onEmoteLine(frame, message, typeId, eventArgs)
   local ja = ChatSystem.emote(message, knownNames(eventArgs))
   if not ja or ja == message or not remember(ja, message) then return 0 end
   frame:TransformMessages(function(text, _, _, _, lineType, _, _, _, args)
-    if lineType ~= typeId or secret(text) or text ~= message then return false end
-    return lineID == nil or (type(args) == "table" and not secret(args[11]) and args[11] == lineID)
+    if not (same(lineType, typeId) and same(text, message)) then return false end
+    return lineID == nil or (type(args) == "table" and same(args[11], lineID))
   end, function(_, ...)
     return ja, ...
   end)
@@ -438,7 +438,7 @@ end
 local function rewrite(frame, message, typeId, ja)
   if not remember(ja, message) then return 0 end
   frame:TransformMessages(function(text, _, _, _, lineType)
-    return lineType == typeId and not secret(text) and text == message
+    return same(lineType, typeId) and same(text, message)
   end, function(_, ...)
     return ja, ...
   end)
@@ -507,7 +507,7 @@ end
 local MIN_SIZE = 8
 -- `fontObject` (optional): the frame's own font, whose size a row starts from (a row may still hold a shrunk size)
 function ChatSystem.fit(line, fontObject)
-  local room = type(line.GetHeight) == "function" and line:GetHeight() or 0
+  local room = Compat.measure(line, "GetHeight") or 0
   local size = WFJ.Font.bundle(line, fontObject)
   if size == nil then return nil end
   local _, _, flags = line:GetFont()
@@ -518,8 +518,8 @@ function ChatSystem.fit(line, fontObject)
   -- the bundled face's line is a few pixels taller than the chat font's, and shrinking for that alone made
   -- one-line Japanese smaller than the English around it (seen in game)
   while size > MIN_SIZE do
-    local h = line:GetStringHeight()
-    if secret(h) or h <= room + size * 0.5 then break end
+    local h = Compat.measure(line, "GetStringHeight")
+    if not h or h <= room + size * 0.5 then break end
     size = size - 1
     line:SetFont(WFJ.Font.PATH, size, flags)
   end

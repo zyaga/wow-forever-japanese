@@ -65,9 +65,9 @@ end
 local function refit()
   local text = get("text")
   if type(text) ~= "table" then return end
-  local measure = text.GetStringHeight or text.GetHeight
-  if type(measure) ~= "function" then return end
-  setChildHeight(math.max(1, measure(text) or 0))
+  local height = Compat.measure(text, "GetStringHeight") or Compat.measure(text, "GetHeight")
+  if not height then return end
+  setChildHeight(math.max(1, height))
 end
 Tutorial.refit = refit
 

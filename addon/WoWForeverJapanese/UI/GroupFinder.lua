@@ -284,10 +284,10 @@ local function showName(button, family)
   local name = type(nb) == "table" and nb.Name or nil
   if type(name) ~= "table" then return 0 end
   local function refit()
-    if type(nb.SetWidth) == "function" and type(name.GetWidth) == "function" then
-      if type(name.SetWidth) == "function" then name:SetWidth(0) end
-      nb:SetWidth(name:GetWidth())
-    end
+    if type(nb.SetWidth) ~= "function" then return end
+    if type(name.SetWidth) == "function" then name:SetWidth(0) end
+    local width = Compat.measure(name, "GetWidth")
+    if width then nb:SetWidth(width) end
   end
   local n = wordOrName(SURFACE, nameKey(name), name, WFJ.Labels.families(family), refit)
   if n > 0 then refit() end
@@ -395,9 +395,10 @@ local function showLockedLines()
     if type(fs) == "table" and type(fs.GetText) == "function" then
       WFJ.HelpTooltip.register(frame, LISTED_TIP)
       local function refit()
-        if type(frame.SetSize) ~= "function" or type(fs.GetWidth) ~= "function" then return end
+        if type(frame.SetSize) ~= "function" then return end
         if type(fs.SetSize) == "function" then fs:SetSize(0, 0) end
-        frame:SetSize(fs:GetWidth(), type(fs.GetHeight) == "function" and fs:GetHeight() or 0)
+        local width = Compat.measure(fs, "GetWidth")
+        if width then frame:SetSize(width, Compat.measure(fs, "GetHeight") or 0) end
       end
       local key = lockedKey(fs)
       local shown = wordOrName(SURFACE, key, fs, WFJ.Labels.families(unpack(ACTIVITY_FAMILIES)), refit)
@@ -421,12 +422,13 @@ function GroupFinder.onButtons() return GroupFinder.show("groupInvite", "sendMes
 -- `method`: the voice line is as wide as its text (GetStringWidth); an activity line is held between the tooltip's
 -- edges, so only its text's own width says what it needs (GetUnboundedStringWidth).
 local function fitTipLine(fs, method)
-  if type(fs) ~= "table" or type(fs.GetParent) ~= "function" or type(fs[method]) ~= "function" then return end
+  if type(fs) ~= "table" or type(fs.GetParent) ~= "function" then return end
   if type(fs.IsShown) == "function" and not fs:IsShown() then return end
   local tip = fs:GetParent()
-  if type(tip) ~= "table" or type(tip.GetWidth) ~= "function" or type(tip.SetWidth) ~= "function" then return end
-  local need = (fs[method](fs) or 0) + 22
-  if need > (tip:GetWidth() or 0) then tip:SetWidth(need) end
+  if type(tip) ~= "table" or type(tip.SetWidth) ~= "function" then return end
+  local own, shown = Compat.measure(fs, method), Compat.measure(tip, "GetWidth")
+  if not (own and shown) then return end
+  if own + 22 > shown then tip:SetWidth(own + 22) end
 end
 
 local tipKey = WFJ.Labels.keyer("tip.")

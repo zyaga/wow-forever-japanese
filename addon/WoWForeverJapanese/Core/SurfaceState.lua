@@ -217,7 +217,7 @@ function SurfaceState.drop(surface, key)
   if not rec then return false end
   local wrote = false
   local current = rec.fs:GetText()
-  if rec.applied ~= nil and not SurfaceState.secret(current) and current == rec.applied then
+  if not SurfaceState.secret(current) and rec.applied ~= nil and current == rec.applied then
     setText(rec.fs, rec.en)
     wrote = true
   end

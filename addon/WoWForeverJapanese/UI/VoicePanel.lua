@@ -378,7 +378,7 @@ end
 
 -- every control's alpha in one place (on show and on each tick), so no other call flashes a hidden button
 local function applyControls()
-  local a = (Q.opt.buttons == "always" or f:IsMouseOver()) and 1 or 0
+  local a = (Q.opt.buttons == "always" or Compat.measure(f, "IsMouseOver")) and 1 or 0
   for _, b in ipairs(f.controls) do b:SetAlpha(a) end
 end
 
@@ -397,7 +397,7 @@ local function updateQueue(st)
   end
   box.header:SetText(n > QUEUE_MAX and word("more", n - QUEUE_MAX) or word("upNext"))
   local shown = math.min(n, QUEUE_MAX)
-  local widest = box.header:GetStringWidth()
+  local widest = Compat.measure(box.header, "GetStringWidth") or 0
   for i = 1, math.max(#box.rows, shown) do
     local row = box.rows[i]
     if not row and i <= shown then
@@ -421,7 +421,7 @@ local function updateQueue(st)
       row.key = it and it.key or nil
       row.text:SetText(it and lineLabel(it) or "")
       row:SetShown(it ~= nil)
-      if it then widest = math.max(widest, row.text:GetStringWidth()) end
+      if it then widest = math.max(widest, Compat.measure(row.text, "GetStringWidth") or 0) end
     end
   end
   box:SetSize(math.ceil(widest) + 22, 26 + shown * QUEUE_ROW)
@@ -483,7 +483,7 @@ local function onTick(self, elapsed)
   if want and want ~= pageShown then showPage(want) end
   -- the mouse on the panel or its whole-text window open holds it: the fade waits until the player has left both
   -- for the delay, and coming back mid-fade brings it back whole
-  if fadeAt and (self:IsMouseOver() or Text.wholeShown()) then
+  if fadeAt and (Compat.measure(self, "IsMouseOver") or Text.wholeShown()) then
     fadeAt, fadeFrom = now() + FADE_DELAY, nil
   end
   if fadeAt and now() >= fadeAt then
@@ -601,8 +601,8 @@ local function build()
   f:SetScript("OnDragStart", function(self) if not Q.opt.locked then self:StartMoving() end end)
   f:SetScript("OnDragStop", function(self)
     self:StopMovingOrSizing()
-    local p, _, rp, x, y = self:GetPoint(1)
-    Q.opt.point = { p, rp, x, y }
+    local p, _, rp, x, y = Compat.measure(self, "GetPoint", 1)
+    if p then Q.opt.point = { p, rp, x, y } end
   end)
   f:SetScript("OnUpdate", onTick)
   f:Hide()
