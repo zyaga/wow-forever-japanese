@@ -1154,6 +1154,7 @@
 {"key": "1521-progress", "speaker": 5888, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-10-06"}}
 {"key": "1522-completion", "speaker": 5907, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-10-06"}}
 {"key": "1522-description", "speaker": 5892, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-10-06"}}
+{"key": "1523-completion", "speaker": 5907, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-30"}}
 {"key": "1523-description", "speaker": 5906, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-10-06"}}
 {"key": "1524-completion", "speaker": 5900, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-10-06"}}
 {"key": "1524-description", "speaker": 5907, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-10-06"}}
@@ -7486,6 +7487,7 @@
 {"key": "7795-completion", "speaker": 14722, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-11-30"}}
 {"key": "7795-progress", "speaker": 14722, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-11-30"}}
 {"key": "7796-completion", "speaker": 14722, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-12"}}
+{"key": "7796-progress", "speaker": 14722, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-11-30"}}
 {"key": "7798-completion", "speaker": 14725, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-11-30"}}
 {"key": "7798-progress", "speaker": 14725, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-11-30"}}
 {"key": "7799-completion", "speaker": 14725, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-11-30"}}
@@ -7517,6 +7519,7 @@
 {"key": "78088-description", "speaker": "narrator", "provenance": {"source": "dondata@f997ae6", "imported": "2026-11-30"}}
 {"key": "78089-description", "speaker": 3663, "provenance": {"source": "dondata@f997ae6", "imported": "2026-11-30"}}
 {"key": "7809-completion", "speaker": 14724, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-11-30"}}
+{"key": "7809-progress", "speaker": 14724, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-11-30"}}
 {"key": "78090-description", "speaker": 5492, "provenance": {"source": "dondata@f997ae6", "imported": "2026-11-30"}}
 {"key": "78091-description", "speaker": 5495, "provenance": {"source": "dondata@f997ae6", "imported": "2026-11-30"}}
 {"key": "78092-description", "speaker": 5495, "provenance": {"source": "dondata@f997ae6", "imported": "2026-11-30"}}
@@ -8467,6 +8470,7 @@
 {"key": "8382-completion", "speaker": 15183, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-10-06"}}
 {"key": "8383-completion", "speaker": 15351, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-16"}}
 {"key": "8383-progress", "speaker": 15351, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-16"}}
+{"key": "8384-completion", "speaker": 15351, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-30"}}
 {"key": "8384-progress", "speaker": 15351, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-08"}}
 {"key": "8385-completion", "speaker": 15351, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-21"}}
 {"key": "8385-progress", "speaker": 15351, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-21"}}
@@ -11158,6 +11162,7 @@
 {"key": "94907-description", "speaker": 257591, "provenance": {"source": "dondata@f997ae6", "imported": "2026-11-30"}}
 {"key": "94911-completion", "speaker": 3033, "provenance": {"source": "forever-vo@025070f", "imported": "2026-10-06"}}
 {"key": "94911-description", "speaker": 259118, "provenance": {"source": "forever-vo@025070f", "imported": "2026-10-06"}}
+{"key": "94912-completion", "speaker": 5504, "provenance": {"source": "forever-vo@025070f", "imported": "2026-11-30"}}
 {"key": "94912-description", "speaker": 2543, "provenance": {"source": "spoken@f5d395d", "imported": "2026-11-30"}}
 {"key": "94913-completion", "speaker": 11802, "provenance": {"source": "forever-vo@025070f", "imported": "2026-10-06"}}
 {"key": "94913-description", "speaker": 3033, "provenance": {"source": "forever-vo@025070f", "imported": "2026-10-06"}}

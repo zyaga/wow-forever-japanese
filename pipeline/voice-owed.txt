@@ -1,4 +1,5 @@
 1046-progress
+1523-completion
 153-completion
 1638-completion
 17-completion
@@ -23,6 +24,8 @@
 630-completion
 76240-completion
 76240-progress
+7796-progress
+7809-progress
 78261-completion
 78261-progress
 78307-completion
@@ -55,6 +58,7 @@
 81949-progress
 8229-completion
 8229-completion_qgoblinmalezany
+8384-completion
 8390-completion
 83934-description
 84137-description
@@ -123,6 +127,7 @@
 94873-progress
 94884-completion
 94884-progress
+94912-completion
 94947-completion
 94962-completion
 94964-completion

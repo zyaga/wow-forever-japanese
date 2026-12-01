@@ -492,7 +492,7 @@ family.
 What was drafted (`draft-r71139-q-sg12` and `-qrd-` for quest text, `-npc-` for NPC lines, `-tip-`, `-tiprd-` and
 `-rev-` for tooltips, `-ui-` for interface lines): 171 NPC lines, 107 progress and 157 turn-in texts, 6 quest titles
 with 5 objectives and 5 descriptions, 2 objectives, 11 item and 10 spell tooltips and 23 interface lines, each with
-its word list; and redrafts of 13 progress and turn-in texts, 6 item and 17 spell tooltips and 1 interface line whose
+its word list; and redrafts of 18 progress and turn-in texts (five of them because a send replaced their English), 6 item and 17 spell tooltips and 1 interface line whose
 English changed. Ordinary "warriors" (fighters, not the class) on four turn-ins are 戦士, each with a not-names line.
 
 The stale review of the 56 hand-written lines whose English moved (3 from this build, 53 left stale by earlier
@@ -501,12 +501,12 @@ ruled `reject`. Of those 47, 33 items have no description on Forever any more an
 describe another stat and were redrafted (`-rev-`), each machine winner with an accept ruling. Five earlier accept
 rulings (items 5525 to 5527 and 16766, spell 24858) moved to their redrafts.
 
-Left English, with the reason: two NPC lines written wholly in an in-game language ("Va, i waldir Eloderung…"), ten
+Left English, with the reason: two NPC lines written wholly in an in-game language (one already listed, the other added to `pipeline/gossip_left_english.txt`), ten
 book pages that hold only a picture and a memorial page of a name and two years (nothing to translate); tooltip lines
 `cut` drops (an included spell the client has no text for, more than 16 variants, `$@auracaster`), listed on the
 coverage page.
 
-Names: 18 new name words spelled. Voice: speakers matched to the newest Spoken; 318 voice files are owed
+Names: 18 new name words spelled. Voice: speakers matched to the newest Spoken; 323 voice files are owed
 (`pipeline/voice-owed.txt`) until they are remade.
 
 ### 1.60.1.70959 → 1.60.1.71037, with five players' sends (2026-11-22)
