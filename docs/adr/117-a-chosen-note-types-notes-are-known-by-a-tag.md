@@ -24,6 +24,8 @@ The plan first put both in one collection config entry (note id to game, key and
 - The collection's config stays small: the tags are part of the notes, and the records never leave the machine.
 - On a second computer, game changes to fields that already hold text do not reach those notes. Empty mapped fields still fill. **Reset to the game's data** on that computer rewrites the selected notes and starts a record there.
 - A player who removes the tag from a note makes it their own: the add-on no longer reads or changes it.
+- Anki's **Create Copy** keeps the tags, so a copy carries the same tag as its note. The oldest note of a tag (the lowest note id) is the add-on's; the copy is the player's and is never read or changed.
+- Undoing a sync, a full download from AnkiWeb or a restored backup puts the notes back but not the local record, so a field can stop updating. This is safe (it counts as the player's, so nothing is overwritten); **Reset to the game's data** puts it right.
 - A player who adds such a tag to a note by hand makes the add-on read it as the word whose fingerprint the tag holds. The tag's form makes this unlikely by accident.
 - The add-on's own notes are unchanged: they keep `Key`, `Game` and `Sync`, byte for byte.
 

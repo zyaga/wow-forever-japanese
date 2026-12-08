@@ -47,7 +47,7 @@ Studying English instead? Words saved from the English side come through too, En
 
 1. In game, point at a word and use your save click. The word goes to your word list.
 2. Log out or type `/reload`.
-3. Switch to Anki. The new cards are already in the **WoW Forever Japanese** deck.
+3. Switch to Anki. The new cards are already in the **WoW Forever Japanese** deck, or in a deck you chose.
 
 ![Saving a word in game: the word card over a quest's text](https://raw.githubusercontent.com/zyaga/wow-forever-japanese/main/docs/images/word-card.jpg)
 
@@ -63,10 +63,11 @@ Studying English instead? Words saved from the English side come through too, En
 - **Audio:** with the answer, or with the question too.
 - **Light and dark**, on the computer and on your phone.
 - Change the card's template or styling by hand and your version is kept.
+- **Your own deck and note type:** send new words into a deck of yours and onto a note type you already use (Lapis, for example), and choose which game value fills each field. Pick them in **Tools → WoW Forever Japanese → Settings**.
 
 ### It leaves your collection alone
 
-- It writes only its own note type and the notes it made. No other note, deck or card is touched.
+- It writes only the notes it made: on its own note type, or tagged on a note type you chose. No other note, deck or card is touched, and a note type you chose is never changed.
 - Your schedule and review history are never changed.
 - A field you edit by hand keeps your edit.
 - A card you delete stays deleted, until you ask for it back.
@@ -120,7 +121,7 @@ World of Warcraft を日本語で遊び、覚えたい単語をクリックす�
 
 1. ゲーム内で単語にマウスを合わせ、保存クリックをします。単語が単語リストに入ります。
 2. ログアウトするか、`/reload` と入力します。
-3. Anki に切り替えます。新しいカードはもう **WoW Forever Japanese** デッキに入っています。
+3. Anki に切り替えます。新しいカードはもう **WoW Forever Japanese** デッキか、選んだデッキに入っています。
 
 ### はじめかた
 
@@ -134,10 +135,11 @@ World of Warcraft を日本語で遊び、覚えたい単語をクリックす�
 - **音声:** 答えを見たとき、または問題のときにも。
 - **ライトとダーク**に対応。パソコンでもスマートフォンでも。
 - テンプレートやスタイルを自分で変えた場合は、その内容が残ります。
+- **自分のデッキとノートタイプ:** 新しい単語を自分のデッキに入れ、いつも使っているノートタイプ（Lapis など）で作れます。どのフィールドにゲームのどの値を入れるかも選べます。**ツール → WoW Forever Japanese → 設定** で選んでください。
 
 ### あなたのコレクションには触れません
 
-- 書き込むのは、このアドオンのノートタイプと、このアドオンが作ったノートだけです。ほかのノート、デッキ、カードには触れません。
+- 書き込むのは、このアドオンが作ったノートだけです（このアドオンのノートタイプのノートか、選んだノートタイプでタグの付いたノート）。ほかのノート、デッキ、カードには触れず、選んだノートタイプ自体も変えません。
 - 学習スケジュールと復習履歴は変わりません。
 - 手で編集したフィールドは、その内容が残ります。
 - 削除したカードは、戻すよう指示するまで削除されたままです。
