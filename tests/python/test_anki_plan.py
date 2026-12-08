@@ -1,6 +1,7 @@
 """What a sync of the Anki add-on adds, rewrites and leaves alone, against a stand-in for the collection."""
 
 import html
+import json
 from pathlib import Path
 
 from anki_addon import FIXTURES  # noqa: F401  (puts the add-on on the path)
@@ -71,6 +72,10 @@ class Collection:
     def update(self, note_id, writes, tags):
         self.mine[note_id].update(writes)
         self.tags[note_id] = self.tags.get(note_id, []) + list(tags)
+        return True
+
+    def fills(self, note_id):
+        return None
 
     def store(self, kind, path):
         if str(path) not in self.files:
@@ -439,3 +444,43 @@ def test_each_game_is_listed_with_its_words_and_whether_it_is_ready_for_anki():
         ("retail", 0, False),
         ("classic-era", 0, True),
     ]
+
+
+class Theirs(Collection):
+    """Notes on a note type the player chose: only the game's values in `fills` reach a note."""
+
+    def __init__(self, fills, files=()):
+        super().__init__(files)
+        self.wanted = frozenset(fills)
+
+    def fills(self, note_id):
+        return self.wanted
+
+    def update(self, note_id, writes, tags):
+        shown = {k: v for k, v in writes.items() if k in self.wanted}
+        self.mine[note_id].update(writes)
+        return bool(shown or tags)
+
+
+def test_a_new_note_of_another_note_type_gets_the_plain_sentence_and_no_unmapped_media():
+    col = Theirs({"Word", plan.PLAIN_SENTENCE, "Audio"}, files={"/game/_forever_/Screenshots/shot.jpg"})
+    result = run(col, table(row(shot="shot.jpg")))
+    assert (result.added, result.missing_images) == (1, 0)
+    note = col.note()
+    assert note[plan.PLAIN_SENTENCE] == "少しの<b>生き物</b>たちを狩れ。"
+    assert note["Image"] == ""
+    assert col.stored == []  # a file no field shows is not copied into the media
+
+
+def test_the_add_on_s_own_notes_never_get_the_plain_sentence():
+    col = Collection()
+    run(col, table(row()))
+    assert plan.PLAIN_SENTENCE not in col.note()
+    assert plan.PLAIN_SENTENCE not in json.loads(col.note()["Sync"])["f"]
+
+
+def test_a_change_only_to_a_value_no_field_shows_is_not_counted():
+    col = Theirs({"Word"})
+    run(col, table(row()))
+    result = run(col, table(row(meaning="a living thing")))
+    assert result.updated == 0

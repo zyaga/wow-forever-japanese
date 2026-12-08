@@ -7,10 +7,11 @@ from __future__ import annotations
 import platform
 from collections.abc import Callable
 from pathlib import Path
-from typing import Any
+from typing import Any, NamedTuple
 
 import anki.lang
 import aqt
+from anki.consts import MODEL_CLOZE
 from aqt import gui_hooks, mw
 from aqt.operations import QueryOp, on_op_finished
 from aqt.qt import (
@@ -33,11 +34,14 @@ from aqt.qt import (
 )
 from aqt.utils import showWarning, tooltip
 
-from . import discover, fieldmap, media, sync, text
+from . import discover, fieldmap, media, notetype, plan, sync, text
 from .collection import AnkiNotes
 from .settings import AUDIOS, FRONTS, Settings, from_config, to_config
 
 MODULE = __name__.split(".")[0]
+# what the add-on last wrote to notes of a note type the player chose, per profile; Anki keeps an add-on's
+# user_files folder when it updates the add-on
+RECORDS = Path(__file__).resolve().parent / "user_files" / "notes"
 RETRIES = 3  # looks for media that was missing, while no saved file changes
 PROFILE_WAIT_MS = 3000
 NOTICE_MS = 9000  # long enough to read two lines
@@ -72,10 +76,11 @@ class Syncer:
         self.retries = 0
         self.web_sync = False  # Anki's own sync with AnkiWeb is running
         self.found: tuple[str, list[discover.SavedFile]] | None = None  # the folder setting and what it gave
+        self.fallback: list[tuple[str, str]] = []  # a chosen deck or note type the last sync could not use
 
     def profile_opened(self) -> None:
         """Another profile is another collection: nothing a sync learned about the last one holds for it."""
-        self.seen, self.last, self.problem = None, None, ""
+        self.seen, self.last, self.problem, self.fallback = None, None, "", []
         # Anki starts its own sync right after a profile opens: this one waits to see whether it does
         mw.progress.single_shot(PROFILE_WAIT_MS, self.request)
 
@@ -151,15 +156,17 @@ class Syncer:
     ) -> None:
         self.running = True
 
-        def work(col: Any) -> tuple[sync.Result, Any, bool]:
-            notes = AnkiNotes(col, settings, shrink=media.qt_shrink)
+        def work(col: Any) -> tuple[sync.Result, Any, bool, list[tuple[str, str]]]:
+            records = RECORDS / f"{plan.fingerprint(str(col.path))}.json"
+            notes = AnkiNotes(col, settings, shrink=media.qt_shrink, records=records)
             prepared = notes.prepare()
             reset = notes.keys_of(reset_ids) if reset_ids is not None else None
             result = sync.apply(notes, sync.read(files), reset=reset, again=again)
-            return result, notes.finish(), prepared
+            return result, notes.finish(), prepared, notes.fallback
 
-        def finished(outcome: tuple[sync.Result, Any, bool]) -> None:
-            result, changes, prepared = outcome
+        def finished(outcome: tuple[sync.Result, Any, bool, list[tuple[str, str]]]) -> None:
+            result, changes, prepared, fallback = outcome
+            self.fallback = fallback
             self.running = False
             self.problem = ""
             if reset_ids is None:
@@ -193,13 +200,24 @@ class Syncer:
         QueryOp(parent=mw, op=work, success=finished).failure(failed).run_in_background()
 
     def summary(self) -> str:
-        return self.problem or text.summary(self.last, japanese())
+        if self.problem:
+            return self.problem
+        return "\n".join([text.summary(self.last, japanese())] + text.fallbacks(self.fallback, japanese()))
 
 
 syncer = Syncer()
 
 
 # ── The settings window ─────────────────────────────────────────────────────
+
+
+class Choices(NamedTuple):
+    """The open profile's decks a new card can go into and its note types a new word can be made of, each with
+    its fields in order. The add-on's own are left out (the window offers them first), and so are filtered
+    decks and cloze note types (a cloze card needs markup the game does not write)."""
+
+    decks: list[str]
+    note_types: list[tuple[str, list[str]]]
 
 
 class SettingsDialog(QDialog):
@@ -212,14 +230,12 @@ class SettingsDialog(QDialog):
         save: Callable[[Settings], None],
         sync_now: Callable[[Callable[[], None]], None],
         ja: bool,
-        decks: list[str] | None = None,
-        note_types: list[tuple[str, list[str]]] | None = None,
+        profile: Choices | None = None,
     ):
-        """`decks` and `note_types` are the open profile's, the add-on's own left out and cloze types too
-        (a cloze card needs markup the game does not write): a note type is its name and its fields in order."""
         super().__init__(parent)
-        self._fields_of = dict(note_types or [])
-        self._maps: dict[str, dict[str, str]] = {}
+        profile = profile or Choices([], [])
+        self._fields_of = dict(profile.note_types)
+        self._maps: dict[str, dict[str, str]] = {name: dict(m) for name, m in settings.fields.items()}
         self._shown = ""  # the note type whose fields are on screen
         self._syncing = False
         self._summary, self._found, self._save, self._sync_now, self._ja = summary, look, save, sync_now, ja
@@ -248,33 +264,7 @@ class SettingsDialog(QDialog):
         self.found.setWordWrap(True)
         box.addWidget(self.found)
 
-        box.addWidget(self._heading(say("deck")))
-        self.deck = self._names(box, decks or [])
-        deck_hint = QLabel(say("deck_hint"))
-        deck_hint.setWordWrap(True)
-        deck_hint.setEnabled(False)
-        box.addWidget(deck_hint)
-
-        box.addWidget(self._heading(say("note_type")))
-        self.note_type = self._names(box, [name for name, _ in note_types or []])
-        self.field_block = QWidget(self)
-        block = QVBoxLayout(self.field_block)
-        block.setContentsMargins(0, 0, 0, 0)
-        self.fields_intro = QLabel("")
-        self.fields_intro.setWordWrap(True)
-        block.addWidget(self.fields_intro)
-        self.field_rows = QWidget()
-        self.field_form = QFormLayout(self.field_rows)
-        self.field_form.setFieldGrowthPolicy(QFormLayout.FieldGrowthPolicy.FieldsStayAtSizeHint)
-        self.field_scroll = QScrollArea(self.field_block)
-        self.field_scroll.setWidget(self.field_rows)
-        self.field_scroll.setWidgetResizable(True)
-        block.addWidget(self.field_scroll)
-        self.reason = QLabel("")
-        self.reason.setWordWrap(True)
-        block.addWidget(self.reason)
-        box.addWidget(self.field_block)
-        self.field_combos: dict[str, QComboBox] = {}
+        self._targets(box, settings, profile)
 
         box.addWidget(self._heading(say("front")))
         self.front = self._choices(box, FRONTS, ("front_sentence", "front_word"), settings.front)
@@ -303,6 +293,50 @@ class SettingsDialog(QDialog):
         self._look()
         self._note_type_changed()
         self.refresh()
+
+    def _targets(self, box: QVBoxLayout, settings: Settings, profile: Choices) -> None:
+        """The deck and note type new words go to, and the chosen note type's field map."""
+        say = self._say
+        box.addWidget(self._heading(say("deck")))
+        self.deck = self._names(box, profile.decks)
+        self.deck.setCurrentIndex(max(self.deck.findData(settings.deck), 0))
+        deck_hint = QLabel(say("deck_hint"))
+        deck_hint.setWordWrap(True)
+        deck_hint.setEnabled(False)
+        box.addWidget(deck_hint)
+
+        box.addWidget(self._heading(say("note_type")))
+        self.note_type = self._names(box, [name for name, _ in profile.note_types])
+        self.note_type.setCurrentIndex(max(self.note_type.findData(settings.note_type), 0))
+        # a deck or note type chosen earlier that this profile does not have: say so, and the add-on's own is
+        # shown
+        gone = []
+        if settings.deck and self.deck.findData(settings.deck) < 0:
+            gone.append(say("gone_deck", name=settings.deck))
+        if settings.note_type and self.note_type.findData(settings.note_type) < 0:
+            gone.append(say("gone_note_type", name=settings.note_type))
+        self.gone = QLabel("\n".join(gone))
+        self.gone.setWordWrap(True)
+        self.gone.setVisible(bool(self.gone.text()))
+        box.addWidget(self.gone)
+        self.field_block = QWidget(self)
+        block = QVBoxLayout(self.field_block)
+        block.setContentsMargins(0, 0, 0, 0)
+        self.fields_intro = QLabel("")
+        self.fields_intro.setWordWrap(True)
+        block.addWidget(self.fields_intro)
+        self.field_rows = QWidget()
+        self.field_form = QFormLayout(self.field_rows)
+        self.field_form.setFieldGrowthPolicy(QFormLayout.FieldGrowthPolicy.FieldsStayAtSizeHint)
+        self.field_scroll = QScrollArea(self.field_block)
+        self.field_scroll.setWidget(self.field_rows)
+        self.field_scroll.setWidgetResizable(True)
+        block.addWidget(self.field_scroll)
+        self.reason = QLabel("")
+        self.reason.setWordWrap(True)
+        block.addWidget(self.reason)
+        box.addWidget(self.field_block)
+        self.field_combos: dict[str, QComboBox] = {}
 
     def _heading(self, words: str) -> QLabel:
         label = QLabel(f"<b>{words}</b>")
@@ -391,7 +425,8 @@ class SettingsDialog(QDialog):
         name = self.foreign()
         fields = self._fields_of.get(name, [])
         usable = not name or (bool(fields) and fields[0] in self.mapping())
-        self.reason.setText("" if usable else self._say("first_unmapped", field=fields[0] if fields else name))
+        first = fields[0] if fields else name
+        self.reason.setText("" if usable else self._say("first_unmapped", field=first))
         if self.reason.isVisibleTo(self) == usable:
             self.reason.setVisible(not usable)
             self._fit()
@@ -399,10 +434,14 @@ class SettingsDialog(QDialog):
         self.sync_button.setEnabled(usable and not self._syncing)
 
     def chosen(self) -> Settings:
+        self._keep_map()
         return Settings(
             folder=self.folder.text().strip(),
             front=FRONTS[max(self.front.currentIndex(), 0)],
             audio=AUDIOS[max(self.audio.currentIndex(), 0)],
+            deck=str(self.deck.currentData() or ""),
+            note_type=self.foreign(),
+            fields={name: m for name, m in self._maps.items() if m},
         )
 
     def _browse(self) -> None:
@@ -433,6 +472,25 @@ class SettingsDialog(QDialog):
         self.accept()
 
 
+def choices(col: Any) -> Choices:
+    """The profile's lists for the settings window (see `Choices`)."""
+    if col is None:
+        return Choices([], [])
+    own = {notetype.NAME, notetype.NAME + " (add-on)"}
+    decks = [
+        d.name
+        for d in col.decks.all_names_and_ids(include_filtered=False)
+        if d.name != notetype.DECK
+    ]
+    note_types = []
+    for entry in col.models.all_names_and_ids():
+        model = col.models.get(entry.id)
+        if model is None or model["name"] in own or model.get("type") == MODEL_CLOZE:
+            continue
+        note_types.append((model["name"], [f["name"] for f in model["flds"]]))
+    return Choices(decks, note_types)
+
+
 def open_settings() -> None:
     def save(settings: Settings) -> None:
         mw.addonManager.writeConfig(MODULE, to_config(settings))
@@ -444,7 +502,9 @@ def open_settings() -> None:
     def sync_now(done: Callable[[], None]) -> None:
         syncer.request(asked=True, done=done)
 
-    dialog = SettingsDialog(mw, syncer.settings(), syncer.summary, look, save, sync_now, japanese())
+    dialog = SettingsDialog(
+        mw, syncer.settings(), syncer.summary, look, save, sync_now, japanese(), profile=choices(mw.col)
+    )
     if dialog.exec():
         # a saved card choice reaches the cards with the next sync
         syncer.request(asked=True, done=lambda: None)

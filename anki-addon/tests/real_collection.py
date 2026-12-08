@@ -18,7 +18,7 @@ ADDON = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ADDON))
 
 from anki.collection import Collection  # noqa: E402
-from wfj_anki import discover, media, notetype, sync  # noqa: E402
+from wfj_anki import discover, fieldmap, media, notetype, sync  # noqa: E402
 from wfj_anki.collection import AnkiNotes  # noqa: E402
 from wfj_anki.settings import Settings  # noqa: E402
 
@@ -81,6 +81,199 @@ def card_state(col, note_id):
         "where nid = ? order by ord",
         note_id,
     )
+
+
+LAPIS = [
+    "Expression",
+    "ExpressionFurigana",
+    "ExpressionReading",
+    "ExpressionAudio",
+    "SelectionText",
+    "MainDefinition",
+    "DefinitionPicture",
+    "Sentence",
+    "SentenceFurigana",
+    "SentenceAudio",
+    "Picture",
+    "Glossary",
+    "Hint",
+    "IsWordAndSentenceCard",
+    "IsClickCard",
+    "IsSentenceCard",
+    "IsAudioCard",
+    "PitchPosition",
+    "PitchCategories",
+    "Frequency",
+    "FreqSort",
+    "MiscInfo",
+]
+LAPIS_MAP = {
+    "Expression": "Word",
+    "ExpressionFurigana": "Word (furigana)",
+    "ExpressionReading": "Reading",
+    "MainDefinition": "Meaning",
+    "Sentence": "Sentence (no readings)",
+    "SentenceFurigana": "Sentence",
+    "SentenceAudio": "Audio",
+    "Picture": "Image",
+    "MiscInfo": "Source",
+}
+MINING = "Japanese::Mining"
+
+
+def lapis(col):
+    """A note type with Lapis's fields, and a card that shows the first."""
+    model = col.models.new("Lapis")
+    for name in LAPIS:
+        col.models.add_field(model, col.models.new_field(name))
+    template = col.models.new_template("Mining Card")
+    template["qfmt"], template["afmt"] = "{{Expression}}", "{{FrontSide}}<hr>{{MainDefinition}}"
+    col.models.add_template(model, template)
+    col.models.add_dict(model)
+    return col.models.by_name("Lapis")
+
+
+def chosen_types(folder: Path, saved: discover.SavedFile, out: dict[str, object]) -> None:
+    """The deck and note type the player chooses, on a collection of its own."""
+    records = folder / "records.json"
+    col = Collection(str(folder / "theirs.anki2"))
+    try:
+        model = lapis(col)
+        shape = (model["flds"], model["tmpls"], model["css"])
+        col.decks.id(MINING)
+        hand = col.new_note(model)
+        hand["Expression"], hand["MainDefinition"] = "生き物", "made by hand"
+        col.add_note(hand, col.decks.id("Default"))
+        hand_before = (list(hand.fields), list(hand.tags), col.db.scalar("select mod from notes where id = ?", hand.id))
+
+        def deck_of(note_id):
+            return col.decks.name(col.db.scalar("select did from cards where nid = ?", note_id))
+
+        def run(settings, *rows, **kw):
+            notes = AnkiNotes(col, settings, shrink=media.qt_shrink, records=records)
+            notes.prepare()
+            result = sync.apply(notes, [(saved, table(*rows))], **kw)
+            notes.finish()
+            return notes, result
+
+        a, b, c, d = KEY, KEY + "a", "quest.description:456:数", "quest.description:456:狩る"
+        rows = {
+            a: row(),
+            b: row(key=b, saved=1790000010),
+            c: row(key=c, word="数", reading="かず", meaning="number", saved=1790000020),
+            d: row(key=d, word="狩る", reading="かる", saved=1790000030),
+        }
+
+        # a deck the player chose; then one that is gone
+        notes, _ = run(Settings(deck=MINING), rows[a])
+        out["deck_chosen"] = deck_of(notes.notes()[NAMED][0])
+        notes, _ = run(Settings(deck="Gone"), rows[a], rows[b])
+        out["deck_gone"] = deck_of(notes.notes()[("Forever", b)][0])
+        out["deck_kept"] = deck_of(notes.notes()[NAMED][0])
+        out["fallback_deck"] = notes.fallback
+
+        # their note type
+        chosen = Settings(deck=MINING, note_type="Lapis", fields={"Lapis": LAPIS_MAP})
+        notes, result = run(chosen, rows[a], rows[b], rows[c])
+        out["theirs_first"] = vars(result)
+        ids = col.find_notes(f"note:Lapis tag:{fieldmap.OWNER_TAG}*")
+        out["theirs_count"] = len(ids)
+        mine = col.get_note(ids[0]) if ids else None
+        out["lapis_fields"] = dict(mine.items()) if mine else {}
+        out["theirs_tags"] = sorted(mine.tags) if mine else []
+        out["theirs_deck"] = deck_of(mine.id) if mine else ""
+        out["theirs_owner_tag"] = fieldmap.owner_tag(("Forever", c))
+        after = col.models.by_name("Lapis")
+        out["theirs_shape_kept"] = (after["flds"], after["tmpls"], after["css"]) == shape
+        out["records_kept"] = records.is_file() and fieldmap.owned(out["theirs_owner_tag"]) in records.read_text()
+
+        # the player's own Lapis note, holding the same word
+        out["hand_untouched"] = (
+            list(col.get_note(hand.id).fields),
+            list(col.get_note(hand.id).tags),
+            col.db.scalar("select mod from notes where id = ?", hand.id),
+        ) == hand_before
+        out["hand_not_counted"] = hand.id not in [i for i, _ in notes.notes().values()]
+        out["hand_not_reset"] = notes.keys_of([hand.id]) == set()
+
+        # study it, then the game changes, a field is edited, a reset, and a change no field shows
+        if mine:
+            col.decks.select(col.decks.id(MINING))
+            card = col.sched.getCard()
+            while card is not None and card.nid != mine.id:
+                col.sched.answerCard(card, 3)
+                card = col.sched.getCard()
+            if card is not None:
+                col.sched.answerCard(card, 3)
+            state = card_state(col, mine.id)
+            reviews = col.db.all("select * from revlog order by id")
+            rows[c] = row(key=c, word="数", reading="かず", meaning="a number", saved=1790000020)
+            _, result = run(chosen, rows[a], rows[b], rows[c])
+            changed = col.get_note(mine.id)
+            out["theirs_update"] = vars(result)
+            out["theirs_changed"] = sorted(f for f, v in changed.items() if v != out["lapis_fields"][f])
+            changed["ExpressionReading"] = "my reading"
+            col.update_note(changed)
+            rows[c] = row(key=c, word="数", reading="スウ", meaning="a number", saved=1790000020)
+            run(chosen, rows[a], rows[b], rows[c])
+            out["theirs_edit_kept"] = col.get_note(mine.id)["ExpressionReading"]
+            notes = AnkiNotes(col, chosen, shrink=media.qt_shrink, records=records)
+            notes.prepare()
+            reset = notes.keys_of([mine.id])
+            sync.apply(notes, [(saved, table(rows[a], rows[b], rows[c]))], reset=reset)
+            notes.finish()
+            out["theirs_reset"] = col.get_note(mine.id)["ExpressionReading"]
+            mod = col.db.scalar("select mod from notes where id = ?", mine.id)
+            rows[c] = row(key=c, word="数", reading="スウ", meaning="a number", questTitle="別の題", saved=1790000020)
+            _, result = run(chosen, rows[a], rows[b], rows[c])
+            out["unshown_counted"] = result.updated
+            out["unshown_untouched"] = col.db.scalar("select mod from notes where id = ?", mine.id) == mod
+            out["theirs_schedule_kept"] = card_state(col, mine.id) == state
+            out["theirs_reviews_kept"] = col.db.all("select * from revlog order by id") == reviews
+
+            # back to the add-on's own: nothing moves, the Lapis note still takes the game's changes
+            rows[c] = row(key=c, word="数", reading="スウ", meaning="many", questTitle="別の題", saved=1790000020)
+            # the settings keep the map of every note type that has notes
+            notes, result = run(Settings(fields={"Lapis": LAPIS_MAP}), rows[a], rows[b], rows[c], rows[d])
+            out["switched_back"] = vars(result)
+            out["switched_kept"] = (
+                col.get_note(mine.id).mid == after["id"],
+                deck_of(mine.id),
+                col.get_note(mine.id)["MainDefinition"],
+            )
+            out["switched_new"] = (
+                col.get_note(notes.notes()[("Forever", d)][0]).note_type()["name"],
+                deck_of(notes.notes()[("Forever", d)][0]),
+            )
+            out["notes_total"] = col.db.scalar("select count() from notes")
+
+            # a device without the add-on's record of what it wrote: a filled field is never overwritten
+            records.rename(folder / "records-elsewhere.json")
+            rows[c] = row(key=c, word="数", reading="スウ", meaning="lots", questTitle="別の題", saved=1790000020)
+            run(chosen, rows[a], rows[b], rows[c], rows[d])
+            out["no_record_kept"] = col.get_note(mine.id)["MainDefinition"]
+            (folder / "records-elsewhere.json").rename(records)
+
+            # deleted stays deleted, until the player asks
+            col.remove_notes([mine.id])
+            notes, result = run(chosen, rows[a], rows[b], rows[c], rows[d])
+            out["theirs_deleted"] = vars(result)
+            out["records_pruned"] = fieldmap.owned(out["theirs_owner_tag"]) not in records.read_text()
+            _, result = run(chosen, rows[a], rows[b], rows[c], rows[d], again=True)
+            out["theirs_back"] = (result.added, len(col.find_notes(f"note:Lapis tag:{fieldmap.OWNER_TAG}*")))
+
+        # a chosen note type that cannot be used
+        for name, settings in (
+            ("fallback_missing", Settings(note_type="Gone", fields={"Gone": {"A": "Word"}})),
+            ("fallback_unmapped", Settings(note_type="Lapis", fields={"Lapis": {"Sentence": "Word"}})),
+            ("fallback_cloze", Settings(note_type="Cloze", fields={"Cloze": {"Text": "Word"}})),
+        ):
+            notes = AnkiNotes(col, settings, shrink=media.qt_shrink, records=records)
+            notes.prepare()
+            out[name] = notes.fallback
+            out[name + "_fills"] = notes.fills(None)
+    finally:
+        col.close()
 
 
 def main() -> None:
@@ -236,6 +429,7 @@ def main() -> None:
             col2.close()
     finally:
         col.close()
+    chosen_types(folder, saved, out)
     print(json.dumps(out, ensure_ascii=False, default=str))
 
 

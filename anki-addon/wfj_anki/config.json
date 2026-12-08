@@ -1,5 +1,8 @@
 {
   "folder": "",
   "front": "sentence",
-  "audio": "back"
+  "audio": "back",
+  "deck": "",
+  "note_type": "",
+  "fields": {}
 }

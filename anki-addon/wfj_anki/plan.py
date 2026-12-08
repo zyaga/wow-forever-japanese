@@ -45,6 +45,10 @@ FIELDS = [
     "Sync",
 ]
 
+# a value only a note type the player chose can take: such types often keep a sentence without readings beside
+# one with them, and the add-on's own note type has no field for it
+PLAIN_SENTENCE = "Sentence (no readings)"
+
 # each field that is plain text, and the row value it shows
 _TEXT = {
     "Word": "word",
@@ -144,9 +148,12 @@ def _text(value: Any) -> str:
     return str(value)
 
 
-def text_fields(row: Row) -> dict[str, str]:
-    """The note's text fields as the game gives them: the game writes them ready for a field, as HTML."""
+def text_fields(row: Row, extra: bool = False) -> dict[str, str]:
+    """The note's text fields as the game gives them: the game writes them ready for a field, as HTML. `extra`
+    adds the values only another note type takes."""
     out = {field: _text(row.values.get(name)) for field, name in _TEXT.items()}
+    if extra:
+        out[PLAIN_SENTENCE] = _text(row.values.get("sentence"))
     # the day in UTC, so a player who travels does not get every card rewritten
     out["Saved"] = time.strftime("%Y-%m-%d", time.gmtime(row.saved)) if row.saved else ""
     return out
@@ -235,14 +242,16 @@ def note_changes(
     fetch: Callable[[str, Row], str | None],
     force: bool = False,
     state: Callable[[str, Row], object] | None = None,
+    extra: bool = False,
 ) -> tuple[dict[str, str], bool, bool]:
     """The fields to write for `row`: every field of a new note (`current` is None), else only the fields
     whose value changed and that the player has not edited. `fetch("image" | "audio", row)` brings the row's
     media into the collection and gives the field's text, or None when a file is missing. `force` writes
     edited fields too; `state("audio", row)` tells one version of the row's sound files from the next.
+    `extra`: the note is of another note type, which takes the values only such types take.
     → the fields to write, whether the image is missing, whether the audio is."""
     note = _Note(current, force)
-    for field, value in text_fields(row).items():
+    for field, value in text_fields(row, extra).items():
         if not note.edited(field):
             note.put(field, value)
     sounds = list(row.audio)
