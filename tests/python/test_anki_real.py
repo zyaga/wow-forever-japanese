@@ -142,7 +142,9 @@ def main_addon(folder):
     import tarfile
 
     root = ADDON.parent
-    got = subprocess.run(["git", "-C", str(root), "archive", "main", "anki-addon"], capture_output=True, check=False)
+    got = subprocess.run(
+        ["git", "-C", str(root), "archive", "main", "anki-addon"], capture_output=True, check=False
+    )
     if got.returncode != 0:
         return None
     with tarfile.open(fileobj=io.BytesIO(got.stdout)) as archive:
@@ -156,7 +158,8 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
         pytest.skip("Anki is not installed here")
     older = main_addon(tmp_path)
     run = subprocess.run(
-        [python, str(ADDON / "tests" / "settings_window.py"), str(tmp_path)] + ([str(older)] if older else []),
+        [python, str(ADDON / "tests" / "settings_window.py"), str(tmp_path)]
+        + ([str(older)] if older else []),
         capture_output=True,
         text=True,
         timeout=300,
@@ -184,18 +187,11 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
         assert window["status"].count("\n") == 1
         assert window["empty"] != window["found"]
     states = seen["states"]
-    lapis = {
-        "Expression": "Word",
-        "ExpressionFurigana": "Word (furigana)",
-        "ExpressionReading": "Reading",
-        "MainDefinition": "Meaning",
-        "Sentence": "Sentence (no readings)",
-        "SentenceFurigana": "Sentence",
-        "SentenceAudio": "Audio",
-        "Picture": "Image",
-        "MiscInfo": "Source",
-    }
-    for lang, own in (("en", "WoW Forever Japanese (the add-on's own)"), ("ja", "WoW Forever Japanese（このアドオン専用）")):
+    lapis = seen["lapis_map"]
+    for lang, own in (
+        ("en", "WoW Forever Japanese (the add-on's own)"),
+        ("ja", "WoW Forever Japanese（このアドオン専用）"),
+    ):
         for state in ("defaults", "mapped", "unmapped"):
             name = f"settings-{state}-{lang}.png"
             assert (tmp_path / name).stat().st_size > 0
@@ -224,8 +220,10 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
         gone = states[f"gone-{lang}"]
         assert gone["shown"] is True and "Old deck" in gone["text"] and "Old type" in gone["text"]
         assert gone["deck"] == ""
-        assert gone["kept_map"] == {"Old type": {"A": "Word"}}
-    if main_addon(tmp_path / "again") is not None:
+        # saving here keeps the names for the profiles that have them
+        assert (gone["kept"]["deck"], gone["kept"]["note_type"]) == ("Old deck", "Old type")
+        assert gone["kept"]["fields"] == {"Old type": {"A": "Word"}}
+    if older is not None:
         assert (tmp_path / "before" / "settings-en.png").stat().st_size > 0
         assert (tmp_path / "before" / "settings-ja.png").stat().st_size > 0
 
@@ -248,7 +246,9 @@ def test_a_new_word_on_the_chosen_note_type_fills_the_mapped_fields_and_leaves_t
     assert f["Picture"].startswith('<img src="wfj-')
     assert f["SentenceAudio"].count("[sound:") == 2
     assert f["MiscInfo"] == "quest"
-    assert all(f[name] == "" for name in ("ExpressionAudio", "Glossary", "Hint", "IsSentenceCard", "Frequency"))
+    assert all(
+        f[name] == "" for name in ("ExpressionAudio", "Glossary", "Hint", "IsSentenceCard", "Frequency")
+    )
     assert seen["theirs_tags"] == sorted(["wow::forever", seen["theirs_owner_tag"]])
     assert seen["theirs_deck"] == "Japanese::Mining"
     assert seen["theirs_shape_kept"] is True
@@ -295,3 +295,20 @@ def test_a_note_type_that_cannot_be_used_means_the_add_ons_own_with_the_reason(s
     assert seen["fallback_unmapped"] == [["note_type_unmapped", "Lapis"]]
     assert seen["fallback_cloze"] == [["note_type_cloze", "Cloze"]]
     assert seen["fallback_missing_fills"] is None
+
+
+def test_a_value_in_two_fields_keeps_a_hand_edit_and_a_value_mapped_later_fills(seen):
+    assert seen["second_field_filled"] == ["much", "別の題"]
+    assert seen["second_field_kept"] == ["more", "my gloss"]
+
+
+def test_a_copy_of_the_add_ons_note_is_left_alone(seen):
+    assert seen["copy_left_alone"] == ["most", "more"]
+
+
+def test_a_word_with_an_empty_first_field_goes_on_the_add_ons_own_type(seen):
+    assert seen["empty_first_field"] == [notetype.NAME, [["first_field_empty", "Lapis"]]]
+
+
+def test_a_records_file_that_cannot_be_written_does_not_fail_the_sync(seen):
+    assert [reason for reason, _ in seen["records_unsaved"]] == ["records_unsaved"]

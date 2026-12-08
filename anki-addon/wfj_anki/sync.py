@@ -158,7 +158,7 @@ def apply(
             media.fetch_for(fills),
             force=reset is not None,
             state=_sizes,
-            extra=fills is not None,
+            only=fills,
         )
         result.missing_images += no_image
         result.missing_audio += no_audio
@@ -182,7 +182,7 @@ def apply(
 
 def owned_key(identity: tuple[str, str]) -> tuple[str, str]:
     """How `Notes.notes` names a note of another note type: by the mark in its owner tag."""
-    return (OWNED, fieldmap.owned(fieldmap.owner_tag(identity)) or "")
+    return (OWNED, fieldmap.mark(identity))
 
 
 def due(seen: object, last_seen: object, last: Result | None, asked: bool) -> bool:

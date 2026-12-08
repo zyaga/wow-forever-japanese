@@ -57,10 +57,20 @@ def to_note(writes: dict[str, str], mapping: dict[str, str]) -> dict[str, str]:
     return {field: writes[value] for field, value in mapping.items() if value in writes}
 
 
-def owner_tag(identity: tuple[str, str]) -> str:
-    """The tag of the note of that word, by its game and key. A key can hold spaces, which a tag cannot."""
+def mark(identity: tuple[str, str]) -> str:
+    """The mark of a word, by its game and key. A key can hold spaces, which a tag cannot."""
     game, key = identity
-    return OWNER_TAG + plan.fingerprint(game + "\0" + key)
+    return plan.fingerprint(game + "\0" + key)
+
+
+def owner_tag(identity: tuple[str, str]) -> str:
+    """The tag of the note of that word."""
+    return OWNER_TAG + mark(identity)
+
+
+def marks(tags: list[str]) -> list[str]:
+    """The word marks a note's tags hold."""
+    return [m for m in (owned(tag) for tag in tags) if m]
 
 
 def owned(tag: str) -> str | None:

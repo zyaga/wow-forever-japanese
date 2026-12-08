@@ -25,43 +25,11 @@ from aqt.qt import QApplication  # noqa: E402
 from wfj_anki import sync, text, ui  # noqa: E402
 from wfj_anki.settings import Settings  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lapis import LAPIS, LAPIS_MAP  # noqa: E402
+
 DECKS = ["Default", "Japanese::Mining", "Kaishi 1.5k"]
-LAPIS = [
-    "Expression",
-    "ExpressionFurigana",
-    "ExpressionReading",
-    "ExpressionAudio",
-    "SelectionText",
-    "MainDefinition",
-    "DefinitionPicture",
-    "Sentence",
-    "SentenceFurigana",
-    "SentenceAudio",
-    "Picture",
-    "Glossary",
-    "Hint",
-    "IsWordAndSentenceCard",
-    "IsClickCard",
-    "IsSentenceCard",
-    "IsAudioCard",
-    "PitchPosition",
-    "PitchCategories",
-    "Frequency",
-    "FreqSort",
-    "MiscInfo",
-]
 NOTE_TYPES = [("Basic", ["Front", "Back"]), ("Lapis", LAPIS)]
-LAPIS_MAP = {
-    "Expression": "Word",
-    "ExpressionFurigana": "Word (furigana)",
-    "ExpressionReading": "Reading",
-    "MainDefinition": "Meaning",
-    "Sentence": "Sentence (no readings)",
-    "SentenceFurigana": "Sentence",
-    "SentenceAudio": "Audio",
-    "Picture": "Image",
-    "MiscInfo": "Source",
-}
 
 
 def fits(dialog: object) -> list[str]:
@@ -76,7 +44,11 @@ def fits(dialog: object) -> list[str]:
         place = widget.mapTo(dialog, widget.rect().topLeft())
         if place.x() < 0 or place.y() < 0 or place.x() + widget.width() > window.width() + 1:
             bad.append(f"outside: {type(widget).__name__} {getattr(widget, 'text', lambda: '')()}")
-        if isinstance(widget, QLabel) and not widget.wordWrap() and widget.sizeHint().width() > widget.width() + 1:
+        if (
+            isinstance(widget, QLabel)
+            and not widget.wordWrap()
+            and widget.sizeHint().width() > widget.width() + 1
+        ):
             bad.append(f"cut: {widget.text()}")
     return bad
 
@@ -142,7 +114,7 @@ def states(app: object, out: Path) -> dict[str, object]:
         seen[f"gone-{lang}"] = {
             "text": dialog.gone.text(),
             "shown": dialog.gone.isVisible(),
-            "kept_map": dialog.chosen().fields,
+            "kept": vars(dialog.chosen()),
             "deck": dialog.deck.currentData(),
         }
         dialog.close()
@@ -191,6 +163,7 @@ def main() -> None:
         dialog._look()
         seen[name]["empty"] = dialog.found.text()
     seen["states"] = states(app, out)
+    seen["lapis_map"] = LAPIS_MAP
     if len(sys.argv) > 2:
         before(Path(sys.argv[2]), out)
     print(json.dumps(seen, ensure_ascii=False))

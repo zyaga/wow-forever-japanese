@@ -56,12 +56,16 @@ T = {
         "のカードの見た目は、そのノートタイプのテンプレートで決まります。",
     ),
     "gone_deck": (
-        "The deck {name} is not in this profile: new words go into the add-on's own deck.",
-        "デッキ {name} はこのプロファイルにありません。新しい単語はこのアドオン専用のデッキに入ります。",
+        "The deck {name} is not in this profile: here new words go into the add-on's own deck. Other profiles"
+        " keep {name} unless you choose another deck.",
+        "デッキ {name} はこのプロファイルにありません。ここでは新しい単語はこのアドオン専用のデッキに入ります。"
+        "ほかのデッキを選ばない限り、ほかのプロファイルでは {name} のままです。",
     ),
     "gone_note_type": (
-        "The note type {name} is not in this profile: new words use the add-on's own note type.",
-        "ノートタイプ {name} はこのプロファイルにありません。新しい単語はこのアドオン専用のノートタイプになります。",
+        "The note type {name} is not in this profile: here new words use the add-on's own note type. Other"
+        " profiles keep {name} unless you choose another note type.",
+        "ノートタイプ {name} はこのプロファイルにありません。ここでは新しい単語はこのアドオン専用のノートタイプになります。"
+        "ほかのノートタイプを選ばない限り、ほかのプロファイルでは {name} のままです。",
     ),
     "fallback_note_type_missing": (
         "New words used the add-on's own note type: {name} is not in this profile.",
@@ -78,6 +82,16 @@ T = {
     "fallback_deck_missing": (
         "New words went into the add-on's own deck: {name} is not a deck in this profile that takes new cards.",
         "新しい単語はこのアドオン専用のデッキに入りました：{name} は新しいカードを入れられるデッキとしてこのプロファイルにありません。",
+    ),
+    "fallback_first_field_empty": (
+        "Some new words used the add-on's own note type: the value for the first field of {name} was empty.",
+        "一部の新しい単語はこのアドオン専用のノートタイプになりました：{name} の最初のフィールドに入れる値が空でした。",
+    ),
+    "fallback_records_unsaved": (
+        "The add-on could not save what it wrote to your note type's notes ({name}). Fields that hold text are"
+        " kept as they are until it can.",
+        "このアドオンは、あなたのノートタイプのノートに書いた内容を保存できませんでした（{name}）。"
+        "保存できるまで、文字の入ったフィールドはそのまま残ります。",
     ),
     "front": ("Front of the card", "カードの表"),
     "front_sentence": ("The whole sentence, with the word marked", "文全体（単語に印）"),
@@ -159,7 +173,11 @@ def found(games: list[tuple[str, int, bool]], japanese: bool) -> str:
 
 def fallbacks(reasons: list[tuple[str, str]], japanese: bool) -> list[str]:
     """Why a chosen deck or note type was not used, a reason a line."""
-    return [get("fallback_" + reason, japanese, name=name) for reason, name in reasons if "fallback_" + reason in T]
+    return [
+        get("fallback_" + reason, japanese, name=name)
+        for reason, name in reasons
+        if "fallback_" + reason in T
+    ]
 
 
 def notice(result: Result, japanese: bool) -> str:

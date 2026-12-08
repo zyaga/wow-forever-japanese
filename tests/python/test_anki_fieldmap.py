@@ -13,7 +13,13 @@ LAPIS_MAP = {
 
 
 def test_a_note_s_fields_read_as_the_game_s_values_from_the_first_field_mapped_to_each():
-    theirs = {"Expression": "生き物", "ExpressionReading": "いきもの", "SentenceFurigana": "a", "Hint": "b", "Glossary": "x"}
+    theirs = {
+        "Expression": "生き物",
+        "ExpressionReading": "いきもの",
+        "SentenceFurigana": "a",
+        "Hint": "b",
+        "Glossary": "x",
+    }
     assert fieldmap.to_game(theirs, LAPIS_MAP) == {
         "Word": "生き物",
         "Reading": "いきもの",
@@ -23,7 +29,11 @@ def test_a_note_s_fields_read_as_the_game_s_values_from_the_first_field_mapped_t
 
 def test_a_sync_s_writes_go_to_every_field_mapped_to_them_and_the_rest_are_dropped():
     writes = {"Word": "生き物", "Sentence": "s", "Meaning": "living thing", "Sync": "{}", "Key": "k"}
-    assert fieldmap.to_note(writes, LAPIS_MAP) == {"Expression": "生き物", "SentenceFurigana": "s", "Hint": "s"}
+    assert fieldmap.to_note(writes, LAPIS_MAP) == {
+        "Expression": "生き物",
+        "SentenceFurigana": "s",
+        "Hint": "s",
+    }
 
 
 def test_a_note_type_is_usable_only_with_its_first_field_mapped():
@@ -43,7 +53,9 @@ def test_prefill_matches_names_letter_case_aside():
 def test_the_plain_sentence_is_offered_only_for_another_note_type():
     assert plan.PLAIN_SENTENCE in fieldmap.VALUES
     assert plan.PLAIN_SENTENCE not in plan.FIELDS
-    row = plan.Row(key="k", client=None, values={"sentence": "少しの<b>生き物</b>", "word": "生き物"}, shot="", audio=())
+    row = plan.Row(
+        key="k", client=None, values={"sentence": "少しの<b>生き物</b>", "word": "生き物"}, shot="", audio=()
+    )
     assert plan.PLAIN_SENTENCE not in plan.text_fields(row)
     assert plan.text_fields(row, extra=True)[plan.PLAIN_SENTENCE] == "少しの<b>生き物</b>"
 

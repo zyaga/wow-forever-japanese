@@ -59,6 +59,25 @@ def t(key: str, **values: object) -> str:
 # ── When a sync runs ────────────────────────────────────────────────────────
 
 
+def _sync(
+    col: Any, settings: Settings, files: list[discover.SavedFile], reset_ids: list[Any] | None, again: bool
+) -> tuple[sync.Result, Any, bool, list[tuple[str, str]]]:
+    """One sync, on Anki's background thread. → its result, Anki's record of what changed, whether the note
+    type was made or changed, and why a chosen deck or note type was not used."""
+    records = RECORDS / f"{plan.fingerprint(str(col.path))}.json"
+    notes = AnkiNotes(col, settings, shrink=media.qt_shrink, records=records)
+    prepared = notes.prepare()
+    reset = notes.keys_of(reset_ids) if reset_ids is not None else None
+    notes.reset = reset is not None
+    try:
+        result = sync.apply(notes, sync.read(files), reset=reset, again=again)
+    except Exception:
+        # what was written so far keeps its undo step and its records
+        notes.finish()
+        raise
+    return result, notes.finish(), prepared, notes.fallback
+
+
 class Syncer:
     """A sync runs when a profile opens, when Anki becomes the active application and when the player asks. It
     is
@@ -157,12 +176,7 @@ class Syncer:
         self.running = True
 
         def work(col: Any) -> tuple[sync.Result, Any, bool, list[tuple[str, str]]]:
-            records = RECORDS / f"{plan.fingerprint(str(col.path))}.json"
-            notes = AnkiNotes(col, settings, shrink=media.qt_shrink, records=records)
-            prepared = notes.prepare()
-            reset = notes.keys_of(reset_ids) if reset_ids is not None else None
-            result = sync.apply(notes, sync.read(files), reset=reset, again=again)
-            return result, notes.finish(), prepared, notes.fallback
+            return _sync(col, settings, files, reset_ids, again)
 
         def finished(outcome: tuple[sync.Result, Any, bool, list[tuple[str, str]]]) -> None:
             result, changes, prepared, fallback = outcome
@@ -308,13 +322,19 @@ class SettingsDialog(QDialog):
         box.addWidget(self._heading(say("note_type")))
         self.note_type = self._names(box, [name for name, _ in profile.note_types])
         self.note_type.setCurrentIndex(max(self.note_type.findData(settings.note_type), 0))
-        # a deck or note type chosen earlier that this profile does not have: say so, and the add-on's own is
-        # shown
+        # a deck or note type chosen earlier that this profile does not have: say so, and show the add-on's
+        # own. The settings are the same in every profile, so the choice is kept unless changed here.
+        self._gone_deck = settings.deck if settings.deck and self.deck.findData(settings.deck) < 0 else ""
+        self._gone_note_type = (
+            settings.note_type
+            if settings.note_type and self.note_type.findData(settings.note_type) < 0
+            else ""
+        )
         gone = []
-        if settings.deck and self.deck.findData(settings.deck) < 0:
-            gone.append(say("gone_deck", name=settings.deck))
-        if settings.note_type and self.note_type.findData(settings.note_type) < 0:
-            gone.append(say("gone_note_type", name=settings.note_type))
+        if self._gone_deck:
+            gone.append(say("gone_deck", name=self._gone_deck))
+        if self._gone_note_type:
+            gone.append(say("gone_note_type", name=self._gone_note_type))
         self.gone = QLabel("\n".join(gone))
         self.gone.setWordWrap(True)
         self.gone.setVisible(bool(self.gone.text()))
@@ -424,7 +444,7 @@ class SettingsDialog(QDialog):
     def _map_changed(self) -> None:
         name = self.foreign()
         fields = self._fields_of.get(name, [])
-        usable = not name or (bool(fields) and fields[0] in self.mapping())
+        usable = not name or fieldmap.usable(fields, self.mapping())
         first = fields[0] if fields else name
         self.reason.setText("" if usable else self._say("first_unmapped", field=first))
         if self.reason.isVisibleTo(self) == usable:
@@ -439,8 +459,8 @@ class SettingsDialog(QDialog):
             folder=self.folder.text().strip(),
             front=FRONTS[max(self.front.currentIndex(), 0)],
             audio=AUDIOS[max(self.audio.currentIndex(), 0)],
-            deck=str(self.deck.currentData() or ""),
-            note_type=self.foreign(),
+            deck=str(self.deck.currentData() or "") or self._gone_deck,
+            note_type=self.foreign() or self._gone_note_type,
             fields={name: m for name, m in self._maps.items() if m},
         )
 
@@ -477,11 +497,7 @@ def choices(col: Any) -> Choices:
     if col is None:
         return Choices([], [])
     own = {notetype.NAME, notetype.NAME + " (add-on)"}
-    decks = [
-        d.name
-        for d in col.decks.all_names_and_ids(include_filtered=False)
-        if d.name != notetype.DECK
-    ]
+    decks = [d.name for d in col.decks.all_names_and_ids(include_filtered=False) if d.name != notetype.DECK]
     note_types = []
     for entry in col.models.all_names_and_ids():
         model = col.models.get(entry.id)

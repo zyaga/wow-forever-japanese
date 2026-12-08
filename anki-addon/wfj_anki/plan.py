@@ -242,16 +242,20 @@ def note_changes(
     fetch: Callable[[str, Row], str | None],
     force: bool = False,
     state: Callable[[str, Row], object] | None = None,
-    extra: bool = False,
+    only: frozenset[str] | None = None,
 ) -> tuple[dict[str, str], bool, bool]:
     """The fields to write for `row`: every field of a new note (`current` is None), else only the fields
     whose value changed and that the player has not edited. `fetch("image" | "audio", row)` brings the row's
     media into the collection and gives the field's text, or None when a file is missing. `force` writes
     edited fields too; `state("audio", row)` tells one version of the row's sound files from the next.
-    `extra`: the note is of another note type, which takes the values only such types take.
+    `only`: the note is of another note type, which shows these values and no others. A value it does not
+    show is neither written nor recorded, so a field mapped to it later counts as empty, not as edited.
     → the fields to write, whether the image is missing, whether the audio is."""
     note = _Note(current, force)
-    for field, value in text_fields(row, extra).items():
+    for field, value in text_fields(row, only is not None).items():
+        if only is not None and field not in only:
+            note.wrote.pop(field, None)
+            continue
         if not note.edited(field):
             note.put(field, value)
     sounds = list(row.audio)

@@ -22,6 +22,9 @@ from wfj_anki import discover, fieldmap, media, notetype, sync  # noqa: E402
 from wfj_anki.collection import AnkiNotes  # noqa: E402
 from wfj_anki.settings import Settings  # noqa: E402
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lapis import LAPIS, LAPIS_MAP  # noqa: E402
+
 KEY = "quest.description:456:生き物"
 NAMED = ("Forever", KEY)  # the note of that word saved in Forever
 SHOT = "WoWScrnShot_112526_101500.jpg"
@@ -83,41 +86,6 @@ def card_state(col, note_id):
     )
 
 
-LAPIS = [
-    "Expression",
-    "ExpressionFurigana",
-    "ExpressionReading",
-    "ExpressionAudio",
-    "SelectionText",
-    "MainDefinition",
-    "DefinitionPicture",
-    "Sentence",
-    "SentenceFurigana",
-    "SentenceAudio",
-    "Picture",
-    "Glossary",
-    "Hint",
-    "IsWordAndSentenceCard",
-    "IsClickCard",
-    "IsSentenceCard",
-    "IsAudioCard",
-    "PitchPosition",
-    "PitchCategories",
-    "Frequency",
-    "FreqSort",
-    "MiscInfo",
-]
-LAPIS_MAP = {
-    "Expression": "Word",
-    "ExpressionFurigana": "Word (furigana)",
-    "ExpressionReading": "Reading",
-    "MainDefinition": "Meaning",
-    "Sentence": "Sentence (no readings)",
-    "SentenceFurigana": "Sentence",
-    "SentenceAudio": "Audio",
-    "Picture": "Image",
-    "MiscInfo": "Source",
-}
 MINING = "Japanese::Mining"
 
 
@@ -144,7 +112,11 @@ def chosen_types(folder: Path, saved: discover.SavedFile, out: dict[str, object]
         hand = col.new_note(model)
         hand["Expression"], hand["MainDefinition"] = "生き物", "made by hand"
         col.add_note(hand, col.decks.id("Default"))
-        hand_before = (list(hand.fields), list(hand.tags), col.db.scalar("select mod from notes where id = ?", hand.id))
+        hand_before = (
+            list(hand.fields),
+            list(hand.tags),
+            col.db.scalar("select mod from notes where id = ?", hand.id),
+        )
 
         def deck_of(note_id):
             return col.decks.name(col.db.scalar("select did from cards where nid = ?", note_id))
@@ -185,7 +157,9 @@ def chosen_types(folder: Path, saved: discover.SavedFile, out: dict[str, object]
         out["theirs_owner_tag"] = fieldmap.owner_tag(("Forever", c))
         after = col.models.by_name("Lapis")
         out["theirs_shape_kept"] = (after["flds"], after["tmpls"], after["css"]) == shape
-        out["records_kept"] = records.is_file() and fieldmap.owned(out["theirs_owner_tag"]) in records.read_text()
+        out["records_kept"] = (
+            records.is_file() and fieldmap.owned(out["theirs_owner_tag"]) in records.read_text()
+        )
 
         # the player's own Lapis note, holding the same word
         out["hand_untouched"] = (
@@ -220,11 +194,14 @@ def chosen_types(folder: Path, saved: discover.SavedFile, out: dict[str, object]
             notes = AnkiNotes(col, chosen, shrink=media.qt_shrink, records=records)
             notes.prepare()
             reset = notes.keys_of([mine.id])
+            notes.reset = True
             sync.apply(notes, [(saved, table(rows[a], rows[b], rows[c]))], reset=reset)
             notes.finish()
             out["theirs_reset"] = col.get_note(mine.id)["ExpressionReading"]
             mod = col.db.scalar("select mod from notes where id = ?", mine.id)
-            rows[c] = row(key=c, word="数", reading="スウ", meaning="a number", questTitle="別の題", saved=1790000020)
+            rows[c] = row(
+                key=c, word="数", reading="スウ", meaning="a number", questTitle="別の題", saved=1790000020
+            )
             _, result = run(chosen, rows[a], rows[b], rows[c])
             out["unshown_counted"] = result.updated
             out["unshown_untouched"] = col.db.scalar("select mod from notes where id = ?", mine.id) == mod
@@ -232,7 +209,9 @@ def chosen_types(folder: Path, saved: discover.SavedFile, out: dict[str, object]
             out["theirs_reviews_kept"] = col.db.all("select * from revlog order by id") == reviews
 
             # back to the add-on's own: nothing moves, the Lapis note still takes the game's changes
-            rows[c] = row(key=c, word="数", reading="スウ", meaning="many", questTitle="別の題", saved=1790000020)
+            rows[c] = row(
+                key=c, word="数", reading="スウ", meaning="many", questTitle="別の題", saved=1790000020
+            )
             # the settings keep the map of every note type that has notes
             notes, result = run(Settings(fields={"Lapis": LAPIS_MAP}), rows[a], rows[b], rows[c], rows[d])
             out["switched_back"] = vars(result)
@@ -249,10 +228,76 @@ def chosen_types(folder: Path, saved: discover.SavedFile, out: dict[str, object]
 
             # a device without the add-on's record of what it wrote: a filled field is never overwritten
             records.rename(folder / "records-elsewhere.json")
-            rows[c] = row(key=c, word="数", reading="スウ", meaning="lots", questTitle="別の題", saved=1790000020)
+            rows[c] = row(
+                key=c, word="数", reading="スウ", meaning="lots", questTitle="別の題", saved=1790000020
+            )
             run(chosen, rows[a], rows[b], rows[c], rows[d])
             out["no_record_kept"] = col.get_note(mine.id)["MainDefinition"]
             (folder / "records-elsewhere.json").rename(records)
+
+            # a value in two fields: the second keeps a hand edit; a value mapped later fills its empty field
+            more = Settings(
+                deck=MINING,
+                note_type="Lapis",
+                fields={"Lapis": {**LAPIS_MAP, "Glossary": "Meaning", "Hint": "Quest"}},
+            )
+            rows[c] = row(
+                key=c, word="数", reading="スウ", meaning="much", questTitle="別の題", saved=1790000020
+            )
+            run(more, rows[a], rows[b], rows[c], rows[d])
+            filled = col.get_note(mine.id)
+            out["second_field_filled"] = (filled["Glossary"], filled["Hint"])
+            filled["Glossary"] = "my gloss"
+            col.update_note(filled)
+            rows[c] = row(
+                key=c, word="数", reading="スウ", meaning="more", questTitle="別の題", saved=1790000020
+            )
+            run(more, rows[a], rows[b], rows[c], rows[d])
+            kept = col.get_note(mine.id)
+            out["second_field_kept"] = (kept["MainDefinition"], kept["Glossary"])
+
+            # a copy of the add-on's note keeps its tags: the older note stays the add-on's
+            copy = col.new_note(col.models.by_name("Lapis"))
+            for name, value in kept.items():
+                copy[name] = value
+            for tag in kept.tags:
+                copy.add_tag(tag)
+            col.add_note(copy, col.decks.id(MINING))
+            rows[c] = row(
+                key=c, word="数", reading="スウ", meaning="most", questTitle="別の題", saved=1790000020
+            )
+            run(more, rows[a], rows[b], rows[c], rows[d])
+            out["copy_left_alone"] = (
+                col.get_note(mine.id)["MainDefinition"],
+                col.get_note(copy.id)["MainDefinition"],
+            )
+            col.remove_notes([copy.id])
+
+            # a word whose first-field value is empty goes on the add-on's own note type, never a blank card
+            e = "quest.description:456:空"
+            rows[e] = row(key=e, word="", lemma="", saved=1790000040)
+            first_dict = Settings(
+                deck=MINING,
+                note_type="Lapis",
+                fields={"Lapis": {**LAPIS_MAP, "Expression": "Dictionary form"}},
+            )
+            notes, _ = run(first_dict, rows[a], rows[b], rows[c], rows[d], rows[e])
+            made = notes.notes().get(("Forever", e))
+            out["empty_first_field"] = (
+                col.get_note(made[0]).note_type()["name"] if made else "",
+                notes.fallback,
+            )
+            if made:
+                col.remove_notes([made[0]])
+            del rows[e]
+
+            # a records file that cannot be written: the sync still ends, and says so
+            records.rename(folder / "records-kept.json")
+            records.mkdir()
+            notes, result = run(chosen, rows[a], rows[b], rows[c], rows[d])
+            out["records_unsaved"] = notes.fallback
+            records.rmdir()
+            (folder / "records-kept.json").rename(records)
 
             # deleted stays deleted, until the player asks
             col.remove_notes([mine.id])

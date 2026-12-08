@@ -47,9 +47,7 @@ def _maps(value: Any) -> dict[str, dict[str, str]]:
     for name, mapping in value.items() if isinstance(value, dict) else ():
         if not isinstance(name, str) or not name or not isinstance(mapping, dict):
             continue
-        kept = {
-            str(f): v for f, v in mapping.items() if isinstance(f, str) and f and v in fieldmap.VALUES
-        }
+        kept = {f: v for f, v in mapping.items() if isinstance(f, str) and f and v in fieldmap.VALUES}
         if kept:
             maps[name] = kept
     return maps

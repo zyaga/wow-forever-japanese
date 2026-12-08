@@ -34,11 +34,17 @@ def test_the_deck_note_type_and_field_maps_are_read_back():
     conf = {
         "deck": " Japanese::Mining ",
         "note_type": "Lapis",
-        "fields": {"Lapis": {"Expression": "Word", "Sentence": "Sentence (no readings)"}, "Basic": {"Front": "Word"}},
+        "fields": {
+            "Lapis": {"Expression": "Word", "Sentence": "Sentence (no readings)"},
+            "Basic": {"Front": "Word"},
+        },
     }
     s = settings.from_config(conf)
     assert (s.deck, s.note_type) == ("Japanese::Mining", "Lapis")
-    assert s.fields == {"Lapis": {"Expression": "Word", "Sentence": "Sentence (no readings)"}, "Basic": {"Front": "Word"}}
+    assert s.fields == {
+        "Lapis": {"Expression": "Word", "Sentence": "Sentence (no readings)"},
+        "Basic": {"Front": "Word"},
+    }
     assert settings.from_config(settings.to_config(s)) == s
 
 
