@@ -33,6 +33,28 @@ T = {
         "No saved word list found here. Choose the folder named World of Warcraft, and save a word in the game first.",
         "ここには単語帳が見つかりません。World of Warcraft という名前のフォルダを選んでください。先にゲームで単語を保存しておく必要があります。",
     ),
+    "deck": ("Deck for new words", "新しい単語を入れるデッキ"),
+    "deck_hint": (
+        "Cards already made stay in their deck.",
+        "すでにあるカードは今のデッキのままです。",
+    ),
+    "note_type": ("Note type for new words", "新しい単語のノートタイプ"),
+    "own": ("WoW Forever Japanese (the add-on's own)", "WoW Forever Japanese（このアドオン専用）"),
+    "fields_intro": (
+        "Choose what the game puts in each field of {name}. Notes already made keep their note type.",
+        "{name} の各フィールドに、ゲームの何を入れるかを選んでください。すでにあるノートは今のノートタイプのままです。",
+    ),
+    "field_none": ("(nothing)", "（なし）"),
+    "first_unmapped": (
+        "Choose what fills {field}, the first field: Anki sorts and finds duplicates by it.",
+        "最初のフィールド {field} に入れるものを選んでください。Anki はこのフィールドで並べ替えと重複の確認をします。",
+    ),
+    "choices_own": (
+        "These two change every card of the add-on's own note type at once, old ones too. Cards of {name} "
+        "look the way its own template says.",
+        "この 2 つは、このアドオン専用のノートタイプのカードをすべて一度に変えます（すでにあるカードも）。{name} "
+        "のカードの見た目は、そのノートタイプのテンプレートで決まります。",
+    ),
     "front": ("Front of the card", "カードの表"),
     "front_sentence": ("The whole sentence, with the word marked", "文全体（単語に印）"),
     "front_word": ("The word alone", "単語だけ"),

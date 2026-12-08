@@ -19,11 +19,13 @@ from aqt.qt import (
     QDialog,
     QDialogButtonBox,
     QFileDialog,
+    QFormLayout,
     QHBoxLayout,
     QLabel,
     QLineEdit,
     QMenu,
     QPushButton,
+    QScrollArea,
     Qt,
     QVBoxLayout,
     QWidget,
@@ -31,7 +33,7 @@ from aqt.qt import (
 )
 from aqt.utils import showWarning, tooltip
 
-from . import discover, media, sync, text
+from . import discover, fieldmap, media, sync, text
 from .collection import AnkiNotes
 from .settings import AUDIOS, FRONTS, Settings, from_config, to_config
 
@@ -39,6 +41,7 @@ MODULE = __name__.split(".")[0]
 RETRIES = 3  # looks for media that was missing, while no saved file changes
 PROFILE_WAIT_MS = 3000
 NOTICE_MS = 9000  # long enough to read two lines
+FIELD_ROWS_HEIGHT = 240  # a note type like Lapis has twenty fields: they scroll, the window stays on screen
 
 
 def japanese() -> bool:
@@ -209,8 +212,16 @@ class SettingsDialog(QDialog):
         save: Callable[[Settings], None],
         sync_now: Callable[[Callable[[], None]], None],
         ja: bool,
+        decks: list[str] | None = None,
+        note_types: list[tuple[str, list[str]]] | None = None,
     ):
+        """`decks` and `note_types` are the open profile's, the add-on's own left out and cloze types too
+        (a cloze card needs markup the game does not write): a note type is its name and its fields in order."""
         super().__init__(parent)
+        self._fields_of = dict(note_types or [])
+        self._maps: dict[str, dict[str, str]] = {}
+        self._shown = ""  # the note type whose fields are on screen
+        self._syncing = False
         self._summary, self._found, self._save, self._sync_now, self._ja = summary, look, save, sync_now, ja
         say = lambda key, **values: text.get(key, ja, **values)  # noqa: E731
         self._say = say
@@ -237,14 +248,42 @@ class SettingsDialog(QDialog):
         self.found.setWordWrap(True)
         box.addWidget(self.found)
 
+        box.addWidget(self._heading(say("deck")))
+        self.deck = self._names(box, decks or [])
+        deck_hint = QLabel(say("deck_hint"))
+        deck_hint.setWordWrap(True)
+        deck_hint.setEnabled(False)
+        box.addWidget(deck_hint)
+
+        box.addWidget(self._heading(say("note_type")))
+        self.note_type = self._names(box, [name for name, _ in note_types or []])
+        self.field_block = QWidget(self)
+        block = QVBoxLayout(self.field_block)
+        block.setContentsMargins(0, 0, 0, 0)
+        self.fields_intro = QLabel("")
+        self.fields_intro.setWordWrap(True)
+        block.addWidget(self.fields_intro)
+        self.field_rows = QWidget()
+        self.field_form = QFormLayout(self.field_rows)
+        self.field_form.setFieldGrowthPolicy(QFormLayout.FieldGrowthPolicy.FieldsStayAtSizeHint)
+        self.field_scroll = QScrollArea(self.field_block)
+        self.field_scroll.setWidget(self.field_rows)
+        self.field_scroll.setWidgetResizable(True)
+        block.addWidget(self.field_scroll)
+        self.reason = QLabel("")
+        self.reason.setWordWrap(True)
+        block.addWidget(self.reason)
+        box.addWidget(self.field_block)
+        self.field_combos: dict[str, QComboBox] = {}
+
         box.addWidget(self._heading(say("front")))
         self.front = self._choices(box, FRONTS, ("front_sentence", "front_word"), settings.front)
         box.addWidget(self._heading(say("audio")))
         self.audio = self._choices(box, AUDIOS, ("audio_back", "audio_front"), settings.audio)
-        hint = QLabel(say("choices_hint"))
-        hint.setWordWrap(True)
-        hint.setEnabled(False)
-        box.addWidget(hint)
+        self.choices_hint = QLabel(say("choices_hint"))
+        self.choices_hint.setWordWrap(True)
+        self.choices_hint.setEnabled(False)
+        box.addWidget(self.choices_hint)
 
         self.status = QLabel("")
         self.status.setWordWrap(True)
@@ -254,13 +293,15 @@ class SettingsDialog(QDialog):
 
         buttons = QDialogButtonBox()
         self.sync_button = buttons.addButton(say("sync"), QDialogButtonBox.ButtonRole.ActionRole)
-        save_button = buttons.addButton(say("save"), QDialogButtonBox.ButtonRole.AcceptRole)
+        self.save_button = buttons.addButton(say("save"), QDialogButtonBox.ButtonRole.AcceptRole)
         close = buttons.addButton(say("close"), QDialogButtonBox.ButtonRole.RejectRole)
         qconnect(self.sync_button.clicked, self._sync)
-        qconnect(save_button.clicked, self._accept)
+        qconnect(self.save_button.clicked, self._accept)
         qconnect(close.clicked, self.reject)
         box.addWidget(buttons)
+        qconnect(self.note_type.currentIndexChanged, self._note_type_changed)
         self._look()
+        self._note_type_changed()
         self.refresh()
 
     def _heading(self, words: str) -> QLabel:
@@ -279,6 +320,84 @@ class SettingsDialog(QDialog):
         box.addWidget(combo, 0, Qt.AlignmentFlag.AlignLeft)
         return combo
 
+    def _names(self, box: QVBoxLayout, names: list[str]) -> QComboBox:
+        """A dropdown with the add-on's own first, then the profile's names."""
+        combo = QComboBox(self)
+        combo.addItem(self._say("own"), "")
+        for name in names:
+            combo.addItem(name, name)
+        box.addWidget(combo, 0, Qt.AlignmentFlag.AlignLeft)
+        return combo
+
+    def foreign(self) -> str:
+        """The chosen note type's name; empty for the add-on's own."""
+        return str(self.note_type.currentData() or "")
+
+    def _note_type_changed(self) -> None:
+        self._keep_map()
+        name = self.foreign()
+        while self.field_form.rowCount():
+            self.field_form.removeRow(0)
+        self.field_combos = {}
+        self.field_block.setVisible(bool(name))
+        if name:
+            fields = self._fields_of.get(name, [])
+            mapping = self._maps.get(name) or fieldmap.prefill(fields)
+            self.fields_intro.setText(self._say("fields_intro", name=name))
+            for field in fields:
+                combo = QComboBox()
+                combo.addItem(self._say("field_none"), "")
+                for value in fieldmap.VALUES:
+                    combo.addItem(value, value)
+                combo.setCurrentIndex(max(combo.findData(mapping.get(field, "")), 0))
+                qconnect(combo.currentIndexChanged, self._map_changed)
+                self.field_form.addRow(field, combo)
+                self.field_combos[field] = combo
+            frame = 2 * self.field_scroll.frameWidth()
+            rows = self.field_rows.sizeHint().height() + frame
+            self.field_scroll.setFixedHeight(min(rows, FIELD_ROWS_HEIGHT))
+            self.choices_hint.setText(self._say("choices_own", name=name))
+        else:
+            self.choices_hint.setText(self._say("choices_hint"))
+        self._map_changed()
+        self._fit()
+
+    def showEvent(self, event: Any) -> None:
+        super().showEvent(event)
+        self._fit()
+
+    def _fit(self) -> None:
+        """Tall enough for what the window holds at its width: the field rows and the reason come and go, and
+        wrapped lines are taller the narrower they are."""
+        box = self.layout()
+        box.activate()
+        # before it is first shown the window holds Qt's default size, not one the player chose
+        width = max(self.width(), self.minimumWidth()) if self.isVisible() else self.minimumWidth()
+        height = box.totalHeightForWidth(width) if box.hasHeightForWidth() else box.totalSizeHint().height()
+        self.setMinimumHeight(height)
+        self.resize(width, height)
+
+    def mapping(self) -> dict[str, str]:
+        """The chosen note type's fields that the game fills, and with what."""
+        return {field: str(c.currentData()) for field, c in self.field_combos.items() if c.currentData()}
+
+    def _keep_map(self) -> None:
+        # the map of a note type left for another comes back when the player picks it again
+        if self._shown:
+            self._maps[self._shown] = self.mapping()
+        self._shown = self.foreign()
+
+    def _map_changed(self) -> None:
+        name = self.foreign()
+        fields = self._fields_of.get(name, [])
+        usable = not name or (bool(fields) and fields[0] in self.mapping())
+        self.reason.setText("" if usable else self._say("first_unmapped", field=fields[0] if fields else name))
+        if self.reason.isVisibleTo(self) == usable:
+            self.reason.setVisible(not usable)
+            self._fit()
+        self.save_button.setEnabled(usable)
+        self.sync_button.setEnabled(usable and not self._syncing)
+
     def chosen(self) -> Settings:
         return Settings(
             folder=self.folder.text().strip(),
@@ -295,13 +414,17 @@ class SettingsDialog(QDialog):
 
     def _look(self) -> None:
         self.found.setText(self._found(self.folder.text().strip()))
+        self._fit()
 
     def refresh(self) -> None:
+        self._syncing = False
         self.status.setText(self._summary())
-        self.sync_button.setEnabled(True)
+        self._map_changed()
+        self._fit()
 
     def _sync(self) -> None:
         self._save(self.chosen())
+        self._syncing = True
         self.sync_button.setEnabled(False)
         self._sync_now(self.refresh)
 
