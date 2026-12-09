@@ -229,11 +229,15 @@ class Choices(NamedTuple):
     """The open profile's decks a new card can go into, each with its id, and its note types a new word can be
     made of, each with its fields in order. The add-on's own are left out (the window offers them first), and
     so are filtered decks and cloze note types (a cloze card needs markup the game does not write). `deck` is
-    the profile's deck choice: its id (0: the add-on's own) and the name it last had."""
+    the profile's deck choice: its id (0: the add-on's own) and the name it last had. `note_type` is its
+    note type choice the same way, and whether that note type is still there. `maps` holds the field map this
+    profile keeps for each of its note types, by the note type's name now."""
 
     decks: list[tuple[str, int]]
     note_types: list[tuple[str, list[str]]]
     deck: tuple[int, str] = (0, "")
+    note_type: tuple[int, str, bool] = (0, "", True)
+    maps: dict[str, dict[str, str]] | None = None
 
 
 class SettingsDialog(QDialog):
@@ -243,17 +247,20 @@ class SettingsDialog(QDialog):
         settings: Settings,
         summary: Callable[[], str],
         look: Callable[[str], str],
-        save: Callable[[Settings, int], None],
+        save: Callable[[Settings, int, str], None],
         sync_now: Callable[[Callable[[], None]], None],
         ja: bool,
         profile: Choices | None = None,
     ):
-        """`save` gets the settings and the deck id chosen here."""
+        """`save` gets the settings, the deck id chosen here and the name of the note type chosen here."""
         super().__init__(parent)
         profile = profile or Choices([], [])
-        self._legacy_deck = settings.deck
+        self._legacy_deck, self._legacy_note_type = settings.deck, settings.note_type
         self._fields_of = dict(profile.note_types)
-        self._maps: dict[str, dict[str, str]] = {name: dict(m) for name, m in settings.fields.items()}
+        # this profile's map of a note type wins: the shared settings still hold it under a name it had before
+        self._maps: dict[str, dict[str, str]] = {
+            name: dict(m) for name, m in {**settings.fields, **(profile.maps or {})}.items()
+        }
         self._shown = ""  # the note type whose fields are on screen
         self._syncing = False
         self._summary, self._found, self._save, self._sync_now, self._ja = summary, look, save, sync_now, ja
@@ -282,7 +289,7 @@ class SettingsDialog(QDialog):
         self.found.setWordWrap(True)
         box.addWidget(self.found)
 
-        self._targets(box, settings, profile)
+        self._targets(box, profile)
 
         box.addWidget(self._heading(say("front")))
         self.front = self._choices(box, FRONTS, ("front_sentence", "front_word"), settings.front)
@@ -312,7 +319,7 @@ class SettingsDialog(QDialog):
         self._note_type_changed()
         self.refresh()
 
-    def _targets(self, box: QVBoxLayout, settings: Settings, profile: Choices) -> None:
+    def _targets(self, box: QVBoxLayout, profile: Choices) -> None:
         """The deck and note type new words go to, and the chosen note type's field map."""
         say = self._say
         box.addWidget(self._heading(say("deck")))
@@ -326,16 +333,13 @@ class SettingsDialog(QDialog):
 
         box.addWidget(self._heading(say("note_type")))
         self.note_type = self._names(box, [(name, name) for name, _ in profile.note_types])
-        self.note_type.setCurrentIndex(max(self.note_type.findData(settings.note_type), 0))
-        # a deck chosen in this profile that is gone: say so, and show the add-on's own, which Save keeps
+        type_id, type_name, there = profile.note_type
+        if type_id and there:
+            self.note_type.setCurrentIndex(max(self.note_type.findData(type_name), 0))
+        # a deck or note type chosen in this profile that is gone: say so, and show the add-on's own, which
+        # Save keeps
         self._gone_deck = deck[1] if deck[0] and self.deck.findData(deck[0]) < 0 else ""
-        # a note type chosen earlier that this profile does not have: say so, and show the add-on's own. The
-        # note type setting is the same in every profile, so the choice is kept unless changed here.
-        self._gone_note_type = (
-            settings.note_type
-            if settings.note_type and self.note_type.findData(settings.note_type) < 0
-            else ""
-        )
+        self._gone_note_type = type_name if type_id and not there else ""
         gone = []
         if self._gone_deck:
             gone.append(say("gone_deck", name=self._gone_deck))
@@ -465,9 +469,9 @@ class SettingsDialog(QDialog):
             folder=self.folder.text().strip(),
             front=FRONTS[max(self.front.currentIndex(), 0)],
             audio=AUDIOS[max(self.audio.currentIndex(), 0)],
-            # the name an earlier version kept, passed on for the profiles that have not taken it over yet
+            # the names an earlier version kept, passed on for the profiles that have not taken them over yet
             deck=self._legacy_deck,
-            note_type=self.foreign() or self._gone_note_type,
+            note_type=self._legacy_note_type,
             fields={name: m for name, m in self._maps.items() if m},
         )
 
@@ -494,19 +498,19 @@ class SettingsDialog(QDialog):
         self._fit()
 
     def _sync(self) -> None:
-        self._save(self.chosen(), self.chosen_deck())
+        self._save(self.chosen(), self.chosen_deck(), self.foreign())
         self._syncing = True
         self.sync_button.setEnabled(False)
         self._sync_now(self.refresh)
 
     def _accept(self) -> None:
-        self._save(self.chosen(), self.chosen_deck())
+        self._save(self.chosen(), self.chosen_deck(), self.foreign())
         self.accept()
 
 
-def choices(col: Any, legacy_deck: str) -> Choices:
-    """The profile's lists and deck choice for the settings window (see `Choices`). `legacy_deck` is the deck
-    name an earlier version kept, taken over when this profile has no choice yet."""
+def choices(col: Any, settings: Settings) -> Choices:
+    """The profile's lists and choices for the settings window (see `Choices`). The deck and note type names
+    an earlier version kept in `settings` are taken over when this profile has no choice yet."""
     if col is None:
         return Choices([], [])
     own = {notetype.NAME, notetype.NAME + " (add-on)"}
@@ -525,15 +529,30 @@ def choices(col: Any, legacy_deck: str) -> Choices:
         if model["id"] == own_type or (not own_type and model["name"] in own):
             continue
         note_types.append((model["name"], [f["name"] for f in model["flds"]]))
-    return Choices(decks, note_types, collection.chosen_deck(col, legacy_deck))
+    type_id, type_name = collection.chosen_note_type(col, settings.note_type)
+    chosen = col.models.get(type_id) if type_id else None
+    if chosen is not None:
+        type_name = chosen["name"]
+    names = {int(e.id): e.name for e in col.models.all_names_and_ids()}
+    maps = {names[i]: m for i, m in collection.field_maps(col, settings.fields).items() if i in names}
+    return Choices(
+        decks,
+        note_types,
+        collection.chosen_deck(col, settings.deck),
+        (type_id, type_name, chosen is not None),
+        maps,
+    )
 
 
 def open_settings() -> None:
-    def save(settings: Settings, deck_id: int) -> None:
+    def save(settings: Settings, deck_id: int, note_type: str) -> None:
         mw.addonManager.writeConfig(MODULE, to_config(settings))
-        # the deck is kept in the open profile's collection: a deck id means nothing in another one
+        # the deck and note type are kept in the open profile's collection: an id means nothing in another one
         if mw.col is not None:
             collection.choose_deck(mw.col, deck_id)
+            model = mw.col.models.by_name(note_type) if note_type else None
+            collection.choose_note_type(mw.col, model["id"] if model else 0)
+            collection.field_maps(mw.col, settings.fields)
 
     def look(folder: str) -> str:
         files = discover.find(folder, platform.system(), Path.home())
@@ -551,7 +570,7 @@ def open_settings() -> None:
         save,
         sync_now,
         japanese(),
-        profile=choices(mw.col, settings.deck),
+        profile=choices(mw.col, settings),
     )
     if dialog.exec():
         # a saved card choice reaches the cards with the next sync

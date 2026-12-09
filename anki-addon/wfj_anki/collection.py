@@ -27,6 +27,9 @@ SEEN_MARK = "wowForeverJapaneseSeen"
 OWN_DECK_MARK = "wowForeverJapaneseDeck"
 NOTE_TYPE_MARK = "wowForeverJapaneseNoteType"
 CHOSEN_DECK_MARK = "wowForeverJapaneseChosenDeck"  # {"id": deck id, 0 for the add-on's own; "name": its name}
+# the note type the player chose, the same way; and each note type's field map by its id, so a rename keeps it
+CHOSEN_NOTE_TYPE_MARK = "wowForeverJapaneseChosenNoteType"
+FIELD_MAPS_MARK = "wowForeverJapaneseFieldMaps"  # {"<note type id>": {field: game value}}
 
 
 def _id(value: Any) -> int:
@@ -67,6 +70,42 @@ def choose_deck(col: Any, deck_id: int) -> tuple[int, str]:
     return deck_id, name
 
 
+def chosen_note_type(col: Any, legacy: str) -> tuple[int, str]:
+    """The note type the player chose in this collection, as its id (0: the add-on's own) and the name it
+    last had. A collection with no choice yet takes the name an earlier version kept in the shared settings,
+    once."""
+    kept = col.get_config(CHOSEN_NOTE_TYPE_MARK, None)
+    if isinstance(kept, dict) and type(kept.get("id")) is int and kept["id"] >= 0:
+        name = kept.get("name")
+        return kept["id"], name if isinstance(name, str) else ""
+    model = col.models.by_name(legacy) if legacy else None
+    own = own_ids(col)[1]
+    return choose_note_type(col, model["id"] if model and model["id"] != own and not _is_own(model) else 0)
+
+
+def choose_note_type(col: Any, type_id: int) -> tuple[int, str]:
+    model = col.models.get(type_id) if type_id else None
+    name = model["name"] if model else ""
+    if col.get_config(CHOSEN_NOTE_TYPE_MARK, None) != {"id": type_id, "name": name}:
+        col.set_config(CHOSEN_NOTE_TYPE_MARK, {"id": type_id, "name": name})
+    return type_id, name
+
+
+def field_maps(col: Any, by_name: dict[str, dict[str, str]]) -> dict[int, dict[str, str]]:
+    """Each note type's field map in this collection, by the note type's id. The shared settings keep the
+    maps by name, as the settings window saves them: a name this collection has updates that note type's map
+    here, and a note type renamed since keeps the map it had."""
+    kept = col.get_config(FIELD_MAPS_MARK, None)
+    maps = {k: dict(v) for k, v in kept.items() if isinstance(v, dict)} if isinstance(kept, dict) else {}
+    for name, mapping in by_name.items():
+        model = col.models.by_name(name)
+        if model is not None and not _is_own(model):
+            maps[str(model["id"])] = dict(mapping)
+    if maps != kept:
+        col.set_config(FIELD_MAPS_MARK, maps)
+    return {int(k): v for k, v in maps.items() if k.isdigit()}
+
+
 def _is_own(model: dict[str, Any]) -> bool:
     return any(f["name"] == notetype.OWN_FIELD for f in model["flds"])
 
@@ -86,6 +125,7 @@ class AnkiNotes:
         self.target: dict[str, Any] | None = None  # the chosen note type new words are made of, when usable
         self.deck: Any = None  # where new cards go: the chosen deck, or the add-on's own once a card is made
         self.fallback: list[tuple[str, str]] = []  # why a chosen deck or note type is not used, and its name
+        self.maps: dict[int, dict[str, str]] = {}  # each note type's field map, by its id
         self.records = Records(records)
         self.reset = False  # a reset writes every field from the game, hand edits too
         self._theirs: dict[Any, tuple[str, dict[str, str]]] = {}  # note id → its owner mark and field map
@@ -164,18 +204,22 @@ class AnkiNotes:
         """The deck and note type new words go to: the player's choice when it can be used, else the add-on's
         own, with the reason. Neither the chosen deck nor the chosen note type is ever changed."""
         self.fallback, self.target, self.deck = [], None, None
-        name = self.settings.note_type
-        if name:
-            model = self.col.models.by_name(name)
+        self.maps = field_maps(self.col, self.settings.fields)
+        type_id, name = chosen_note_type(self.col, self.settings.note_type)
+        if type_id:
+            model = self.col.models.get(type_id)
             fields = [f["name"] for f in model["flds"]] if model else []
             if model is None or (self.model and model["id"] == self.model["id"]):
                 self.fallback.append(("note_type_missing", name))
             elif model.get("type") == MODEL_CLOZE:
-                self.fallback.append(("note_type_cloze", name))
-            elif not fieldmap.usable(fields, self.settings.fields.get(name, {})):
-                self.fallback.append(("note_type_unmapped", name))
+                self.fallback.append(("note_type_cloze", model["name"]))
+            elif not fieldmap.usable(fields, self.maps.get(type_id, {})):
+                self.fallback.append(("note_type_unmapped", model["name"]))
             else:
                 self.target = model
+            if model is not None and model["name"] != name:
+                # the name the notice gives, should the note type go later
+                choose_note_type(self.col, type_id)
         deck_id, name = chosen_deck(self.col, self.settings.deck)
         deck = _usable(self.col, deck_id)
         if deck:
@@ -267,7 +311,7 @@ class AnkiNotes:
             if not marks or (sync.OWNED, marks[0]) in found:
                 continue
             mark = marks[0]
-            mapping = self.settings.fields.get(note.note_type()["name"], {})
+            mapping = self.maps.get(note.mid, {})
             self._theirs[note_id] = (mark, mapping)
             fields = fieldmap.to_game(dict(note.items()), mapping)
             fields["Sync"] = self.records.get(mark)
@@ -281,7 +325,7 @@ class AnkiNotes:
         if note_id is None:
             if self.target is None:
                 return None
-            return frozenset(self.settings.fields.get(self.target["name"], {}).values())
+            return frozenset(self.maps.get(self.target["id"], {}).values())
         if note_id in self._theirs:
             return frozenset(self._theirs[note_id][1].values())
         return None
@@ -308,7 +352,7 @@ class AnkiNotes:
         self._writing()
         target, mapping = self.target, {}
         if target is not None:
-            mapping = self.settings.fields[target["name"]]
+            mapping = self.maps[target["id"]]
             first = target["flds"][0]["name"]
             if not fieldmap.to_note(fields, mapping).get(first, ""):
                 # Anki would make a card with an empty front

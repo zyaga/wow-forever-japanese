@@ -322,7 +322,11 @@ def chosen_types(folder: Path, saved: discover.SavedFile, out: dict[str, object]
         for name, settings, chosen_type in (
             ("fallback_missing", Settings(fields={"Gone": {"A": "Word"}}), None),
             ("fallback_unmapped", Settings(fields={"Lapis": {"Sentence": "Word"}}), model["id"]),
-            ("fallback_cloze", Settings(fields={"Cloze": {"Text": "Word"}}), col.models.by_name("Cloze")["id"]),
+            (
+                "fallback_cloze",
+                Settings(fields={"Cloze": {"Text": "Word"}}),
+                col.models.by_name("Cloze")["id"],
+            ),
         ):
             if chosen_type:
                 collection.choose_note_type(col, chosen_type)
@@ -385,7 +389,7 @@ def kept_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) 
         offered = ui.choices(col, Settings())
         out["choices_leave_out_own"] = [
             [name for name, _ in offered.decks],
-            "My Lapis" in [name for name, _ in offered.note_types],
+            [name for name, _ in offered.note_types],
         ]
 
         # the add-on's deck deleted with its cards: made again by its name
@@ -503,7 +507,8 @@ def note_type_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, obje
     legacy = Settings(note_type="Lapis", fields={"Lapis": LAPIS_MAP})
 
     def run(col, settings, *picked):
-        notes = AnkiNotes(col, settings, shrink=media.qt_shrink)
+        # with the add-on's record of what it wrote, which lets a game change reach a field it filled
+        notes = AnkiNotes(col, settings, shrink=media.qt_shrink, records=folder / f"records-{id(col)}.json")
         notes.prepare()
         sync.apply(notes, [(saved, table(*picked))])
         notes.finish()
@@ -554,7 +559,11 @@ def note_type_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, obje
         # deleted in Anki: new words go on the add-on's own, and the notice and the window give its last name
         col.models.remove(model["id"])
         notes = run(col, legacy, rows[0], rows[1], rows[2])
-        out["type_deleted"] = [type_of(col, notes, 2), notes.fallback, list(ui.choices(col, legacy).note_type[1:])]
+        out["type_deleted"] = [
+            type_of(col, notes, 2),
+            notes.fallback,
+            list(ui.choices(col, legacy).note_type[1:]),
+        ]
     finally:
         col.close()
         other.close()
