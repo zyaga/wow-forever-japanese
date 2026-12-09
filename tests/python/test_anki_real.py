@@ -228,11 +228,47 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
         assert (tmp_path / "before" / "settings-ja.png").stat().st_size > 0
 
 
-def test_new_words_go_into_the_chosen_deck_and_a_missing_one_means_the_add_ons_own(seen):
+def test_a_deck_name_from_an_earlier_version_is_carried_over_once(seen):
     assert seen["deck_chosen"] == "Japanese::Mining"
-    assert seen["deck_gone"] == notetype.DECK
+    # once carried over, the profile keeps its own choice: the shared config's name no longer moves it
+    assert seen["deck_carried"] == "Japanese::Mining"
     assert seen["deck_kept"] == "Japanese::Mining"
-    assert seen["fallback_deck"] == [["deck_missing", "Gone"]]
+    assert seen["fallback_deck"] == []
+    assert seen["carried"] == ["Japanese::Mining", True]
+    # a name this profile does not have means the add-on's own, with no notice: it was never chosen here
+    assert seen["carried_missing"] == [notetype.DECK, [], [0, ""]]
+
+
+def test_moving_the_add_ons_deck_makes_no_second_deck(seen):
+    assert seen["moved_own"] == ["1. Japanese::" + notetype.DECK, False]
+
+
+def test_an_upgrade_finds_the_add_ons_deck_where_its_cards_are(seen):
+    assert seen["upgraded_moved"] == ["1. Japanese::" + notetype.DECK, False, True]
+
+
+def test_a_deleted_add_on_deck_is_made_again_or_follows_its_cards(seen):
+    assert seen["own_deleted"] == [notetype.DECK, True]
+    assert seen["own_followed_cards"] == ["Elsewhere", False]
+
+
+def test_renaming_the_add_ons_note_type_makes_no_second_one(seen):
+    assert seen["renamed_note_type"] == [["My WoW words"], "changed", "My WoW words"]
+
+
+def test_a_chosen_deck_is_kept_through_a_rename_and_a_move(seen):
+    first, second, fallback, (deck_id, name) = seen["chosen_moved"]
+    assert (first, second, fallback) == ("Study::Mined", "Study::Mined", [])
+    assert deck_id > 1 and name == "Study::Mined"
+
+
+def test_a_chosen_deck_that_is_gone_or_filtered_means_the_add_ons_own(seen):
+    assert seen["chosen_deleted"] == [notetype.DECK, [["deck_missing", "Study::Mined"]]]
+    assert seen["chosen_filtered"] == [notetype.DECK, [["deck_missing", "Filtered"]]]
+
+
+def test_each_profile_keeps_its_own_deck_choice(seen):
+    assert seen["other_profile"] == [notetype.DECK, [0, ""]]
 
 
 def test_a_new_word_on_the_chosen_note_type_fills_the_mapped_fields_and_leaves_the_type_alone(seen):
