@@ -1,0 +1,2 @@
+- **Anki cards in your own deck and note type.** The Anki add-on can now put new words into your own mining deck and onto your own note type, such as Lapis. In its settings, choose what goes in each field: the word, its reading, the meaning, the sentence, the screenshot, the audio and more.
+- **Your cards stay yours.** The add-on only updates notes it made, marked with a tag, and keeps every field you edit. Keep the defaults and nothing changes.

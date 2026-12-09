@@ -50,7 +50,7 @@ def test_the_file_holds_the_add_on_at_its_top(tmp_path):
     assert manifest["package"] == "612475471"
     assert manifest["conflicts"] == ["wow_forever_japanese"]
     assert manifest["min_point_version"] == 231000  # Anki 23.10, the oldest the real-Anki tests ran on
-    assert config == {"folder": "", "front": "sentence", "audio": "back"}
+    assert config == {"folder": "", "front": "sentence", "audio": "back", "deck": "", "note_type": "", "fields": {}}
 
 
 def test_the_same_tree_gives_the_same_file(tmp_path):

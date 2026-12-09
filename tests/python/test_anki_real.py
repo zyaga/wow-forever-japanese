@@ -136,12 +136,30 @@ def test_a_note_type_of_the_same_name_that_is_the_players_is_left_alone(seen):
     assert seen["theirs_fields"] == ["Key"]
 
 
+def main_addon(folder):
+    """main's add-on, for the window's before pictures; None where main is not at hand (a shallow checkout)."""
+    import io
+    import tarfile
+
+    root = ADDON.parent
+    got = subprocess.run(
+        ["git", "-C", str(root), "archive", "main", "anki-addon"], capture_output=True, check=False
+    )
+    if got.returncode != 0:
+        return None
+    with tarfile.open(fileobj=io.BytesIO(got.stdout)) as archive:
+        archive.extractall(folder / "main", filter="data")
+    return folder / "main" / "anki-addon"
+
+
 def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
     python = anki_python()
     if python is None:
         pytest.skip("Anki is not installed here")
+    older = main_addon(tmp_path)
     run = subprocess.run(
-        [python, str(ADDON / "tests" / "settings_window.py"), str(tmp_path)],
+        [python, str(ADDON / "tests" / "settings_window.py"), str(tmp_path)]
+        + ([str(older)] if older else []),
         capture_output=True,
         text=True,
         timeout=300,
@@ -156,6 +174,141 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
         assert (tmp_path / name).stat().st_size > 0
         window = seen[name]
         assert window["found"].startswith(language)
-        assert window["saved"] == [{"folder": "D:/Games/World of Warcraft", "front": "word", "audio": "back"}]
+        assert window["saved"] == [
+            {
+                "folder": "D:/Games/World of Warcraft",
+                "front": "word",
+                "audio": "back",
+                "deck": "",
+                "note_type": "",
+                "fields": {},
+            }
+        ]
         assert window["status"].count("\n") == 1
         assert window["empty"] != window["found"]
+    states = seen["states"]
+    lapis = seen["lapis_map"]
+    for lang, own in (
+        ("en", "WoW Forever Japanese (the add-on's own)"),
+        ("ja", "WoW Forever Japanese（このアドオン専用）"),
+    ):
+        for state in ("defaults", "mapped", "unmapped"):
+            name = f"settings-{state}-{lang}.png"
+            assert (tmp_path / name).stat().st_size > 0
+            window = states[name]
+            assert (window["first_deck"], window["first_note_type"]) == (own, own)
+            assert window["fits"] == []
+        assert states[f"settings-defaults-{lang}.png"]["rows"] == []
+        assert states[f"settings-defaults-{lang}.png"]["saved"][0]["note_type"] == ""
+        mapped = states[f"settings-mapped-{lang}.png"]
+        assert len(mapped["rows"]) == 22 and mapped["rows"][0] == "Expression"
+        assert mapped["prefilled"] == {"Sentence": "Sentence"}  # by name only: no presets
+        assert mapped["save"] is True
+        assert mapped["saved"] == [
+            {
+                "folder": "D:/Games/World of Warcraft",
+                "front": "sentence",
+                "audio": "back",
+                "deck": "Japanese::Mining",
+                "note_type": "Lapis",
+                "fields": {"Lapis": lapis},
+            }
+        ]
+        unmapped = states[f"settings-unmapped-{lang}.png"]
+        assert unmapped["save"] is False and "Expression" in unmapped["reason"]
+        assert unmapped["saved"] == []
+        gone = states[f"gone-{lang}"]
+        assert gone["shown"] is True and "Old deck" in gone["text"] and "Old type" in gone["text"]
+        assert gone["deck"] == ""
+        # saving here keeps the names for the profiles that have them
+        assert (gone["kept"]["deck"], gone["kept"]["note_type"]) == ("Old deck", "Old type")
+        assert gone["kept"]["fields"] == {"Old type": {"A": "Word"}}
+    if older is not None:
+        assert (tmp_path / "before" / "settings-en.png").stat().st_size > 0
+        assert (tmp_path / "before" / "settings-ja.png").stat().st_size > 0
+
+
+def test_new_words_go_into_the_chosen_deck_and_a_missing_one_means_the_add_ons_own(seen):
+    assert seen["deck_chosen"] == "Japanese::Mining"
+    assert seen["deck_gone"] == notetype.DECK
+    assert seen["deck_kept"] == "Japanese::Mining"
+    assert seen["fallback_deck"] == [["deck_missing", "Gone"]]
+
+
+def test_a_new_word_on_the_chosen_note_type_fills_the_mapped_fields_and_leaves_the_type_alone(seen):
+    assert seen["theirs_first"]["added"] == 1
+    assert seen["theirs_count"] == 1
+    f = seen["lapis_fields"]
+    assert (f["Expression"], f["ExpressionReading"], f["MainDefinition"]) == ("数", "かず", "number")
+    assert f["Sentence"] == "少しの<b>生き物</b>たちを狩れ。"
+    assert f["SentenceFurigana"] == "少しの<b>生[い]き 物[もの]</b>たちを狩れ。"
+    assert f["ExpressionFurigana"] == "生[い]き 物[もの]"
+    assert f["Picture"].startswith('<img src="wfj-')
+    assert f["SentenceAudio"].count("[sound:") == 2
+    assert f["MiscInfo"] == "quest"
+    assert all(
+        f[name] == "" for name in ("ExpressionAudio", "Glossary", "Hint", "IsSentenceCard", "Frequency")
+    )
+    assert seen["theirs_tags"] == sorted(["wow::forever", seen["theirs_owner_tag"]])
+    assert seen["theirs_deck"] == "Japanese::Mining"
+    assert seen["theirs_shape_kept"] is True
+    assert seen["records_kept"] is True
+
+
+def test_the_players_own_note_of_that_type_is_never_the_add_ons(seen):
+    assert seen["hand_untouched"] is True
+    assert seen["hand_not_counted"] is True
+    assert seen["hand_not_reset"] is True
+
+
+def test_mapped_fields_take_the_games_changes_keep_hand_edits_and_reset(seen):
+    assert seen["theirs_update"]["updated"] == 1
+    assert seen["theirs_changed"] == ["MainDefinition"]
+    assert seen["theirs_edit_kept"] == "my reading"
+    assert seen["theirs_reset"] == "スウ"
+    assert seen["unshown_counted"] == 0
+    assert seen["unshown_untouched"] is True
+    assert seen["theirs_schedule_kept"] is True
+    assert seen["theirs_reviews_kept"] is True
+
+
+def test_changing_the_choice_back_moves_nothing(seen):
+    assert seen["switched_back"]["added"] == 1
+    assert seen["switched_kept"] == [True, "Japanese::Mining", "many"]
+    assert seen["switched_new"] == [notetype.NAME, notetype.DECK]
+    assert seen["notes_total"] == 5  # the player's own, three words on the add-on's type, one on theirs
+
+
+def test_a_device_without_the_record_never_overwrites_a_filled_field(seen):
+    assert seen["no_record_kept"] == "many"
+
+
+def test_a_deleted_note_of_their_type_stays_deleted_until_asked(seen):
+    assert seen["theirs_deleted"]["deleted"] == 1
+    assert seen["theirs_deleted"]["added"] == 0
+    assert seen["records_pruned"] is True
+    assert seen["theirs_back"] == [1, 1]
+
+
+def test_a_note_type_that_cannot_be_used_means_the_add_ons_own_with_the_reason(seen):
+    assert seen["fallback_missing"] == [["note_type_missing", "Gone"]]
+    assert seen["fallback_unmapped"] == [["note_type_unmapped", "Lapis"]]
+    assert seen["fallback_cloze"] == [["note_type_cloze", "Cloze"]]
+    assert seen["fallback_missing_fills"] is None
+
+
+def test_a_value_in_two_fields_keeps_a_hand_edit_and_a_value_mapped_later_fills(seen):
+    assert seen["second_field_filled"] == ["much", "別の題"]
+    assert seen["second_field_kept"] == ["more", "my gloss"]
+
+
+def test_a_copy_of_the_add_ons_note_is_left_alone(seen):
+    assert seen["copy_left_alone"] == ["most", "more"]
+
+
+def test_a_word_with_an_empty_first_field_goes_on_the_add_ons_own_type(seen):
+    assert seen["empty_first_field"] == [notetype.NAME, [["first_field_empty", "Lapis"]]]
+
+
+def test_a_records_file_that_cannot_be_written_does_not_fail_the_sync(seen):
+    assert [reason for reason, _ in seen["records_unsaved"]] == ["records_unsaved"]

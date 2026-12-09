@@ -3,20 +3,27 @@ rules are tested without Anki; `collection.py` is the real one."""
 
 from __future__ import annotations
 
+from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Protocol
 
-from . import discover, plan, savedvars
+from . import discover, fieldmap, plan, savedvars
 
 TABLE = "WFJ_Anki"
+OWNED = "#"  # the game part of the name of a note known by its owner tag
 
 
 class Notes(Protocol):
-    # the add-on's notes: (game, key) → (id, fields); a note made before notes named their game has ""
+    # the add-on's notes: (game, key) → (id, fields); a note made before notes named their game has "", and a
+    # note of another note type has (OWNED, the mark in its owner tag), as `owned_key` gives it
     def notes(self) -> dict[tuple[str, str], tuple[Any, dict[str, str]]]: ...
     def add(self, fields: dict[str, str], tags: list[str]) -> None: ...
-    def update(self, note_id: Any, writes: dict[str, str], tags: list[str]) -> None: ...
+    # → whether the note changed: a write only to a value no field of it shows changes nothing
+    def update(self, note_id: Any, writes: dict[str, str], tags: list[str]) -> bool: ...
+    # the game's values the note (None: the next new note) shows, when it is of a note type the player chose;
+    # None for the add-on's own note type, which shows them all
+    def fills(self, note_id: Any | None) -> frozenset[str] | None: ...
     # a file into the media; its name there, or None
     def store(self, kind: str, path: Path) -> str | None: ...
     # for each place words are saved, the newest word a sync has seen
@@ -46,6 +53,9 @@ def read(files: list[discover.SavedFile]) -> list[tuple[discover.SavedFile, Any]
     return [(f, savedvars.read(f.path, TABLE)) for f in files]
 
 
+_FIELD = {"image": "Image", "audio": "Audio"}
+
+
 class _Media:
     """The rows' files into the collection, each file once a sync."""
 
@@ -59,6 +69,12 @@ class _Media:
         if path not in self.stored:
             self.stored[path] = self.col.store(kind, path)
         return self.stored[path]
+
+    def fetch_for(self, fills: frozenset[str] | None) -> Callable[[str, plan.Row], str | None]:
+        """`fetch` for a note that shows only `fills`: a file no field of it shows is not copied in."""
+        if fills is None:
+            return self.fetch
+        return lambda kind, row: self.fetch(kind, row) if _FIELD[kind] in fills else ""
 
     def fetch(self, kind: str, row: plan.Row) -> str | None:
         """The field's text for the row's image or audio, or None when a file is missing."""
@@ -123,26 +139,37 @@ def apply(
         named = row.identity
         # a note made before notes named their game is the word's note for the first game that has the word
         unnamed = ("", row.key)
+        # a note of another note type is known by its owner tag, which holds a mark of the word, not the word
+        tagged = owned_key(named)
         existing = notes.get(named)
         if existing is None and unnamed in notes:
             named, existing = unnamed, notes.pop(unnamed)
+        if existing is None and tagged in notes:
+            named, existing = tagged, notes.pop(tagged)
         if reset is not None and (existing is None or named not in reset):
             continue
         if existing is None and not again and row.saved <= seen_before.get(row.source, -1):
             result.deleted += 1
             continue
+        fills = col.fills(existing[0] if existing else None)
         writes, no_image, no_audio = plan.note_changes(
-            row, existing[1] if existing else None, media.fetch, force=reset is not None, state=_sizes
+            row,
+            existing[1] if existing else None,
+            media.fetch_for(fills),
+            force=reset is not None,
+            state=_sizes,
+            only=fills,
         )
         result.missing_images += no_image
         result.missing_audio += no_audio
         # the game's tag goes on with the game's name, once: a tag the player takes off stays off
         tags = [plan.game_tag(row.game)] if "Game" in writes else []
         if existing is None:
-            col.add({field: writes.get(field, "") for field in plan.FIELDS}, tags)
+            fields = {field: writes.get(field, "") for field in plan.FIELDS}
+            fields.update(writes)
+            col.add(fields, tags)
             result.added += 1
-        elif writes:
-            col.update(existing[0], writes, tags)
+        elif writes and col.update(existing[0], writes, tags):
             result.updated += 1
     if reset is None:
         marks = dict(seen_before)
@@ -151,6 +178,11 @@ def apply(
         if marks != seen_before:
             col.set_marks(marks)
     return result
+
+
+def owned_key(identity: tuple[str, str]) -> tuple[str, str]:
+    """How `Notes.notes` names a note of another note type: by the mark in its owner tag."""
+    return (OWNED, fieldmap.mark(identity))
 
 
 def due(seen: object, last_seen: object, last: Result | None, asked: bool) -> bool:

@@ -33,6 +33,66 @@ T = {
         "No saved word list found here. Choose the folder named World of Warcraft, and save a word in the game first.",
         "ここには単語帳が見つかりません。World of Warcraft という名前のフォルダを選んでください。先にゲームで単語を保存しておく必要があります。",
     ),
+    "deck": ("Deck for new words", "新しい単語を入れるデッキ"),
+    "deck_hint": (
+        "Cards already made stay in their deck.",
+        "すでにあるカードは今のデッキのままです。",
+    ),
+    "note_type": ("Note type for new words", "新しい単語のノートタイプ"),
+    "own": ("WoW Forever Japanese (the add-on's own)", "WoW Forever Japanese（このアドオン専用）"),
+    "fields_intro": (
+        "Choose what the game puts in each field of {name}. Notes already made keep their note type.",
+        "{name} の各フィールドに、ゲームの何を入れるかを選んでください。すでにあるノートは今のノートタイプのままです。",
+    ),
+    "field_none": ("(nothing)", "（なし）"),
+    "first_unmapped": (
+        "Choose what fills {field}, the first field: Anki sorts and finds duplicates by it.",
+        "最初のフィールド {field} に入れるものを選んでください。Anki はこのフィールドで並べ替えと重複の確認をします。",
+    ),
+    "choices_own": (
+        "These two change every card of the add-on's own note type at once, old ones too. Cards of {name} "
+        "look the way its own template says.",
+        "この 2 つは、このアドオン専用のノートタイプのカードをすべて一度に変えます（すでにあるカードも）。{name} "
+        "のカードの見た目は、そのノートタイプのテンプレートで決まります。",
+    ),
+    "gone_deck": (
+        "The deck {name} is not in this profile: here new words go into the add-on's own deck. Other profiles"
+        " keep {name} unless you choose another deck.",
+        "デッキ {name} はこのプロファイルにありません。ここでは新しい単語はこのアドオン専用のデッキに入ります。"
+        "ほかのデッキを選ばない限り、ほかのプロファイルでは {name} のままです。",
+    ),
+    "gone_note_type": (
+        "The note type {name} is not in this profile: here new words use the add-on's own note type. Other"
+        " profiles keep {name} unless you choose another note type.",
+        "ノートタイプ {name} はこのプロファイルにありません。ここでは新しい単語はこのアドオン専用のノートタイプになります。"
+        "ほかのノートタイプを選ばない限り、ほかのプロファイルでは {name} のままです。",
+    ),
+    "fallback_note_type_missing": (
+        "New words used the add-on's own note type: {name} is not in this profile.",
+        "新しい単語はこのアドオン専用のノートタイプになりました：{name} はこのプロファイルにありません。",
+    ),
+    "fallback_note_type_cloze": (
+        "New words used the add-on's own note type: {name} is a cloze type, which needs markup the game does not write.",
+        "新しい単語はこのアドオン専用のノートタイプになりました：{name} は穴埋め用で、ゲームが書かない記法が必要です。",
+    ),
+    "fallback_note_type_unmapped": (
+        "New words used the add-on's own note type: nothing fills the first field of {name}.",
+        "新しい単語はこのアドオン専用のノートタイプになりました：{name} の最初のフィールドに入れるものがありません。",
+    ),
+    "fallback_deck_missing": (
+        "New words went into the add-on's own deck: {name} is not a deck in this profile that takes new cards.",
+        "新しい単語はこのアドオン専用のデッキに入りました：{name} は新しいカードを入れられるデッキとしてこのプロファイルにありません。",
+    ),
+    "fallback_first_field_empty": (
+        "Some new words used the add-on's own note type: the value for the first field of {name} was empty.",
+        "一部の新しい単語はこのアドオン専用のノートタイプになりました：{name} の最初のフィールドに入れる値が空でした。",
+    ),
+    "fallback_records_unsaved": (
+        "The add-on could not save what it wrote to your note type's notes ({name}). Fields that hold text are"
+        " kept as they are until it can.",
+        "このアドオンは、あなたのノートタイプのノートに書いた内容を保存できませんでした（{name}）。"
+        "保存できるまで、文字の入ったフィールドはそのまま残ります。",
+    ),
     "front": ("Front of the card", "カードの表"),
     "front_sentence": ("The whole sentence, with the word marked", "文全体（単語に印）"),
     "front_word": ("The word alone", "単語だけ"),
@@ -109,6 +169,15 @@ def found(games: list[tuple[str, int, bool]], japanese: bool) -> str:
         name = plan.game_label(game) or "World of Warcraft"
         lines.append(get("found_game" if ready else "found_old", japanese, game=name, n=words))
     return "\n".join(lines)
+
+
+def fallbacks(reasons: list[tuple[str, str]], japanese: bool) -> list[str]:
+    """Why a chosen deck or note type was not used, a reason a line."""
+    return [
+        get("fallback_" + reason, japanese, name=name)
+        for reason, name in reasons
+        if "fallback_" + reason in T
+    ]
 
 
 def notice(result: Result, japanese: bool) -> str:

@@ -1,0 +1,37 @@
+"""A note type with the real Lapis note type's fields, and the map the tests choose for it."""
+
+LAPIS = [
+    "Expression",
+    "ExpressionFurigana",
+    "ExpressionReading",
+    "ExpressionAudio",
+    "SelectionText",
+    "MainDefinition",
+    "DefinitionPicture",
+    "Sentence",
+    "SentenceFurigana",
+    "SentenceAudio",
+    "Picture",
+    "Glossary",
+    "Hint",
+    "IsWordAndSentenceCard",
+    "IsClickCard",
+    "IsSentenceCard",
+    "IsAudioCard",
+    "PitchPosition",
+    "PitchCategories",
+    "Frequency",
+    "FreqSort",
+    "MiscInfo",
+]
+LAPIS_MAP = {
+    "Expression": "Word",
+    "ExpressionFurigana": "Word (furigana)",
+    "ExpressionReading": "Reading",
+    "MainDefinition": "Meaning",
+    "Sentence": "Sentence (no readings)",
+    "SentenceFurigana": "Sentence",
+    "SentenceAudio": "Audio",
+    "Picture": "Image",
+    "MiscInfo": "Source",
+}

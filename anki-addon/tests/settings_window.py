@@ -1,7 +1,13 @@
 """Draws the add-on's settings window to a picture, with Anki's own Qt and no Anki window, and prints what its
 controls hold as JSON.
 
-    <Anki's python> anki-addon/tests/settings_window.py <out folder>
+    <Anki's python> anki-addon/tests/settings_window.py <out folder> [<an older add-on folder>]
+
+With an older add-on folder (the one on main), its window is drawn too, into <out folder>/before.
+
+Besides the window as a player first sees it (settings-<lang>.png), it draws the deck and note type choices in
+three states (settings-<state>-<lang>.png): the defaults, another note type with its fields mapped, and another
+note type whose first field is mapped to nothing.
 """
 
 from __future__ import annotations
@@ -18,6 +24,109 @@ sys.path.insert(0, str(ADDON))
 from aqt.qt import QApplication  # noqa: E402
 from wfj_anki import sync, text, ui  # noqa: E402
 from wfj_anki.settings import Settings  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lapis import LAPIS, LAPIS_MAP  # noqa: E402
+
+DECKS = ["Default", "Japanese::Mining", "Kaishi 1.5k"]
+NOTE_TYPES = [("Basic", ["Front", "Back"]), ("Lapis", LAPIS)]
+
+
+def fits(dialog: object) -> list[str]:
+    """The controls that reach past the window, and the one-line labels cut off at their width."""
+    from aqt.qt import QLabel, QWidget
+
+    bad = []
+    window = dialog.rect()
+    for widget in dialog.findChildren(QWidget):
+        if not widget.isVisibleTo(dialog) or widget.window() is not dialog:
+            continue
+        place = widget.mapTo(dialog, widget.rect().topLeft())
+        if place.x() < 0 or place.y() < 0 or place.x() + widget.width() > window.width() + 1:
+            bad.append(f"outside: {type(widget).__name__} {getattr(widget, 'text', lambda: '')()}")
+        if (
+            isinstance(widget, QLabel)
+            and not widget.wordWrap()
+            and widget.sizeHint().width() > widget.width() + 1
+        ):
+            bad.append(f"cut: {widget.text()}")
+    return bad
+
+
+def states(app: object, out: Path) -> dict[str, object]:
+    seen: dict[str, object] = {}
+    for ja in (False, True):
+        lang = "ja" if ja else "en"
+        for state in ("defaults", "mapped", "unmapped"):
+            dialog = ui.SettingsDialog(
+                None,
+                Settings(folder="D:/Games/World of Warcraft"),
+                lambda ja=ja: text.summary(sync.Result(added=3, updated=1, words=42, files=1, tables=1), ja),
+                lambda _folder, ja=ja: text.found([("forever", 102, True)], ja),
+                lambda _settings: None,
+                lambda done: done(),
+                ja,
+                profile=ui.Choices(DECKS, NOTE_TYPES),
+            )
+            if state != "defaults":
+                dialog.deck.setCurrentIndex(dialog.deck.findData("Japanese::Mining"))
+                dialog.note_type.setCurrentIndex(dialog.note_type.findData("Lapis"))
+                prefilled = dialog.mapping()
+                for field, combo in dialog.field_combos.items():
+                    combo.setCurrentIndex(max(combo.findData(LAPIS_MAP.get(field, "")), 0))
+                if state == "unmapped":
+                    dialog.field_combos["Expression"].setCurrentIndex(0)
+            dialog.show()
+            app.processEvents()
+            name = f"settings-{state}-{lang}.png"
+            dialog.grab().save(str(out / name))
+            seen[name] = {
+                "first_deck": dialog.deck.itemText(0),
+                "first_note_type": dialog.note_type.itemText(0),
+                "rows": list(dialog.field_combos),
+                "prefilled": prefilled if state != "defaults" else {},
+                "fits": fits(dialog),
+                "deck": dialog.deck.currentData(),
+                "note_type": dialog.foreign(),
+                "fields": dialog.mapping(),
+                "save": dialog.save_button.isEnabled(),
+                "reason": dialog.reason.text(),
+            }
+            saved: list[Settings] = []
+            dialog._save = saved.append
+            if dialog.save_button.isEnabled():
+                dialog._accept()
+            seen[name]["saved"] = [{**vars(x)} for x in saved]
+            dialog.close()
+        # a deck and note type saved earlier that this profile does not have
+        dialog = ui.SettingsDialog(
+            None,
+            Settings(deck="Old deck", note_type="Old type", fields={"Old type": {"A": "Word"}}),
+            lambda: "",
+            lambda _folder: "",
+            lambda _settings: None,
+            lambda done: done(),
+            ja,
+            profile=ui.Choices(DECKS, NOTE_TYPES),
+        )
+        dialog.show()
+        app.processEvents()
+        seen[f"gone-{lang}"] = {
+            "text": dialog.gone.text(),
+            "shown": dialog.gone.isVisible(),
+            "kept": vars(dialog.chosen()),
+            "deck": dialog.deck.currentData(),
+        }
+        dialog.close()
+    return seen
+
+
+def before(older: Path, out: Path) -> None:
+    """The window as the older add-on draws it, run apart so its modules never meet this one's."""
+    import subprocess
+
+    script = older / "tests" / "settings_window.py"
+    subprocess.run([sys.executable, str(script), str(out / "before")], check=True, capture_output=True)
 
 
 def main() -> None:
@@ -53,6 +162,10 @@ def main() -> None:
         dialog.folder.setText("")
         dialog._look()
         seen[name]["empty"] = dialog.found.text()
+    seen["states"] = states(app, out)
+    seen["lapis_map"] = LAPIS_MAP
+    if len(sys.argv) > 2:
+        before(Path(sys.argv[2]), out)
     print(json.dumps(seen, ensure_ascii=False))
 
 
