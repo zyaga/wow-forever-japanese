@@ -374,13 +374,6 @@ def kept_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) 
         stored = col.get_config(collection.OWN_DECK_MARK, None)
         out["own_deleted"] = [deck_of(col, notes, 3), stored == col.decks.id_for_name(notetype.DECK)]
 
-        # deleted while one of its cards is in another deck: that deck
-        elsewhere = col.decks.id("Elsewhere")
-        made = notes.notes()[("Forever", keys[3])][0]
-        col.set_deck(col.db.list("select id from cards where nid = ?", made), elsewhere)
-        col.decks.remove([col.decks.id_for_name(notetype.DECK)])
-        notes = run(col, Settings(), rows[3], rows[4])
-        out["own_followed_cards"] = [deck_of(col, notes, 4), top_level_own(col)]
     finally:
         col.close()
 
@@ -397,6 +390,12 @@ def kept_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) 
             top_level_own(col),
             col.get_config(collection.OWN_DECK_MARK, None) == col.decks.id_for_name(nested),
         ]
+
+        # and with the second deck an earlier version made beside it: the one holding the add-on's cards
+        col.decks.id(notetype.DECK)
+        col.remove_config(collection.OWN_DECK_MARK)
+        notes = run(col, Settings(), rows[0], rows[1], rows[2])
+        out["upgraded_with_stray"] = deck_of(col, notes, 2)
     finally:
         col.close()
 
@@ -415,12 +414,20 @@ def kept_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) 
             notes.fallback,
             collection.chosen_deck(col, ""),
         ]
+        out["chosen_made_no_own_deck"] = [
+            d.name for d in col.decks.all_names_and_ids() if d.name.split("::")[-1] == notetype.DECK
+        ]
+        # a deck of the add-on's name beside the chosen one, and that name in the shared settings: neither
+        # draws new cards away from the chosen deck
+        col.decks.id(notetype.DECK)
+        notes = run(col, Settings(deck=notetype.DECK), rows[0], rows[1], rows[4])
+        out["chosen_beside_own_name"] = [deck_of(col, notes, 4), notes.fallback]
         col.decks.remove([mining])
-        notes = run(col, Settings(), rows[2])
-        out["chosen_deleted"] = [deck_of(col, notes, 2), notes.fallback]
+        notes = run(col, Settings(), rows[5])
+        out["chosen_deleted"] = [deck_of(col, notes, 5), notes.fallback]
         collection.choose_deck(col, col.decks.new_filtered("Filtered"))
-        notes = run(col, Settings(), rows[3])
-        out["chosen_filtered"] = [deck_of(col, notes, 3), notes.fallback]
+        notes = run(col, Settings(), rows[6])
+        out["chosen_filtered"] = [deck_of(col, notes, 6), notes.fallback]
 
         # another profile: its own choice
         notes = run(other, Settings(), rows[0])

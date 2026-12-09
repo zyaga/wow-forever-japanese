@@ -245,11 +245,11 @@ def test_moving_the_add_ons_deck_makes_no_second_deck(seen):
 
 def test_an_upgrade_finds_the_add_ons_deck_where_its_cards_are(seen):
     assert seen["upgraded_moved"] == ["1. Japanese::" + notetype.DECK, False, True]
+    assert seen["upgraded_with_stray"] == "1. Japanese::" + notetype.DECK
 
 
-def test_a_deleted_add_on_deck_is_made_again_or_follows_its_cards(seen):
+def test_a_deleted_add_on_deck_is_made_again(seen):
     assert seen["own_deleted"] == [notetype.DECK, True]
-    assert seen["own_followed_cards"] == ["Elsewhere", False]
 
 
 def test_renaming_the_add_ons_note_type_makes_no_second_one(seen):
@@ -260,6 +260,14 @@ def test_a_chosen_deck_is_kept_through_a_rename_and_a_move(seen):
     first, second, fallback, (deck_id, name) = seen["chosen_moved"]
     assert (first, second, fallback) == ("Study::Mined", "Study::Mined", [])
     assert deck_id > 1 and name == "Study::Mined"
+
+
+
+def test_a_chosen_deck_never_relies_on_a_deck_of_the_add_ons_name(seen):
+    # no deck of that name is made while the chosen deck takes the cards
+    assert seen["chosen_made_no_own_deck"] == []
+    # and one that exists, or that name in the shared settings, draws no card away from the chosen deck
+    assert seen["chosen_beside_own_name"] == ["Study::Mined", []]
 
 
 def test_a_chosen_deck_that_is_gone_or_filtered_means_the_add_ons_own(seen):
@@ -311,6 +319,7 @@ def test_mapped_fields_take_the_games_changes_keep_hand_edits_and_reset(seen):
 def test_changing_the_choice_back_moves_nothing(seen):
     assert seen["switched_back"]["added"] == 1
     assert seen["switched_kept"] == [True, "Japanese::Mining", "many"]
+    # the chosen deck holds the add-on's cards: it is not taken for the add-on's own deck
     assert seen["switched_new"] == [notetype.NAME, notetype.DECK]
     assert seen["notes_total"] == 5  # the player's own, three words on the add-on's type, one on theirs
 
