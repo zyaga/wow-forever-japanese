@@ -97,7 +97,7 @@ def test_every_job_that_runs_on_a_runner_has_a_time_limit(root):
 def test_pull_request_checks_keep_no_token_and_cancel_only_their_own_older_run(root):
     text = _workflows(root)["pr.yml"]
     # every job checks the code out and none keeps the token
-    assert text.count("persist-credentials: false") == text.count("uses: actions/checkout@") == 7
+    assert text.count("persist-credentials: false") == text.count("uses: actions/checkout@") == 8
     # a push to main or a release has no pull request number: its group is its own run, never cancelled
     assert "group: pr-${{ github.event.pull_request.number || github.run_id }}\n  cancel-in-progress: true" in text
 
@@ -121,9 +121,12 @@ def test_each_check_runs_in_a_job_of_its_own_and_each_suite_on_several_machines(
     suites run beside each other, each suite's test files are dealt out over several machines, and the
     coverage floor of a suite is checked once, over the counts of all its machines."""
     text = _workflows(root)["pr.yml"]
-    names = ["validate", "lint", "python", "python-coverage", "lua", "lua-coverage", "text"]
+    names = ["validate", "lint", "python", "anki-oldest", "python-coverage", "lua", "lua-coverage", "text"]
     assert _keys(_block(text, "jobs"), 2) == names
     job = {name: _block(text, name, 2) for name in names}
+    # the Anki add-on's real-collection tests, which the suite skips without Anki, on the oldest Anki it allows
+    assert '"aqt[qt6]==23.10.1"' in job["anki-oldest"] and "uv venv --python 3.9" in job["anki-oldest"]
+    assert "test_anki_real.py" in job["anki-oldest"] and "ANKI_PYTHON:" in job["anki-oldest"]
     assert "make validate" in job["validate"] and "make lint" not in job["validate"]
     assert "run: make lint LUA=lua\n" in job["lint"]
     for suite, run, report in (("python", "make coverage-py-run", "make coverage-py-report"),
