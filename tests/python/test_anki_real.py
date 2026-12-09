@@ -262,7 +262,6 @@ def test_a_chosen_deck_is_kept_through_a_rename_and_a_move(seen):
     assert deck_id > 1 and name == "Study::Mined"
 
 
-
 def test_a_chosen_deck_never_relies_on_a_deck_of_the_add_ons_name(seen):
     # no deck of that name is made while the chosen deck takes the cards
     assert seen["chosen_made_no_own_deck"] == []

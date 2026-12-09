@@ -66,7 +66,7 @@ class AnkiNotes:
         self.shrink = shrink
         self.model: dict[str, Any] | None = None
         self.target: dict[str, Any] | None = None  # the chosen note type new words are made of, when usable
-        self.deck: Any = None  # where new cards go: the chosen deck, else the add-on's own once a card is added
+        self.deck: Any = None  # where new cards go: the chosen deck, or the add-on's own once a card is made
         self.fallback: list[tuple[str, str]] = []  # why a chosen deck or note type is not used, and its name
         self.records = Records(records)
         self.reset = False  # a reset writes every field from the game, hand edits too
@@ -76,9 +76,9 @@ class AnkiNotes:
     # ── the note type and the deck ───────────────────────────────────────────
 
     def _own(self) -> dict[str, Any] | None:
-        """The add-on's note type: the one it made, by id, whatever the player renamed it to; else by name. One
-        of the same name that lacks the add-on's own field is the player's, and is left alone: the add-on's
-        then takes a second name."""
+        """The add-on's note type: the one it made, by id, whatever the player renamed it to; else by name.
+        One of the same name that lacks the add-on's own field is the player's, and is left alone: the
+        add-on's then takes a second name."""
         kept = self.col.get_config(NOTE_TYPE_MARK, None)
         model = self.col.models.get(kept) if isinstance(kept, int) and kept else None
         if model is not None and any(f["name"] == notetype.OWN_FIELD for f in model["flds"]):
@@ -176,9 +176,9 @@ class AnkiNotes:
         return self.deck
 
     def _own_deck(self) -> Any:
-        """The add-on's own deck: the one it last used, by id. Else a deck named like it at any level (one moved
-        under another deck before the add-on kept its id), the one holding its oldest card first, then the
-        top-level one; else the deck of its name, made."""
+        """The add-on's own deck: the one it last used, by id. Else a deck named like it at any level (one
+        moved under another deck before the add-on kept its id), the one holding its oldest card first, then
+        the top-level one; else the deck of its name, made."""
         decks = self.col.decks
         kept = self.col.get_config(OWN_DECK_MARK, None)
         if not _takes_cards(self.col, kept):
@@ -345,4 +345,3 @@ class AnkiNotes:
             if marks and note.mid != self.model["id"]:
                 keys.add((sync.OWNED, marks[0]))
         return keys
-
