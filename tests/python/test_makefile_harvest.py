@@ -17,9 +17,9 @@ def _recipe(makefile: str, target: str) -> list[str]:
     return m.group(1).splitlines()
 
 
-CLIENTS = {"classic-era": ("1.15.9.69722", "wago", "wow_classic_era"), "forever": ("1.60.1.71139", "db2", "wowf")}
+CLIENTS = {"classic-era": ("1.15.9.69722", "wago", "wow_classic_era"), "forever": ("1.60.1.71346", "db2", "wowf")}
 # The build whose quest cache was imported, when it is not the tables' build: the scan moves it, never a table pull.
-QUEST_BUILDS: dict[str, str] = {}
+QUEST_BUILDS: dict[str, str] = {"forever": "1.60.1.71139"}
 # A quest build behind the tables, for the checks that set forever_QUEST_BUILD on the command line.
 BEHIND = "1.60.1.70532"
 FOREVER_BUILD = CLIENTS["forever"][0]
