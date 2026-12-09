@@ -52,3 +52,24 @@ def test_both_modal_scripts_ask_before_any_run():
         text = (ROOT / "pipeline/wfj/io" / name).read_text(encoding="utf-8")
         main = text[text.index("def main("):]
         assert main.index("_no_go(" if "align" in name else "modal_go.refusal(") < main.index(first_send), name
+
+
+def _recipe(target: str) -> str:
+    lines = (ROOT / "Makefile").read_text(encoding="utf-8").splitlines()
+    start = next(i for i, line in enumerate(lines) if line.startswith(f"{target}:"))
+    body = [lines[start]]
+    for line in lines[start + 1:]:
+        if not line.startswith("\t"):
+            break
+        body.append(line)
+    return "\n".join(body)
+
+
+def test_no_import_or_report_step_runs_the_voice_step():
+    targets = [line.split(":", 1)[0] for line in (ROOT / "Makefile").read_text(encoding="utf-8").splitlines()
+               if line.startswith(("import", "report-", "collector-")) and ":" in line and "=" not in line.split(":", 1)[0]]
+    assert "import-draft" in targets and "report-apply" in targets
+    for target in targets:
+        recipe = _recipe(target)
+        for reaches_modal in ("voice-generate", "voice generate", "voice-run", "qwen_modal", "align_modal", "--modal"):
+            assert reaches_modal not in recipe, (target, reaches_modal)
