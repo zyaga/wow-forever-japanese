@@ -253,6 +253,8 @@ def test_moving_the_add_ons_deck_makes_no_second_deck(seen):
 def test_an_upgrade_finds_the_add_ons_deck_where_its_cards_are(seen):
     assert seen["upgraded_moved"] == ["1. Japanese::" + notetype.DECK, False, True]
     assert seen["upgraded_with_stray"] == "1. Japanese::" + notetype.DECK
+    assert seen["upgraded_then_renamed"] == ["1. Japanese::WoW words", False]
+    assert seen["carried_own_name"] == [[0, ""], [], "1. Japanese::WoW words"]
 
 
 def test_a_deleted_add_on_deck_is_made_again(seen):
@@ -288,7 +290,7 @@ def test_a_chosen_deck_that_is_gone_or_filtered_means_the_add_ons_own(seen):
 
 
 def test_each_profile_keeps_its_own_deck_choice(seen):
-    assert seen["other_profile"] == [notetype.DECK, [0, ""]]
+    assert seen["other_profile"] == ["Other's deck", "Other's deck"]
 
 
 def test_a_new_word_on_the_chosen_note_type_fills_the_mapped_fields_and_leaves_the_type_alone(seen):

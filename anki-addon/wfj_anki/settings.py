@@ -18,7 +18,8 @@ class Settings:
     folder: str = ""  # the World of Warcraft folder; empty: look in the usual places
     front: str = FRONTS[0]
     audio: str = AUDIOS[0]
-    deck: str = ""  # the deck new words go into, by name; empty: the add-on's own
+    # the deck name an earlier version kept; each profile takes it over once, then keeps its choice by id
+    deck: str = ""
     note_type: str = ""  # the note type new words are made of, by name; empty: the add-on's own
     # for each note type the player has chosen: its field → the game's value it holds. Every map is kept, so
     # notes made before the player chose another note type keep getting the game's changes

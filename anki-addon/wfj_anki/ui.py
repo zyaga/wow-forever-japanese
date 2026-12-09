@@ -504,15 +504,14 @@ class SettingsDialog(QDialog):
         self.accept()
 
 
-def choices(col: Any, legacy_deck: str = "") -> Choices:
+def choices(col: Any, legacy_deck: str) -> Choices:
     """The profile's lists and deck choice for the settings window (see `Choices`). `legacy_deck` is the deck
     name an earlier version kept, taken over when this profile has no choice yet."""
     if col is None:
         return Choices([], [])
     own = {notetype.NAME, notetype.NAME + " (add-on)"}
     # the add-on's own deck and note type by the ids it keeps, whatever the player renamed them to
-    own_deck = col.get_config(collection.OWN_DECK_MARK, None)
-    own_type = col.get_config(collection.NOTE_TYPE_MARK, None)
+    own_deck, own_type = collection.own_ids(col)
     decks = [
         (d.name, int(d.id))
         for d in col.decks.all_names_and_ids(include_filtered=False)

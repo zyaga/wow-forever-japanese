@@ -10,9 +10,9 @@ Anki keeps a deck's and a note type's id through a rename and a move. An id mean
 
 ## Decision
 1. **By id, in the collection.** The add-on keeps three entries in each collection's config: its own deck id (`wowForeverJapaneseDeck`), its own note type id (`wowForeverJapaneseNoteType`), and the chosen deck (`wowForeverJapaneseChosenDeck`: the id, 0 for the add-on's own, and the name it last had, for the notice when it is gone). The deck choice is made and kept per profile; the other settings stay shared.
-2. **The add-on's own deck** is the stored id while that deck takes cards. Without one: a deck named `WoW Forever Japanese` at any level, the one holding the oldest card of the add-on's note type first, then the top-level one; else that deck is made. So a player who moved the deck before this version gets no second deck either.
+2. **The add-on's own deck** is the stored id while that deck takes cards. Without one: a deck named `WoW Forever Japanese` at any level, the one holding most of the add-on's cards, then the top-level one; its id is stored at the first sync that finds it, whether or not a card goes there. Only when a new card has nowhere to go is that deck made. So a player who moved the deck before this version, or renames it right after upgrading, gets no second deck either.
 3. **The chosen deck** is the stored id while it exists and is not filtered; otherwise the add-on's own, with the notice. While it takes cards, the add-on's own deck is neither looked up nor made.
-4. **An earlier version's choice** (a deck name in the config) is taken over once per profile: that profile's deck of that name, or the add-on's own when it has none. The config keeps the name for profiles not yet opened.
+4. **An earlier version's choice** (a deck name in the config) is taken over once per profile: that profile's deck of that name; or the add-on's own when it has none, when the name is the add-on's own deck, or when that deck takes no new cards. The config keeps the name for profiles not yet opened.
 
 ## Consequences
 - Renaming or moving the add-on's deck, its note type or the chosen deck changes nothing for new words.
@@ -24,4 +24,4 @@ Anki keeps a deck's and a note type's id through a rename and a move. An id mean
 ## Alternatives considered
 - **Deck ids in the add-on's config.** Rejected: shared by every profile, where the same id can be another deck or none.
 - **Find the add-on's deck by its last name part only.** Kept as the fallback when no id is stored, not as the rule: a rename to any other name would still make a second deck.
-- **Take the deck of the add-on's oldest card, whatever its name.** Rejected: after a player chose another deck and then went back to the add-on's own, new words would go to the deck they had left.
+- **Take the deck holding the add-on's cards, whatever its name.** Rejected: after a player chose another deck and then went back to the add-on's own, new words would go to the deck they had left.

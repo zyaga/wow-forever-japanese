@@ -371,7 +371,7 @@ def kept_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) 
         # the settings window offers neither of them as the player's own, under their new names
         from wfj_anki import ui
 
-        offered = ui.choices(col)
+        offered = ui.choices(col, "")
         out["choices_leave_out_own"] = [
             [name for name, _ in offered.decks],
             [name for name, _ in offered.note_types],
@@ -408,10 +408,29 @@ def kept_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) 
     finally:
         col.close()
 
+    # upgrading, then renaming the deck before any new word goes there: the first sync already kept its id
+    col = Collection(str(folder / "upgrade-rename.anki2"))
+    try:
+        run(col, Settings(), rows[0])
+        col.remove_config(collection.OWN_DECK_MARK)
+        AnkiNotes(col, Settings()).prepare()
+        col.decks.rename(col.decks.id_for_name(notetype.DECK), "1. Japanese::WoW words")
+        notes = run(col, Settings(), rows[0], rows[1])
+        out["upgraded_then_renamed"] = [deck_of(col, notes, 1), top_level_own(col)]
+
+        # an earlier version's setting that named the add-on's own deck: no choice, so no "gone" line
+        col.remove_config(collection.CHOSEN_DECK_MARK)
+        notes = run(col, Settings(deck="1. Japanese::WoW words"), rows[0], rows[1], rows[2])
+        out["carried_own_name"] = [collection.chosen_deck(col, ""), notes.fallback, deck_of(col, notes, 2)]
+    finally:
+        col.close()
+
     # a chosen deck renamed and moved, then deleted; a filtered deck
     col = Collection(str(folder / "chosen.anki2"))
     other = Collection(str(folder / "other.anki2"))
     try:
+        theirs = other.decks.id("Other's deck")
+        collection.choose_deck(other, theirs)
         mining = col.decks.id(MINING)
         collection.choose_deck(col, mining)
         notes = run(col, Settings(), rows[0])
@@ -438,9 +457,9 @@ def kept_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) 
         notes = run(col, Settings(), rows[6])
         out["chosen_filtered"] = [deck_of(col, notes, 6), notes.fallback]
 
-        # another profile: its own choice
+        # another profile: its own choice, untouched by every change in the first
         notes = run(other, Settings(), rows[0])
-        out["other_profile"] = [deck_of(other, notes, 0), collection.chosen_deck(other, "")]
+        out["other_profile"] = [deck_of(other, notes, 0), collection.chosen_deck(other, "")[1]]
     finally:
         col.close()
         other.close()
