@@ -56,10 +56,8 @@ T = {
         "のカードの見た目は、そのノートタイプのテンプレートで決まります。",
     ),
     "gone_deck": (
-        "The deck {name} is not in this profile: here new words go into the add-on's own deck. Other profiles"
-        " keep {name} unless you choose another deck.",
-        "デッキ {name} はこのプロファイルにありません。ここでは新しい単語はこのアドオン専用のデッキに入ります。"
-        "ほかのデッキを選ばない限り、ほかのプロファイルでは {name} のままです。",
+        "The deck {name} is gone: new words go into the add-on's own deck until you choose another.",
+        "デッキ {name} はもうありません。ほかのデッキを選ぶまで、新しい単語はこのアドオン専用のデッキに入ります。",
     ),
     "gone_note_type": (
         "The note type {name} is not in this profile: here new words use the add-on's own note type. Other"

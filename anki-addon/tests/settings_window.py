@@ -28,7 +28,8 @@ from wfj_anki.settings import Settings  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lapis import LAPIS, LAPIS_MAP  # noqa: E402
 
-DECKS = ["Default", "Japanese::Mining", "Kaishi 1.5k"]
+MINING = 1700000000002
+DECKS = [("Default", 1), ("Japanese::Mining", MINING), ("Kaishi 1.5k", 1700000000003)]
 NOTE_TYPES = [("Basic", ["Front", "Back"]), ("Lapis", LAPIS)]
 
 
@@ -63,13 +64,13 @@ def states(app: object, out: Path) -> dict[str, object]:
                 Settings(folder="D:/Games/World of Warcraft"),
                 lambda ja=ja: text.summary(sync.Result(added=3, updated=1, words=42, files=1, tables=1), ja),
                 lambda _folder, ja=ja: text.found([("forever", 102, True)], ja),
-                lambda _settings: None,
+                lambda _settings, _deck: None,
                 lambda done: done(),
                 ja,
                 profile=ui.Choices(DECKS, NOTE_TYPES),
             )
             if state != "defaults":
-                dialog.deck.setCurrentIndex(dialog.deck.findData("Japanese::Mining"))
+                dialog.deck.setCurrentIndex(dialog.deck.findData(MINING))
                 dialog.note_type.setCurrentIndex(dialog.note_type.findData("Lapis"))
                 prefilled = dialog.mapping()
                 for field, combo in dialog.field_combos.items():
@@ -92,31 +93,49 @@ def states(app: object, out: Path) -> dict[str, object]:
                 "save": dialog.save_button.isEnabled(),
                 "reason": dialog.reason.text(),
             }
-            saved: list[Settings] = []
-            dialog._save = saved.append
+            saved: list[dict[str, object]] = []
+            dialog._save = lambda settings, deck, saved=saved: saved.append(
+                {**vars(settings), "deck_id": deck}
+            )
             if dialog.save_button.isEnabled():
                 dialog._accept()
-            seen[name]["saved"] = [{**vars(x)} for x in saved]
+            seen[name]["saved"] = saved
             dialog.close()
-        # a deck and note type saved earlier that this profile does not have
+        # a deck chosen in this profile that is gone, and a note type saved earlier that it does not have
         dialog = ui.SettingsDialog(
             None,
-            Settings(deck="Old deck", note_type="Old type", fields={"Old type": {"A": "Word"}}),
+            Settings(deck="Older name", note_type="Old type", fields={"Old type": {"A": "Word"}}),
             lambda: "",
             lambda _folder: "",
-            lambda _settings: None,
+            lambda _settings, _deck: None,
             lambda done: done(),
             ja,
-            profile=ui.Choices(DECKS, NOTE_TYPES),
+            profile=ui.Choices(DECKS, NOTE_TYPES, (424242, "Old deck")),
         )
         dialog.show()
         app.processEvents()
+        name = f"settings-gone-{lang}.png"
+        dialog.grab().save(str(out / name))
         seen[f"gone-{lang}"] = {
             "text": dialog.gone.text(),
             "shown": dialog.gone.isVisible(),
             "kept": vars(dialog.chosen()),
-            "deck": dialog.deck.currentData(),
+            "deck": dialog.chosen_deck(),
+            "fits": fits(dialog),
         }
+        dialog.close()
+        # the profile's chosen deck, by id, shown as chosen
+        dialog = ui.SettingsDialog(
+            None,
+            Settings(),
+            lambda: "",
+            lambda _folder: "",
+            lambda _settings, _deck: None,
+            lambda done: done(),
+            ja,
+            profile=ui.Choices(DECKS, NOTE_TYPES, (MINING, "Japanese::Mining")),
+        )
+        seen[f"chosen-{lang}"] = {"deck": dialog.chosen_deck(), "shown": dialog.deck.currentText()}
         dialog.close()
     return seen
 
@@ -135,7 +154,7 @@ def main() -> None:
     app = QApplication.instance() or QApplication(sys.argv[:1])
     seen: dict[str, object] = {}
     for ja in (False, True):
-        saved: list[Settings] = []
+        saved: list[dict[str, object]] = []
         result = sync.Result(added=3, updated=1, words=42, files=1, tables=1, missing_images=2)
         dialog = ui.SettingsDialog(
             None,
@@ -144,7 +163,7 @@ def main() -> None:
             lambda folder, ja=ja: text.found(
                 [("forever", 102, True), ("retail", 0, False)] if folder else [], ja
             ),
-            saved.append,
+            lambda settings, deck, saved=saved: saved.append({**vars(settings), "deck_id": deck}),
             lambda done: done(),
             ja,
         )
@@ -154,7 +173,7 @@ def main() -> None:
         dialog.grab().save(str(out / name))
         dialog._accept()
         seen[name] = {
-            "saved": [vars(s) for s in saved],
+            "saved": saved,
             "found": dialog.found.text(),
             "status": dialog.status.text(),
             "title": dialog.windowTitle(),

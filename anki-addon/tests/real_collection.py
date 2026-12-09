@@ -368,6 +368,15 @@ def kept_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) 
             col.get_note(third[0]).note_type()["name"] if third else "",
         ]
 
+        # the settings window offers neither of them as the player's own, under their new names
+        from wfj_anki import ui
+
+        offered = ui.choices(col)
+        out["choices_leave_out_own"] = [
+            [name for name, _ in offered.decks],
+            [name for name, _ in offered.note_types],
+        ]
+
         # the add-on's deck deleted with its cards: made again by its name
         col.decks.remove([col.decks.id_for_name(nested)])
         notes = run(col, Settings(), rows[3])

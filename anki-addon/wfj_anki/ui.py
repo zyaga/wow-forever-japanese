@@ -34,7 +34,7 @@ from aqt.qt import (
 )
 from aqt.utils import showWarning, tooltip
 
-from . import discover, fieldmap, media, notetype, plan, sync, text
+from . import collection, discover, fieldmap, media, notetype, plan, sync, text
 from .collection import AnkiNotes
 from .settings import AUDIOS, FRONTS, Settings, from_config, to_config
 
@@ -226,12 +226,14 @@ syncer = Syncer()
 
 
 class Choices(NamedTuple):
-    """The open profile's decks a new card can go into and its note types a new word can be made of, each with
-    its fields in order. The add-on's own are left out (the window offers them first), and so are filtered
-    decks and cloze note types (a cloze card needs markup the game does not write)."""
+    """The open profile's decks a new card can go into, each with its id, and its note types a new word can be
+    made of, each with its fields in order. The add-on's own are left out (the window offers them first), and
+    so are filtered decks and cloze note types (a cloze card needs markup the game does not write). `deck` is
+    the profile's deck choice: its id (0: the add-on's own) and the name it last had."""
 
-    decks: list[str]
+    decks: list[tuple[str, int]]
     note_types: list[tuple[str, list[str]]]
+    deck: tuple[int, str] = (0, "")
 
 
 class SettingsDialog(QDialog):
@@ -241,13 +243,15 @@ class SettingsDialog(QDialog):
         settings: Settings,
         summary: Callable[[], str],
         look: Callable[[str], str],
-        save: Callable[[Settings], None],
+        save: Callable[[Settings, int], None],
         sync_now: Callable[[Callable[[], None]], None],
         ja: bool,
         profile: Choices | None = None,
     ):
+        """`save` gets the settings and the deck id chosen here."""
         super().__init__(parent)
         profile = profile or Choices([], [])
+        self._legacy_deck = settings.deck
         self._fields_of = dict(profile.note_types)
         self._maps: dict[str, dict[str, str]] = {name: dict(m) for name, m in settings.fields.items()}
         self._shown = ""  # the note type whose fields are on screen
@@ -313,18 +317,20 @@ class SettingsDialog(QDialog):
         say = self._say
         box.addWidget(self._heading(say("deck")))
         self.deck = self._names(box, profile.decks)
-        self.deck.setCurrentIndex(max(self.deck.findData(settings.deck), 0))
+        deck = profile.deck
+        self.deck.setCurrentIndex(max(self.deck.findData(deck[0]), 0))
         deck_hint = QLabel(say("deck_hint"))
         deck_hint.setWordWrap(True)
         deck_hint.setEnabled(False)
         box.addWidget(deck_hint)
 
         box.addWidget(self._heading(say("note_type")))
-        self.note_type = self._names(box, [name for name, _ in profile.note_types])
+        self.note_type = self._names(box, [(name, name) for name, _ in profile.note_types])
         self.note_type.setCurrentIndex(max(self.note_type.findData(settings.note_type), 0))
-        # a deck or note type chosen earlier that this profile does not have: say so, and show the add-on's
-        # own. The settings are the same in every profile, so the choice is kept unless changed here.
-        self._gone_deck = settings.deck if settings.deck and self.deck.findData(settings.deck) < 0 else ""
+        # a deck chosen in this profile that is gone: say so, and show the add-on's own, which Save keeps
+        self._gone_deck = deck[1] if deck[0] and self.deck.findData(deck[0]) < 0 else ""
+        # a note type chosen earlier that this profile does not have: say so, and show the add-on's own. The
+        # note type setting is the same in every profile, so the choice is kept unless changed here.
         self._gone_note_type = (
             settings.note_type
             if settings.note_type and self.note_type.findData(settings.note_type) < 0
@@ -374,12 +380,12 @@ class SettingsDialog(QDialog):
         box.addWidget(combo, 0, Qt.AlignmentFlag.AlignLeft)
         return combo
 
-    def _names(self, box: QVBoxLayout, names: list[str]) -> QComboBox:
-        """A dropdown with the add-on's own first, then the profile's names."""
+    def _names(self, box: QVBoxLayout, names: list[tuple[str, Any]]) -> QComboBox:
+        """A dropdown with the add-on's own first (no data), then the profile's names, each with its data."""
         combo = QComboBox(self)
         combo.addItem(self._say("own"), "")
-        for name in names:
-            combo.addItem(name, name)
+        for name, data in names:
+            combo.addItem(name, data)
         box.addWidget(combo, 0, Qt.AlignmentFlag.AlignLeft)
         return combo
 
@@ -459,10 +465,16 @@ class SettingsDialog(QDialog):
             folder=self.folder.text().strip(),
             front=FRONTS[max(self.front.currentIndex(), 0)],
             audio=AUDIOS[max(self.audio.currentIndex(), 0)],
-            deck=str(self.deck.currentData() or "") or self._gone_deck,
+            # the name an earlier version kept, passed on for the profiles that have not taken it over yet
+            deck=self._legacy_deck,
             note_type=self.foreign() or self._gone_note_type,
             fields={name: m for name, m in self._maps.items() if m},
         )
+
+    def chosen_deck(self) -> int:
+        """The deck id chosen here; 0 for the add-on's own."""
+        data = self.deck.currentData()
+        return data if isinstance(data, int) else 0
 
     def _browse(self) -> None:
         start = self.folder.text().strip() or str(Path.home())
@@ -482,34 +494,47 @@ class SettingsDialog(QDialog):
         self._fit()
 
     def _sync(self) -> None:
-        self._save(self.chosen())
+        self._save(self.chosen(), self.chosen_deck())
         self._syncing = True
         self.sync_button.setEnabled(False)
         self._sync_now(self.refresh)
 
     def _accept(self) -> None:
-        self._save(self.chosen())
+        self._save(self.chosen(), self.chosen_deck())
         self.accept()
 
 
-def choices(col: Any) -> Choices:
-    """The profile's lists for the settings window (see `Choices`)."""
+def choices(col: Any, legacy_deck: str = "") -> Choices:
+    """The profile's lists and deck choice for the settings window (see `Choices`). `legacy_deck` is the deck
+    name an earlier version kept, taken over when this profile has no choice yet."""
     if col is None:
         return Choices([], [])
     own = {notetype.NAME, notetype.NAME + " (add-on)"}
-    decks = [d.name for d in col.decks.all_names_and_ids(include_filtered=False) if d.name != notetype.DECK]
+    # the add-on's own deck and note type by the ids it keeps, whatever the player renamed them to
+    own_deck = col.get_config(collection.OWN_DECK_MARK, None)
+    own_type = col.get_config(collection.NOTE_TYPE_MARK, None)
+    decks = [
+        (d.name, int(d.id))
+        for d in col.decks.all_names_and_ids(include_filtered=False)
+        if d.id != own_deck and (own_deck or d.name != notetype.DECK)
+    ]
     note_types = []
     for entry in col.models.all_names_and_ids():
         model = col.models.get(entry.id)
-        if model is None or model["name"] in own or model.get("type") == MODEL_CLOZE:
+        if model is None or model.get("type") == MODEL_CLOZE:
+            continue
+        if model["id"] == own_type or (not own_type and model["name"] in own):
             continue
         note_types.append((model["name"], [f["name"] for f in model["flds"]]))
-    return Choices(decks, note_types)
+    return Choices(decks, note_types, collection.chosen_deck(col, legacy_deck))
 
 
 def open_settings() -> None:
-    def save(settings: Settings) -> None:
+    def save(settings: Settings, deck_id: int) -> None:
         mw.addonManager.writeConfig(MODULE, to_config(settings))
+        # the deck is kept in the open profile's collection: a deck id means nothing in another one
+        if mw.col is not None:
+            collection.choose_deck(mw.col, deck_id)
 
     def look(folder: str) -> str:
         files = discover.find(folder, platform.system(), Path.home())
@@ -518,8 +543,16 @@ def open_settings() -> None:
     def sync_now(done: Callable[[], None]) -> None:
         syncer.request(asked=True, done=done)
 
+    settings = syncer.settings()
     dialog = SettingsDialog(
-        mw, syncer.settings(), syncer.summary, look, save, sync_now, japanese(), profile=choices(mw.col)
+        mw,
+        settings,
+        syncer.summary,
+        look,
+        save,
+        sync_now,
+        japanese(),
+        profile=choices(mw.col, settings.deck),
     )
     if dialog.exec():
         # a saved card choice reaches the cards with the next sync

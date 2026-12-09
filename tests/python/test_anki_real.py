@@ -182,6 +182,7 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
                 "deck": "",
                 "note_type": "",
                 "fields": {},
+                "deck_id": 0,
             }
         ]
         assert window["status"].count("\n") == 1
@@ -209,9 +210,11 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
                 "folder": "D:/Games/World of Warcraft",
                 "front": "sentence",
                 "audio": "back",
-                "deck": "Japanese::Mining",
+                # the deck goes to the profile's collection by id; the shared settings keep their name
+                "deck": "",
                 "note_type": "Lapis",
                 "fields": {"Lapis": lapis},
+                "deck_id": 1700000000002,
             }
         ]
         unmapped = states[f"settings-unmapped-{lang}.png"]
@@ -219,10 +222,14 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
         assert unmapped["saved"] == []
         gone = states[f"gone-{lang}"]
         assert gone["shown"] is True and "Old deck" in gone["text"] and "Old type" in gone["text"]
-        assert gone["deck"] == ""
-        # saving here keeps the names for the profiles that have them
-        assert (gone["kept"]["deck"], gone["kept"]["note_type"]) == ("Old deck", "Old type")
+        assert (tmp_path / f"settings-gone-{lang}.png").stat().st_size > 0
+        assert gone["fits"] == []
+        # a gone deck: Save keeps the add-on's own in this profile
+        assert gone["deck"] == 0
+        # the shared settings pass on the older name and keep the note type for the profiles that have it
+        assert (gone["kept"]["deck"], gone["kept"]["note_type"]) == ("Older name", "Old type")
         assert gone["kept"]["fields"] == {"Old type": {"A": "Word"}}
+        assert states[f"chosen-{lang}"] == {"deck": 1700000000002, "shown": "Japanese::Mining"}
     if older is not None:
         assert (tmp_path / "before" / "settings-en.png").stat().st_size > 0
         assert (tmp_path / "before" / "settings-ja.png").stat().st_size > 0
@@ -254,6 +261,12 @@ def test_a_deleted_add_on_deck_is_made_again(seen):
 
 def test_renaming_the_add_ons_note_type_makes_no_second_one(seen):
     assert seen["renamed_note_type"] == [["My WoW words"], "changed", "My WoW words"]
+
+
+def test_the_window_never_offers_the_add_ons_own_under_a_new_name(seen):
+    decks, note_types = seen["choices_leave_out_own"]
+    assert "1. Japanese::" + notetype.DECK not in decks and "1. Japanese" in decks
+    assert "My WoW words" not in note_types and "Basic" in note_types
 
 
 def test_a_chosen_deck_is_kept_through_a_rename_and_a_move(seen):
