@@ -64,7 +64,7 @@ def states(app: object, out: Path) -> dict[str, object]:
                 Settings(folder="D:/Games/World of Warcraft"),
                 lambda ja=ja: text.summary(sync.Result(added=3, updated=1, words=42, files=1, tables=1), ja),
                 lambda _folder, ja=ja: text.found([("forever", 102, True)], ja),
-                lambda _settings, _deck: None,
+                lambda _settings, _deck, _type: None,
                 lambda done: done(),
                 ja,
                 profile=ui.Choices(DECKS, NOTE_TYPES),
@@ -94,23 +94,23 @@ def states(app: object, out: Path) -> dict[str, object]:
                 "reason": dialog.reason.text(),
             }
             saved: list[dict[str, object]] = []
-            dialog._save = lambda settings, deck, saved=saved: saved.append(
-                {**vars(settings), "deck_id": deck}
+            dialog._save = lambda settings, deck, note_type, saved=saved: saved.append(
+                {**vars(settings), "deck_id": deck, "note_type_chosen": note_type}
             )
             if dialog.save_button.isEnabled():
                 dialog._accept()
             seen[name]["saved"] = saved
             dialog.close()
-        # a deck chosen in this profile that is gone, and a note type saved earlier that it does not have
+        # a deck and a note type chosen in this profile that are gone
         dialog = ui.SettingsDialog(
             None,
-            Settings(deck="Older name", note_type="Old type", fields={"Old type": {"A": "Word"}}),
+            Settings(deck="Older name", note_type="Older type", fields={"Old type": {"A": "Word"}}),
             lambda: "",
             lambda _folder: "",
-            lambda _settings, _deck: None,
+            lambda _settings, _deck, _type: None,
             lambda done: done(),
             ja,
-            profile=ui.Choices(DECKS, NOTE_TYPES, (424242, "Old deck")),
+            profile=ui.Choices(DECKS, NOTE_TYPES, (424242, "Old deck"), (434343, "Old type", False)),
         )
         dialog.show()
         app.processEvents()
@@ -121,21 +121,33 @@ def states(app: object, out: Path) -> dict[str, object]:
             "shown": dialog.gone.isVisible(),
             "kept": vars(dialog.chosen()),
             "deck": dialog.chosen_deck(),
+            "note_type": dialog.foreign(),
             "fits": fits(dialog),
         }
         dialog.close()
-        # the profile's chosen deck, by id, shown as chosen
+        # the profile's chosen deck and note type, by id, shown as chosen, with the map this profile keeps
         dialog = ui.SettingsDialog(
             None,
             Settings(),
             lambda: "",
             lambda _folder: "",
-            lambda _settings, _deck: None,
+            lambda _settings, _deck, _type: None,
             lambda done: done(),
             ja,
-            profile=ui.Choices(DECKS, NOTE_TYPES, (MINING, "Japanese::Mining")),
+            profile=ui.Choices(
+                DECKS,
+                NOTE_TYPES,
+                (MINING, "Japanese::Mining"),
+                (1700000000010, "Lapis", True),
+                {"Lapis": {"Sentence": "Sentence (no readings)"}},
+            ),
         )
-        seen[f"chosen-{lang}"] = {"deck": dialog.chosen_deck(), "shown": dialog.deck.currentText()}
+        seen[f"chosen-{lang}"] = {
+            "deck": dialog.chosen_deck(),
+            "shown": dialog.deck.currentText(),
+            "note_type": dialog.foreign(),
+            "map": dialog.mapping(),
+        }
         dialog.close()
     return seen
 
@@ -163,7 +175,9 @@ def main() -> None:
             lambda folder, ja=ja: text.found(
                 [("forever", 102, True), ("retail", 0, False)] if folder else [], ja
             ),
-            lambda settings, deck, saved=saved: saved.append({**vars(settings), "deck_id": deck}),
+            lambda settings, deck, note_type, saved=saved: saved.append(
+                {**vars(settings), "deck_id": deck, "note_type_chosen": note_type}
+            ),
             lambda done: done(),
             ja,
         )

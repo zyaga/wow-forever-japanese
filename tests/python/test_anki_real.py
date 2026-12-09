@@ -183,6 +183,7 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
                 "note_type": "",
                 "fields": {},
                 "deck_id": 0,
+                "note_type_chosen": "",
             }
         ]
         assert window["status"].count("\n") == 1
@@ -210,11 +211,13 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
                 "folder": "D:/Games/World of Warcraft",
                 "front": "sentence",
                 "audio": "back",
-                # the deck goes to the profile's collection by id; the shared settings keep their name
+                # the deck and note type go to the profile's collection by id; the shared settings keep the
+                # names an earlier version saved, and the field maps by note type name
                 "deck": "",
-                "note_type": "Lapis",
+                "note_type": "",
                 "fields": {"Lapis": lapis},
                 "deck_id": 1700000000002,
+                "note_type_chosen": "Lapis",
             }
         ]
         unmapped = states[f"settings-unmapped-{lang}.png"]
@@ -224,12 +227,17 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
         assert gone["shown"] is True and "Old deck" in gone["text"] and "Old type" in gone["text"]
         assert (tmp_path / f"settings-gone-{lang}.png").stat().st_size > 0
         assert gone["fits"] == []
-        # a gone deck: Save keeps the add-on's own in this profile
-        assert gone["deck"] == 0
-        # the shared settings pass on the older name and keep the note type for the profiles that have it
-        assert (gone["kept"]["deck"], gone["kept"]["note_type"]) == ("Older name", "Old type")
+        # a gone deck or note type: Save keeps the add-on's own in this profile
+        assert (gone["deck"], gone["note_type"]) == (0, "")
+        # the shared settings pass on the older names and keep every field map
+        assert (gone["kept"]["deck"], gone["kept"]["note_type"]) == ("Older name", "Older type")
         assert gone["kept"]["fields"] == {"Old type": {"A": "Word"}}
-        assert states[f"chosen-{lang}"] == {"deck": 1700000000002, "shown": "Japanese::Mining"}
+        assert states[f"chosen-{lang}"] == {
+            "deck": 1700000000002,
+            "shown": "Japanese::Mining",
+            "note_type": "Lapis",
+            "map": {"Sentence": "Sentence (no readings)"},
+        }
     if older is not None:
         assert (tmp_path / "before" / "settings-en.png").stat().st_size > 0
         assert (tmp_path / "before" / "settings-ja.png").stat().st_size > 0
@@ -371,3 +379,22 @@ def test_a_word_with_an_empty_first_field_goes_on_the_add_ons_own_type(seen):
 
 def test_a_records_file_that_cannot_be_written_does_not_fail_the_sync(seen):
     assert [reason for reason, _ in seen["records_unsaved"]] == ["records_unsaved"]
+
+
+def test_a_chosen_note_type_and_its_map_are_kept_by_id(seen):
+    # an earlier version's name is taken over once, as the id
+    assert seen["type_carried"] == [["Lapis"], True]
+    # renamed in Anki: new words still go on it with its map, and a game change reaches its older notes
+    names, fallback, meanings, words = seen["type_renamed"]
+    assert names == ["My Lapis", "My Lapis"] and fallback == []
+    assert meanings == ["changed", "living thing"] and words == ["生き物", "生き物"]
+    # the window shows it chosen under its new name, with its map
+    assert seen["type_window"] == [["My Lapis", True], True, True]
+
+
+def test_each_profile_keeps_its_own_note_type_choice(seen):
+    assert seen["type_other"] == [notetype.NAME, 0]
+
+
+def test_a_chosen_note_type_that_is_gone_means_the_add_ons_own(seen):
+    assert seen["type_deleted"] == [notetype.NAME, [["note_type_missing", "My Lapis"]], ["My Lapis", False]]
