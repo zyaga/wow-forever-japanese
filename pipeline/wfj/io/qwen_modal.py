@@ -125,6 +125,12 @@ def main() -> int:
     print(f"qwen_modal: {lines} lines in {len(work)} batches on {GPU}", flush=True)
     if not work:
         return 0
+    import modal_go  # beside this file; asked on this machine, never on the cards
+
+    refused = modal_go.refusal("qwen_modal", lines)
+    if refused:
+        print(refused, file=sys.stderr, flush=True)
+        return 3
     (a.run / "wav").mkdir(exist_ok=True)
     try:
         return _read_and_time(a, work, lines)

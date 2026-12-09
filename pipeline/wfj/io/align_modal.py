@@ -290,6 +290,17 @@ def upload(jobs: list[dict], packed: Path) -> None:
         print(f"align_modal: uploaded {min(n + UPLOAD_BATCH, len(todo))}/{len(todo)}", flush=True)
 
 
+def _no_go(lines: int) -> bool:
+    """True, with the reason printed, when the run lacks an explicit go (`modal_go`)."""
+    sys.path.insert(0, str(HERE))
+    import modal_go  # beside this file; asked on this machine, never on the cards
+
+    refused = modal_go.refusal("align_modal", lines)
+    if refused:
+        print(refused, file=sys.stderr, flush=True)
+    return refused is not None
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(prog="align_modal", description=__doc__.split("\n\n")[0])
     ap.add_argument("jobs", type=Path)
@@ -312,8 +323,8 @@ def main() -> int:
     n_rz, n_qw = sum(j["stem"] in mac_rz for j in jobs), sum(j["stem"] in mac_qw for j in jobs)
     print(f"align_modal: {len(jobs)} lines on {GPU}; checked against the Mac's answers for {n_rz} "
           f"(ReazonSpeech) and {n_qw} (Qwen)", flush=True)
-    if not jobs:
-        return 0
+    if not jobs or _no_go(len(jobs)):
+        return 3 if jobs else 0
     a.out.mkdir(parents=True, exist_ok=True)
     seconds, wav_of = ({j["stem"]: recording_seconds(Path(j["wav"])) for j in jobs},
                        {j["stem"]: j["wav"] for j in jobs})

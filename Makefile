@@ -563,6 +563,9 @@ voice-sets-apply: ## the picks saved on the listening page → pipeline/voice.to
 # Where each remote run's uncompressed WAVs are kept (set in local.mk; empty: not archived).
 VOICE_WAV_ARCHIVE ?=
 # The timing step (ADR-090): both speech models over every voice file not timed yet; ALIGN_DEVICE=cpu keeps the GPU free.
+# No run on Modal's paid cards starts without an explicit go: only `VOICE_GO=1` on the command line sets the
+# variable the Modal scripts ask for (pipeline/wfj/io/modal_go.py); anything else clears it, a shell's included.
+export WFJ_MODAL_GO := $(if $(filter 1,$(VOICE_GO)),1,)
 VOICE_TIME_ARGS = --store "$(VOICE_STORE)" $(if $(VOICE_WAV_ARCHIVE),--archive "$(VOICE_WAV_ARCHIVE)")
 
 voice-time: ## when each voice line's sentences and words are spoken, and where to cut it: every file not timed yet (resumes; LIMIT=n for a trial; MODAL=1 on Modal's cards, MAX_DOLLARS=d)
