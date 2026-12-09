@@ -127,7 +127,6 @@ classic-era_PRODUCT := wow_classic_era
 forever_BUILD       := 1.60.1.71346
 forever_SRC         := db2
 forever_PRODUCT     := wowf
-forever_QUEST_BUILD := 1.60.1.71139
 # Set only while the quest cache data/ holds is older than the tables: a quest cache needs the scan in game, the
 # tables only the install. The scan plan (scan-install) and the build alert read it (quest_build falls back to the
 # tables' build), so the scan starts by itself on every newer build. Delete the line before that build's wdb-copy.
