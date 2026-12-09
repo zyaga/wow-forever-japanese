@@ -1,0 +1,1 @@
+{"id": 1335330, "field": "description", "ja": "選択した範囲のすべての敵に$N1のFireダメージを与えます。", "status": "unaligned", "checks": [], "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-r71346-spell-description-sg12@2026-12-09", "imported": "2026-12-09"}, "english": {"hash": "ee6c0689890eac39", "src": "db2@1.60.1.71346"}, "reasons": [], "conflicts": []}
