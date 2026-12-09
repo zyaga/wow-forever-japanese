@@ -12,6 +12,9 @@ an old setting stops working). A release moves those lines under its version num
 ### Added
 - The Anki add-on can put new words into a deck of your own and onto a note type of your own, such as Lapis. In its settings (Tools → WoW Forever Japanese), pick the deck and the note type, then choose what fills each field: the word, its reading, the meaning, the sentence with or without readings, the screenshot, the audio and more. New cards then look like the ones you already mine. Nothing changes if you keep the defaults. The add-on still only updates notes it made itself, marked with a tag, and keeps any field you edit.
 
+### Fixed
+- The Anki add-on no longer makes a second WoW Forever Japanese deck when you move its deck under another deck or rename it, and no longer makes a second note type when you rename its note type. A deck you chose in its settings keeps getting new words after you rename it or move it, and each Anki profile keeps its own choice. If the add-on already made a second deck, move its cards into the one you want and delete the empty one.
+
 ## 0.16.1 - 2026-12-01
 
 ### Fixed
