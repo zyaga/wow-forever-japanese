@@ -2,7 +2,6 @@
 local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:7700dbc07ef4547b"] = { text = "challenger=2 found=3 like=4 next=1 poor=6 shoes=8 that=5 want=9" },
-  ["gossip:7702037f4070ebd5"] = { text = "eliminated=2 threat=1" },
   ["gossip:7705d302cc424b4f"] = { text = "anchored=5 before=3 casting=1 properly=4 starting=2 unravel=7 weave=6 wouldn't=8" },
   ["gossip:7705d50c2f6971f5"] = { text = "acquaintance=8 adventurers=11 ah=1 apologize=4 but=21 creatures=17 empty=23 greater=38 here=19 holds=40 know=31 looking=18 lost=12 members=36 mistake=3 mundane=35 my=2 mystical=16 only=27 pleased=9 possessed=6 realize=7 sacred=44 secret=39 seemingly=22 shrine=24 slay=14 treasure=13 truth=30 turned=26 us=41 way=20 we=29 you=5" },
   ["gossip:77088fb2462aea8f"] = { text = "best=7 care=9 regain=3 require=5 rest=1 see=10 strength=2 time=4" },
@@ -15,6 +14,7 @@ WFJ.Data.add("english", {
   ["gossip:7723dccfa9fcd4b9"] = { text = "armor=11 blades=7 body=1 deceased=4 description=18 destroyed=13 doubt=25 face=15 hair=14 he=30 his=21 know=34 marks=9 matted=16 news=28 no=27 orc=5 over=2 see=10 spells=8 sure=36 this=20 truth=33 turn=3 upset=31 wife=22 will=32 you=35" },
   ["gossip:77260b3feead6251"] = { text = "but=3 friendly=5 least=13 my=8 proven=6 sellin'=9 show=16 someone=7 sorry=1 stand=12 tribe=4 us=10" },
   ["gossip:7726e70c9ac4be60"] = { text = "all=1 allegiance=2 pledge=3 souls=5 their=4 you=7" },
+  ["gossip:7728ac6cdfca0ba4"] = { text = "burned=6 demons=2 everything=4 foundation=5 leave=3 like=9 mountain=1 these=8 will=7" },
   ["gossip:772983d9ea7580b6"] = { text = "interested=3 training=2 warlock=1" },
   ["gossip:772a3d65ac619a4b"] = { text = "lost=1 replacement=2" },
   ["gossip:772d5039a8a49278"] = { text = "look=2 should=3 where=1" },

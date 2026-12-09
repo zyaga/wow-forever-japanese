@@ -29,6 +29,7 @@ WFJ.Data.add("english", {
   ["gossip:d5815ba064d5a476"] = { text = "said=4 set=2 you=1" },
   ["gossip:d583b52c44a6f1d0"] = { text = "busy=2 see=3 what=1" },
   ["gossip:d584b29e5afa1efd"] = { text = "above=49 ancient=2 assisting=34 attempt=59 current=42 dark=39 day=44 defile=47 defining=27 expect=62 folly=63 foundation=33 himself=6 history=17 inhabitants=43 it=9 its=16 journey=58 kingdom=14 kings=21 know=32 lands=3 lessons=23 living=60 many=22 moments=28 much=55 named=7 nobles=20 northeast=4 now=48 offers=24 once=11 one=29 our=1 powerful=13 proud=12 rest=50 return=61 rich=18 ruins=51 significance=53 still=52 that=57 today=30 upstart=19 we=31" },
+  ["gossip:d59b71d5448be31b"] = { text = "better=10 but=8 come=13 get=3 know=7 one=5 only=6 realm=1 sure=14 things=2 way=4 you=9" },
   ["gossip:d59bf460d552fa53"] = { text = "cloth=2 default=6 greeting=7 my=5 this=4 vendor=3" },
   ["gossip:d5add6a068b92bf8"] = { text = "book=1 pages=2 skims=4" },
   ["gossip:d5afcac4eb0e4851"] = { text = "get=3 here=2 instant=1" },

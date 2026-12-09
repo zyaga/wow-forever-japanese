@@ -81,7 +81,7 @@ WFJ.Data.add("quest", {
   [84377] = { "Dark Hordeの終焉", "Head of Rend BlackhandをStormwindのMaster Mathias Shawのところへ持って行ってください。", "事は成された。Dark Hordeの大族長、Dal'rend Blackhandは足元で息絶えている。\n\n彼の首を取り、Master Shawのもとへ届けよう。", nil, nil, 0x3409b38a, 0xb41d6d2b, 0x6335af8e, nil, nil, "...mm" },
   [84394] = { "図書館の偉大なる友", nil, nil, nil, nil, 0xf10ee12c, nil, nil, nil, nil, ".mmmm" },
   [84395] = { "Undead Potatoes", nil, nil, nil, nil, 0xe94bc437, nil, nil, nil, nil, ".mmmm" },
-  [84396] = { "Magma or Lava?", nil, nil, nil, nil, 0xddd086e3, nil, nil, nil, nil, ".mmmm" },
+  [84396] = { "Magma or Lava?", nil, nil, "私たちの収蔵品に加えるものを持ってきてくれましたか？", "ありがとうございます、{name}。あなたの尽力のおかげで、私たちの知識は広がります。\n\n図書館の役に立ちそうな魔法の書物をほかにも見つけたら、どうか私のところへ持ってきてください。", 0xddd086e3, nil, nil, 0x1400fbf0, 0xe184a784, ".mm.." },
   [84397] = { "Northern Kalimdor - A Comprehensive Guide", nil, nil, nil, nil, 0x1b1a6b97, nil, nil, nil, nil, ".mmmm" },
   [84398] = { "A Study of the Light", nil, nil, nil, nil, 0xddb1ac83, nil, nil, nil, nil, ".mmmm" },
   [84399] = { "ドカーン！", nil, nil, nil, nil, 0x41be4c43, nil, nil, nil, nil, ".mmmm" },

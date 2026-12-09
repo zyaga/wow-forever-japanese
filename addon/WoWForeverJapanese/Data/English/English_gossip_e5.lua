@@ -30,6 +30,7 @@ WFJ.Data.add("english", {
   ["gossip:e57b8d0280bf2cf0"] = { text = "all=14 call=2 closely=4 comes=10 hear=3 hunt=1 it=12 listen=5 us=13 within=9 you=8" },
   ["gossip:e57f9d65bff20883"] = { text = "head=6 think=3 top=5 where=1" },
   ["gossip:e581a55da6659009"] = { text = "cannot=6 control=3 overtaken=1 show=4" },
+  ["gossip:e5928381580f8c75"] = { text = "gal=21 hand=12 here=5 prizes=11 quality=7 seeded=8 so=4 spare=16 tournament=2 waters=6 weekly=1 win=14" },
   ["gossip:e593ad53b09df6bc"] = { text = "kill=5 mean=6 one=2 what=1 yourself=4" },
   ["gossip:e599f76ad5659214"] = { text = "good=10 marrow=11 not=7 suck=12 summon=2 think=3 this=8 us=1 we=5 you=6" },
   ["gossip:e59d3aba546b43ad"] = { text = "assist=24 completed=21 endeavors=14 fail=15 give=16 guise=12 i=23 illusion=1 me=7 midst=4 objectives=20 quest=3 require=2 return=9 until=22" },

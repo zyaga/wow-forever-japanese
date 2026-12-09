@@ -30,6 +30,7 @@ WFJ.Data.add("english", {
   ["gossip:4c9d4f281ef5f10e"] = { text = "ask=7 continue=12 destruction=11 enhance=6 his=9 minions=10 once=3 only=8 ready=1 talisman=5 your=4" },
   ["gossip:4c9d63a7a7025ed1"] = { text = "all=6 before=9 beg=1 black=11 control=7 fire=12 flee=4 heart=13 i=5 lose=8 mortals=2 rages=15 release=16 within=14" },
   ["gossip:4ca187b682602598"] = { text = "doomed=6 here=3 kind=2 only=8 your=1 yourselves=5" },
+  ["gossip:4ca431eb1e580765"] = { text = "houses=1 know=3 more=2" },
   ["gossip:4ca606abd691dabf"] = { text = "children=2 mean=4 now=1 stop=3" },
   ["gossip:4ca85f172afed714"] = { text = "ages=1 assured=8 but=7 cruel=4 last=9 love=6 my=5 reunited=12 we=11 you=3" },
   ["gossip:4cb135f199114b2e"] = { text = "naughty=1 secrets=2" },

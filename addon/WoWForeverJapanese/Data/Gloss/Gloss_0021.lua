@@ -404,6 +404,7 @@ WFJ.Data.add("gloss", {
   [21401] = "どれも\tどれも\tall of",
   [21402] = "どれも\tどれも\tall of them",
   [21403] = "どれも\tどれも\tall of them (each)",
+  [21404] = "どれも\tどれも\tany",
   [21405] = "どれも\tどれも\teach (every one)",
   [21406] = "どれも\tどれも\tevery",
   [21407] = "どれも\tどれも\tevery (all)",

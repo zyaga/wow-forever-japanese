@@ -36,6 +36,7 @@ WFJ.Data.add("english", {
   ["gossip:5f888d76370ca6e7"] = { text = "'hand=22 command=6 earth'=21 elf=16 his=8 incursion=5 initial=4 known=2 mighty=3 one=11 only=12 or=20 refer=23 stand=10 tongue=18 way=9 would=7" },
   ["gossip:5f8b4f6a315e111c"] = { text = "also=36 battle=16 before=4 but=2 evil=12 fallen=37 fell=33 infancy=9 power=13 prophecy=22 raged=21 so=39 soil=20 still=8 this=19 thought=40 time=1 unclear=29 unimaginable=11 vanquished=26 very=18 when=10 whether=27 world=6" },
   ["gossip:5f9414c15bc7e7f4"] = { text = "all=12 assure=33 bandages=7 but=15 collect=8 collecting=8 come=16 comes=16 donate=22 effort=10 hello=1 helping=39 here=3 i=2 linen=6 lives=28 need=34 save=29 soldiers=27 strengthen=20 test=13 this=9 time=25 us=11 use=31 war=4 will=21" },
+  ["gossip:5f959cc5a3970ef5"] = { text = "clear=12 down=7 here=5 hill=6 just=14 path=8 quick=2 right=4 worry=1" },
   ["gossip:5f994f4bb3ccfed2"] = { text = "but=1 keep=5 myself=3 think=2" },
   ["gossip:5fa4b114e4ffa541"] = { text = "already=2 ritual=1 underway=3" },
   ["gossip:5fa605ad2c7f7202"] = { text = "believe=1 destroyed=4 face=9 my=2 now=6 pack=3 wrath=8" },

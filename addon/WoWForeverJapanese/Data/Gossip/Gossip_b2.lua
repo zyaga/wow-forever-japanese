@@ -10,6 +10,7 @@ WFJ.Data.add("gossip", {
   ["b21585ebb764ad48"] = { "俺がお前に何を教えられるというんだ？Roxxikの方がずっとうまくやってくれる。奴はOrgrimmarにいる。さあ、行った行った！", "." },
   ["b21690e5c438d888"] = { "我は……永遠……", "." },
   ["b21db46ea478a3cc"] = { "お前のようなエルフが、こんな洞窟の中で何をしている？", "." },
+  ["b2249c92d4c3261f"] = { "ようこそ、旅人さん！私はBryanna Embreeze。Theramore Expeditionary Forceの主な補給係です。Theramore Expeditionary Forceでの評価が上がれば、Darkspear Islandsの中で使える品物を、さらにいくつか提供できますよ。", "." },
   ["b2276c81ee78e3ee"] = { "お待たせ！", "." },
   ["b227e05612c466a7"] = { "Elder Morndeepはどこにいる？", "." },
   ["b22bc7189e3b55ee"] = { "お前は愚か者だ、じきに命を落とすことになる。違うか？", "." },

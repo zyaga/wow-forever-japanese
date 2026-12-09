@@ -17,6 +17,7 @@ WFJ.Data.add("english", {
   ["gossip:e361f26e724ee82d"] = { text = "central=2 house=1 ring=3" },
   ["gossip:e36d0c502d80c677"] = { text = "kindly=2 thank=1" },
   ["gossip:e36d21b29336d08d"] = { text = "and=5 eh=4 love=3 morning=1 needing=7 smell=2 what=6" },
+  ["gossip:e37062634bc7e6a6"] = { text = "all=16 cave=8 come=14 dangerous=5 friend=17 greetings=1 i=12 long=4 may=11 peace=13 rest=10 road=3 shelter=9 this=7 traveler=2 who=15 wish=6" },
   ["gossip:e37228ddfe3918ac"] = { text = "look=3 ok=1 thing=2" },
   ["gossip:e372a5032ea22add"] = { text = "ah=1 believe=5 his=8 needing=4 profession=2 right=6 shop=9" },
   ["gossip:e3745974a749abc0"] = { text = "again=12 crystals=3 information=10 more=9 mysterious=4 need=11 pylons=5 secrets=6 thanks=2 time=8 unlock=7 visit=13 you=1" },

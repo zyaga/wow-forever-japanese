@@ -29,6 +29,7 @@ WFJ.Data.add("english", {
   ["gossip:ddc8bfb0c0c3beb1"] = { text = "aboard=5 arrived=3 bound=1 just=2" },
   ["gossip:ddceaa4afea9b1ea"] = { text = "adds=3 haze=2 sprouts=1" },
   ["gossip:ddd4983e2faf7796"] = { text = "exiles=3 hello=1 i=2" },
+  ["gossip:ddd60d0e9212a4ee"] = { text = "detected=4 ejection=3 emergency=1 flight=2" },
   ["gossip:dde4b97b977bfc65"] = { text = "die=8 friends=4 great=1 show=2 step=7 up=6 welcome=3" },
   ["gossip:ddeb4c2955e25171"] = { text = "ages=22 all=12 amaze=21 bringing=27 children=24 delight=25 excitement=26 expense=30 friend=2 greatest=3 greetings=1 mysterious=16 offer=10 right=8 show=4 spared=32 take=13 this=14 uncovered=18 vast=15 we=9 welcome=5 wonders=19 world=17" },
   ["gossip:ddf0467b62f3b682"] = { text = "begin=10 bidding=5 call=16 cohorts=4 continue=22 creatures=19 demonic=6 here=1 lowliest=18 means=13 prepared=11 start=20 study=9 summoning=7 then=3 there=21 you=15" },

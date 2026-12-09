@@ -37,6 +37,7 @@ WFJ.Data.add("english", {
   ["gossip:9eb1c58bf9618983"] = { text = "moment=1" },
   ["gossip:9eb3c99142f7e230"] = { text = "again=2 farewell=1 shall=5 speak=4" },
   ["gossip:9eb5202a9f4d8276"] = { text = "amalgamation=3 come=5 done=8 gazes=2 instructed=6 intently=1" },
+  ["gossip:9eb8550af55e82ff"] = { text = "best=6 come=4 i=1 learn=3 medicine=2 teach=7" },
   ["gossip:9ebbc7ac36008690"] = { text = "base=3 enough=2 meet=4" },
   ["gossip:9ebc72c6bc2b6791"] = { text = "fish=6 love=7 scraps=1 should=5 these=2 trick=4" },
   ["gossip:9ebdd7726a86e020"] = { text = "acts=17 and=21 bars=4 came=24 constantly=18 depravity=16 far=6 he=23 him=28 himself=26 horrifying=15 restraining=8 restraints=1 shackles=5 surrounded=14 things=9 this=2 undead=12 us=13 we=27 world=3" },

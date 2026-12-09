@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:22031047e11710e0"] = { text = "arms=4 come=2 my=3 night=5 take=6 time=1" },
   ["gossip:2205f04b042d088d"] = { text = "clearing=3 curse=1 detected=2" },
+  ["gossip:2206fd9b9b2a7260"] = { text = "deal=4 going=2 miserable=9 mortal=10 no=6 where=1 you=8" },
   ["gossip:220f936943e19a5e"] = { text = "done=1 indeed=4 rogue=3 young=2" },
   ["gossip:2213664152c6b268"] = { text = "train=2 you=1" },
   ["gossip:2213d6446a5f348a"] = { text = "oh=1" },
@@ -39,6 +40,7 @@ WFJ.Data.add("english", {
   ["gossip:22caaa705eca4eaa"] = { text = "chicken=8 death=7 mine=4 servant=2 silence=1 vengeance=3" },
   ["gossip:22d6f1a626f5c459"] = { text = "done=2 me=3 send=4 something=1" },
   ["gossip:22e176cf0c106888"] = { text = "get=2 rope=1" },
+  ["gossip:22e50fba1bc23bf3"] = { text = "boy=2 but=6 dreamed=5 joining=4 little=1 mind=8 since=3 this=7" },
   ["gossip:22e899d1750412b6"] = { text = "heard=6 hello=1 ladies=2 new=3 plague=4" },
   ["gossip:22e92603ceeba523"] = { text = "lost=1" },
   ["gossip:22eac5b1bebdcc1f"] = { text = "falls=1 reaches=3" },

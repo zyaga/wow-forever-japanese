@@ -788,7 +788,6 @@ WFJ.Data.add("gloss", {
   [99786] = "物語\tものがたり\ttales (stories)",
   [99787] = "物語\tものがたり\ttales (story)",
   [99788] = "物語る\tものがたる\tbelies (tells of)",
-  [99789] = "物語る\tものがたる\tdo the talking (tell)",
   [99790] = "物語る\tものがたる\tprovide a telling look (tells)",
   [99791] = "物語る\tものがたる\tshow (tell of)",
   [99792] = "物語る\tものがたる\tspeaks (to)",

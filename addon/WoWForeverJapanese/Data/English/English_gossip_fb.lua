@@ -46,6 +46,7 @@ WFJ.Data.add("english", {
   ["gossip:fbce3b462d3726bb"] = { text = "and=8 brew=3 celebrate=9 drink=6 filled=5 friend=7 kegs=1 strong=2" },
   ["gossip:fbd66ee318b84446"] = { text = "me=1 touch=2" },
   ["gossip:fbe92b7ebd9933a5"] = { text = "all=3 arrive=10 assembled=5 brave=16 collections=2 completed=4 days=11 done=15 foolish=17 gates=20 gong=23 our=1 outside=22 process=8 rest=9 right=21 rings=24 should=13 someone=18 start=26 take=12 that=14 transported=7" },
+  ["gossip:fbe9c4138c6fde6f"] = { text = "bares=3 teeth=2 you=1" },
   ["gossip:fbf11a330733f673"] = { text = "and=11 believe=10 done=18 forfeit=8 job=17 lives=2 medallion=5 mentioned=12 our=1 reward=21 stupid=4 sure=14" },
   ["gossip:fbf61df45afcd861"] = { text = "ceiling=5 comfortable=8 granite=4 head=1 just=7 over=2 shivers=13 stars=11 sturdy=3 without=6" },
   ["gossip:fbf8470fca705341"] = { text = "axes=2 blood=3 find=6 my=1 opening=5 strike=8 thirst=4 vengeance=7" },

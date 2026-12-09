@@ -703,7 +703,6 @@ WFJ.Data.add("gloss", {
   [44705] = "侮る\tあなどる\tformidable (not to be underestimated)",
   [44706] = "侮る\tあなどる\tis not to be trifled with",
   [44707] = "侮る\tあなどる\tis not to be underestimated",
-  [44708] = "侮る\tあなどる\tmust not be taken lightly",
   [44709] = "侮る\tあなどる\tnot to be trifled with",
   [44710] = "侮る\tあなどる\tshould not be underestimated",
   [44711] = "侮る\tあなどる\tto be reckoned with (not to be underrated)",

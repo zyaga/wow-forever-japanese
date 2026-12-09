@@ -41,6 +41,7 @@ WFJ.Data.add("english", {
   ["gossip:94ca7afefc057b0c"] = { text = "among=3 city=10 enemies=12 eyes=7 fair=9 find=4 forest=14 guards=2 her=5 keen=6 our=8 scanning=15" },
   ["gossip:94d095bc9713d85d"] = { text = "access=21 amongst=7 attained=8 becoming=26 beings=12 citadel=2 complete=40 elite=22 find=10 great=16 guardsmen=23 honor=17 how=41 inspection=39 it=18 item=14 its=35 know=43 legion=24 lesser=11 me=32 obtain=15 one=9 portion=3 proceed=42 properties=36 return=34 seal=38 step=28 such=29 this=1 upper=19 will=44 wretch=5" },
   ["gossip:94d7754acf5c16fc"] = { text = "animals=6 care=7 found=17 good=1 happy=13 local=5 ol'=2 outside=16 right=15 sure=12 take=8 taking=8 years=3" },
+  ["gossip:94de9caa721f001e"] = { text = "again=4 aid=14 any=16 dire=11 faces=6 friend=2 good=8 grateful=18 greetings=1 help=17 less=10 mountain=3 new=5 say=12 see=7 times=9 wish=13" },
   ["gossip:94e3112d2c85f4d6"] = { text = "balls=3 frogs=1 leather=2 sale=4" },
   ["gossip:94e5c305af97064e"] = { text = "alchemy=1 interested=3 training=2" },
   ["gossip:94ea497a80936448"] = { text = "open=2 soon=1 split=5 then=3 treasure=4" },

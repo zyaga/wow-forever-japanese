@@ -23,6 +23,7 @@ WFJ.Data.add("english", {
   ["gossip:cc6714e6229cdfd6"] = { text = "die=7 hope=1 land=5 soul=2 this=4 wither=6" },
   ["gossip:cc72a531f6edb265"] = { text = "ah=1 answer=5 ask=6 correct=10 i=7 lightly=2 name=4 uttered=3" },
   ["gossip:cc779bdac0bebdf8"] = { text = "crafting=14 even=18 her=16 mate=11 me=17 my=10 skill=4 steel=2 strength=9 strong=3 stronger=5 take=13 your=1" },
+  ["gossip:cc79fc381e01a318"] = { text = "blight=17 desert=2 die=4 exactly=6 ha=1 land=16 left=3 love=11 people=10 same=14 savages=5 this=15 told=8 you=13 your=9" },
   ["gossip:cc8444f693f1e339"] = { text = "below=1 secure=2" },
   ["gossip:cc9055aca1dc67e7"] = { text = "acolyte=5 and=1 fire=4 i=3 named=8 reborn=6 ultimately=2 when=7" },
   ["gossip:cc958e9d8d3e13e5"] = { text = "cauldron=1 needed=3" },

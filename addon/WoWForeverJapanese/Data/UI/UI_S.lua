@@ -1202,6 +1202,7 @@ WFJ.Data.add("ui", {
   ["SPELL_FAILED_CUSTOM_ERROR_6012"] = { "近くに栽培できる薬草がありません。", 0xd9784eef, "." },
   ["SPELL_FAILED_CUSTOM_ERROR_6013"] = { "有効なFire Totemがありません。", 0x635102ab, "." },
   ["SPELL_FAILED_CUSTOM_ERROR_6014"] = { "アイテムが足りません。", 0xc2474cc1, "." },
+  ["SPELL_FAILED_CUSTOM_ERROR_6017"] = { "パーティーかレイドグループにいる間はそれはできません。", 0x7a82a24c, "." },
   ["SPELL_FAILED_CUSTOM_ERROR_602"] = { "Research Reports: Ancient Shrinesの知識が必要です", 0x761e608c, "." },
   ["SPELL_FAILED_CUSTOM_ERROR_603"] = { "執事のコンパニオンがいません。", 0x058aec57, "." },
   ["SPELL_FAILED_CUSTOM_ERROR_604"] = { "執事のコンパニオンはすでに変身しています。", 0x1ded6ea0, "." },

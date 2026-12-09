@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("gossip", {
   ["fc0512bc6654c09f"] = { "Ilifar、主人が呼んでいるぞ！", "." },
+  ["fc06730197224bcb"] = { "お前を許す。", "." },
   ["fc094251053c2cff"] = { "知識は、それを使う意志を持つ者にとって道具であり、武器でもある。", "." },
   ["fc0a633df460d182"] = { "ギルドを作るつもりかい？なら幸運を祈るよ！\n\nStormwind Vistor's CenterにいるAldwin Laughlinに話しかけな。Valley of Heroesから入ってすぐのTrade Districtにあるよ。", "." },
   ["fc0b9e03154e3f94"] = { "星々が私に語りかけてくるのです。夜に待ち受ける恐怖をささやいてくるのです。", "." },

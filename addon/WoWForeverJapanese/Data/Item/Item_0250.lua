@@ -89,7 +89,7 @@ WFJ.Data.add("item", {
   [250387] = { "Elixir of the Grizzlyの作り方を習得します。", 0x7909a84a, "u", 0 },
   [250388] = { "Elixir of Lesser Intellectの作り方を習得します。", 0xb12f9adc, "u", 0 },
   [250389] = { "Elixir of Intellectの作り方を習得します。", 0xf44def18, "u", 0 },
-  [250500] = { "装備時: Defense +$N1（+$N2% Crit Avoid、Block Chance、Avoid）。", 0xd639cf02, "u", 2 },
+  [250500] = { "装備時: Defense +$N1（+$N2% Crit Avoid、Block Chance、Avoid）。", 0xd639cf02, "u", 1 },
   [250524] = { "装備時: Defense +$N1（+$N2% Crit Avoid、Avoid）。", 0x68fade15, "u", 2 },
   [250725] = { "危険物であり慎重な輸送が必要だと明記された船荷証券が添付されています。中身についてのメモには、受取人が適切に保管しなければ中身はまもなく駄目になると書かれています。", 0xbaae002a, "u", 0 },
   [250744] = { "使えそうな焚きつけをひとつかみ、ねじってまとめたものです。", 0x2287c3e1, "u", 0 },

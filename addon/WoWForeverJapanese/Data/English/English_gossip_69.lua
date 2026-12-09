@@ -18,6 +18,7 @@ WFJ.Data.add("english", {
   ["gossip:696629bf605985ec"] = { text = "accomplish=10 apron=6 aye=1 grab=8 hammer=7 see=11 smithing=2 teach=4 two=3 what=9" },
   ["gossip:69672f6a77b63174"] = { text = "now=5 results=2 show=3 showed=3 time=1" },
   ["gossip:696c6d86da66e0a2"] = { text = "patience=1 thanks=2" },
+  ["gossip:696d4a858abe3425"] = { text = "beauty=25 burns=19 but=11 changes=13 daily=14 effort=15 gradual=12 growth=22 heal=18 impossible=8 like=7 magnificent=24 may=10 removal=4 return=27 scarred=16 see=23 seem=9 so=1 stemmed=5 strength=26 thick=2 tide=6 venom=3 what=17 where=20 will=28" },
   ["gossip:6976b2e0c188aeb2"] = { text = "leave=1 mood=3 very=2" },
   ["gossip:697e240ca191d9ef"] = { text = "expectantly=1 looks=3 you=2" },
   ["gossip:698295947b029da5"] = { text = "assist=8 battle=6 business=4 family=2 greetings=1 undead=5 what=3" },

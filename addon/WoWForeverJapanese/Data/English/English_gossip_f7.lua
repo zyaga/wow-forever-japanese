@@ -32,6 +32,8 @@ WFJ.Data.add("english", {
   ["gossip:f775e33ae623fec9"] = { text = "attention=2 turns=3 you=1" },
   ["gossip:f77b3724e9f0a5d3"] = { text = "biting=5 fish=3 gee=1 go=6 here=2 luck=7" },
   ["gossip:f77f1596b7a8412a"] = { text = "hiccup=4 should=3" },
+  ["gossip:f77fa1c82f951330"] = { text = "drinking=4 first=6 good=3 ha=1 house=8 tonight=2" },
+  ["gossip:f7845d181b031f0c"] = { text = "amazing=12 anvil=7 anyone=19 but=21 can't=5 exactly=22 go=17 goblin=15 gonna=25 hammer=6 heard=28 i=14 last=27 name=26 now=13 operating=31 say=4 shop=30 suggested=18 teach=16 tellin=20 that=23 things=9 truly=11 work=2 yer=1" },
   ["gossip:f785c2d94840977d"] = { text = "able=10 agent=6 all=35 cauldrons=1 doing=32 environment=7 handling=37 how=31 i=36 into=8 introduce=9 medicine=14 needed=20 overall=29 own=13 plague=25 reagents=22 regarding=23 reports=34 taste=15 this=27 turning=26 use=19 we=4" },
   ["gossip:f786ac6d6467c128"] = { text = "ah=1 appreciate=6 came=5 time=4" },
   ["gossip:f7887b878f594b64"] = { text = "attack=2 currently=1" },

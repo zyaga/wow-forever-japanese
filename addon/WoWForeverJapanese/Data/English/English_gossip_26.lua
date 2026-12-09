@@ -41,6 +41,7 @@ WFJ.Data.add("english", {
   ["gossip:26ba31492039da7e"] = { text = "against=7 dire=3 inform=2 our=5 prepare=8 threat=4 town=6 watcher=1" },
   ["gossip:26bda30ddc190222"] = { text = "break=9 get=4 here=3 keep=7 okay=1 quick=2" },
   ["gossip:26bde686b21b60c3"] = { text = "your=1" },
+  ["gossip:26cc78919c54f5d0"] = { text = "prizes=1 show=2" },
   ["gossip:26cd2f8854be0afb"] = { text = "assistant=3 camp=1 follow=2 payment=5 speak=4" },
   ["gossip:26ce8e1581f800f5"] = { text = "all=39 another=30 awaited=23 bad=9 cursed=20 decision=10 detail=25 detailed=25 fault=38 horrible=12 horrors=24 i=3 lands=21 maybe=18 my=37 now=2 one=8 only=5 orders=16 outcomes=13 redirect=32 regret=1 resulting=14 several=11 that=4 those=15 ultimately=36 us=22 waited=17" },
   ["gossip:26d197178c22ada1"] = { text = "our=1 stand=3 way=2" },

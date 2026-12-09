@@ -20,6 +20,7 @@ WFJ.Data.add("english", {
   ["gossip:105d37cd38ecf9f9"] = { text = "dog=6 interlopers=1 invaders=2 miserable=5 stolen=3" },
   ["gossip:105d550e2012702f"] = { text = "left=2" },
   ["gossip:105f3b2889222d71"] = { text = "arms=1 laddies=3" },
+  ["gossip:105fd21b464dffaa"] = { text = "bore=3 eyes=1 grin=10 oily=9 over=8 plastered=11 sharp=6 teeth=7 you=2" },
   ["gossip:1066493e7224ec63"] = { text = "armaments=3 arms=2 but=8 crafting=9 empowered=22 exalted=19 exchange=18 gathered=16 knowledge=6 lack=14 make=4 manpower=13 materials=11 obtain=12 offer=25 possesses=7 recipes=20 required=5 sacred=1 your=24" },
   ["gossip:106b63ee1260a596"] = { text = "completely=9 destroy=11 dimensional=14 engineer=30 explosion=7 first=34 goblin=29 here=18 implode=21 machine=19 make=40 massive=6 need=42 never=38 particles=13 real=37 recipe=43 rip=15 send=17 survival=32 theory=1 those=12 through=16 try=41 wherever=4 work=26 you=3" },
   ["gossip:106d20370cff8ab6"] = { text = "before=6 begin=5 career=4 chance=12 consumed=15 knowledge=14 last=11 new=3 now=10 otherwise=13 step=7 weaponsmith=1" },

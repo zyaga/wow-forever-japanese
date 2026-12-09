@@ -24,6 +24,7 @@ WFJ.Data.add("english", {
   ["gossip:fa66496542f847fe"] = { text = "dreams=1" },
   ["gossip:fa67522c3f7ccc01"] = { text = "beacon=15 bring=2 days=7 follow=21 fools=10 i=12 lighting=16 merely=13 no=11 servants=19 true=18 wards=1" },
   ["gossip:fa6ee2b2b8b93afb"] = { text = "bridge=4 other=3 panting=2 runs=7 workers=5" },
+  ["gossip:fa6f73ae5ead31fb"] = { text = "aroma=7 hisses=4 itself=8 pungent=6 retreat=5 skunk=1 whips=9" },
   ["gossip:fa708549b595ec43"] = { text = "hey=1" },
   ["gossip:fa722cfa8b32e5fe"] = { text = "now=5 take=8 thank=1" },
   ["gossip:fa7470b7748fc6a3"] = { text = "creatures=1 good=3 look=7 may=10 other=6 place=8 places=8 start=2" },

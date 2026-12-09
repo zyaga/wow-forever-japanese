@@ -667,7 +667,6 @@ WFJ.Data.add("gloss", {
   [52671] = "動く\tうごく\tworking (moving)",
   [52672] = "動く\tうごく\tworking too well (move too much)",
   [52673] = "動く\tうごく\tworks",
-  [52674] = "動く\tうごく\tworks (moves)",
   [52675] = "動けなくする\tうごけなくする\timmobilize",
   [52676] = "動じる\tどうじる\tunshakable (unmoved)",
   [52677] = "動乱\tどうらん\tunrest",

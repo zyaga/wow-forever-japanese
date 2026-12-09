@@ -143,7 +143,6 @@ WFJ.Data.add("gloss", {
   [157140] = "コズミックパワー\tコズミックパワー\tCOSMIC power",
   [157141] = "コンドル\tコンドル\tcondor",
   [157142] = "コンパニオンペット\tコンパニオンペット\tcompanion pet",
-  [157143] = "コンボポイント\tコンボポイント\tCombo Points",
   [157144] = "コンボポイント\tコンボポイント\tcombo point",
   [157145] = "コードバースト\tコードバースト\tcodebursts",
   [157146] = "ゴシップ\tゴシップ\tgossip",

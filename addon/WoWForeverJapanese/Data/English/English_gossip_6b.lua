@@ -16,6 +16,7 @@ WFJ.Data.add("english", {
   ["gossip:6b3b489ac46a5b11"] = { text = "alive=29 assume=36 captured=7 cruelest=51 cruelty=38 elite=9 events=41 executed=12 extract=35 forever=45 guardsmen=10 halls=21 i=20 jailor=52 life=32 maybe=48 me=14 mind=43 my=8 oh=3 or=37 pitiful=31 play=46 princess=16 prison=25 ram=17 ransom=34 regret=49 so=5 spared=15 spot=11 still=28 taken=22 then=23 they=13 this=24 took=19 transferred=26 transpired=40 way=18 we=6 where=1 yes=4" },
   ["gossip:6b3f41007334484a"] = { text = "correctly=10 execute=11 give=14 i=1 me=7 practice=8 presenting=4 proper=12 response=13 see=3 unsure=6" },
   ["gossip:6b436d0db608002e"] = { text = "always=3 among=36 army=7 cannot=32 certainly=28 dense=30 destroying=19 follower=22 greater=9 growing=6 live=18 living=18 method=5 or=23 plague=15 plot=39 single=24 society=12 that=29 their=4 they=34 this=2 thousands=17 trooper=27 undead=26 unleash=16 value=10 way=13 work=38 you=35 zealous=20" },
+  ["gossip:6b43e018cfb573fb"] = { text = "approach=12 eyes=17 fading=9 following=21 glassy=15 lying=3 motionless=2 movement=20 shifts=14 simply=8 slightly=13 transparent=4 weakly=18 you=11 your=19" },
   ["gossip:6b49428429d922b6"] = { text = "all=7 amazing=1 beneath=15 children=3 city=4 enter=5 eyes=14 greatest=11 heroes=12 isn't=2 lands=9 our=8 walk=16 watchful=13 who=6" },
   ["gossip:6b4c08a713a52578"] = { text = "activity=1 even=2 hijacked=5 shipments=3 some=4" },
   ["gossip:6b537311e1c28f5b"] = { text = "feast=4 shall=5 soul=3 undead=1 your=2" },
@@ -42,6 +43,7 @@ WFJ.Data.add("english", {
   ["gossip:6be23911b2ba6cbc"] = { text = "follow=4 okay=1 think=3" },
   ["gossip:6be805af38b0c954"] = { text = "course=1 lessons=5 other=4 ready=2" },
   ["gossip:6be87f89184fa502"] = { text = "died=2 said=8 saying=4 who=5 why=1" },
+  ["gossip:6bee3c1e9b5a0eca"] = { text = "although=8 dead=7 little=3 precious=2 years=5" },
   ["gossip:6bf31262ea0d9072"] = { text = "death=1 i=4 ride=3 wings=2" },
   ["gossip:6bf71d6d54579210"] = { text = "ahh=2 doing=7 find=1 what=4" },
 })

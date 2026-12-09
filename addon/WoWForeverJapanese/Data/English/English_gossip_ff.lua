@@ -25,6 +25,7 @@ WFJ.Data.add("english", {
   ["gossip:ff6a401012a6ffb0"] = { text = "best=19 daughters=7 great=11 guide=21 husband=5 learning=18 lives=9 she=4 skill=13 smiths=12 spirits=15 tell=22 there=3 travel=1 with=8 your=17" },
   ["gossip:ff750d46edfaf12e"] = { text = "accomplish=4 armies=11 destroy=14 fool=6 make=16 now=8 preparations=15 think=5 this=1 what=3 world=13 your=12" },
   ["gossip:ff75192fa6cb694c"] = { text = "wish=1" },
+  ["gossip:ff77190cb5ebe78a"] = { text = "help=4 please=3 there=1 you=2" },
   ["gossip:ff7aa25cb4fe9951"] = { text = "alliance=10 amongst=2 comes=8 earned=4 enhance=15 friendship=9 honor=3 its=13 power=14 reward=7 talisman=11 trolls=1" },
   ["gossip:ff8028befb6c97aa"] = { text = "ages=23 allow=9 breeding=5 care=8 companion=24 consider=19 friend=25 get=31 here=29 horse=12 horses=12 mount=17 please=16 plenty=7 privilege=14 quality=3 short=27 showing=13 steed=30 take=21 techniques=6 these=11 time=20 today=28 years=1 yourself=26" },
   ["gossip:ff80585c5d35df29"] = { text = "defilers=1" },

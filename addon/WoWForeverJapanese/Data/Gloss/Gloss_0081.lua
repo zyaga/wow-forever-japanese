@@ -568,7 +568,6 @@ WFJ.Data.add("gloss", {
   [81566] = "持ってくる\tもってくる\tif (you) return (bring)",
   [81567] = "持ってくる\tもってくる\tif (you) return them to me",
   [81568] = "持ってくる\tもってくる\tif we can bring",
-  [81569] = "持ってくる\tもってくる\tif you are not (able to bring)",
   [81570] = "持ってくる\tもってくる\tif you bring",
   [81571] = "持ってくる\tもってくる\tif you bring (it)",
   [81572] = "持ってくる\tもってくる\tif you bring (it) to me",

@@ -17,6 +17,7 @@ WFJ.Data.add("english", {
   ["gossip:ed490a0f49f08415"] = { text = "bigger=2 grabbed=4 sword=3" },
   ["gossip:ed4ee7161729096e"] = { text = "where=1" },
   ["gossip:ed4f4897f4f0c4d7"] = { text = "swarm=1 unleashes=2" },
+  ["gossip:ed5263112d150318"] = { text = "citizens=5 disturbance=1 if=4 know=8 only=3 severity=2 this=6" },
   ["gossip:ed58269db02e94f7"] = { text = "accept=45 acting=31 anchor=6 asked=17 compensation=13 demise=4 enough=34 exceeded=21 far=20 fetters=8 fragile=7 friend=27 gift=42 have=25 know=38 my=43 notion=14 please=39 preserve=29 realm=5 restore=9 reward=12 savor=2 should=10 simple=41 thanks=35 this=1 truly=23 victory=3 when=16 worth=24 you=11" },
   ["gossip:ed5a39dc2a4507aa"] = { text = "all=9 collections=8 completed=10 finish=14 hail=1 know=2 may=3 necessary=7 now=11 role=6 ship=15 theirs=13 upcoming=4 war=5" },
   ["gossip:ed6473e968fc1d24"] = { text = "actions=2 tolerated=4 your=1" },

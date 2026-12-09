@@ -49,6 +49,7 @@ WFJ.Data.add("english", {
   ["gossip:60be05b0bcfec47b"] = { text = "idiot=5 last=1 my=6 threw=3 turn=7 you=2" },
   ["gossip:60c0e3cfbbac6829"] = { text = "bond=6 going=2 our=5 pride=3 sake=4 shatter=7 where=1" },
   ["gossip:60c341a2a290288e"] = { text = "business=7 came=6 east=5 friend=2 hey=1 looking=8 my=3" },
+  ["gossip:60d25f535cd4b17b"] = { text = "battle=27 behind=1 bleeding=42 blocked=34 chokepoint=13 commanders=2 crested=19 dark=26 forces=7 good=38 granting=11 line=8 massive=16 memories=39 mind=32 mountain=17 my=31 narrow=12 only=40 our=6 over=18 path=10 pauses=23 presence=29 prolonged=21 retreat=3 rotate=9 signaled=4 soul=41 still=30 there=24 time=22 veteran=20 years=37 yet=25 younger=36" },
   ["gossip:60da97c780585802"] = { text = "calm=2 our=3 people=1 position=4" },
   ["gossip:60def8a7b388810a"] = { text = "battling=2 where=1" },
   ["gossip:60e3c3a074c13777"] = { text = "capture=8 eternal=4 flame=5 it=7 right=2 thrust=6 time=1 torch=3" },

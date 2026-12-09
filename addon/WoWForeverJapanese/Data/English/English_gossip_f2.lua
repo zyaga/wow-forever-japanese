@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:f204c3e3dd6f0f9f"] = { text = "find=5 knowledge=1 salvation=4 through=2 we=3" },
   ["gossip:f20694ae5193d82f"] = { text = "nope=1 teach=3 think=9 though=6" },
+  ["gossip:f206969d9c6f8128"] = { text = "another=3 copy=1 lost=2" },
   ["gossip:f20c6bf3f69ba5c2"] = { text = "alone=5 and=25 awaits=3 beast=9 choice=2 claims=40 countryside=6 death=21 defeated=10 destitute=27 ear=12 family=30 gain=52 its=11 kill=38 kind=26 knight=35 know=34 later=16 learn=42 liege=18 lying=54 meager=28 means=29 money=45 need=46 next=1 offered=23 ravaging=7 reward=22 support=31 terrible=8 trophy=13 trying=32 you=4 your=17 yourself=44" },
   ["gossip:f20f51cff967419e"] = { text = "go=2 kill=4 next=1 when=3" },
   ["gossip:f214ae08700ba59c"] = { text = "bad=36 become=15 body=29 can=54 control=32 died=20 draining=30 drones=24 employees=13 face=39 fallen=7 feel=33 himself=38 i=5 information=52 instantly=22 lifeforce=27 listen=42 mindless=23 my=28 myself=31 near=10 other=12 plagues=4 position=44 power=45 sensitive=51 slaps=40 some=50 something=3 taking=35 this=1 tower=2 urges=34 week=17 work=11 yet=41" },
@@ -12,6 +13,7 @@ WFJ.Data.add("english", {
   ["gossip:f239d1653c12f341"] = { text = "blaze=7 dawn=5 fireworks=2 long=1 show=3 sky=6" },
   ["gossip:f23b297fc40942a9"] = { text = "hear=2" },
   ["gossip:f2446035bbcd7948"] = { text = "how=3 unaware=1" },
+  ["gossip:f24ae5052e27211d"] = { text = "expect=5 however=6 life=7 my=9 such=2 understand=4 value=8 way=10 weakling=3 yourself=1" },
   ["gossip:f24d84dfa56071e9"] = { text = "collection=2 gift=1 it=4 make=3" },
   ["gossip:f24df3268ade72d7"] = { text = "greetings=1 trainer=4 warlock=3" },
   ["gossip:f253e6280e634fe6"] = { text = "rubble=2 search=3 this=1" },
@@ -25,6 +27,7 @@ WFJ.Data.add("english", {
   ["gossip:f29526498b7ad9ae"] = { text = "hangs=7 heard=8 her=9 learn=12 rogue=1 shady=5 talk=10 those=4 types=6 want=13 well=3" },
   ["gossip:f29d5f0ce16f53be"] = { text = "and=5 crisis=2 current=1 enlightened=6 find=8 pragmatic=4 solution=7" },
   ["gossip:f2a025fb09f27ec5"] = { text = "information=1 thanks=2" },
+  ["gossip:f2a78b8431d24341"] = { text = "no=1 way=2" },
   ["gossip:f2aabbc879eca6c2"] = { text = "get=2 this=1" },
   ["gossip:f2ac2e7a2e998721"] = { text = "but=1" },
   ["gossip:f2b1a9bed317c67d"] = { text = "check=6 deserter=1 hermit=8 living=10 luck=2 mountains=4 mysterious=7 numerous=13 rumors=12 southeast=3 there=9 thoroughly=5" },

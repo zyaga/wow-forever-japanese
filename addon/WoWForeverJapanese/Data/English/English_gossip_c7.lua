@@ -36,6 +36,7 @@ WFJ.Data.add("english", {
   ["gossip:c7c971d34065dafb"] = { text = "box=2 easy=3 open=4 this=1" },
   ["gossip:c7d3d2fb50189833"] = { text = "go=10 hear=14 i=2 learn=7 limit=4 more=6 pretty=12 reached=5 see=9 sorry=1 talented=13 teach=3" },
   ["gossip:c7d5b60846fddf14"] = { text = "give=6 good=4 home=5 kitten=3 my=2 someone=1" },
+  ["gossip:c7d6f2d8adef53c9"] = { text = "ago=42 but=53 clear=40 cobwebs=38 countless=47 damage=51 dusty=36 endlessly=25 entire=21 existence=20 forces=56 gives=14 gradually=39 haunting=24 hills=23 history=31 if=54 lives=48 memory=37 misery=60 more=58 mortal=1 mountain=44 my=19 myself=10 occurred=61 our=55 own=8 presence=11 quantified=52 raging=45 recognize=9 reform=12 shambling=26 still=7 thank=3 these=22 think=62 this=34 took=49 tracing=32 undeath=17 victorious=57 vitality=6 war=46 what=59 will=13 with=29 within=5 years=15 you=4" },
   ["gossip:c7d7442731d0684d"] = { text = "bound=14 carefully=20 certainly=11 control=15 deciding=6 disappoint=12 done=1 newly=13 no=19 observe=21 performance=10 qualms=18 right=7 see=8 showing=17 train=5 way=16 you=4 your=9" },
   ["gossip:c7d96d2cc269fbd9"] = { text = "but=4 cheap=5 offer=3 training=2 yes=1" },
   ["gossip:c7db5bcc03d062cc"] = { text = "coast=1 company=5 goblins=3 with=4" },

@@ -23,6 +23,7 @@ WFJ.Data.add("english", {
   ["gossip:037f14884e19ee4d"] = { text = "dust=2 need=5 race=7 reason=3 there=6 you=1" },
   ["gossip:038bccd447dce093"] = { text = "dolly=2 gimme=3 my=1" },
   ["gossip:03a4ea8cdbea3c0d"] = { text = "camp=10 east=7 head=8 intersection=6 road=4 southeast=2 take=5 then=1" },
+  ["gossip:03b2897e99f5bf99"] = { text = "got=3 supplies=1 yet=2" },
   ["gossip:03b4a56b97dde717"] = { text = "feel=2 one=3 this=1" },
   ["gossip:03bb806efe6e0296"] = { text = "'go=10 booming=5 creaks=2 heard=7 lockbox=1 loud=4 make=8 open=3 search=11 shadows=12 voice=6 words=9" },
   ["gossip:03c76f322c18817a"] = { text = "that=1" },

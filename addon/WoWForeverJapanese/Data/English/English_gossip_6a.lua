@@ -14,6 +14,7 @@ WFJ.Data.add("english", {
   ["gossip:6a2bd00f5b6cd86b"] = { text = "anywhere=13 business=32 certainly=23 considered=4 course=25 disposed=10 earn=31 enemies=19 enemy=19 exalted=3 finest=18 horses=7 individual=5 least=2 not=29 saying=28 sell=8 sorry=1 steeds=12 these=11 trust=30" },
   ["gossip:6a3a717bf51a87bf"] = { text = "ahhh=1 gryphons=7 he=3 looking=2 ramparts=9 side=4" },
   ["gossip:6a3a78badaec92f7"] = { text = "ask=26 come=16 directions=25 elevators=13 find=7 follow=12 here=2 north=9 one=4 out=10 path=11 rise=20 take=19 teaches=3 there=23 top=21 trainer=6 unfortunately=1 up=22 village=8" },
+  ["gossip:6a521e3c821a7e2c"] = { text = "against=7 dangerous=4 demons=5 die=13 everything=11 here=9 little=1 mountain=3 one=2 otherwise=8 undead=6" },
   ["gossip:6a5a6a771d66177d"] = { text = "arrive=16 begins=28 brave=18 day=14 done=1 everything=6 final=10 gates=21 gathering=7 goods=11 hero=19 lad=2 need=3 now=8 open=22 right=9 ring=20 taken=12 think=4 those=23 war=27 when=26 within=15" },
   ["gossip:6a5aac8497250bcc"] = { text = "curse=1 ends=2" },
   ["gossip:6a5c3b9a45edb23d"] = { text = "amount=13 attacked=1 blade=22 die=8 doing=15 ferocity=5 forge=23 gathered=34 get=30 good=18 his=4 i=12 known=2 list=28 materials=27 need=26 prepared=31 put=19 research=14 return=37 started=39 stubborn=7 think=24 trick=17 well=10 what=33 will=21" },

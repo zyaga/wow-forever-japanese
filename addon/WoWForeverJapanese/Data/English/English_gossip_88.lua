@@ -11,6 +11,7 @@ WFJ.Data.add("english", {
   ["gossip:884f59941665e810"] = { text = "find=5 home=3 priests=2 there=4 will=6" },
   ["gossip:8854d4ffcb4004c2"] = { text = "again=12 ah=4 fear=1 job=2 just=8 lose=13 presto=10 see=3 summon=9 yes=5" },
   ["gossip:885a0b3f04191312"] = { text = "all=6 attempt=32 born=23 brooding=24 creatures=7 empowered=19 eternal=1 ether=22 fauna=18 grasp=29 home=16 land=3 magic=11 magical=21 mother=9 multitude=17 nurturing=8 once=27 permeated=13 reach=26 starlight=2 sunder=31 this=20 through=25 unmerciful=28 world=15" },
+  ["gossip:885fab4ee9a9886c"] = { text = "adopt=33 air=5 another=3 approach=2 aura=10 cat=21 comes=12 cunning=22 eyes=29 ferocity=23 focus=44 gesture=7 him=11 invisible=6 its=49 learn=52 meet=17 nature=32 needed=34 now=24 power=9 present=20 sense=27 sent=18 slightly=14 smiles=15 speed=36 spirit=50 stealth=35 this=31 true=46 understand=38 upon=51 when=19 within=26 you=1 your=42" },
   ["gossip:88748bdff3f868bf"] = { text = "again=3 hey=1 make=2 teach=4" },
   ["gossip:8877958c70865bce"] = { text = "must=2 prevail=3" },
   ["gossip:8879c34c31f71c53"] = { text = "hope=4 it=2 only=3 sanctuary=1" },

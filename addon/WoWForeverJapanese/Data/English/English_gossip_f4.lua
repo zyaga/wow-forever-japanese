@@ -47,6 +47,7 @@ WFJ.Data.add("english", {
   ["gossip:f4b60bc2251fc324"] = { text = "days=2 those=1" },
   ["gossip:f4bd742dc779eb1d"] = { text = "fact=6 grievance=2 nothing=3 our=1 reiterated=9 threat=8" },
   ["gossip:f4c773fa3bf82d19"] = { text = "behemoth=6 blade=2 bone=8 both=15 changes=18 cleaving=11 crazy=14 finesse=3 handed=5 handy=21 shattering=9 short=1 situation=17 teach=12 when=19" },
+  ["gossip:f4d8d80253d3ae09"] = { text = "revenge=3 wait=1" },
   ["gossip:f4dbd18078d3c85a"] = { text = "accustomed=18 admit=3 both=39 chargers=19 choice=55 companion=42 comparison=20 descendants=40 examine=50 find=47 finest=32 greetings=1 here=14 historical=34 horses=29 if=13 journeys=41 land=31 liking=24 local=37 looking=12 may=22 me=56 mount=11 one=6 order=5 our=25 ours=28 paladin=2 pale=21 place=15 regardless=23 see=9 stables=8 steadfast=44 steeds=26 stock=35 surprised=10 though=16 you=17 your=4" },
   ["gossip:f4e0a50c9161178b"] = { text = "you=1 yourself=2" },
   ["gossip:f4eb71c5b6bb2692"] = { text = "little=2 nothing=5" },

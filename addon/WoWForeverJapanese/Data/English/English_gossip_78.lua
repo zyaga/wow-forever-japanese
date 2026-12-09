@@ -44,6 +44,7 @@ WFJ.Data.add("english", {
   ["gossip:78badfc416ca537c"] = { text = "earned=8 higher=3 instructor=4 my=11 pal=12 privilege=7 see=13 there=9 training=5 you=1" },
   ["gossip:78bb0662bf44689e"] = { text = "training=1" },
   ["gossip:78bc90d0706cf79f"] = { text = "buy=28 cloth=3 dire=7 donating=20 earning=25 even=6 exiles=1 extra=12 gnomes=22 guess=33 help=11 money=27 our=16 point=35 replenish=18 reserves=4 respect=23 running=5 stocks=17 straits=8 that=26 trust=24 well=30 you=10" },
+  ["gossip:78bcd985131fa403"] = { text = "barbershop=2 entrance=3 just=4 looking=8 northwest=5 sharp=7 time=6 worry=1" },
   ["gossip:78c1898eab5ab4c2"] = { text = "advisors=17 any=9 his=16 power=7 safe=1 say=14 skill=5 successful=2 threat=10 weapon=4 your=3" },
   ["gossip:78c254176eeefc9f"] = { text = "assault=10 before=12 boots=4 go=15 here=2 lead=5 make=11 needs=14 orders=7 them=13 why=1 you=8" },
   ["gossip:78c26d654b23318f"] = { text = "me=1 something=2" },

@@ -14,6 +14,7 @@ WFJ.Data.add("english", {
   ["gossip:7b3746a6fa1054a0"] = { text = "go=2 ok=1" },
   ["gossip:7b37489608f5c27a"] = { text = "banter=8 growth=3 guiding=5 little=12 make=2 me=7 observing=4 quick=1 time=10 waste=9" },
   ["gossip:7b37b76d848b7700"] = { text = "busy=1 buy=14 day=6 here=7 i=5 mean=4 something=13 stand=8 talk=15 that=2 think=12 thumbs=10" },
+  ["gossip:7b3956b6b1d6c110"] = { text = "aging=1 detailed=3 finely=2 leather=5 rests=9 scabbard=6 stone=7" },
   ["gossip:7b3ea0b1ce0be3e9"] = { text = "so=1 what=2" },
   ["gossip:7b4404a499e7d14c"] = { text = "deal=4 get=14 getting=14 i=10 if=6 smart=8 take=5 think=21 this=3 thought=1 want=11 yes=2 you=7" },
   ["gossip:7b4b7418fe6a8683"] = { text = "haha=1 perfect=2" },

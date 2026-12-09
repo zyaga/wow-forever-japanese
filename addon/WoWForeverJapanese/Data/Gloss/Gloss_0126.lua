@@ -786,7 +786,6 @@ WFJ.Data.add("gloss", {
   [126788] = "躍る\tおどる\tgiddy (胸が躍る: heart leaps)",
   [126789] = "躍起\tやっき\ttrying hard (desperate)",
   [126790] = "躍起になる\tやっきになる\tare actively trying (are desperate)",
-  [126791] = "躍起になる\tやっきになる\tfeverishly",
   [126792] = "躍起になる\tやっきになる\thell-bent on",
   [126793] = "躍起になる\tやっきになる\tjealously (desperately)",
   [126794] = "躍起になる\tやっきになる\tspends his days trying (is eager)",

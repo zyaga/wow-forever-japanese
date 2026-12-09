@@ -54,6 +54,7 @@ WFJ.Data.add("english", {
   ["gossip:01ea16447d200bad"] = { text = "answer=6 chain=3 first=2 question=5 this=1" },
   ["gossip:01f28add3e87df12"] = { text = "anyway=15 blind=13 chap=9 completely=11 got=16 long=10 ol'=8 say=6 see=18 sent=1 so=4 what=17 why=3" },
   ["gossip:01f4642bba22812b"] = { text = "dragon=4 fight=5 friend=2 give=6 guard=1" },
+  ["gossip:01f79d47494347ef"] = { text = "another=10 drops=13 eh=1 foxhole=6 head=7 help=18 here=16 like=14 made=17 minute=3 rest=4 stick=8 sure=2 this=5 time=9 traveler=12 you=15" },
   ["gossip:01f847b8f88257d1"] = { text = "above=45 alone=42 calls=52 captain=19 centuries=20 claim=33 communion=48 cult=51 he=23 high=44 him=4 i=14 knew=31 left=26 living=13 man=39 most=40 nearly=21 now=50 only=15 or=43 our=1 people=2 place=53 reserved=36 served=22 spent=49 spires=46 spirits=47 still=29 that=27 time=28 us=24 words=6" },
   ["gossip:01f9cd5ff93bab79"] = { text = "all=40 anymore=11 creepy=16 elf=17 here=55 him=20 how=50 learn=45 left=12 like=13 look=22 magic=31 mark=25 maybe=14 old=26 older=33 one=41 power=48 ruin=18 rule=58 say=21 see=8 take=56 that=9 they=34 thing=42 think=10 this=5 timey=30 true=3 we=39 well=19 wow=1 you=2" },
   ["gossip:01f9f81177c47ed5"] = { text = "just=1 warmed=3" },

@@ -50,4 +50,5 @@ WFJ.Data.add("english", {
   ["gossip:4dec125cbdbcef82"] = { text = "kill=5 siege=1 this=4" },
   ["gossip:4df269e7ade06f40"] = { text = "addition=6 blow=14 giants=7 his=21 killed=16 know=1 might=2 overheard=12 see=27 should=28 shouted=17 side=19 skilled=3 store=22 stories=11 tailor=4 tale=25 tell=26 us=10 visit=23" },
   ["gossip:4df6683b3161627b"] = { text = "hands=5 object=4 small=3 words=2" },
+  ["gossip:4dfa06748c6e7771"] = { text = "eliminating=10 ground=1 headway=12 hold=2 lost=5 make=13 many=3 perhaps=14 presence=9 their=8 this=7" },
 })

@@ -14,6 +14,7 @@ WFJ.Data.add("english", {
   ["gossip:f340237288b241dc"] = { text = "only=3 purity=4" },
   ["gossip:f347900e11b680f6"] = { text = "die=5 evil=2 go=1 stirs=3 well=4" },
   ["gossip:f3562d70eb0ed868"] = { text = "bottles=1 but=3 clean=5 dusty=2 goes=7 liquor=4" },
+  ["gossip:f35850758f814805"] = { text = "clan=1 demons=6 honored=3 not=9 remains=2 should=4 upon=7" },
   ["gossip:f35f6830f95fea32"] = { text = "fully=2 still=1 understand=3" },
   ["gossip:f36189401f11ad95"] = { text = "continue=3 please=1 story=2" },
   ["gossip:f367e0013779d24a"] = { text = "never=4 see=2 son=1" },

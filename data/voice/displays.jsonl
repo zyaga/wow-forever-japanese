@@ -162,7 +162,7 @@
 {"creature": 1141, "display": 5073, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 1154, "display": 1596, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 1156, "display": 1643, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
-{"creature": 1182, "display": 2070, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 1182, "display": 2070, "provenance": {"source": "creaturecache@71346", "imported": "2026-12-09"}}
 {"creature": 1187, "display": 1356, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 1212, "display": 5548, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 1215, "display": 3237, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -194,7 +194,7 @@
 {"creature": 1269, "display": 3440, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 1274, "display": 1655, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 1275, "display": 1444, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
-{"creature": 1284, "display": 5072, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 1284, "display": 5072, "provenance": {"source": "creaturecache@71346", "imported": "2026-12-09"}}
 {"creature": 1285, "display": 1434, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 1286, "display": 1440, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 1287, "display": 1448, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -427,6 +427,7 @@
 {"creature": 2391, "display": 3678, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 2393, "display": 3672, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 2399, "display": 3655, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 2402, "display": 3657, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 2409, "display": 5129, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 2410, "display": 3682, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 2418, "display": 1646, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -558,6 +559,7 @@
 {"creature": 3008, "display": 2094, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 3009, "display": 2108, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 3011, "display": 2101, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 3013, "display": 2091, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 3024, "display": 2097, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 3026, "display": 2107, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 3028, "display": 2088, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -1105,7 +1107,7 @@
 {"creature": 5635, "display": 7005, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 5636, "display": 7007, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 5637, "display": 3756, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
-{"creature": 5638, "display": 3757, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 5638, "display": 3757, "provenance": {"source": "creaturecache@71346", "imported": "2026-12-09"}}
 {"creature": 5639, "display": 3758, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 5640, "display": 3759, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 5641, "display": 3760, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -1268,6 +1270,7 @@
 {"creature": 6771, "display": 5907, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 6774, "display": 5526, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 6775, "display": 5506, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 6777, "display": 7004, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 6780, "display": 5748, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 6782, "display": 9211, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 6784, "display": 5509, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -1314,8 +1317,8 @@
 {"creature": 7408, "display": 7171, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 7410, "display": 6198, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 7427, "display": 6208, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
-{"creature": 7505, "display": 6630, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
-{"creature": 7506, "display": 6631, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 7505, "display": 6630, "provenance": {"source": "creaturecache@71346", "imported": "2026-12-09"}}
+{"creature": 7506, "display": 6631, "provenance": {"source": "creaturecache@71346", "imported": "2026-12-09"}}
 {"creature": 7564, "display": 7185, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 7572, "display": 6775, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 7583, "display": 7175, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -1361,7 +1364,7 @@
 {"creature": 7825, "display": 7002, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 7826, "display": 7010, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 7850, "display": 7132, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
-{"creature": 7852, "display": 6892, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 7852, "display": 6892, "provenance": {"source": "creaturecache@71346", "imported": "2026-12-09"}}
 {"creature": 7853, "display": 7036, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 7854, "display": 6893, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 7866, "display": 6917, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -1699,7 +1702,7 @@
 {"creature": 11096, "display": 10625, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 11097, "display": 10622, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 11098, "display": 10623, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
-{"creature": 11103, "display": 10565, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 11103, "display": 10565, "provenance": {"source": "creaturecache@71346", "imported": "2026-12-09"}}
 {"creature": 11106, "display": 10564, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 11116, "display": 10653, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 11118, "display": 10654, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -1711,6 +1714,7 @@
 {"creature": 11176, "display": 10695, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 11177, "display": 10696, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 11178, "display": 10697, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 11185, "display": 10742, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 11188, "display": 10745, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 11191, "display": 10725, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 11192, "display": 10726, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -1781,6 +1785,7 @@
 {"creature": 11821, "display": 11751, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 11823, "display": 11738, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 11826, "display": 11744, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 11827, "display": 11747, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 11832, "display": 11906, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 11833, "display": 11754, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 11834, "display": 11755, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -1876,6 +1881,7 @@
 {"creature": 12920, "display": 12928, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 12939, "display": 12930, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 12944, "display": 14666, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 12959, "display": 13729, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 12961, "display": 12038, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 12996, "display": 1598, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 12997, "display": 5485, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -1933,7 +1939,7 @@
 {"creature": 13636, "display": 13730, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 13656, "display": 13909, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 13697, "display": 14425, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
-{"creature": 13698, "display": 150, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 13698, "display": 150, "provenance": {"source": "creaturecache@71346", "imported": "2026-12-09"}}
 {"creature": 13699, "display": 13672, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 13716, "display": 13715, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 13717, "display": 9419, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -2378,24 +2384,31 @@
 {"creature": 214530, "display": 116069, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 214954, "display": 116260, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 215643, "display": 116412, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 215655, "display": 116415, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 216289, "display": 1460, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 217300, "display": 3189, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 217412, "display": 117088, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 217996, "display": 117310, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 218160, "display": 117330, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 218229, "display": 117557, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 218230, "display": 117510, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 218236, "display": 121659, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 220984, "display": 10747, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 221269, "display": 146929, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 221575, "display": 118686, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 221587, "display": 117330, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 221636, "display": 118721, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 221827, "display": 118883, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 221985, "display": 118930, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 222478, "display": 7603, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 222530, "display": 119499, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 222856, "display": 119247, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 222857, "display": 119247, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 227853, "display": 121329, "provenance": {"source": "creaturecache@71037", "imported": "2026-11-21"}}
 {"creature": 228216, "display": 121863, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 228619, "display": 121693, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 228956, "display": 121807, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 229018, "display": 121859, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 230317, "display": 15966, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 230319, "display": 15965, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 235903, "display": 5851, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -2451,6 +2464,7 @@
 {"creature": 249363, "display": 136971, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 249549, "display": 131979, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 249713, "display": 257, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 249717, "display": 132032, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 249853, "display": 11363, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 249968, "display": 136119, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 250686, "display": 136424, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -2467,6 +2481,7 @@
 {"creature": 251374, "display": 136975, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 251376, "display": 136976, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 251379, "display": 136977, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 251389, "display": 136981, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 251487, "display": 139694, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 251493, "display": 146377, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 251507, "display": 137105, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -2600,6 +2615,7 @@
 {"creature": 256650, "display": 6830, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 256655, "display": 139729, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 256657, "display": 139731, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 256658, "display": 139732, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 256660, "display": 6819, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 256672, "display": 139754, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 256675, "display": 139757, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -2631,6 +2647,7 @@
 {"creature": 257065, "display": 139939, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 257087, "display": 139944, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 257250, "display": 139994, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 257282, "display": 3727, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 257304, "display": 140017, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 257446, "display": 126743, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 257551, "display": 139409, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -2719,7 +2736,10 @@
 {"creature": 261932, "display": 143022, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 262024, "display": 143048, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 262031, "display": 143042, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 262143, "display": 143079, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
+{"creature": 262294, "display": 143121, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 262379, "display": 143141, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 262388, "display": 143149, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 262399, "display": 143169, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 262465, "display": 143517, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 262502, "display": 116260, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -2736,6 +2756,7 @@
 {"creature": 263406, "display": 143706, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 263440, "display": 11544, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 263445, "display": 143715, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 263569, "display": 146067, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 263570, "display": 146070, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 263613, "display": 143765, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 263643, "display": 2377, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -2762,6 +2783,7 @@
 {"creature": 265701, "display": 5711, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 265756, "display": 144629, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 265788, "display": 144639, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 265796, "display": 6193, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 265809, "display": 144648, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 265810, "display": 144649, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 265811, "display": 144650, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -2777,6 +2799,7 @@
 {"creature": 266803, "display": 144886, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 266847, "display": 144897, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 266881, "display": 144913, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 266901, "display": 121882, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 266940, "display": 144933, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 267007, "display": 3167, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 267008, "display": 10474, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -2789,6 +2812,9 @@
 {"creature": 267158, "display": 142089, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 267214, "display": 146557, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 267287, "display": 145020, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 267291, "display": 4806, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
+{"creature": 267297, "display": 6472, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
+{"creature": 267298, "display": 6473, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 267304, "display": 143799, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 267305, "display": 143802, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 267306, "display": 143801, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -2864,10 +2890,13 @@
 {"creature": 272450, "display": 147055, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 272526, "display": 147088, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 272633, "display": 147112, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 272646, "display": 147117, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 273017, "display": 147228, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 273642, "display": 147509, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 274757, "display": 147834, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 274942, "display": 147964, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 275210, "display": 148176, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
+{"creature": 275212, "display": 148178, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 275269, "display": 148200, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 275270, "display": 148201, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 275273, "display": 148202, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
@@ -2886,13 +2915,17 @@
 {"creature": 276235, "display": 130165, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 276316, "display": 148587, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 276318, "display": 148588, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 276731, "display": 14332, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 276732, "display": 14331, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 276734, "display": 14376, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 276735, "display": 14377, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 276736, "display": 14374, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 276783, "display": 14346, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 276785, "display": 14583, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 276786, "display": 14582, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 276789, "display": 2409, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
+{"creature": 276801, "display": 14342, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
+{"creature": 276888, "display": 14583, "provenance": {"source": "creaturecache@71139", "imported": "2026-12-09"}}
 {"creature": 277024, "display": 148768, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 277037, "display": 149027, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}
 {"creature": 277055, "display": 149025, "provenance": {"source": "creaturecache@71139", "imported": "2026-11-30"}}

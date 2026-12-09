@@ -13,6 +13,7 @@ WFJ.Data.add("english", {
   ["gossip:98267f651a98649e"] = { text = "approach=3 blade=7 cauldron=2 dark=6 my=5 taste=8 this=1 who=4" },
   ["gossip:98290fe7175a4ebe"] = { text = "ale=13 beat=4 oooh=1 rest=8 there=10 well=3 while=12" },
   ["gossip:982a451976cd378b"] = { text = "fades=3 into=2 mist=1" },
+  ["gossip:982b0ca4698f9a8a"] = { text = "further=1 much=2" },
   ["gossip:98350635b667369c"] = { text = "got=7 known=8 roughed=2 running=10 sorry=5 they=1 you=6" },
   ["gossip:983b8aa298e1ee44"] = { text = "ancient=4 ask=17 bring=19 components=2 create=7 defeating=12 enchantments=6 help=13 his=10 items=18 magic=9 minions=11 only=20 right=1 this=8 troll=5" },
   ["gossip:98427f70eb358f26"] = { text = "all=7 and=28 blind=19 brawl=34 break=35 brutally=37 check=14 consider=23 core=4 emotion=13 guilt=10 him=36 human=12 i=29 know=33 lack=18 leadership=17 maim=38 members=8 minus=21 morals=9 otherwise=24 said=31 shame=40 stupidity=16 useless=11 we=6 well=3 what=1 zealotry=20" },

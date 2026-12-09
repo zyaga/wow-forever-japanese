@@ -16,7 +16,6 @@ WFJ.Data.add("english", {
   ["gossip:525649b277280a54"] = { text = "attributes=8 communion=6 enchanting=2 find=13 her=1 now=9 part=4 should=14 spirits=5 talent=3 there=11" },
   ["gossip:525b546b265a69dd"] = { text = "almighty=5 anytime=40 blessings=45 cult=10 currently=27 enlightenment=15 face=28 force=25 friend=2 further=43 good=35 grace=33 hear=38 hello=1 here=21 his=32 i=3 lord=19 master=6 missionary=8 more=37 news=36 only=31 our=4 peace=14 people=26 reality=12 realm=22 referred=11 seekers=17 service=7 speak=44 supreme=24 survive=30 trials=29 upon=42 violent=9 we=13 you=46" },
   ["gossip:525c95743d847a42"] = { text = "come=4 glad=5 shipment=6" },
-  ["gossip:52608ebe87eeccb2"] = { text = "already=35 and=17 arts=37 basics=41 before=26 camp=6 campfire=19 camps=6 care=8 center=5 check=40 complete=22 cooks=31 craft=3 culinary=36 fire=32 folk=9 head=13 learn=42 make=33 most=10 need=14 now=1 oh=16 one=28 own=2 remember=18 set=7 someone=39 start=25 teach=34 test=11 town=4 train=38 want=43 wilderness=12 without=20" },
   ["gossip:526cff2cdcf37aa8"] = { text = "farewell=1 friend=2" },
   ["gossip:526e16084d5eaf74"] = { text = "follow=4 initialization=2 only=6 procedures=3 proper=1" },
   ["gossip:52865b6d3631aae0"] = { text = "come=4 i=9 just=2 lad=8 speak=7 tell=12 warm=1 way=3 what=10" },

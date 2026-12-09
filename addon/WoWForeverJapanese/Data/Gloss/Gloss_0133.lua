@@ -361,7 +361,6 @@ WFJ.Data.add("gloss", {
   [133359] = "開け放つ\tあけはなつ\tis open",
   [133360] = "開け方\tあけかた\thow to open",
   [133361] = "開け方\tあけかた\tthe secret to opening (how to open)",
-  [133362] = "開催する\tかいさいする\thave (hold)",
   [133363] = "開催する\tかいさいする\thold",
   [133364] = "開催する\tかいさいする\truns (holds)",
   [133365] = "開催中\tかいさいちゅう\tis holding (in progress)",

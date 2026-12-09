@@ -11,6 +11,7 @@ WFJ.Data.add("english", {
   ["gossip:ce2241a077ce24b0"] = { text = "attack=1 destroy=3 unchecked=2" },
   ["gossip:ce2339364d66efc2"] = { text = "mercy=1 pray=2" },
   ["gossip:ce270f8925bba181"] = { text = "get=5 inking=1 reagent=2 water=4" },
+  ["gossip:ce275af771e8efb1"] = { text = "axle=6 but=3 catch=10 crude=2 definitely=13 functional=4 rope=8 squeaks=7 tends=9 turned=5 upgrade=11 well=1" },
   ["gossip:ce2aa5926f6ff9eb"] = { text = "conjure=2 demon=1" },
   ["gossip:ce397cc24fb3fd24"] = { text = "cracks=3 knuckles=1" },
   ["gossip:ce456aa886284bae"] = { text = "and=7 bottle=10 it=4 take=5 throw=11 wash=8 whatever=1" },

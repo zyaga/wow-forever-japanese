@@ -44,5 +44,6 @@ WFJ.Data.add("gossip", {
   ["8edbcf2658f2abae"] = { "%sは破裂して毒々しい粘液になった！", "." },
   ["8edc4baa5f61c427"] = { "Twin Emperors of Ahn'Qirajとして知られるVek'nilashとVek'lorは、自らの神殿という聖域から戦争を見守っていた。狡猾な兄弟は、Staghelmの軍勢の士気をくじき、分断する策を練った。", "." },
   ["8ee47ae68db6501f"] = { "Elder Hammershoutはどこだ？", "." },
+  ["8ef6905ef13bfc8f"] = { "Skonk、変な感じ……感じ……", "." },
   ["8ef887b9b9a49210"] = { "Undercity国勢調査局の手を借りに来たのか、それとも知り合いが死んでいるかどうか聞きに来ただけか? よく聞かれるんだ。", "." },
 })

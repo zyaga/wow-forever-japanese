@@ -441,7 +441,6 @@ WFJ.Data.add("gloss", {
   [7440] = "ぐずぐずする\tぐずぐずする\tdo not tarry",
   [7441] = "ぐずぐずする\tぐずぐずする\tdon't dally",
   [7442] = "ぐずぐずする\tぐずぐずする\tdon't dawdle",
-  [7443] = "ぐずぐずする\tぐずぐずする\tdon't delay",
   [7444] = "ぐずぐずする\tぐずぐずする\tdon't wait long (don't dawdle)",
   [7445] = "ぐずぐずする\tぐずぐずする\tdon't waste time",
   [7446] = "ぐずぐずする\tぐずぐずする\tdon't waste time (dawdle)",

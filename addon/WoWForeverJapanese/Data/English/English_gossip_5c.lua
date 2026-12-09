@@ -20,6 +20,7 @@ WFJ.Data.add("english", {
   ["gossip:5c6da2001668cbbf"] = { text = "death=17 great=6 her=16 late=10 life=4 merciful=18 needn't=14 pleasure=7 poor=2 she=11 suffer=13 take=5 taking=5 this=1 turn=15 vain=12" },
   ["gossip:5c6f688c42ade84c"] = { text = "what=3 yet=1" },
   ["gossip:5c738ebfc71c1a28"] = { text = "me=1 stupid=4 try=2 you=3" },
+  ["gossip:5c740afcfd05528c"] = { text = "everything=1 remember=2" },
   ["gossip:5c76f2b0a1b91956"] = { text = "distractions=4 few=5 impeccable=9 interesting=1 just=2 musing=6 timing=10" },
   ["gossip:5c7f28b1d408b240"] = { text = "focuses=2 pattern=1 should=8 solve=7 that=6 used=4 what=5" },
   ["gossip:5c804a792ecdc88f"] = { text = "happy=1 like=4 mask=3 scary=6 very=5" },

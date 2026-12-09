@@ -13,6 +13,7 @@ WFJ.Data.add("english", {
   ["gossip:8139d78abbcbbd60"] = { text = "all=13 ask=20 awarded=7 beyond=4 call=3 cities=12 during=27 duty=2 effort=26 factions=9 give=22 goes=5 here=24 heroine=6 if=33 instead=29 located=14 major=11 material=30 number=21 raise=16 receive=32 reputation=15 reward=31 seek=34 speak=19 various=8 war=25 way=23" },
   ["gossip:813bdb9e9af354b1"] = { text = "alive=3 because=11 firmly=9 gripped=10 hands=5 little=7 my=4 neck=8 still=2 you=1 your=6" },
   ["gossip:814dedf113e9c02c"] = { text = "burning=3 enemies=6 find=9 fuel=8 rage=4 soon=5 within=2 you=1" },
+  ["gossip:8150cae99676ce51"] = { text = "all=4 deal=14 druids=19 faction=24 following=22 here=2 himself=20 i=1 join=25 left=27 matters=9 may=34 mistrust=15 myself=13 new=23 one=21 other=28 politics=12 problems=30 protected=33 seems=17 serve=7 several=18 smith=6 sort=31 summit=3 tasks=5 tense=10 usually=11" },
   ["gossip:81583f70f34b8885"] = { text = "add=19 afternoon=10 and=15 bottled=5 chance=14 clearing=13 dear=3 exposure=8 inspiration=6 invention=1 notes=21 percent=4 somewhere=23 thunderstorms=12" },
   ["gossip:8162bed7f086b8d2"] = { text = "dangerous=2 how=3 make=4 this=1" },
   ["gossip:816f8556ee4fcfc9"] = { text = "transmogrifier=1" },

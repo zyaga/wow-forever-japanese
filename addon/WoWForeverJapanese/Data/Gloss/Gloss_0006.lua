@@ -31,7 +31,6 @@ WFJ.Data.add("gloss", {
   [6028] = "かかる\tかかった\tlocked (鍵がかかる: be locked)",
   [6029] = "かかる\tかかっている\tlies (in) (手にかかる: depend on)",
   [6030] = "かかる\tかかる\t(die) at (the hands of)",
-  [6031] = "かかる\tかかる\t(dying) by (手にかかる)",
   [6032] = "かかる\tかかる\t(even if) it takes",
   [6033] = "かかる\tかかる\t(in) less than (without taking)",
   [6034] = "かかる\tかかる\t(it) won't be (takes)",

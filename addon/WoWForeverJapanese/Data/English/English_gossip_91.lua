@@ -11,6 +11,7 @@ WFJ.Data.add("english", {
   ["gossip:912a719f887eef47"] = { text = "ask=10 busy=1 go=6 grunts=9 miss=11 north=5 road=4 see=2 there=8" },
   ["gossip:912c2e977f0c49aa"] = { text = "find=2 go=1 will=3" },
   ["gossip:912d46b4f63c4b7c"] = { text = "able=16 action=23 agents=1 aid=18 beings=17 disturbing=4 doubt=20 fight=12 handling=15 however=21 i=9 impasse=10 information=5 known=25 lore=27 object=26 pertaining=3 properly=22 seek=19 situation=2 soon=11 take=24 uncovered=6 understand=28 what=7" },
+  ["gossip:913085f4a713f84e"] = { text = "appreciation=7 hoarding=5 recovering=2 relics=1 they=4 well=3 what=6" },
   ["gossip:9136476f3df99279"] = { text = "another=1 falls=3" },
   ["gossip:913bb3a1c1283b82"] = { text = "betrayer=1" },
   ["gossip:913ee26b17ca340a"] = { text = "heard=8 hello=1 information=6 some=5 whereabouts=2 you=4" },
