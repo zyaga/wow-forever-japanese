@@ -226,7 +226,7 @@
 {"id": 279864, "field": "name", "en": "Monstrous Cleaver", "hash": "62f1131a4fdfa8ac", "src": "db2@1.60.1.71139"}
 {"id": 279865, "field": "name", "en": "Grave Shroud", "hash": "bd65e7c34fddcbed", "src": "db2@1.60.1.71139"}
 {"id": 279867, "field": "name", "en": "Slain Baron's Signet", "hash": "d3886961621a5af5", "src": "db2@1.60.1.71139"}
-{"id": 279867, "field": "description", "en": "Equip: Increased Defense +1 (+0.04% Block Chance, Crit Avoid, Avoid).", "hash": "e7c2fa4539409f05", "src": "collector@1.60.1.71037"}
+{"id": 279867, "field": "description", "en": "Equip: Increased Defense +1.", "hash": "2442fa960c4e3ba9", "src": "collector@1.60.1.71139"}
 {"id": 279868, "field": "name", "en": "Duty Bound Leggings", "hash": "d71e9fed66501684", "src": "db2@1.60.1.71139"}
 {"id": 279869, "field": "name", "en": "Remembrance Armor", "hash": "a6f2b9a2812648ce", "src": "db2@1.60.1.71139"}
 {"id": 279870, "field": "name", "en": "Tarnished Locket", "hash": "90ffaa9f8d5a895c", "src": "db2@1.60.1.71139"}

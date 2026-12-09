@@ -32,6 +32,7 @@
 {"id": "9eb1c58bf9618983", "field": "text", "en": "This should only take a moment, $n.", "hash": "9eb1c58bf9618983", "src": "vmangos@13b49dc"}
 {"id": "9eb3c99142f7e230", "field": "text", "en": "Farewell. We shall speak again, I'm sure.", "hash": "9eb3c99142f7e230", "src": "vmangos@13b49dc"}
 {"id": "9eb5202a9f4d8276", "field": "text", "en": "<Mathredis gazes intently at the libram.>$B$BYou come for an amalgamation? Have you done as the libram instructed?", "hash": "9eb5202a9f4d8276", "src": "vmangos@13b49dc"}
+{"id": "9eb8550af55e82ff", "field": "text", "en": "I am an $R of medicine, $R. If you have come here to learn, I shall do my best to teach.", "hash": "9eb8550af55e82ff", "src": "collector@1.60.1.71139", "npcs": [3373]}
 {"id": "9ebbc7ac36008690", "field": "text", "en": "This is far enough! Meet me back at base!", "hash": "9ebbc7ac36008690", "src": "vmangos@13b49dc"}
 {"id": "9ebc72c6bc2b6791", "field": "text", "en": "Quillboar scraps! These should do the trick. Fish love Quillboar.", "hash": "9ebc72c6bc2b6791", "src": "vmangos@13b49dc"}
 {"id": "9ec126c8f87fb050", "field": "text", "en": "You're getting warmer... 7039 degrees Kraklenheit!", "hash": "9ec126c8f87fb050", "src": "vmangos@13b49dc"}

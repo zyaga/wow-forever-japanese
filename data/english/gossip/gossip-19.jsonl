@@ -13,6 +13,7 @@
 {"id": "19311b09b6772789", "field": "text", "en": "%s emerges to protect the Fathom Stone!", "hash": "19311b09b6772789", "src": "vmangos@13b49dc"}
 {"id": "1936acb46381da0d", "field": "text", "en": "I need no help from the light. Begone, $C.", "hash": "1936acb46381da0d", "src": "collector@1.60.1.70790"}
 {"id": "193a86649c8b1e30", "field": "text", "en": "I was invited to visit Dalaran on behalf of the Cenarion Circle. I find this place equal parts wondrous... and unsettling.\r\n\r\nAs for you, young $C--If you have not yet done so, seek out Sheldras Moontree in Stormwind. He will teach you to reach the Cenarion Circle enclave at Moonglade.", "hash": "193a86649c8b1e30", "src": "forever-vo@025070f", "npcs": [270459]}
+{"id": "194d6869924d22f8", "field": "text", "en": "<Nami is preoccupied, adjusting the viewfinder of the gigantic telescope.>", "hash": "194d6869924d22f8", "src": "collector@1.60.1.71139", "npcs": [228216]}
 {"id": "19554cea2a9c2385", "field": "text", "en": "An honorable... death.", "hash": "19554cea2a9c2385", "src": "vmangos@13b49dc"}
 {"id": "196235cc0620c841", "field": "text", "en": "I'm out of the building again.  Now I'll move one more waypoint...", "hash": "196235cc0620c841", "src": "vmangos@13b49dc"}
 {"id": "1965faa48265406a", "field": "text", "en": "Lysta, summon in the captives.", "hash": "1965faa48265406a", "src": "vmangos@13b49dc"}

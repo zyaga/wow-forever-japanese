@@ -195,7 +195,7 @@
 {"id": 250498, "field": "name", "en": "Veteran's Chain Helm", "hash": "01a694a7fd784311", "src": "db2@1.60.1.71139"}
 {"id": 250499, "field": "name", "en": "Guard's Chain Helm", "hash": "69efb5c501a1f38b", "src": "db2@1.60.1.71139"}
 {"id": 250500, "field": "name", "en": "Protector's Chain Helm", "hash": "d639cf0297bd6180", "src": "db2@1.60.1.71139"}
-{"id": 250500, "field": "description", "en": "Equip: Increased Defense +7 (+0.28% Crit Avoid, Block Chance, Avoid).", "hash": "19dac72cb3ef1787", "src": "collector@1.60.1.71139"}
+{"id": 250500, "field": "description", "en": "Equip: Increased Defense +7.", "hash": "2442fda80c4efaef", "src": "collector@1.60.1.71309"}
 {"id": 250501, "field": "name", "en": "Acolyte's Chain Helm", "hash": "15bbe0b5e2682bef", "src": "db2@1.60.1.71139"}
 {"id": 250502, "field": "name", "en": "Crusader's Chain Helm", "hash": "7a5490f5b2d03861", "src": "db2@1.60.1.71139"}
 {"id": 250503, "field": "name", "en": "Veteran's Boots", "hash": "4c36b28e3ba74e43", "src": "db2@1.60.1.71139"}

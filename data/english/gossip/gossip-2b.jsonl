@@ -11,6 +11,7 @@
 {"id": "2b5265fcdd3fc48e", "field": "text", "en": "Well, I'm off then.  Take care, Harlan.", "hash": "2b5265fcdd3fc48e", "src": "vmangos@13b49dc"}
 {"id": "2b52ce4214d7f49a", "field": "text", "en": "We are the only supplier of healthy flowers in all of Stormwind. We provide beautiful blooms for any occasion.", "hash": "2b52ce4214d7f49a", "src": "vmangos@13b49dc"}
 {"id": "2b54644aeea279af", "field": "text", "en": "Dragon filth! Guards! Guards! Seize this monster!", "hash": "2b54644aeea279af", "src": "vmangos@13b49dc"}
+{"id": "2b6613f73caaa178", "field": "text", "en": "Thank you for allowing me the chance to share this memory again. My soul gathers itself on these shores.", "hash": "2b6613f73caaa178", "src": "collector@1.60.1.71139", "npcs": [255305]}
 {"id": "2b6861fa4f83a9d8", "field": "text", "en": "Tesoran! I need someone--Falgran Hastil, preferably--to take care of $n's lead on the prints near the Shady Rest Inn.", "hash": "2b6861fa4f83a9d8", "src": "vmangos@13b49dc"}
 {"id": "2b70707ef7435e81", "field": "text", "en": "Only if I were about five feet taller, then I would show these blasphemous demons a thing or two! Help!", "hash": "2b70707ef7435e81", "src": "vmangos@13b49dc"}
 {"id": "2b72d03324436ad6", "field": "text", "en": "My banishment is ended! Let the blood flow!", "hash": "2b72d03324436ad6", "src": "vmangos@13b49dc"}

@@ -30,6 +30,7 @@
 {"id": "1291b06a1412c441", "field": "text", "en": "That trainer can be found in the Crafter's Hall, on the west side of Valanaar.", "hash": "1291b06a1412c441", "src": "forever-vo@025070f", "npcs": [253474]}
 {"id": "12a57a982bf1f1bd", "field": "text", "en": "%s shoots from the hip at the bottles...", "hash": "12a57a982bf1f1bd", "src": "vmangos@13b49dc"}
 {"id": "12a912c59161c319", "field": "text", "en": "The end rapidly approaches! Surrender yourselves to Eranikus and be spared eternal suffering!", "hash": "12a912c59161c319", "src": "vmangos@13b49dc"}
+{"id": "12ad697709687a70", "field": "text", "en": "The Blackmaw will persevere.", "hash": "12ad697709687a70", "src": "collector@1.60.1.71139", "npcs": [235903]}
 {"id": "12af60e3a096907c", "field": "text", "en": "That intolerant dirtbag finally got what was coming to him. Good riddance!", "hash": "12af60e3a096907c", "src": "vmangos@13b49dc"}
 {"id": "12be16ef5841b3ee", "field": "text", "en": "You must be tired from your travels. Take rest while you can.", "hash": "12be16ef5841b3ee", "src": "collector@1.60.1.71037", "npcs": [256675]}
 {"id": "12bee1b0bfcbaca9", "field": "text", "en": "Help arrives at last...", "hash": "12bee1b0bfcbaca9", "src": "vmangos@13b49dc"}

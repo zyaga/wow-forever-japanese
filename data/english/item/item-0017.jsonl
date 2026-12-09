@@ -51,6 +51,7 @@
 {"id": 17043, "field": "name", "en": "Zealot's Robe", "hash": "54cdc12779a17daf", "src": "db2@1.60.1.71139"}
 {"id": 17044, "field": "name", "en": "Will of the Martyr", "hash": "33423187eeb3c848", "src": "db2@1.60.1.71139"}
 {"id": 17045, "field": "name", "en": "Blood of the Martyr", "hash": "0353d58b68f5f5bd", "src": "db2@1.60.1.71139"}
+{"id": 17045, "field": "description", "en": "Equip: Increases damage and healing done by magical spells and effects by up to 12.", "hash": "ea89c66c8fc01b43", "src": "collector@1.60.1.71309"}
 {"id": 17046, "field": "name", "en": "Gutterblade", "hash": "216848b6f9e6123a", "src": "db2@1.60.1.71139"}
 {"id": 17047, "field": "name", "en": "Luminescent Amice", "hash": "f730885857187250", "src": "db2@1.60.1.71139"}
 {"id": 17048, "field": "name", "en": "Rumsey Rum", "hash": "2986ee1c7e8485ba", "src": "db2@1.60.1.71139"}
@@ -434,6 +435,7 @@
 {"id": 17735, "field": "name", "en": "The Feast of Winter Veil", "hash": "e673c3f4f32e1f8d", "src": "db2@1.60.1.71139"}
 {"id": 17736, "field": "name", "en": "Rockgrip Gauntlets", "hash": "3a7cb8c1f6849e15", "src": "db2@1.60.1.71139"}
 {"id": 17737, "field": "name", "en": "Cloud Stone", "hash": "394b71467568be93", "src": "db2@1.60.1.71139"}
+{"id": 17737, "field": "description", "en": "Equip: Improves your chance to hit by 0.8%.", "hash": "65156edd742d0fd2", "src": "collector@1.60.1.71309"}
 {"id": 17738, "field": "name", "en": "Claw of Celebras", "hash": "a375f05208a22fd9", "src": "db2@1.60.1.71139"}
 {"id": 17738, "field": "description", "en": "Poisons target for $s1 Nature damage every $t1 sec for $d.", "hash": "c6bab04662dda29a", "src": "db2@1.60.1.71139"}
 {"id": 17739, "field": "name", "en": "Grovekeeper's Drape", "hash": "f55b97fc405f160d", "src": "db2@1.60.1.71139"}

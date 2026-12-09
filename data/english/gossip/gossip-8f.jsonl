@@ -7,6 +7,7 @@
 {"id": "8f25666b27c77a48", "field": "text", "en": "Come one, come all! Antonio's wares are for sale. I may not return for a great deal of time, so come one, come all.", "hash": "8f25666b27c77a48", "src": "vmangos@13b49dc"}
 {"id": "8f2c1ccc2fcb8cd9", "field": "text", "en": "Thanks for finding my reagents!  *yawn*  That poison's made me... a bit tired...", "hash": "8f2c1ccc2fcb8cd9", "src": "vmangos@13b49dc"}
 {"id": "8f34ce85bf9f3992", "field": "text", "en": "Imposter!  It is a dishonor without equal to be summoned by a whelp such as you!  DIE!", "hash": "8f34ce85bf9f3992", "src": "vmangos@13b49dc"}
+{"id": "8f34f211cee7a93d", "field": "text", "en": "I hope we can open up soon. The city needs us!", "hash": "8f34f211cee7a93d", "src": "collector@1.60.1.71139", "npcs": [275210]}
 {"id": "8f370e6205d8686a", "field": "text", "en": "The strength of your resolve shines, $n. You continue to prove that you are an asset to our people. Someday the world will realize the extent of your great deeds.", "hash": "8f370e6205d8686a", "src": "vmangos@13b49dc"}
 {"id": "8f3c6c6340a4a94c", "field": "text", "en": "Where can I find core of elements?", "hash": "8f3c6c6340a4a94c", "src": "vmangos@13b49dc"}
 {"id": "8f41c208ef8662e0", "field": "text", "en": "Do you need something?", "hash": "8f41c208ef8662e0", "src": "vmangos@13b49dc"}
@@ -14,6 +15,7 @@
 {"id": "8f4562dfe2359063", "field": "text", "en": "%s goes into a rage after seeing $n fall in battle!", "hash": "8f4562dfe2359063", "src": "vmangos@13b49dc"}
 {"id": "8f49d66ab62492fc", "field": "text", "en": "Torture me no more!  Release me, mortal!  The Swamp of Sorrows... mortal... please...", "hash": "8f49d66ab62492fc", "src": "vmangos@13b49dc"}
 {"id": "8f4f2f0dfa39cecb", "field": "text", "en": "A child of nature are we? Then you need look no further then the moonwell in the Park.", "hash": "8f4f2f0dfa39cecb", "src": "vmangos@13b49dc"}
+{"id": "8f5601563a5c1f95", "field": "text", "en": "Thank you. I'll see what I can learn.", "hash": "8f5601563a5c1f95", "src": "collector@1.60.1.71139", "npcs": [259012]}
 {"id": "8f581c1c949bf01c", "field": "text", "en": "Oh, if I only had a tree branch to hold up in front of me. The guards would never see me then.", "hash": "8f581c1c949bf01c", "src": "vmangos@13b49dc"}
 {"id": "8f5e6e12fe9beb59", "field": "text", "en": "Let's find the next one, $N.", "hash": "8f5e6e12fe9beb59", "src": "vmangos@13b49dc"}
 {"id": "8f65a340e1ad506f", "field": "text", "en": "My eyes!  It burns... it burns...", "hash": "8f65a340e1ad506f", "src": "vmangos@13b49dc"}

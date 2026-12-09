@@ -3,6 +3,7 @@
 {"id": "6d1e3c8a961e2cfa", "field": "text", "en": "FER THE KING! Push 'em back, soldiers!", "hash": "6d1e3c8a961e2cfa", "src": "vmangos@13b49dc"}
 {"id": "6d1ea455107042f7", "field": "text", "en": "Stay close...", "hash": "6d1ea455107042f7", "src": "vmangos@13b49dc"}
 {"id": "6d2294288b3db82a", "field": "text", "en": "This dock here? Well, you can catch the ship that goes to Southshore, and then stops at that night elf place after. What's its name? Uhh... Auberdine, I think.$B$BI don't really know for sure, I just load and unload stuff.", "hash": "6d2294288b3db82a", "src": "collector@1.60.1.70938", "npcs": [12657]}
+{"id": "6d24d4583b68b357", "field": "text", "en": "You can find Stormwind Harbor if you head through the Canals, between the Cathedral District and the Park.$B$BWere you looking for a specific destination?", "hash": "6d24d4583b68b357", "src": "collector@1.60.1.71309", "npcs": [267007]}
 {"id": "6d29a81feafdefea", "field": "text", "en": "Stonemasons. . .errr. . Defias be warned:  The rusty anchor sinks tonight.", "hash": "6d29a81feafdefea", "src": "vmangos@13b49dc"}
 {"id": "6d2b4a1a0999b795", "field": "text", "en": "Wow, you're insane, aren't you?", "hash": "6d2b4a1a0999b795", "src": "vmangos@13b49dc"}
 {"id": "6d2b7cbb9f142cf4", "field": "text", "en": "Strike!", "hash": "6d2b7cbb9f142cf4", "src": "vmangos@13b49dc"}
@@ -30,6 +31,7 @@
 {"id": "6d87e40578b8ecba", "field": "text", "en": "Maybe Saru Steelfury will teach you to make an axe as good as mine some day.  Find him at The Burning Anvil in the Valley of Honor down the path to the right past Red Canyon Mining.", "hash": "6d87e40578b8ecba", "src": "vmangos@13b49dc"}
 {"id": "6d8c179d320e5185", "field": "text", "en": "Lapdogs, all of you!", "hash": "6d8c179d320e5185", "src": "vmangos@13b49dc"}
 {"id": "6d8f15944a432a50", "field": "text", "en": "The tag on this present reads: \"For ages 10 and up.\"", "hash": "6d8f15944a432a50", "src": "vmangos@13b49dc"}
+{"id": "6d90cb60c67c7d0d", "field": "text", "en": "Welcome to my shop; it's good to see another Enchanter here in Shen'dar. Are you here for a lesson perhaps?", "hash": "6d90cb60c67c7d0d", "src": "collector@1.60.1.71139", "npcs": [257020]}
 {"id": "6d94ec63d14130a5", "field": "text", "en": "What could be worse than death?", "hash": "6d94ec63d14130a5", "src": "vmangos@13b49dc"}
 {"id": "6d95ccaae73f47ac", "field": "text", "en": "I have lost my Band of Vaulted Secrets. Are you able to replace it for me?", "hash": "6d95ccaae73f47ac", "src": "vmangos@13b49dc"}
 {"id": "6d993a94f3d5da4f", "field": "text", "en": "Hippogryph Master", "hash": "6d993a94f3d5da4f", "src": "vmangos@13b49dc"}

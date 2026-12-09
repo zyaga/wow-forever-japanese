@@ -39,6 +39,7 @@
 {"id": "99f1ca606b16235d", "field": "text", "en": "You now bear the eternal flame. Quickly, take it to the Brazier of Eternal Flame in Valanaar and complete the ritual.", "hash": "99f1ca606b16235d", "src": "collector@1.60.1.70790"}
 {"id": "99f98345d038c141", "field": "text", "en": "Barnil, I seem to have misplaced Chapter II.", "hash": "99f98345d038c141", "src": "vmangos@13b49dc"}
 {"id": "99f989ecd03a5fae", "field": "text", "en": "Barnil, I seem to have misplaced Chapter IV.", "hash": "99f989ecd03a5fae", "src": "vmangos@13b49dc"}
+{"id": "99f9ae7ed3398090", "field": "text", "en": "Where'd you get all this stuff?", "hash": "99f9ae7ed3398090", "src": "collector@1.60.1.71139", "npcs": [249235]}
 {"id": "99faba03f89906d9", "field": "text", "en": "You must be hard up to be wandering these Badlands, $c.  Hard up like me.$B$BOr maybe you're here because you're crazy.  Crazy, like me.", "hash": "99faba03f89906d9", "src": "vmangos@13b49dc"}
 {"id": "99fd246e7872d1c3", "field": "text", "en": "You know me to be the Supreme Commander of the Might of Kalimdor.\n", "hash": "99fd246e7872d1c3", "src": "vmangos@13b49dc"}
 {"id": "99fffef74a9650b8", "field": "text", "en": "You will bring him back into this world, champion. ", "hash": "99fffef74a9650b8", "src": "vmangos@13b49dc"}

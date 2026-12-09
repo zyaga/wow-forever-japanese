@@ -258,6 +258,12 @@
 {"id": 81952, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.70959"}
 {"id": 81952, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.70959"}
 {"id": 81953, "field": "title", "en": "Stonewrought Design", "hash": "eff6b9fbc8236e9d", "src": "wdb@1.60.1.71139"}
+{"id": 81953, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71309"}
+{"id": 81953, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71309"}
 {"id": 81954, "field": "title", "en": "Venomous Journeys", "hash": "12b3333fea2e7a71", "src": "wdb@1.60.1.71139"}
+{"id": 81954, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71139"}
+{"id": 81954, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71139"}
 {"id": 81955, "field": "title", "en": "A Mind of Metal", "hash": "db1a6c5d87da9b03", "src": "wdb@1.60.1.71139"}
 {"id": 81956, "field": "title", "en": "Conjurer's Codex", "hash": "36983124473a6f5d", "src": "wdb@1.60.1.71139"}
+{"id": 81956, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71309"}
+{"id": 81956, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71309"}

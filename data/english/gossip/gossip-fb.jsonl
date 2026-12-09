@@ -45,5 +45,6 @@
 {"id": "fbd66ee318b84446", "field": "text", "en": "You dare touch me?!", "hash": "fbd66ee318b84446", "src": "vmangos@13b49dc"}
 {"id": "fbd730f4a08aa87b", "field": "text", "en": "I'll crush you!", "hash": "fbd730f4a08aa87b", "src": "vmangos@13b49dc"}
 {"id": "fbe92b7ebd9933a5", "field": "text", "en": "All of our collections are completed, $c. That which we have assembled is in the process of being transported to Cenarion Hold in Silithus, and the rest of it should take no more than $2113w days to arrive. The Ahn'Qiraj War can then start once that is done and someone brave and foolish rings the gong right outside of the gates down there.", "hash": "fbe92b7ebd9933a5", "src": "vmangos@13b49dc"}
+{"id": "fbe9c4138c6fde6f", "field": "text", "en": "<The raptor bares its teeth at you.>", "hash": "fbe9c4138c6fde6f", "src": "collector@1.60.1.71139", "npcs": [276801]}
 {"id": "fbf61df45afcd861", "field": "text", "en": "I just can't seem to get comfortable without a sturdy ceiling of granite over my head. All these stars up there, enough to give ye the shivers.", "hash": "fbf61df45afcd861", "src": "vmangos@13b49dc"}
 {"id": "fbf8470fca705341", "field": "text", "en": "My axes thirst for Twilight blood. We must find an opening and strike with vengeance.", "hash": "fbf8470fca705341", "src": "collector@1.60.1.71139", "npcs": [258570]}

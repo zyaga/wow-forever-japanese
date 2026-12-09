@@ -23,6 +23,7 @@
 {"id": "3169371a946a7861", "field": "text", "en": "Assassins! Guards! Guards!", "hash": "3169371a946a7861", "src": "vmangos@13b49dc"}
 {"id": "316c7443154bc587", "field": "text", "en": "I be a messenger from the Eastern Kingdoms, $n. I be sent here to make sure da priests who travel here be given proper direction.", "hash": "316c7443154bc587", "src": "vmangos@13b49dc"}
 {"id": "316e8870109f80a0", "field": "text", "en": "Do not waste my time, $c.", "hash": "316e8870109f80a0", "src": "vmangos@13b49dc"}
+{"id": "3179a60b57ed2d59", "field": "text", "en": "The wild provides, but it also devours. Where do you tread?", "hash": "3179a60b57ed2d59", "src": "collector@1.60.1.71139", "npcs": [256650]}
 {"id": "317ca61588eaf5cb", "field": "text", "en": "I AM HERE!", "hash": "317ca61588eaf5cb", "src": "vmangos@13b49dc"}
 {"id": "317d71a214ca81f7", "field": "text", "en": "There is no COW level... really! I repeat: there is no COW level. Well, maybe there is...", "hash": "317d71a214ca81f7", "src": "vmangos@13b49dc"}
 {"id": "318fd1ff545da903", "field": "text", "en": "I have lost my Ring of Infinite Wisdom. Are you able to replace it for me?", "hash": "318fd1ff545da903", "src": "vmangos@13b49dc"}

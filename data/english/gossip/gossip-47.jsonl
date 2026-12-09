@@ -8,6 +8,7 @@
 {"id": "472798c63b722eec", "field": "text", "en": "However, this journey will be dangerous. We need strong, able-bodied young shen'dorei to join us as we explore this massive new world. Those just like you, in fact.", "hash": "472798c63b722eec", "src": "collector@1.60.1.70790"}
 {"id": "472ea07c749970af", "field": "text", "en": "Your strength is of the mountain.  Your grace is of the winds!", "hash": "472ea07c749970af", "src": "vmangos@13b49dc"}
 {"id": "4738b1c8938d0492", "field": "text", "en": "Shhh! You're scaring the fish away.", "hash": "4738b1c8938d0492", "src": "vmangos@13b49dc"}
+{"id": "473bc6b3c4692b41", "field": "text", "en": "A noth nandige Waldir Vohl Falhedring.", "hash": "473bc6b3c4692b41", "src": "collector@1.60.1.71309", "npcs": [11536]}
 {"id": "473c05adeb892bf5", "field": "text", "en": "We understand. As it happens Elaadrin and I spoke. We made arrangements to send for... outside aid. It's unclear if they will be able to arrive in time to help, or if they will even arrive at all...", "hash": "473c05adeb892bf5", "src": "collector@1.60.1.70790"}
 {"id": "473ec40fbc34e630", "field": "text", "en": "Brain encaved... mortar... bas... hed... leaking... dyin... g...", "hash": "473ec40fbc34e630", "src": "vmangos@13b49dc"}
 {"id": "47433483bd0d8bf3", "field": "text", "en": "It is my duty and honor to die for the Abyssal Council!", "hash": "47433483bd0d8bf3", "src": "vmangos@13b49dc"}
@@ -18,6 +19,7 @@
 {"id": "4760a888d757f635", "field": "text", "en": "I need a ride.", "hash": "4760a888d757f635", "src": "vmangos@13b49dc"}
 {"id": "4761cd0695929b55", "field": "text", "en": "%s begins to billow smoke and catches on fire! You get the feeling you should RUN!", "hash": "4761cd0695929b55", "src": "vmangos@13b49dc"}
 {"id": "4769c047a010f78e", "field": "text", "en": "I am Balgaras the Foul.  And you, $n, are about to become nothing more than ash and dust.", "hash": "4769c047a010f78e", "src": "vmangos@13b49dc"}
+{"id": "4769f81fbe742512", "field": "text", "en": "Do not trouble me, mundane one!", "hash": "4769f81fbe742512", "src": "collector@1.60.1.71139", "npcs": [255693]}
 {"id": "476a9fd89049cf1e", "field": "text", "en": "Speak with the captive satyr", "hash": "476a9fd89049cf1e", "src": "wdb@1.60.1.70425"}
 {"id": "476af8c4b5742ab5", "field": "text", "en": "Can I go collect more rocks for my necklace, Papa?", "hash": "476af8c4b5742ab5", "src": "vmangos@13b49dc"}
 {"id": "4771c2f623d487df", "field": "text", "en": "You have truly grown more cunning, $n.", "hash": "4771c2f623d487df", "src": "vmangos@13b49dc"}

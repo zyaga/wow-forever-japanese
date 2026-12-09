@@ -1,5 +1,8 @@
 {"id": 14242, "field": "name", "en": "Sulhasa", "hash": "ff389de50205ff34", "src": "collector@1.60.1.70862"}
+{"id": 14374, "field": "name", "en": "Scholar Runethorn", "hash": "49e16c2af70947d4", "src": "collector@1.60.1.71309"}
 {"id": 14450, "field": "name", "en": "Orphan Matron Nightingale", "hash": "8444e0f90f0c36a8", "src": "collector@1.60.1.70959"}
+{"id": 14469, "field": "name", "en": "Niby the Almighty", "hash": "04d42be12765a2f3", "src": "collector@1.60.1.71139"}
+{"id": 14470, "field": "name", "en": "Impsy", "hash": "1021977382cd3816", "src": "collector@1.60.1.71139"}
 {"id": 14624, "field": "name", "en": "Master Smith Burninate", "hash": "82d847c8be9e1f8d", "src": "collector@1.60.1.71139"}
 {"id": 14626, "field": "name", "en": "Taskmaster Scrange", "hash": "8c36fef56f8096a8", "src": "collector@1.60.1.71139"}
 {"id": 14627, "field": "name", "en": "Hansel Heavyhands", "hash": "f5b921050e42e436", "src": "collector@1.60.1.71139"}
@@ -20,4 +23,5 @@
 {"id": 14833, "field": "name", "en": "Chronos", "hash": "589b6421cf90a427", "src": "collector@1.60.1.70862"}
 {"id": 14841, "field": "name", "en": "Rinling", "hash": "a3f91861ed31bee9", "src": "collector@1.60.1.70888"}
 {"id": 14842, "field": "name", "en": "Melnan Darkstone", "hash": "cfb01f201b238696", "src": "collector@1.60.1.70862"}
+{"id": 14843, "field": "name", "en": "Kruban Darkblade", "hash": "0563f5b7a3a43c63", "src": "collector@1.60.1.71139"}
 {"id": 14983, "field": "name", "en": "Field Marshal Oslight", "hash": "1ea3142122878771", "src": "collector@1.60.1.70938"}

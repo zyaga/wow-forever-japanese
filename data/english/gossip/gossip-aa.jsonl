@@ -40,6 +40,7 @@
 {"id": "aaba3d1f901064e8", "field": "text", "en": "This moonlight will send you to Ironforge.  But who'd want to leave this party?", "hash": "aaba3d1f901064e8", "src": "vmangos@13b49dc"}
 {"id": "aac0240547a347fe", "field": "text", "en": "All of us, working collectively, have accomplished a great task. Now an even greater one confronts us. We only await the completion of the Horde's gathering efforts and then we shall all confront the Silithid and their masters together.", "hash": "aac0240547a347fe", "src": "vmangos@13b49dc"}
 {"id": "aacfb5cab16a76ce", "field": "text", "en": "But his son is dead.", "hash": "aacfb5cab16a76ce", "src": "vmangos@13b49dc"}
+{"id": "aad2f789c68d7920", "field": "text", "en": "The work to rebuild and heal Hyjal begins inside of us. We cannot walk through this summit with poison in the heart, or vengeance on the mind.$B$BMuch energy is spent trying to match the fury of an enemy.$B$BWhat can we do to unwind old injuries, to help restore this land?", "hash": "aad2f789c68d7920", "src": "collector@1.60.1.71139", "npcs": [264795]}
 {"id": "aad4769c0344732e", "field": "text", "en": "Well done! I should be fine on my own from here. Remember to talk to Delgren when you return to Maestra's Post in Ashenvale.", "hash": "aad4769c0344732e", "src": "vmangos@13b49dc"}
 {"id": "aad78abfa10ba7f6", "field": "text", "en": "Ok, let's get to work!", "hash": "aad78abfa10ba7f6", "src": "vmangos@13b49dc"}
 {"id": "aae0a55d50c2df33", "field": "text", "en": "Insects!", "hash": "aae0a55d50c2df33", "src": "vmangos@13b49dc"}

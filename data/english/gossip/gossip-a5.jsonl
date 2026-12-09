@@ -17,6 +17,7 @@
 {"id": "a56abe33a1052e48", "field": "text", "en": "Your own strength feeds me, $n!", "hash": "a56abe33a1052e48", "src": "vmangos@13b49dc"}
 {"id": "a56fb7fbffc35698", "field": "text", "en": "Here you are, Relara.  Take this...", "hash": "a56fb7fbffc35698", "src": "vmangos@13b49dc"}
 {"id": "a574f288a8bd9ffb", "field": "text", "en": "Hi! I just got back from exploring the Ruins of Kel'Theril, to the southwest. Now I'm intent on investigating the Wildkin that lie just up the ridge here, in Owl Wing Thicket.$B$BHave you spoken to Erelas Ambersky in Rut'theran Village? He requested that I come here, and perhaps he has a task for you as well.", "hash": "a574f288a8bd9ffb", "src": "vmangos@13b49dc"}
+{"id": "a5756ad65fd33988", "field": "text", "en": "(Keep listening)", "hash": "a5756ad65fd33988", "src": "collector@1.60.1.71139", "npcs": [255038]}
 {"id": "a579164b914de452", "field": "text", "en": "A fierce wind is coming - I can tell by the ache in my exposed knee.  I just hope we don't get caught up in it.", "hash": "a579164b914de452", "src": "vmangos@13b49dc"}
 {"id": "a57cdcf8d3d376db", "field": "text", "en": "Let's see what you have.", "hash": "a57cdcf8d3d376db", "src": "vmangos@13b49dc"}
 {"id": "a5876f69a59e99b9", "field": "text", "en": "Hello, Rayne. What brings the Cenarion Circle to the Plaguelands?", "hash": "a5876f69a59e99b9", "src": "vmangos@13b49dc"}

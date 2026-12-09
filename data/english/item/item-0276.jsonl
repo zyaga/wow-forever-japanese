@@ -40,6 +40,7 @@
 {"id": 276271, "field": "name", "en": "Monster - Staff, Skyborne (White)", "hash": "ae88b2474e6087cb", "src": "db2@1.60.1.71139"}
 {"id": 276272, "field": "name", "en": "Master Angler's Fishing Hat", "hash": "981574457a855901", "src": "db2@1.60.1.71139"}
 {"id": 276273, "field": "name", "en": "Empty Fish Bucket", "hash": "60eeb1c6e2ccde51", "src": "db2@1.60.1.71139"}
+{"id": 276273, "field": "description", "en": "Use: Add this appearance to your Account collection.", "hash": "e0037bc6426a5db2", "src": "collector@1.60.1.71139"}
 {"id": 276274, "field": "name", "en": "Surfer Shoes", "hash": "32f41d573a8b0d75", "src": "db2@1.60.1.71139"}
 {"id": 276274, "field": "description", "en": "Gain the ability to walk on water for $d.\r\n\r\nAttacking or taking damage will cancel this effect.", "hash": "a68ec1ffe367b034", "src": "db2@1.60.1.71139"}
 {"id": 276275, "field": "name", "en": "Bitter Baitling", "hash": "0b33dcbc126b9b0b", "src": "db2@1.60.1.71139"}

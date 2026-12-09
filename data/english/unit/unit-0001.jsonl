@@ -1,3 +1,4 @@
+{"id": 1068, "field": "name", "en": "Gorn", "hash": "09a0d1a8f08841b0", "src": "collector@1.60.1.71139"}
 {"id": 1070, "field": "name", "en": "Deputy Feldon", "hash": "4ad75fb154602f58", "src": "collector@1.60.1.70862"}
 {"id": 1071, "field": "name", "en": "Longbraid the Grim", "hash": "311767f7ff16a97b", "src": "collector@1.60.1.70888"}
 {"id": 1072, "field": "name", "en": "Roggo Harlbarrow", "hash": "f6063fd52be90247", "src": "collector@1.60.1.70938"}
@@ -70,6 +71,8 @@
 {"id": 1435, "field": "name", "en": "Zardeth of the Black Claw", "hash": "633331de375c6795", "src": "collector@1.60.1.70888"}
 {"id": 1439, "field": "name", "en": "Lord Baurles K. Wishock", "hash": "348c773dd2c64ecf", "src": "collector@1.60.1.70888"}
 {"id": 1440, "field": "name", "en": "Milton Sheaf", "hash": "499d0e2805eda8ed", "src": "collector@1.60.1.70888"}
+{"id": 1442, "field": "name", "en": "Helgrum the Swift", "hash": "e3d25df7f51ef240", "src": "collector@1.60.1.71139"}
+{"id": 1443, "field": "name", "en": "Fel'zerul", "hash": "9780d5c05c200079", "src": "collector@1.60.1.71139"}
 {"id": 1444, "field": "name", "en": "Brother Kristoff", "hash": "ac67987fdcf6adad", "src": "collector@1.60.1.70888"}
 {"id": 1449, "field": "name", "en": "Witch Doctor Unbagwa", "hash": "8210adc6bc52e9d8", "src": "collector@1.60.1.71139"}
 {"id": 1470, "field": "name", "en": "Ghak Healtouch", "hash": "e23ac9625940e1b8", "src": "collector@1.60.1.70862"}
@@ -111,6 +114,8 @@
 {"id": 1748, "field": "name", "en": "Highlord Bolvar Fordragon", "hash": "1f48517511c16bdd", "src": "collector@1.60.1.70790"}
 {"id": 1749, "field": "name", "en": "Lady Katrana Prestor", "hash": "4e5ba1ebae675c5e", "src": "collector@1.60.1.70938"}
 {"id": 1776, "field": "name", "en": "Magtoor", "hash": "c68d409d1f9b5f09", "src": "collector@1.60.1.70938"}
+{"id": 1842, "field": "name", "en": "Highlord Taelan Fordring", "hash": "2da8a5a8c174bf04", "src": "collector@1.60.1.71309"}
+{"id": 1855, "field": "name", "en": "Tirion Fordring", "hash": "71ce1f0103ffb96c", "src": "collector@1.60.1.71309"}
 {"id": 1872, "field": "name", "en": "Tharek Blackstone", "hash": "4d76b9690b560f6d", "src": "collector@1.60.1.70959"}
 {"id": 1931, "field": "name", "en": "Captured Scarlet Zealot", "hash": "842198be2dfa7356", "src": "collector@1.60.1.70790"}
 {"id": 1937, "field": "name", "en": "Apothecary Renferrel", "hash": "1f337fd7e317d7db", "src": "collector@1.60.1.70790"}

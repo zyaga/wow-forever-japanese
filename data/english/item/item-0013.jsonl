@@ -294,6 +294,7 @@
 {"id": 13262, "field": "description", "en": "Blasts a target for $s1 Fire damage.\nBlade of the Scarlet Highlord", "hash": "334564f10aea1d2e", "src": "db2@1.60.1.71139"}
 {"id": 13282, "field": "name", "en": "Ogreseer Tower Boots", "hash": "b113de0ee480322a", "src": "db2@1.60.1.71139"}
 {"id": 13283, "field": "name", "en": "Magus Ring", "hash": "7d2f010916a7112b", "src": "db2@1.60.1.71139"}
+{"id": 13283, "field": "description", "en": "Equip: Improves your chance to hit by 0.5%.", "hash": "6514a5c26844448f", "src": "collector@1.60.1.71309"}
 {"id": 13284, "field": "name", "en": "Swiftdart Battleboots", "hash": "fb69e892127cdfeb", "src": "db2@1.60.1.71139"}
 {"id": 13285, "field": "name", "en": "The Blackrock Slicer", "hash": "adf51b71c574ad31", "src": "db2@1.60.1.71139"}
 {"id": 13285, "field": "description", "en": "Wounds the target for $s1 damage and deals an additional $s2 damage every $t2 sec for $d.", "hash": "2c1a50fa00b8d1da", "src": "db2@1.60.1.71139"}
@@ -441,6 +442,7 @@
 {"id": 13390, "field": "name", "en": "The Postmaster's Band", "hash": "304fb1d823283b94", "src": "db2@1.60.1.71139"}
 {"id": 13391, "field": "name", "en": "The Postmaster's Treads", "hash": "66da248d0a4dc83d", "src": "db2@1.60.1.71139"}
 {"id": 13392, "field": "name", "en": "The Postmaster's Seal", "hash": "3297dea896eee0bb", "src": "db2@1.60.1.71139"}
+{"id": 13392, "field": "description", "en": "Equip: Increases damage and healing done by magical spells and effects by up to 13.", "hash": "ea89c6ef8fc03b24", "src": "collector@1.60.1.71309"}
 {"id": 13393, "field": "name", "en": "Malown's Slam", "hash": "c2057947a6951185", "src": "db2@1.60.1.71139"}
 {"id": 13393, "field": "description", "en": "Knocks target silly for $d and increases Strength by $17499s1 for $17499d.", "hash": "6e488f8bb7b38841", "src": "db2@1.60.1.71139"}
 {"id": 13394, "field": "name", "en": "Skul's Cold Embrace", "hash": "9c3aa843a4456b31", "src": "db2@1.60.1.71139"}
@@ -611,6 +613,7 @@
 {"id": 13527, "field": "name", "en": "Lavawalker Greaves", "hash": "146179286ee2dfb6", "src": "db2@1.60.1.71139"}
 {"id": 13528, "field": "name", "en": "Twilight Void Bracers", "hash": "483c21382bca2000", "src": "db2@1.60.1.71139"}
 {"id": 13529, "field": "name", "en": "Husk of Nerub'enkan", "hash": "c7054b8c7ab2895f", "src": "db2@1.60.1.71139"}
+{"id": 13529, "field": "description", "en": "Equip: Increased Defense +2.", "hash": "2442fb190c4e5b8a", "src": "collector@1.60.1.71139"}
 {"id": 13530, "field": "name", "en": "Fangdrip Runners", "hash": "45ab1895833e89ec", "src": "db2@1.60.1.71139"}
 {"id": 13531, "field": "name", "en": "Crypt Stalker Leggings", "hash": "eb214538ccc34c8f", "src": "db2@1.60.1.71139"}
 {"id": 13532, "field": "name", "en": "Darkspinner Claws", "hash": "1731309e5507ab48", "src": "db2@1.60.1.71139"}

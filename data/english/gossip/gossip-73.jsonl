@@ -1,4 +1,5 @@
 {"id": "73010bae05a9562e", "field": "text", "en": "Stable Master", "hash": "73010bae05a9562e", "src": "vmangos@13b49dc"}
+{"id": "730231d276e20315", "field": "text", "en": "I'm sorry, take your time.", "hash": "730231d276e20315", "src": "collector@1.60.1.71139", "npcs": [255038]}
 {"id": "7305bd8ea8ee599c", "field": "text", "en": "You are dismissed, $n.", "hash": "7305bd8ea8ee599c", "src": "vmangos@13b49dc"}
 {"id": "730988ab1f410266", "field": "text", "en": "I am greatly indebted to you, $c. Perhaps I can help your cause.", "hash": "730988ab1f410266", "src": "vmangos@13b49dc"}
 {"id": "730b8716fd68f667", "field": "text", "en": "Ok!  Let's get started!", "hash": "730b8716fd68f667", "src": "vmangos@13b49dc"}

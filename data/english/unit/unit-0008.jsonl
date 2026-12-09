@@ -1,5 +1,7 @@
+{"id": 8021, "field": "name", "en": "Orwin Gizzmick", "hash": "72fd2da99a2b8978", "src": "collector@1.60.1.71139"}
 {"id": 8022, "field": "name", "en": "Thadius Grimshade", "hash": "544cdf02a1f6660d", "src": "collector@1.60.1.70862"}
 {"id": 8026, "field": "name", "en": "Thyn'tel Bladeweaver", "hash": "d7f23f60799c5b0d", "src": "collector@1.60.1.71091"}
+{"id": 8115, "field": "name", "en": "Witch Doctor Uzer'i", "hash": "744c7c86d4faddd0", "src": "collector@1.60.1.71139"}
 {"id": 8125, "field": "name", "en": "Dirge Quikcleave", "hash": "55c3c2524b990987", "src": "collector@1.60.1.70888"}
 {"id": 8256, "field": "name", "en": "Curator Thorius", "hash": "784a2448bf38166e", "src": "collector@1.60.1.71139"}
 {"id": 8284, "field": "name", "en": "Dorius Stonetender", "hash": "786db10caf41bc64", "src": "collector@1.60.1.71139"}
@@ -23,8 +25,11 @@
 {"id": 8582, "field": "name", "en": "Kadrak", "hash": "63f899465b64b3dd", "src": "collector@1.60.1.70862"}
 {"id": 8583, "field": "name", "en": "Dirania Silvershine", "hash": "4a6d45155cfe7e6d", "src": "collector@1.60.1.70170"}
 {"id": 8584, "field": "name", "en": "Iverron", "hash": "723d6aa9accfe208", "src": "collector@1.60.1.70170"}
+{"id": 8659, "field": "name", "en": "Jes'rimon", "hash": "78d58eef81ca5b46", "src": "collector@1.60.1.71139"}
 {"id": 8679, "field": "name", "en": "Knaz Blunderflame", "hash": "f583edb76c1e79f8", "src": "collector@1.60.1.70888"}
 {"id": 8737, "field": "name", "en": "Linken", "hash": "ed3fcc4c0e88874c", "src": "collector@1.60.1.70938"}
+{"id": 8879, "field": "name", "en": "Royal Historian Archesonus", "hash": "9426a8bac56d072f", "src": "collector@1.60.1.71139"}
+{"id": 8888, "field": "name", "en": "Franclorn Forgewright", "hash": "b2e1f024a232980c", "src": "collector@1.60.1.71139"}
 {"id": 8962, "field": "name", "en": "Hilary", "hash": "fee76aee85e0efd9", "src": "collector@1.60.1.70862"}
 {"id": 8965, "field": "name", "en": "Shawn", "hash": "befb47103962f5cf", "src": "collector@1.60.1.70862"}
 {"id": 8997, "field": "name", "en": "Gershala Nightwhisper", "hash": "cecabe7e3580ebe5", "src": "collector@1.60.1.70888"}

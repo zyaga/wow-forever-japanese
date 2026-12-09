@@ -21,6 +21,7 @@
 {"id": "ba71fe0a2a891920", "field": "text", "en": "Where's My Bacon?", "hash": "ba71fe0a2a891920", "src": "vmangos@13b49dc"}
 {"id": "ba75c2d65b3a6adc", "field": "text", "en": "Old Gods master! You die!", "hash": "ba75c2d65b3a6adc", "src": "collector@1.60.1.71139"}
 {"id": "ba7790d67a72d63b", "field": "text", "en": "Be alert!  The orcs and their allies are close!", "hash": "ba7790d67a72d63b", "src": "vmangos@13b49dc"}
+{"id": "ba7f62a8638869e4", "field": "text", "en": "Any vacancy at the adventurer's lodge?", "hash": "ba7f62a8638869e4", "src": "collector@1.60.1.71309", "npcs": [240482]}
 {"id": "ba817b7fa05125b7", "field": "text", "en": "Intruders have assaulted our lair.  Be on your guard!", "hash": "ba817b7fa05125b7", "src": "vmangos@13b49dc"}
 {"id": "ba8bbae2185cd1fe", "field": "text", "en": "Look at that view, would ya? Don't get much better than this.", "hash": "ba8bbae2185cd1fe", "src": "collector@1.60.1.70938", "npcs": [260559]}
 {"id": "ba92ba82440a51db", "field": "text", "en": "Shaman", "hash": "ba92ba82440a51db", "src": "vmangos@13b49dc"}

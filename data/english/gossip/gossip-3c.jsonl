@@ -4,6 +4,7 @@
 {"id": "3c16199b76106a29", "field": "text", "en": "You need to be exalted with the tauren of Thunder Bluff before I will teach you a riding skill, $c.", "hash": "3c16199b76106a29", "src": "vmangos@13b49dc"}
 {"id": "3c1c8ac36d5cce34", "field": "text", "en": "<Sergeant Stormpike salutes.>$B$BName, rank, and serial number, soldier! That's the only bit of information you'll ever give those dirty Frostwolf dogs!", "hash": "3c1c8ac36d5cce34", "src": "vmangos@13b49dc"}
 {"id": "3c22f9df1e75b2a4", "field": "text", "en": "Go about your business. My errand does not require your attention.", "hash": "3c22f9df1e75b2a4", "src": "vmangos@13b49dc"}
+{"id": "3c26b5b340c2a1ec", "field": "text", "en": "I've found two remnants of Luminarian's works. What more can you tell me about them?", "hash": "3c26b5b340c2a1ec", "src": "collector@1.60.1.71139", "npcs": [259012]}
 {"id": "3c2731429e952d58", "field": "text", "en": "Warlocks... I don't care for their lot.  Like that Grimrizz who's set up shop outside the Thunderbrew Distillery. The ale will probably go flat there because of him!  Warlocks... bah!", "hash": "3c2731429e952d58", "src": "vmangos@13b49dc"}
 {"id": "3c2891460f4e74d1", "field": "text", "en": "Khara hums an old dwarven tune while she cooks.", "hash": "3c2891460f4e74d1", "src": "vmangos@13b49dc"}
 {"id": "3c3069d6e4586916", "field": "text", "en": "Yes, $c?", "hash": "3c3069d6e4586916", "src": "vmangos@13b49dc"}
@@ -29,6 +30,7 @@
 {"id": "3c82bdeb0bb105be", "field": "text", "en": "You would certainly be looking for Me'Lynn if you have any hope of learning to be a tailor.  She resides at the Craftsmen's Terrace in northeastern Darnassus.", "hash": "3c82bdeb0bb105be", "src": "vmangos@13b49dc"}
 {"id": "3c869c96977d69a0", "field": "text", "en": "I like to build stuff. Of course, I like to blow stuff up even more!", "hash": "3c869c96977d69a0", "src": "vmangos@13b49dc"}
 {"id": "3c881cf512babcbe", "field": "text", "en": "This can't be right. An Old God could never be allowed to enter this world. The results would be... Oh dear!", "hash": "3c881cf512babcbe", "src": "vmangos@13b49dc"}
+{"id": "3c8ade896a58649f", "field": "text", "en": "Can I help you find something?", "hash": "3c8ade896a58649f", "src": "collector@1.60.1.71309", "npcs": [272646]}
 {"id": "3c8b0e910f7e536c", "field": "text", "en": "Continue, please.", "hash": "3c8b0e910f7e536c", "src": "vmangos@13b49dc"}
 {"id": "3c91797f917fd322", "field": "text", "en": "True mastery must be earned! It is up to you to earn it now...", "hash": "3c91797f917fd322", "src": "vmangos@13b49dc"}
 {"id": "3c9598faf057efc3", "field": "text", "en": "I welcome you to Theramore, $n.$B$BI apologize for being abrupt and not having a lot of time to exchange pleasantries, but my city must come first. Too many things threaten our way of life and the sanctity of the Alliance. I must stay ever vigilant against forces outside of our control if I'm to ensure my people remain safe and happy.$B$BPerhaps we'll have more time to speak later.", "hash": "3c9598faf057efc3", "src": "vmangos@13b49dc"}
@@ -38,6 +40,7 @@
 {"id": "3c9e614fb46b24d2", "field": "text", "en": "%s breaks free from his stone slumber!", "hash": "3c9e614fb46b24d2", "src": "vmangos@13b49dc"}
 {"id": "3c9f178b9babb917", "field": "text", "en": "Your future is clouded.  Concentrate, and ask again.", "hash": "3c9f178b9babb917", "src": "vmangos@13b49dc"}
 {"id": "3c9f9e8585bd1760", "field": "text", "en": "Almost perfect shot! It's a bit off but I can see where Grumlar would miss with it. He couldn't hit the broad side of a barn.", "hash": "3c9f9e8585bd1760", "src": "vmangos@13b49dc"}
+{"id": "3ca0623999e8fa9a", "field": "text", "en": "...but one day, their matron will return. With the power of these artifacts, the Coilfang will finish what has been started.", "hash": "3ca0623999e8fa9a", "src": "collector@1.60.1.71139"}
 {"id": "3ca21591f0529de1", "field": "text", "en": "...BELATHAAN BRIGHTWISH", "hash": "3ca21591f0529de1", "src": "collector@1.60.1.70790"}
 {"id": "3ca3b8bf42efeea0", "field": "text", "en": "I just received word on that. We currently have $2021w out of $2020w peacebloom, $2050w of $2051w firebloom, and $2054w out of $2055w purple lotus herbs requested.", "hash": "3ca3b8bf42efeea0", "src": "vmangos@13b49dc"}
 {"id": "3ca63548a3f31cba", "field": "text", "en": "Hi, $n.  No hard feelings, ok?", "hash": "3ca63548a3f31cba", "src": "vmangos@13b49dc"}

@@ -9,6 +9,7 @@
 {"id": "d25956791d611e49", "field": "text", "en": "You will not make it to the forest's edge, Fordring.", "hash": "d25956791d611e49", "src": "vmangos@13b49dc"}
 {"id": "d26016cc2f49e885", "field": "text", "en": "*Threshwackonator First Mate unit prepared to follow*", "hash": "d26016cc2f49e885", "src": "vmangos@13b49dc"}
 {"id": "d266706896fd96e9", "field": "text", "en": "We are not interested, human. Save your breath.", "hash": "d266706896fd96e9", "src": "collector@1.60.1.70938"}
+{"id": "d26c69461e4e49e4", "field": "text", "en": "Got room in the tent, bunkie?", "hash": "d26c69461e4e49e4", "src": "collector@1.60.1.71309", "npcs": [3621]}
 {"id": "d26cc3cdf9c73e08", "field": "text", "en": "<Tarsis is badly injured.>", "hash": "d26cc3cdf9c73e08", "src": "vmangos@13b49dc"}
 {"id": "d2709c9d6140f243", "field": "text", "en": "Up there is where Charlga Razorflank resides. Blasted old crone.", "hash": "d2709c9d6140f243", "src": "vmangos@13b49dc"}
 {"id": "d27f3e1632e5165b", "field": "text", "en": "DIE, MORTALS!", "hash": "d27f3e1632e5165b", "src": "vmangos@13b49dc"}

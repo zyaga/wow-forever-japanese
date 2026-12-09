@@ -234,6 +234,8 @@
 {"id": 84394, "field": "title", "en": "Greater Friend of the Library", "hash": "f10ee12c19358efe", "src": "wdb@1.60.1.71139"}
 {"id": 84395, "field": "title", "en": "Undead Potatoes", "hash": "e94bc43757269bf6", "src": "wdb@1.60.1.71139"}
 {"id": 84396, "field": "title", "en": "Magma or Lava?", "hash": "ddd086e3d25b0c63", "src": "wdb@1.60.1.71139"}
+{"id": 84396, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71309"}
+{"id": 84396, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71309"}
 {"id": 84397, "field": "title", "en": "Northern Kalimdor - A Comprehensive Guide", "hash": "1b1a6b97146fe621", "src": "wdb@1.60.1.71139"}
 {"id": 84398, "field": "title", "en": "A Study of the Light", "hash": "ddb1ac8377b3c3f5", "src": "wdb@1.60.1.71139"}
 {"id": 84399, "field": "title", "en": "Ka-Boom!", "hash": "41be4c43aa40c813", "src": "wdb@1.60.1.71139"}

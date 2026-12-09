@@ -20,6 +20,7 @@
 {"id": 2111, "field": "name", "en": "Sida", "hash": "0b3adb7f79945d3a", "src": "collector@1.60.1.70862"}
 {"id": 2114, "field": "name", "en": "Faruza", "hash": "7c44337c8b4fa22b", "src": "collector@1.60.1.70790"}
 {"id": 2121, "field": "name", "en": "Shadow Priest Allister", "hash": "acec3eb21d60f422", "src": "collector@1.60.1.70790"}
+{"id": 2122, "field": "name", "en": "David Trias", "hash": "6441ad000b900285", "src": "collector@1.60.1.71309"}
 {"id": 2124, "field": "name", "en": "Isabella", "hash": "4eaa2eec9f534075", "src": "collector@1.60.1.70938"}
 {"id": 2126, "field": "name", "en": "Maximillion", "hash": "cb8361ab93596205", "src": "collector@1.60.1.70862"}
 {"id": 2128, "field": "name", "en": "Cain Firesong", "hash": "f9ba102140a5a552", "src": "collector@1.60.1.70938"}
@@ -28,6 +29,7 @@
 {"id": 2150, "field": "name", "en": "Zenn Foulhoof", "hash": "d9e8c1fda52a3711", "src": "collector@1.60.1.70205"}
 {"id": 2151, "field": "name", "en": "Moon Priestess Amara", "hash": "3fbc2f3d6b2b2b50", "src": "collector@1.60.1.70205"}
 {"id": 2155, "field": "name", "en": "Sentinel Shayla Nightbreeze", "hash": "76032caa144d8174", "src": "collector@1.60.1.70790"}
+{"id": 2198, "field": "name", "en": "Crier Goodman", "hash": "ae86725501f9d857", "src": "collector@1.60.1.71139"}
 {"id": 2211, "field": "name", "en": "Captured Mountaineer", "hash": "3dffa67114ea8a0f", "src": "collector@1.60.1.70790"}
 {"id": 2214, "field": "name", "en": "Deathstalker Lesh", "hash": "e432d4ee7647dde2", "src": "collector@1.60.1.70862"}
 {"id": 2215, "field": "name", "en": "High Executor Darthalia", "hash": "eeae2415ed9722be", "src": "collector@1.60.1.70862"}
@@ -44,6 +46,8 @@
 {"id": 2278, "field": "name", "en": "Melisara", "hash": "96170e92f014297c", "src": "collector@1.60.1.70938"}
 {"id": 2285, "field": "name", "en": "Count Remington Ridgewell", "hash": "1a4d53fa68cb7a08", "src": "collector@1.60.1.70938"}
 {"id": 2308, "field": "name", "en": "Andrew Brownell", "hash": "465916da1cad3b39", "src": "collector@1.60.1.71037"}
+{"id": 2316, "field": "name", "en": "Gol'dir", "hash": "990985e43a3f9b49", "src": "collector@1.60.1.71139"}
+{"id": 2317, "field": "name", "en": "Elysa", "hash": "c9cacbc89d75a7dc", "src": "collector@1.60.1.71139"}
 {"id": 2326, "field": "name", "en": "Thamner Pol", "hash": "27ac87c4019b780a", "src": "collector@1.60.1.70862"}
 {"id": 2329, "field": "name", "en": "Michelle Belle", "hash": "5a361ebc72d9fea1", "src": "collector@1.60.1.70862"}
 {"id": 2366, "field": "name", "en": "Barkeep Kelly", "hash": "934db948dd0b38b9", "src": "collector@1.60.1.70888"}
@@ -51,6 +55,7 @@
 {"id": 2382, "field": "name", "en": "Darren Malvew", "hash": "7bdcedd0889922bb", "src": "collector@1.60.1.70888"}
 {"id": 2391, "field": "name", "en": "Serge Hinott", "hash": "04b9e26bbac3dcea", "src": "collector@1.60.1.70862"}
 {"id": 2393, "field": "name", "en": "Christoph Jeffcoat", "hash": "6c91945bf996e5fe", "src": "collector@1.60.1.70938"}
+{"id": 2402, "field": "name", "en": "Shara Blazen", "hash": "da52b5298181f0b3", "src": "collector@1.60.1.71139"}
 {"id": 2410, "field": "name", "en": "Magus Wordeen Voidglare", "hash": "47b0c3a6d2b48b88", "src": "collector@1.60.1.70938"}
 {"id": 2418, "field": "name", "en": "Deathguard Samsa", "hash": "dd7403158fac376e", "src": "collector@1.60.1.70938"}
 {"id": 2419, "field": "name", "en": "Deathguard Humbert", "hash": "064615aee3187343", "src": "collector@1.60.1.70938"}
@@ -61,6 +66,7 @@
 {"id": 2438, "field": "name", "en": "Bartolo Ginsetti", "hash": "e4aa111aad16ee7c", "src": "collector@1.60.1.70888"}
 {"id": 2439, "field": "name", "en": "Major Samuelson", "hash": "7cebc582cbc3e178", "src": "collector@1.60.1.70888"}
 {"id": 2464, "field": "name", "en": "Commander Aggro'gosh", "hash": "68fad79277fdb617", "src": "collector@1.60.1.71037"}
+{"id": 2465, "field": "name", "en": "Far Seer Mok'thardin", "hash": "5a6263ff9163ad7a", "src": "collector@1.60.1.71139"}
 {"id": 2486, "field": "name", "en": "Fin Fizracket", "hash": "751dc12dc365b815", "src": "collector@1.60.1.70888"}
 {"id": 2487, "field": "name", "en": "Fleet Master Seahorn", "hash": "b6fab250fc30f694", "src": "collector@1.60.1.70862"}
 {"id": 2488, "field": "name", "en": "Deeg", "hash": "093743cf209c21a4", "src": "collector@1.60.1.70862"}
@@ -80,6 +86,7 @@
 {"id": 2542, "field": "name", "en": "Catelyn the Blade", "hash": "cc6d5814163d48fd", "src": "collector@1.60.1.70862"}
 {"id": 2543, "field": "name", "en": "Archmage Ansirem Runeweaver", "hash": "219cbbe1c8cfa7a2", "src": "collector@1.60.1.70862"}
 {"id": 2594, "field": "name", "en": "Sprogger", "hash": "733fc240f7ac36f0", "src": "collector@1.60.1.71139"}
+{"id": 2610, "field": "name", "en": "Shakes O'Breen", "hash": "16963578390d786b", "src": "collector@1.60.1.71139"}
 {"id": 2616, "field": "name", "en": "Privateer Groy", "hash": "281d8b6c1e976e8a", "src": "collector@1.60.1.70888"}
 {"id": 2634, "field": "name", "en": "Princess Poobah", "hash": "0bf80b3ff78551d8", "src": "collector@1.60.1.70888"}
 {"id": 2670, "field": "name", "en": "Xizk Goodstitch", "hash": "3f797107c8126062", "src": "collector@1.60.1.71037"}
@@ -95,8 +102,15 @@
 {"id": 2712, "field": "name", "en": "Quae", "hash": "0af963308e674298", "src": "collector@1.60.1.70938"}
 {"id": 2713, "field": "name", "en": "Kinelory", "hash": "29e41db7dcc1d0e9", "src": "collector@1.60.1.70938"}
 {"id": 2756, "field": "name", "en": "Grund Drokda", "hash": "63e1bab1feebc01f", "src": "collector@1.60.1.70205"}
+{"id": 2766, "field": "name", "en": "Lolo the Lookout", "hash": "edca7eb8891aa19c", "src": "collector@1.60.1.71139"}
+{"id": 2767, "field": "name", "en": "First Mate Nilzlix", "hash": "bc49f60698fb0151", "src": "collector@1.60.1.71139"}
+{"id": 2768, "field": "name", "en": "Professor Phizzlethorpe", "hash": "210eb6321522ddfd", "src": "collector@1.60.1.71139"}
+{"id": 2769, "field": "name", "en": "Captain Steelgut", "hash": "aae026647275f42d", "src": "collector@1.60.1.71139"}
 {"id": 2770, "field": "name", "en": "Tallow", "hash": "3cb023be8cab768c", "src": "collector@1.60.1.70938"}
 {"id": 2771, "field": "name", "en": "Drum Fel", "hash": "a2e3caa53da49d13", "src": "collector@1.60.1.70938"}
+{"id": 2772, "field": "name", "en": "Korin Fel", "hash": "15ba29db47b055ae", "src": "collector@1.60.1.71139"}
+{"id": 2774, "field": "name", "en": "Doctor Draxlegauge", "hash": "4042f00768e4134a", "src": "collector@1.60.1.71139"}
+{"id": 2782, "field": "name", "en": "Caretaker Alaric", "hash": "e647701558b09c5d", "src": "collector@1.60.1.71139"}
 {"id": 2784, "field": "name", "en": "King Magni Bronzebeard", "hash": "b5b1f991588315d4", "src": "collector@1.60.1.70862"}
 {"id": 2785, "field": "name", "en": "Theldurin the Lost", "hash": "fb09538dd1d7f1fc", "src": "collector@1.60.1.70862"}
 {"id": 2786, "field": "name", "en": "Gerrig Bonegrip", "hash": "e3163cda2402d476", "src": "collector@1.60.1.70862"}
@@ -107,6 +121,7 @@
 {"id": 2792, "field": "name", "en": "Gor'mul", "hash": "025e2d3e977a7869", "src": "collector@1.60.1.70938"}
 {"id": 2817, "field": "name", "en": "Rigglefuzz", "hash": "fa6cc8a8d4802529", "src": "collector@1.60.1.70862"}
 {"id": 2832, "field": "name", "en": "Nixxrax Fillamug", "hash": "6c210d2c8e7e3f5d", "src": "collector@1.60.1.70938"}
+{"id": 2855, "field": "name", "en": "Snang", "hash": "bfc9141089d18f0c", "src": "collector@1.60.1.71139"}
 {"id": 2860, "field": "name", "en": "Sigrun Ironhew", "hash": "f500b807297bfc0d", "src": "collector@1.60.1.70862"}
 {"id": 2888, "field": "name", "en": "Garek", "hash": "eb6b06622c0791ec", "src": "collector@1.60.1.70862"}
 {"id": 2909, "field": "name", "en": "Hammertoe Grez", "hash": "0d0fb91f41ee555f", "src": "collector@1.60.1.70862"}

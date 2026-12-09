@@ -3,6 +3,7 @@
 {"id": "8b0b1bb677ab0e2f", "field": "text", "en": "The Windshapers' transport to Mulgore", "hash": "8b0b1bb677ab0e2f", "src": "collector@1.60.1.70938", "npcs": [252477]}
 {"id": "8b0f0d5ba83cd210", "field": "text", "en": "I have lost my Ring of the Gathering Storm. Are you able to replace it for me?", "hash": "8b0f0d5ba83cd210", "src": "vmangos@13b49dc"}
 {"id": "8b13bc4aaedfd395", "field": "text", "en": "...do not delay. Muster our forces to march immediately. The pylons are key and...the wards...come down. This is...", "hash": "8b13bc4aaedfd395", "src": "collector@1.60.1.70790"}
+{"id": "8b1638a6fc4a4cb8", "field": "text", "en": "Thank you. This small cage and haze numbed my senses. I must pause and rest.", "hash": "8b1638a6fc4a4cb8", "src": "collector@1.60.1.71139"}
 {"id": "8b208d2202b53d5e", "field": "text", "en": "Even in death... I will persist.", "hash": "8b208d2202b53d5e", "src": "collector@1.60.1.70862"}
 {"id": "8b20f109b420eb0e", "field": "text", "en": "Bethekk, your priestess calls upon your might!", "hash": "8b20f109b420eb0e", "src": "vmangos@13b49dc"}
 {"id": "8b24ae18e68ebd33", "field": "text", "en": "Welcome to Valanaar, $c.", "hash": "8b24ae18e68ebd33", "src": "forever-vo@025070f", "npcs": [252476]}
@@ -16,14 +17,17 @@
 {"id": "8b417d10ba024f23", "field": "text", "en": "Dirty beasts! Here they come!", "hash": "8b417d10ba024f23", "src": "vmangos@13b49dc"}
 {"id": "8b4d8c148177d939", "field": "text", "en": "Ya'll get a few minutes to wake up, but let's get started soon.", "hash": "8b4d8c148177d939", "src": "vmangos@13b49dc"}
 {"id": "8b51ea5bf502e7a1", "field": "text", "en": "Thank you, little $r!", "hash": "8b51ea5bf502e7a1", "src": "vmangos@13b49dc"}
+{"id": "8b5b85d4b80b3bbc", "field": "text", "en": "Why do you call me 'dirtwalker'?", "hash": "8b5b85d4b80b3bbc", "src": "collector@1.60.1.71139", "npcs": [257753]}
 {"id": "8b5fb0ef87f4f312", "field": "text", "en": "Having a good time?", "hash": "8b5fb0ef87f4f312", "src": "vmangos@13b49dc"}
 {"id": "8b64575837f70f58", "field": "text", "en": "Good job you two.  Now go have a seat.", "hash": "8b64575837f70f58", "src": "vmangos@13b49dc"}
 {"id": "8b6558700515da71", "field": "text", "en": "Image dissipation in sixty seconds.", "hash": "8b6558700515da71", "src": "vmangos@13b49dc"}
+{"id": "8b6a21ac83e5c245", "field": "text", "en": "Kalimdor belongs to the kaldorei. I refuse to see it defiled by the lesser races.$B$BOur leaders act as if the Alliance and the Horde are so different, but they debase our lands all the same. Do you not see how the dwarves plunder the earth for all that they can? Do you think the human appetite for expansion will not bring them to the foot of Teldrassil some day; blades and torches in hand?$B$BTo think my people bowed to those vermin over a few orcish lumber camps. Pathetic.$B$BIf our leaders cannot protect us, then I will do what must be done.", "hash": "8b6a21ac83e5c245", "src": "collector@1.60.1.71139", "npcs": [215655]}
 {"id": "8b7637dab55827b6", "field": "text", "en": "Hurray!  My doll!", "hash": "8b7637dab55827b6", "src": "vmangos@13b49dc"}
 {"id": "8b7d127f3ee11bb1", "field": "text", "en": "We must hurry.", "hash": "8b7d127f3ee11bb1", "src": "vmangos@13b49dc"}
 {"id": "8b7f2078fedca5fb", "field": "text", "en": "We've done it! Meet me back by Jer'kai above the Grim Totem camp.", "hash": "8b7f2078fedca5fb", "src": "vmangos@13b49dc"}
 {"id": "8b884d15f2365b9b", "field": "text", "en": "My brother, no!", "hash": "8b884d15f2365b9b", "src": "vmangos@13b49dc"}
 {"id": "8b8e352e7ce27002", "field": "text", "en": "We elves have a long history.  Let us hope this history does not return to haunt us.", "hash": "8b8e352e7ce27002", "src": "vmangos@13b49dc"}
+{"id": "8b922b6cf401e29c", "field": "text", "en": "Hello dirtwalker!", "hash": "8b922b6cf401e29c", "src": "collector@1.60.1.71139", "npcs": [257753]}
 {"id": "8b935cbcc4963949", "field": "text", "en": "I wish it were true, $n, but it will take more than you alone to overcome the forces of Razelikh and his subordinates.$B$BGather a suitable group of adventurers and would-be heroes and free my men of their eternal torture! Eighteen stones you must shatter.$B$BFight hard and die with honor, $n.", "hash": "8b935cbcc4963949", "src": "vmangos@13b49dc"}
 {"id": "8b97ce3a2cc4dcc0", "field": "text", "en": "What of this \"Windlord\"? Is Al'Akir real, or a creation of the cult?", "hash": "8b97ce3a2cc4dcc0", "src": "collector@1.60.1.70205", "npcs": [251902]}
 {"id": "8b99c393aa88ce9e", "field": "text", "en": "I'm a test spirit healer.", "hash": "8b99c393aa88ce9e", "src": "vmangos@13b49dc"}

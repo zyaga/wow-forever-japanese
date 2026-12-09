@@ -22,6 +22,7 @@
 {"id": "594c039c441ba449", "field": "text", "en": "Until we meet again, brave one.", "hash": "594c039c441ba449", "src": "vmangos@13b49dc"}
 {"id": "594dee2b726b9d12", "field": "text", "en": "For the love of all that is holy and dear, please tell me that you've come to deliver us from this forsaken land.  Though I'm with Marshal Expeditions, I would give you the gold teeth from my mouth to climb inside your backpack and leave this place.", "hash": "594dee2b726b9d12", "src": "vmangos@13b49dc"}
 {"id": "595352a77b064e3d", "field": "text", "en": "Look what the cat dragged in. What can I get you, $n?", "hash": "595352a77b064e3d", "src": "vmangos@13b49dc"}
+{"id": "596822230767cbae", "field": "text", "en": "Activate the panel.", "hash": "596822230767cbae", "src": "collector@1.60.1.71309"}
 {"id": "596a1dd1b8319a67", "field": "text", "en": "$n claims the lumber mill!  If left unchallenged, the Alliance will control it in 1 minute!", "hash": "596a1dd1b8319a67", "src": "vmangos@13b49dc"}
 {"id": "596bb1a26dea2225", "field": "text", "en": "%s growls in acknowledgement before straightening and making her way off into the forest.", "hash": "596bb1a26dea2225", "src": "vmangos@13b49dc"}
 {"id": "597a1671045ed8ca", "field": "text", "en": "%s sniffs the air...", "hash": "597a1671045ed8ca", "src": "vmangos@13b49dc"}

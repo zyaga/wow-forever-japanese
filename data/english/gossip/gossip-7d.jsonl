@@ -25,6 +25,7 @@
 {"id": "7dc467cc277ce4a2", "field": "text", "en": "So many Wildhammer lives lost... whole families erased...", "hash": "7dc467cc277ce4a2", "src": "collector@1.60.1.70862", "npcs": [270637]}
 {"id": "7dc64c54962ce411", "field": "text", "en": "%s shakes his fist in frustration.", "hash": "7dc64c54962ce411", "src": "vmangos@13b49dc"}
 {"id": "7dd6621860f42ca4", "field": "text", "en": "%s hurries to his planter.", "hash": "7dd6621860f42ca4", "src": "vmangos@13b49dc"}
+{"id": "7dd95b01496f123b", "field": "text", "en": "I require Hippogryph flight services out of Hyjal.", "hash": "7dd95b01496f123b", "src": "collector@1.60.1.71139", "npcs": [41861]}
 {"id": "7dddcd481f39c46e", "field": "text", "en": "All hope is lost!", "hash": "7dddcd481f39c46e", "src": "vmangos@13b49dc"}
 {"id": "7def6f7f1146c475", "field": "text", "en": "Come on, don't break down on me now!", "hash": "7def6f7f1146c475", "src": "vmangos@13b49dc"}
 {"id": "7df8b1f7c6ecd095", "field": "text", "en": "Thanks a bunch... I can find my way back to Whitereach Post from here. Be sure to talk with Motega Firemane; perhaps you can keep him from sending me home.", "hash": "7df8b1f7c6ecd095", "src": "vmangos@13b49dc"}

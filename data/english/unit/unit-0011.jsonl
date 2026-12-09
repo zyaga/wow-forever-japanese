@@ -1,14 +1,24 @@
 {"id": 11016, "field": "name", "en": "Captured Arko'narin", "hash": "db31d83063d7440a", "src": "collector@1.60.1.71139"}
 {"id": 11019, "field": "name", "en": "Jessir Moonbow", "hash": "97800edf7225e1cd", "src": "collector@1.60.1.71037"}
 {"id": 11020, "field": "name", "en": "Remains of Trey Lightforge", "hash": "93cf453e981923fd", "src": "collector@1.60.1.71139"}
+{"id": 11023, "field": "name", "en": "Weldon Barov", "hash": "582698b4fb11a709", "src": "collector@1.60.1.71139"}
 {"id": 11026, "field": "name", "en": "Sprite Jumpsprocket", "hash": "34cf4cbb110186e5", "src": "collector@1.60.1.70862"}
 {"id": 11028, "field": "name", "en": "Jemma Quikswitch", "hash": "33aac8869ea3fb6f", "src": "collector@1.60.1.70862"}
+{"id": 11033, "field": "name", "en": "Smokey LaRue", "hash": "eced339dc61433ea", "src": "collector@1.60.1.71139"}
+{"id": 11034, "field": "name", "en": "Lord Maxwell Tyrosus", "hash": "1364f0fb0ed23542", "src": "collector@1.60.1.71309"}
+{"id": 11035, "field": "name", "en": "Betina Bigglezink", "hash": "30d1cbfe98f9cea7", "src": "collector@1.60.1.71139"}
+{"id": 11036, "field": "name", "en": "Leonid Barthalomew the Revered", "hash": "411f7a320d2e363f", "src": "collector@1.60.1.71139"}
+{"id": 11038, "field": "name", "en": "Caretaker Alen", "hash": "c348bc2d388984be", "src": "collector@1.60.1.71139"}
+{"id": 11039, "field": "name", "en": "Duke Nicholas Zverenhoff", "hash": "5cc330305380b1e4", "src": "collector@1.60.1.71309"}
 {"id": 11044, "field": "name", "en": "Doctor Martin Felben", "hash": "5cfde14417a27b44", "src": "collector@1.60.1.70790"}
 {"id": 11046, "field": "name", "en": "Whuut", "hash": "05375c0d0471ff13", "src": "collector@1.60.1.70790"}
 {"id": 11053, "field": "name", "en": "High Priestess MacDonnell", "hash": "8c7c8e71db273962", "src": "collector@1.60.1.71139"}
+{"id": 11056, "field": "name", "en": "Alchemist Arbington", "hash": "e797048113132879", "src": "collector@1.60.1.71139"}
+{"id": 11063, "field": "name", "en": "Carlin Redpath", "hash": "a9e44676ca058e8b", "src": "collector@1.60.1.71139"}
 {"id": 11068, "field": "name", "en": "Betty Quin", "hash": "403e08b12f47d267", "src": "collector@1.60.1.70790"}
 {"id": 11072, "field": "name", "en": "Kitta Firewind", "hash": "d0309d54ca0b9b7d", "src": "collector@1.60.1.70938"}
 {"id": 11079, "field": "name", "en": "Wynd Nightchaser", "hash": "b94123577204a770", "src": "collector@1.60.1.71139"}
+{"id": 11118, "field": "name", "en": "Innkeeper Vizzie", "hash": "e33989c625f94ffa", "src": "collector@1.60.1.71139"}
 {"id": 11218, "field": "name", "en": "Kerlonian Evershade", "hash": "a88f290111cb9f71", "src": "collector@1.60.1.70862"}
 {"id": 11219, "field": "name", "en": "Liladris Moonriver", "hash": "fe59d6dcec5c1d5b", "src": "collector@1.60.1.70862"}
 {"id": 11259, "field": "name", "en": "Nataka Longhorn", "hash": "54c286f6e581397c", "src": "collector@1.60.1.70959"}
@@ -21,19 +31,25 @@
 {"id": 11554, "field": "name", "en": "Grazle", "hash": "9febbb3e5a5c2333", "src": "collector@1.60.1.71139"}
 {"id": 11556, "field": "name", "en": "Salfa", "hash": "be0e0076873414df", "src": "collector@1.60.1.71139"}
 {"id": 11596, "field": "name", "en": "Smeed Scrabblescrew", "hash": "5f218caeb5057a9e", "src": "collector@1.60.1.70862"}
+{"id": 11616, "field": "name", "en": "Nathaniel Dumah", "hash": "ab9952a0e066db41", "src": "collector@1.60.1.71139"}
 {"id": 11624, "field": "name", "en": "Taiga Wisemane", "hash": "5d5df7621bafd2e0", "src": "collector@1.60.1.71037"}
 {"id": 11625, "field": "name", "en": "Cork Gizelton", "hash": "e3937e6c5c875472", "src": "collector@1.60.1.71037"}
 {"id": 11711, "field": "name", "en": "Sentinel Aynasha", "hash": "bb7f3464a2342dcd", "src": "collector@1.60.1.70862"}
 {"id": 11715, "field": "name", "en": "Talendria", "hash": "8430f8e803c87bf9", "src": "collector@1.60.1.70888"}
 {"id": 11752, "field": "name", "en": "Blaise Montgomery", "hash": "152abe43e67d2ca0", "src": "collector@1.60.1.71037"}
+{"id": 11754, "field": "name", "en": "Meggi Peppinrocker", "hash": "f13ea70d84132962", "src": "collector@1.60.1.71139"}
+{"id": 11755, "field": "name", "en": "Harlo Wigglesworth", "hash": "057125eba08a5a7c", "src": "collector@1.60.1.71139"}
+{"id": 11756, "field": "name", "en": "Quinn", "hash": "9d9fdefac9965a62", "src": "collector@1.60.1.71139"}
 {"id": 11758, "field": "name", "en": "Andi Lynn", "hash": "326cef6b36aa959c", "src": "collector@1.60.1.71037"}
 {"id": 11799, "field": "name", "en": "Tajarri", "hash": "e98e4f7aa0aaffc6", "src": "collector@1.60.1.70862"}
+{"id": 11801, "field": "name", "en": "Rabine Saturna", "hash": "53da4216524e48a9", "src": "collector@1.60.1.71309"}
 {"id": 11802, "field": "name", "en": "Dendrite Starblaze", "hash": "e1a93d32ee5c9e01", "src": "collector@1.60.1.70790"}
 {"id": 11806, "field": "name", "en": "Sentinel Onaeya", "hash": "3882cbb6c088dcfa", "src": "collector@1.60.1.70862"}
 {"id": 11820, "field": "name", "en": "Locke Okarr", "hash": "b15433254f52d21c", "src": "collector@1.60.1.70888"}
 {"id": 11821, "field": "name", "en": "Darn Talongrip", "hash": "6c183c2309abdb06", "src": "collector@1.60.1.70888"}
 {"id": 11823, "field": "name", "en": "Vark Battlescar", "hash": "4b47475adea7f968", "src": "collector@1.60.1.71139"}
 {"id": 11826, "field": "name", "en": "Kristy Grant", "hash": "790b1ab4b8be2887", "src": "collector@1.60.1.70938"}
+{"id": 11827, "field": "name", "en": "Kimberly Grant", "hash": "7a18d18fdd1d1c2d", "src": "collector@1.60.1.71139"}
 {"id": 11832, "field": "name", "en": "Keeper Remulos", "hash": "7a4e7cc3e77b6da5", "src": "collector@1.60.1.71139"}
 {"id": 11833, "field": "name", "en": "Rahauro", "hash": "5d0e46524391a1d3", "src": "collector@1.60.1.70790"}
 {"id": 11835, "field": "name", "en": "Theodore Griffs", "hash": "3d7fa80cd5d45bb2", "src": "collector@1.60.1.70862"}
@@ -44,4 +60,7 @@
 {"id": 11862, "field": "name", "en": "Tsunaman", "hash": "e8fc488f4aecd9f1", "src": "collector@1.60.1.70862"}
 {"id": 11863, "field": "name", "en": "Azore Aldamort", "hash": "40ecce28fd983de9", "src": "collector@1.60.1.70862"}
 {"id": 11864, "field": "name", "en": "Tammra Windfield", "hash": "2378b00530c212b2", "src": "collector@1.60.1.70938"}
+{"id": 11872, "field": "name", "en": "Myranda the Hag", "hash": "ef031149a441ebbe", "src": "collector@1.60.1.71309"}
 {"id": 11877, "field": "name", "en": "Roon Wildmane", "hash": "0c8c1512f0f1947b", "src": "collector@1.60.1.70959"}
+{"id": 11936, "field": "name", "en": "Artist Renfray", "hash": "275ee420a2fc2ae3", "src": "collector@1.60.1.71309"}
+{"id": 11957, "field": "name", "en": "Great Cat Spirit", "hash": "4e96ced4cc7014c2", "src": "collector@1.60.1.71139"}

@@ -18,6 +18,7 @@
 {"id": "8466e0cb96c89741", "field": "text", "en": "I'm about to open a can on this $n.", "hash": "8466e0cb96c89741", "src": "vmangos@13b49dc"}
 {"id": "846c913423739963", "field": "text", "en": "Lysta, summon in undead captives.", "hash": "846c913423739963", "src": "vmangos@13b49dc"}
 {"id": "8474c47c689bcca5", "field": "text", "en": "Us want felhound for pet.  We feed it and treat it good and teach it play fetch.  You find Warlocks in Magic Quarter on outer ring of city.", "hash": "8474c47c689bcca5", "src": "vmangos@13b49dc"}
+{"id": "8476969c15574c3d", "field": "text", "en": "Heya, pal! Good to see a friendly face in all this swampy mess. Anyhow, you look like you could use some extra coin. Whaddya say?", "hash": "8476969c15574c3d", "src": "collector@1.60.1.71309", "npcs": [270723]}
 {"id": "847c1c5beaf9fd2f", "field": "text", "en": "Bah! By the time you got in range of old Trollplow you would be in reduced to rubble!", "hash": "847c1c5beaf9fd2f", "src": "vmangos@13b49dc"}
 {"id": "84876ebd8bd82c81", "field": "text", "en": "Ah, $gpriest:priestess;, you came along just in time. I appreciate it.", "hash": "84876ebd8bd82c81", "src": "vmangos@13b49dc"}
 {"id": "8494f610c7784fac", "field": "text", "en": "Do you know who I am, zealot?", "hash": "8494f610c7784fac", "src": "vmangos@13b49dc"}

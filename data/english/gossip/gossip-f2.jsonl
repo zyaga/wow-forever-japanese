@@ -1,5 +1,6 @@
 {"id": "f204c3e3dd6f0f9f", "field": "text", "en": "Through knowledge, may we find salvation.", "hash": "f204c3e3dd6f0f9f", "src": "vmangos@13b49dc"}
 {"id": "f20694ae5193d82f", "field": "text", "en": "Nope, nobody who can teach ye herbalism out here.  I think ye'll have better luck in Ironforge though.", "hash": "f20694ae5193d82f", "src": "vmangos@13b49dc"}
+{"id": "f206969d9c6f8128", "field": "text", "en": "I have lost my copy of The Tale of I'lalai. Can I have another?", "hash": "f206969d9c6f8128", "src": "collector@1.60.1.71139", "npcs": [2519]}
 {"id": "f20c6bf3f69ba5c2", "field": "text", "en": "Your next choice awaits.$B$BYou alone have defeated a terrible beast that has been ravaging the countryside, taking its ear as a trophy.  You later learn that your liege had offered a reward for the beast's death, and that a kind but destitute knight who you know is trying to support a family by meager means claims the beast's kill as his own.  You have no real need for money yourself, but you know that the destitute knight is lying for his own personal gain.$B$BMake your choice.\n\n", "hash": "f20c6bf3f69ba5c2", "src": "vmangos@13b49dc"}
 {"id": "f20f51cff967419e", "field": "text", "en": "When you next go to the Molten Core, kill a Firelord for me, will you?", "hash": "f20f51cff967419e", "src": "vmangos@13b49dc"}
 {"id": "f214ae08700ba59c", "field": "text", "en": "Something plagues this tower. I've fallen ill and the other Venture Co. employees that work near or in the tower have also become sick.$B$BJust last week, two of our patrollers died, only to instantly come back to life as mindless drones!$B$BThe lifeforce is draining from my body. I can feel myself losing control. Urges taking over... Bad urges... *Fizzule slaps himself in the face* Not yet... Listen... Mine is a position of power. This position privies me to some sensitive information. ", "hash": "f214ae08700ba59c", "src": "vmangos@13b49dc"}
@@ -8,6 +9,7 @@
 {"id": "f239d1653c12f341", "field": "text", "en": "They're going to show fireworks all night long.  From 6PM until dawn, the sky will blaze over Booty Bay!", "hash": "f239d1653c12f341", "src": "vmangos@13b49dc"}
 {"id": "f23b297fc40942a9", "field": "text", "en": "Did you hear that?", "hash": "f23b297fc40942a9", "src": "vmangos@13b49dc"}
 {"id": "f2446035bbcd7948", "field": "text", "en": "Caught unaware? How?", "hash": "f2446035bbcd7948", "src": "vmangos@13b49dc"}
+{"id": "f24ae5052e27211d", "field": "text", "en": "I don't expect a weakling such as yourself to understand. If you value your life, however, you will stay out of my way.", "hash": "f24ae5052e27211d", "src": "collector@1.60.1.71309", "npcs": [215655]}
 {"id": "f24d84dfa56071e9", "field": "text", "en": "If I make a gift collection, what do I do with it?", "hash": "f24d84dfa56071e9", "src": "vmangos@13b49dc"}
 {"id": "f24df3268ade72d7", "field": "text", "en": "Greetings.  I'm a warlock trainer, and you're a warlock.", "hash": "f24df3268ade72d7", "src": "vmangos@13b49dc"}
 {"id": "f253e6280e634fe6", "field": "text", "en": "Search this rubble.", "hash": "f253e6280e634fe6", "src": "vmangos@13b49dc"}
@@ -22,6 +24,7 @@
 {"id": "f29526498b7ad9ae", "field": "text", "en": "A rogue?  Hmmm... well, I've heard that Keryn Sylvius hangs around those shady types.  You might want to talk to her and see what you can learn.", "hash": "f29526498b7ad9ae", "src": "vmangos@13b49dc"}
 {"id": "f29d5f0ce16f53be", "field": "text", "en": "The High Order seeks to find a pragmatic and enlightened solution to our current crisis.", "hash": "f29d5f0ce16f53be", "src": "collector@1.60.1.70790"}
 {"id": "f2a025fb09f27ec5", "field": "text", "en": "Thanks for the information, Frankal.", "hash": "f2a025fb09f27ec5", "src": "vmangos@13b49dc"}
+{"id": "f2a78b8431d24341", "field": "text", "en": "No, it had to be this way.", "hash": "f2a78b8431d24341", "src": "collector@1.60.1.71139"}
 {"id": "f2aabbc879eca6c2", "field": "text", "en": "Can you get this $n off me?", "hash": "f2aabbc879eca6c2", "src": "vmangos@13b49dc"}
 {"id": "f2ac2e7a2e998721", "field": "text", "en": "Hearthglen?? But...\n", "hash": "f2ac2e7a2e998721", "src": "vmangos@13b49dc"}
 {"id": "f2b1a9bed317c67d", "field": "text", "en": "No luck with the Twilight's Hammer deserter?  Check the mountains to the southeast thoroughly.  There are numerous rumors of a mysterious hermit living there.", "hash": "f2b1a9bed317c67d", "src": "vmangos@13b49dc"}

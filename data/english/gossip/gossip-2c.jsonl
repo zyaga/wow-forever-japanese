@@ -21,6 +21,7 @@
 {"id": "2c5d489e2161afc2", "field": "text", "en": "I left. I would not remain with the Blackrock. No, the deaths of my children would not be in vain. I would not serve under an inept, power hungry maniac such as Rend.$B$BI took shelter in the woods of Lordaeron, living as a hermit near Hearthglen.", "hash": "2c5d489e2161afc2", "src": "vmangos@13b49dc"}
 {"id": "2c5ee6bbef95db84", "field": "text", "en": "And now for a quick look at these gems.", "hash": "2c5ee6bbef95db84", "src": "vmangos@13b49dc"}
 {"id": "2c63b0a53afadfa3", "field": "text", "en": "<Drawn out on this parchment is the schematic for a field repair robot.>", "hash": "2c63b0a53afadfa3", "src": "vmangos@13b49dc"}
+{"id": "2c6be9998c00d832", "field": "text", "en": "Come to trade with the Barkskin, have you?", "hash": "2c6be9998c00d832", "src": "collector@1.60.1.71139", "npcs": [256629]}
 {"id": "2c6fbd9b13b5ce89", "field": "text", "en": "The entrance is hidden here in Moonbrook.  Keep your eyes peeled for thieves.  They want me dead.", "hash": "2c6fbd9b13b5ce89", "src": "vmangos@13b49dc"}
 {"id": "2c7b5d349d1d60ad", "field": "text", "en": "The symbols on the tablet are carefully transcribed...", "hash": "2c7b5d349d1d60ad", "src": "vmangos@13b49dc"}
 {"id": "2c7c59f9574f9d6f", "field": "text", "en": "$n claims the stables!  If left unchallenged, the Horde will control it in 1 minute!", "hash": "2c7c59f9574f9d6f", "src": "vmangos@13b49dc"}

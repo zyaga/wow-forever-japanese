@@ -1,17 +1,18 @@
 {"id": 12000, "field": "name", "en": "Limb Cleaver", "hash": "598aa5ff36d8241a", "src": "db2@1.60.1.71139"}
 {"id": 12001, "field": "name", "en": "Onyx Ring", "hash": "75d2674fd25e145b", "src": "db2@1.60.1.71139"}
 {"id": 12002, "field": "name", "en": "Marble Circle", "hash": "509920cb11d19f1c", "src": "db2@1.60.1.71139"}
+{"id": 12002, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71139"}
 {"id": 12003, "field": "name", "en": "Dark Dwarven Lager", "hash": "82a95898086702c3", "src": "db2@1.60.1.71139"}
 {"id": 12003, "field": "description", "en": "An extremely potent alcoholic beverage.", "hash": "7af31672b21c4d6f", "src": "db2@1.60.1.71139"}
 {"id": 12004, "field": "name", "en": "Obsidian Band", "hash": "ef37d3be2ee33498", "src": "db2@1.60.1.71139"}
 {"id": 12005, "field": "name", "en": "Granite Ring", "hash": "a8461a46379ef0d7", "src": "db2@1.60.1.71139"}
 {"id": 12006, "field": "name", "en": "Meadow Ring", "hash": "3d4034d76091b69b", "src": "db2@1.60.1.71139"}
-{"id": 12006, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.70862"}
+{"id": 12006, "field": "description", "en": "Equip: Restores 2 Mana per 5 sec.", "hash": "5cd795a182a45157", "src": "collector@1.60.1.71309"}
 {"id": 12007, "field": "name", "en": "Prairie Ring", "hash": "9d50773273fc448b", "src": "db2@1.60.1.71139"}
-{"id": 12007, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.70959"}
+{"id": 12007, "field": "description", "en": "Equip: Restores 4 Health per 5 sec.", "hash": "6f79689a59272f4b", "src": "collector@1.60.1.71139"}
 {"id": 12008, "field": "name", "en": "Savannah Ring", "hash": "aded6c69558fbd07", "src": "db2@1.60.1.71139"}
 {"id": 12009, "field": "name", "en": "Tundra Ring", "hash": "9f9b38c3513b9bd2", "src": "db2@1.60.1.71139"}
-{"id": 12009, "field": "description", "en": "Equip: Restores 3 Mana per 5 sec.", "hash": "1eb36457ec4acac4", "src": "collector@1.60.1.71139"}
+{"id": 12009, "field": "description", "en": "Equip: +6 Attack Power.", "hash": "888769328c82e856", "src": "collector@1.60.1.71139"}
 {"id": 12010, "field": "name", "en": "Fen Ring", "hash": "43322a9fb1c52404", "src": "db2@1.60.1.71139"}
 {"id": 12010, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71037"}
 {"id": 12011, "field": "name", "en": "Forest Hoop", "hash": "ec0b221b0736b663", "src": "db2@1.60.1.71139"}
@@ -19,6 +20,7 @@
 {"id": 12012, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71139"}
 {"id": 12013, "field": "name", "en": "Desert Ring", "hash": "9e2e926166f76b03", "src": "db2@1.60.1.71139"}
 {"id": 12014, "field": "name", "en": "Arctic Ring", "hash": "edf2ffcbf1bcdd63", "src": "db2@1.60.1.71139"}
+{"id": 12014, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71139"}
 {"id": 12015, "field": "name", "en": "Swamp Ring", "hash": "358aa81965726d62", "src": "db2@1.60.1.71139"}
 {"id": 12016, "field": "name", "en": "Jungle Ring", "hash": "727c5fe155299df2", "src": "db2@1.60.1.71139"}
 {"id": 12017, "field": "name", "en": "Prismatic Band", "hash": "55d5bfc44727f3ae", "src": "db2@1.60.1.71139"}
@@ -32,7 +34,7 @@
 {"id": 12023, "field": "name", "en": "Tellurium Necklace", "hash": "a026c1f3999e04b7", "src": "db2@1.60.1.71139"}
 {"id": 12024, "field": "name", "en": "Vanadium Talisman", "hash": "99b36afbb9aca93f", "src": "db2@1.60.1.71139"}
 {"id": 12025, "field": "name", "en": "Selenium Chain", "hash": "43d43af719849d3a", "src": "db2@1.60.1.71139"}
-{"id": 12025, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71037"}
+{"id": 12025, "field": "description", "en": "Equip: Restores 5 Mana per 5 sec.", "hash": "a26b01bebf97bdaf", "src": "collector@1.60.1.71139"}
 {"id": 12026, "field": "name", "en": "Quicksilver Pendant", "hash": "2bd16a9091faf710", "src": "db2@1.60.1.71139"}
 {"id": 12027, "field": "name", "en": "Vermilion Necklace", "hash": "cd5e97ded368392c", "src": "db2@1.60.1.71139"}
 {"id": 12028, "field": "name", "en": "Basalt Necklace", "hash": "0eb8c1c0ba8cf327", "src": "db2@1.60.1.71139"}
@@ -49,6 +51,7 @@
 {"id": 12036, "field": "name", "en": "Granite Necklace", "hash": "42a4350ba6e5ddfd", "src": "db2@1.60.1.71139"}
 {"id": 12037, "field": "name", "en": "Mystery Meat", "hash": "f55316c7475fc4cb", "src": "db2@1.60.1.71139"}
 {"id": 12038, "field": "name", "en": "Lagrave's Seal", "hash": "11c376241a2c47eb", "src": "db2@1.60.1.71139"}
+{"id": 12038, "field": "description", "en": "Equip: Increases damage and healing done by magical spells and effects by up to 8.", "hash": "48243dbf7fa90803", "src": "collector@1.60.1.71309"}
 {"id": 12039, "field": "name", "en": "Tundra Necklace", "hash": "1d1ffe446927a4d6", "src": "db2@1.60.1.71139"}
 {"id": 12040, "field": "name", "en": "Forest Pendant", "hash": "8b8ed279c9db2f83", "src": "db2@1.60.1.71139"}
 {"id": 12041, "field": "name", "en": "Windshear Leggings", "hash": "d46b092055f8ae6f", "src": "db2@1.60.1.71139"}
@@ -882,7 +885,7 @@
 {"id": 12965, "field": "name", "en": "Spiritshroud Leggings", "hash": "53887f782a5fe4ea", "src": "db2@1.60.1.71139"}
 {"id": 12966, "field": "name", "en": "Blackmist Armguards", "hash": "d0a04b21310ee032", "src": "db2@1.60.1.71139"}
 {"id": 12967, "field": "name", "en": "Bloodmoon Cloak", "hash": "beb16ff763b8bd43", "src": "db2@1.60.1.71139"}
-{"id": 12967, "field": "description", "en": "Equip: Increased Defense +3 (+0.12% Crit Avoid, Avoid).", "hash": "723a0c65ace0fd3f", "src": "collector@1.60.1.70938"}
+{"id": 12967, "field": "description", "en": "Equip: Increased Defense +3.", "hash": "2442fb9c0c4e7b6b", "src": "collector@1.60.1.71309"}
 {"id": 12968, "field": "name", "en": "Frostweaver Cape", "hash": "8047a731e7abccf7", "src": "db2@1.60.1.71139"}
 {"id": 12968, "field": "description", "en": "Equip: Increases damage done by Frost spells and effects by up to 13.", "hash": "36f0b509b6292f7f", "src": "collector@1.60.1.71037"}
 {"id": 12969, "field": "name", "en": "Seeping Willow", "hash": "c3302c52e211605d", "src": "db2@1.60.1.71139"}
