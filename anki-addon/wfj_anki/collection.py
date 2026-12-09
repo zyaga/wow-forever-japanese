@@ -278,3 +278,15 @@ class AnkiNotes:
             if marks and note.mid != self.model["id"]:
                 keys.add((sync.OWNED, marks[0]))
         return keys
+
+OWN_DECK_MARK = "wowForeverJapaneseDeck"
+CHOSEN_DECK_MARK = "wowForeverJapaneseChosenDeck"
+NOTE_TYPE_MARK = "wowForeverJapaneseNoteType"
+
+
+def chosen_deck(col: Any, legacy: str) -> tuple[int, str]:
+    return (0, "")
+
+
+def choose_deck(col: Any, deck_id: int) -> None:
+    col.set_config(CHOSEN_DECK_MARK, {"id": deck_id, "name": ""})

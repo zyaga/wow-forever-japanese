@@ -360,20 +360,24 @@ def kept_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) 
             for m in col.models.all_names_and_ids()
             if any(f["name"] == notetype.OWN_FIELD for f in col.models.get(m.id)["flds"])
         ]
+        found = notes.notes()
+        first, third = found.get(("Forever", keys[0])), found.get(("Forever", keys[2]))
         out["renamed_note_type"] = [
             owned,
-            notes.notes()[("Forever", keys[0])][1]["Meaning"],
-            col.get_note(notes.notes()[("Forever", keys[2])][0]).note_type()["name"],
+            first[1]["Meaning"] if first else "",
+            col.get_note(third[0]).note_type()["name"] if third else "",
         ]
 
         # the add-on's deck deleted with its cards: made again by its name
         col.decks.remove([col.decks.id_for_name(nested)])
         notes = run(col, Settings(), rows[3])
-        out["own_deleted"] = [deck_of(col, notes, 3), col.get_config(collection.OWN_DECK_MARK) == col.decks.id_for_name(notetype.DECK)]
+        stored = col.get_config(collection.OWN_DECK_MARK, None)
+        out["own_deleted"] = [deck_of(col, notes, 3), stored == col.decks.id_for_name(notetype.DECK)]
 
         # deleted while one of its cards is in another deck: that deck
         elsewhere = col.decks.id("Elsewhere")
-        col.set_deck(col.db.list("select id from cards where nid = ?", notes.notes()[("Forever", keys[3])][0]), elsewhere)
+        made = notes.notes()[("Forever", keys[3])][0]
+        col.set_deck(col.db.list("select id from cards where nid = ?", made), elsewhere)
         col.decks.remove([col.decks.id_for_name(notetype.DECK)])
         notes = run(col, Settings(), rows[3], rows[4])
         out["own_followed_cards"] = [deck_of(col, notes, 4), top_level_own(col)]
@@ -391,7 +395,7 @@ def kept_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) 
         out["upgraded_moved"] = [
             deck_of(col, notes, 1),
             top_level_own(col),
-            col.get_config(collection.OWN_DECK_MARK) == col.decks.id_for_name(nested),
+            col.get_config(collection.OWN_DECK_MARK, None) == col.decks.id_for_name(nested),
         ]
     finally:
         col.close()
@@ -433,7 +437,11 @@ def kept_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) 
         notes = run(col, Settings(deck=MINING), rows[0])
         out["carried"] = [deck_of(col, notes, 0), collection.chosen_deck(col, MINING)[0] == mining]
         notes = run(other, Settings(deck=MINING), rows[0])
-        out["carried_missing"] = [deck_of(other, notes, 0), notes.fallback, collection.chosen_deck(other, MINING)]
+        out["carried_missing"] = [
+            deck_of(other, notes, 0),
+            notes.fallback,
+            collection.chosen_deck(other, MINING),
+        ]
     finally:
         col.close()
         other.close()
