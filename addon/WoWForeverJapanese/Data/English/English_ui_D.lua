@@ -159,6 +159,7 @@ WFJ.Data.add("english", {
   ["ui:D_SECONDS"] = { text = "seconds=1" },
   ["ui:Difficulty:1"] = { text = "normal=1" },
   ["ui:Difficulty:213"] = { text = "infinite=1" },
+  ["ui:DispelType:0"] = { text = "none=1" },
   ["ui:DispelType:1"] = { text = "magic=1" },
   ["ui:DispelType:2"] = { text = "curse=1" },
   ["ui:DispelType:3"] = { text = "disease=1" },

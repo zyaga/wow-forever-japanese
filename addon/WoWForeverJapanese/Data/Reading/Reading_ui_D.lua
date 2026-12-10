@@ -188,6 +188,7 @@ WFJ.Data.add("reading", {
   ["ui:Difficulty:197"] = { text = "人=にん=39878" },
   ["ui:Difficulty:213"] = { text = "無限=むげん=98809" },
   ["ui:Difficulty:9"] = { text = "人=にん=39878" },
+  ["ui:DispelType:0"] = { text = "なし=なし=22241" },
   ["ui:DispelType:1"] = { text = "魔法=まほう=138355" },
   ["ui:DispelType:2"] = { text = "呪い=のろい=58053" },
   ["ui:DispelType:3"] = { text = "病気=びょうき=102454" },

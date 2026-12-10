@@ -202,6 +202,7 @@ WFJ.Data.add("ui", {
   ["Difficulty:197"] = { "10人", 0xfd104bdf, "." },
   ["Difficulty:213"] = { "無限", 0x2cd61c93, "." },
   ["Difficulty:9"] = { "40人", 0x5a5206ae, "." },
+  ["DispelType:0"] = { "なし", 0x0a90eed0, "." },
   ["DispelType:1"] = { "魔法", 0x54ba6cee, "." },
   ["DispelType:2"] = { "呪い", 0xa7e2445e, "." },
   ["DispelType:3"] = { "病気", 0x1905ab63, "." },

@@ -375,6 +375,7 @@
 {"id": "TRAINING_POINTS_TUTORIAL", "field": "text", "en": "Increase your pet's loyalty and level to gain Training Points.", "hash": "e31bdd9359377490", "src": "db2@1.60.1.71346"}
 {"id": "TRANSMOGRIFICATION", "field": "text", "en": "Transmogrification", "hash": "7e07cc018becc4ca", "src": "db2@1.60.1.71346"}
 {"id": "TRANSMOGRIFIED_ENCHANT", "field": "text", "en": "Illusion: %s", "hash": "47a61515c31cc1cd", "src": "db2@1.60.1.71346"}
+{"id": "TRANSMOGRIFIED_HEADER", "field": "text", "en": "Transmogrified to:", "hash": "9e7af087914e6db0", "src": "db2@1.60.1.71346"}
 {"id": "TRANSMOGRIFY", "field": "text", "en": "Transmogrify", "hash": "9cce4d2a4d4acb67", "src": "db2@1.60.1.71346"}
 {"id": "TRANSMOGRIFY_CLEAR_ALL_PENDING", "field": "text", "en": "Undo all pending changes", "hash": "afe62cce96e55fe8", "src": "db2@1.60.1.71346"}
 {"id": "TRANSMOGRIFY_ILLUSION_INVALID_ITEM", "field": "text", "en": "This weapon appearance cannot be transmogrified with enchants.", "hash": "0c55a5e5891fa80f", "src": "db2@1.60.1.71346"}

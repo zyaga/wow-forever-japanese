@@ -413,6 +413,7 @@ window-test: ## the in-game window test's result (/wfjtest, then /reload) agains
 	@test -n "$(SAVED)" || { echo "usage: make window-test SAVED=<.../SavedVariables/WFJScan.lua>"; exit 2; }
 	@s="$(SAVED)"; case "$$s" in /*) ;; *) s="$(CURDIR)/$$s" ;; esac; \
 		ui=""; if [ -d "$(FOREVER_UI)" ]; then ui="--ui $(FOREVER_UI)"; fi; \
+		gs="$(call client_dir,forever)/GlobalStrings.csv"; if [ -f "$$gs" ]; then ui="$$ui --strings $$gs"; fi; \
 		cd pipeline && $(PY) -m wfj.dev.client_surface texts --saved "$$s" --baseline ui_window_baseline.txt $$ui
 
 forever-titles: ## list every SetTitle( call site in the camelot load sets (the input of pipeline/forever_titles.txt): [FOREVER_UI=<Interface/AddOns>]

@@ -1022,3 +1022,25 @@ def test_the_saved_walk_and_readings_are_read_back():
     )
     assert cs.read_saved_variables(sv) == {"global|QuestFrame": "yes", "value|global|QuestFrame": "frame"}
     assert cs.read_walk('WFJScanDB = {\n\t["probe"] = {\n\t\t["answers"] = {\n\t\t},\n\t},\n}\n') == ({}, {})
+
+
+def test_an_english_row_names_the_unlisted_client_string_it_is():
+    strings = {"TRANSMOGRIFIED_HEADER": "Transmogrified to:", "LISTED": "Transmogrified to:",
+               "LEVEL_ROW": "Requires Level %d", "LOOSE": "%s:", "TWO_LINES": "Line one\\nLine two"}
+    decided = {"LISTED"}
+    assert cs.unlisted_client_strings("Transmogrified to:", strings, decided) == ["TRANSMOGRIFIED_HEADER"]
+    assert cs.unlisted_client_strings("Requires Level 41", strings, decided) == ["LEVEL_ROW"]
+    assert cs.unlisted_client_strings("Requires Level #", strings, decided) == ["LEVEL_ROW"]
+    assert cs.unlisted_client_strings("Line one\nLine two", strings, decided) == ["TWO_LINES"]
+    assert cs.unlisted_client_strings("Anything:", strings, decided) == []  # a %s names no row
+
+
+def test_the_hint_reads_the_strings_file_and_the_lists(tmp_path):
+    csv_file = tmp_path / "GlobalStrings.csv"
+    csv_file.write_text("TRANSMOGRIFIED_HEADER,Transmogrified to:\nLISTED,Close\nGONE,Old\n", encoding="utf-8")
+    (tmp_path / "ui_keys.txt").write_text("LISTED\n", encoding="utf-8")
+    (tmp_path / "ui_exclusions.txt").write_text("GONE  # a reason\n", encoding="utf-8")
+    hint = cs.client_string_hint(csv_file, tmp_path)
+    assert "TRANSMOGRIFIED_HEADER" in hint("Transmogrified to:")
+    assert hint("Close") == "" and hint("Old") == ""
+    assert cs.client_string_hint(tmp_path / "missing.csv", tmp_path)("Transmogrified to:") == ""

@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Japanese
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-10 at commit `fa95ae8f8`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-10 at commit `f130d2380`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -16,8 +16,8 @@
 | Exploration / event objectives | 249 | 247 | 2 | 100.0% | 0 |
 | Item descriptions | 10,701 | 10,700 | 0 | 100.0% | 1 |
 | Spell tooltips + auras | 25,982 | 25,933 | 1 | 99.8% | 48 |
-| Interface strings | 16,277 | 16,277 | 0 | 100.0% | 0 |
-| **All** | **92,342** | | | **99.9%** | **54** |
+| Interface strings | 16,334 | 16,334 | 0 | 100.0% | 0 |
+| **All** | **92,399** | | | **99.9%** | **54** |
 
 Lines shipped as their English under a maintainer ruling (`ruling: accept`, for names, classes,
 professions, internal strings): quest 340, gossip 94, item 926, spell 439, ui 313.
@@ -366,7 +366,7 @@ Lines are non-empty values; a server cache counts the records this install holds
 |---|---|---|---|---|---|---|
 | quest | 23,344 | 23,344 | 100.0% | 203 | 368,946 | 100.0% |
 | gossip | 12,098 | 12,098 | 100.0% | 0 | 118,716 | 100.0% |
-| ui | 15,449 | 15,449 | 100.0% | 0 | 48,071 | 100.0% |
+| ui | 15,506 | 15,506 | 100.0% | 0 | 48,320 | 100.0% |
 | book | 1,167 | 1,167 | 100.0% | 0 | 39,629 | 100.0% |
 | item | 11,146 | 11,146 | 100.0% | 33 | 60,962 | 100.0% |
 | spell | 26,135 | 26,135 | 100.0% | 1 | 169,323 | 100.0% |
@@ -383,9 +383,9 @@ translation uses for it. The pairs are read off the meanings the readings alread
 |---|---|---|---|---|
 | quest | 23,328 | 477,466 | 434,823 | 91.1% |
 | gossip | 12,092 | 157,191 | 144,263 | 91.8% |
-| ui | 14,470 | 49,077 | 44,096 | 89.9% |
+| ui | 14,527 | 49,417 | 44,385 | 89.8% |
 | book | 1,102 | 44,735 | 40,920 | 91.5% |
-| **All** | | **728,469** | **664,102** | **91.2%** |
+| **All** | | **728,809** | **664,391** | **91.2%** |
 
 A word is counted each time it occurs. Names (a capitalised word inside a sentence) and codes
 the client fills in are not counted, and neither are the words that take no card by design: the

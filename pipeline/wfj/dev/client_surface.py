@@ -46,7 +46,7 @@ import hashlib
 import json
 import re
 import sys
-from collections.abc import Iterable, Mapping, Sequence
+from collections.abc import Callable, Iterable, Mapping, Sequence
 from pathlib import Path
 from typing import Any
 
@@ -7152,14 +7152,58 @@ def tooltip_row_problems(saved: str) -> list[str]:
     return []
 
 
-def _say_rows(saved: str) -> None:
+_NUMBER = re.compile(r"\d[\d.,]*")
+_NUMBER_SPEC = re.compile(r"%(?:\d+\$)?(?:\.\d+)?[df]")
+
+
+def unlisted_client_strings(text: str, strings: Mapping[str, str], decided: set[str] | frozenset[str]) -> list[str]:
+    """The client strings (GlobalStrings key → English) no list decides whose English is exactly this row, numbers
+    aside: the C client writes some lines of a tooltip itself ("Transmogrified to:"), so no interface file names
+    their key and the key sweep never lists them. A string with a %s is too loose to name a row and is skipped."""
+    row = _NUMBER.sub("#", text.strip())
+    out = []
+    for key, english in strings.items():
+        if key in decided or "%s" in english or "$s" in english:
+            continue
+        if _NUMBER.sub("#", _NUMBER_SPEC.sub("#", english.replace("\\n", "\n"))).strip() == row:
+            out.append(key)
+    return sorted(out)
+
+
+def _no_hint(_text: str) -> str:
+    return ""
+
+
+def client_string_hint(strings_csv: Path | None, pipeline_dir: Path) -> Callable[[str], str]:
+    """A row's note naming the unlisted client string it is (see `unlisted_client_strings`), from the client's
+    GlobalStrings.csv; no note when the file is missing."""
+    if strings_csv is None or not strings_csv.is_file():
+        return _no_hint
+    import csv
+
+    with strings_csv.open(encoding="utf-8", newline="") as f:
+        strings = {r[0]: r[1] for r in csv.reader(f) if len(r) >= 2}
+    decided: set[str] = set()
+    for name in ("ui_keys.txt", "ui_exclusions.txt"):
+        for line in (pipeline_dir / name).read_text(encoding="utf-8").splitlines():
+            line = line.split("#")[0].strip()
+            if line:
+                decided.add(line.split()[0])
+
+    def hint(text: str) -> str:
+        keys = unlisted_client_strings(text, strings, decided)
+        return f"\t[client string {' '.join(keys)}: list it in ui_keys.txt]" if keys else ""
+    return hint
+
+
+def _say_rows(saved: str, hint: Callable[[str], str] = _no_hint) -> None:
     tooltips, english, runs = read_tooltip_rows(saved)
     if not tooltips:
         return
     print(f"tooltip rows: {tooltips} tooltips read row by row; {len(english)} kinds of row with no Japanese, "
           f"{len(runs)} English words inside Japanese rows")
     for n, text, at in english[:ROWS_SHOWN]:
-        print(f"ROW   x{n}\t{text}\t({at})")
+        print(f"ROW   x{n}\t{text}\t({at}){hint(text)}")
     if len(english) > ROWS_SHOWN:
         print(f"ROW   (and {len(english) - ROWS_SHOWN} more kinds)")
     for n, text, at in runs[:ROWS_SHOWN]:
@@ -7257,7 +7301,7 @@ def hover_problems(hover: Mapping[str, Mapping[str, Any]] | None,
 
 
 def _say_hover(hover: Mapping[str, Mapping[str, Any]] | None, faults: list[tuple[str, int, str, str, str]],
-               allowed: int) -> None:
+               allowed: int, hint: Callable[[str], str] = _no_hint) -> None:
     if hover is None:
         return
     for window, entry in sorted(hover.items()):
@@ -7268,7 +7312,7 @@ def _say_hover(hover: Mapping[str, Mapping[str, Any]] | None, faults: list[tuple
     print(f"hovered tooltips: {len(faults)} English rows or words fail the run, {allowed} allowed (a name while "
           "Japanese names are off, a word kept as written, or the baseline)")
     for window, n, text, frame, raw in faults[:ROWS_SHOWN]:
-        print(f"HOVER x{n} {text} ({window} {frame}: {raw})")
+        print(f"HOVER x{n} {text} ({window} {frame}: {raw}){hint(raw)}")
     if len(faults) > ROWS_SHOWN:
         print(f"HOVER (and {len(faults) - ROWS_SHOWN} more)")
 
@@ -7438,14 +7482,14 @@ def _say_errors(problems: list[str], listed: Path) -> list[str]:
 
 
 def _say_tail(text: str, section: str | None, hover: tuple[Any, Any, Any], latin: tuple[Any, Any, Any],
-              new: list[str]) -> None:
+              new: list[str], hint: Callable[[str], str] = _no_hint) -> None:
     """Prints the lists that end a result, those of the parts the run ran: tooltip rows, hovered tooltips, traces,
     included text, Latin words in windows and the lines left English."""
     windows = section in (None, "live", "closed")
     if section in (None, "tooltips"):
-        _say_rows(text)
+        _say_rows(text, hint)
     if section in (None, "live"):
-        _say_hover(*hover)
+        _say_hover(*hover, hint=hint)
     if section in (None, "tooltips"):
         _say_traces(text)
         _say_included(text)
@@ -7519,7 +7563,8 @@ def _texts(args: argparse.Namespace) -> int:
     if section in (None, "live"):
         problems += hover_problems(hover, hovered)
     failing = _say_errors(problems, args.baseline.with_name("ui_test_game_errors.txt"))
-    _say_tail(text, section, (hover, hovered, hover_allowed), (bool(latin), protected, other), new)
+    _say_tail(text, section, (hover, hovered, hover_allowed), (bool(latin), protected, other), new,
+              client_string_hint(args.strings, args.baseline.resolve().parent))
     return 1 if new or failing else 0
 
 
@@ -7541,6 +7586,8 @@ def _parser() -> argparse.ArgumentParser:
     t.add_argument("--saved", required=True, type=Path, help="the client's WFJScan.lua SavedVariables file")
     t.add_argument("--baseline", required=True, type=Path)
     t.add_argument("--ui", type=Path, help="the client's UI extract (Interface/AddOns), for the names its code uses")
+    t.add_argument("--strings", type=Path, help="the client's GlobalStrings.csv, to name the unlisted client "
+                   "string an English row is")
     t.add_argument("--log", type=Path, help="the shipped addon's SavedVariables file, for its recorded errors "
                    "(default: WoWForeverJapanese.lua beside --saved)")
     r = sub.add_parser("report")

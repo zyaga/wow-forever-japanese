@@ -35,7 +35,7 @@ or Japanese)
 | Letter pages | 209 |
 | Item tooltips | 11,244 |
 | Spell tooltips | 20,380 |
-| UI | 16,277 |
+| UI | 16,334 |
 
 ## Install
 
@@ -343,7 +343,7 @@ Discord: [foreverjapanese.com/discord](https://foreverjapanese.com/discord)（�
 | 手紙 | 209 ページ |
 | アイテムのツールチップ | 11,244 |
 | 呪文のツールチップ | 20,380 |
-| UI | 16,277 |
+| UI | 16,334 |
 
 ### インストール
 
