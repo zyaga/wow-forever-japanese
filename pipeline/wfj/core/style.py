@@ -24,7 +24,7 @@ STYLED_FIELDS: dict[str, frozenset[str]] = {
     "objective": frozenset({"text"}),  # server-written objective text
     "area": frozenset({"text"}),  # the quest cache's exploration / event objective text
 }
-DRAFT_NAME = re.compile(r"^[a-z0-9][a-z0-9-]{0,30}$")  # `wfj import draft --name`
+DRAFT_NAME = re.compile(r"[a-z0-9][a-z0-9-]{0,30}")  # `wfj import draft --name`
 NAME_VERSION = re.compile(r"-sg(\d+)$")  # a draft name's style version: `progress-sg3`
 # the `-sg<N>` right before the date: `draft-progress-sg3@<date>`
 SOURCE_VERSION = re.compile(r"-sg(\d+)@")
@@ -44,7 +44,7 @@ def guide_version(repo: Path) -> int:
 
 def name_version(name: str) -> int | None:
     """The version a valid draft name ends in (`progress-sg3` → 3), else None."""
-    m = NAME_VERSION.search(name) if DRAFT_NAME.match(name) else None
+    m = NAME_VERSION.search(name) if DRAFT_NAME.fullmatch(name) else None
     return int(m.group(1)) if m else None
 
 
@@ -56,8 +56,8 @@ def source_version(provenance: dict[str, Any]) -> int:
 
 def check_name(name: str, version: int) -> None:
     """A draft name for server-only text must end in `-sg<version>` (the current style guide)."""
-    if not DRAFT_NAME.match(name):
-        raise ValueError(f"draft name {name!r} must be 1 to 31 characters of a-z, 0-9 and '-' ({len(name)} now), "
-                         f"ending in -sg{version}")
+    if not DRAFT_NAME.fullmatch(name):
+        raise ValueError(f"draft name {name!r} must be 1 to 31 characters of a-z, 0-9 and '-' "
+                         f"({len(name)} now), ending in -sg{version}")
     if name_version(name) != version:
         raise ValueError(f"draft name {name!r} must end in -sg{version} (the style guide's version)")

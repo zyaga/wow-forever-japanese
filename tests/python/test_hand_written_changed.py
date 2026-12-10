@@ -28,6 +28,13 @@ def test_unchanged_english_machine_lines_ruled_lines_and_names_are_left_out():
     assert changed(before, now, lines) == []
 
 
+def test_an_accept_given_for_the_old_english_still_lists_the_change():
+    before = {(6, "description"): "Old."}
+    now = [{"id": 6, "field": "description", "en": "New."}]
+    lines = [_line(6, ruling={"ruling": "accept"})]
+    assert [r[0] for r in changed(before, now, lines)] == [6]
+
+
 def test_a_line_new_since_the_base_is_not_a_change():
     now = [{"id": 5, "field": "aura", "en": "New."}]
     assert changed({}, now, [_line(5, field="aura")]) == []

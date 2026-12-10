@@ -176,8 +176,9 @@ def _ranked_below(line: dict[str, Any], ja: str, scope: Scope, field_name: str) 
 def run_draft(a: argparse.Namespace) -> int:
     if a.type not in FIELDS:
         raise ValueError(f"draft: unknown type {a.type!r} (one of {', '.join(FIELDS)})")
-    if not style.DRAFT_NAME.match(a.name):
-        raise ValueError(f"draft: --name must be lowercase letters, digits and dashes, got {a.name!r}")
+    if not style.DRAFT_NAME.fullmatch(a.name):
+        raise ValueError(f"draft: --name {a.name!r} must be 1 to 31 characters of a-z, 0-9 and '-' "
+                         f"({len(a.name)} now)")
     date = dt.date.fromisoformat(a.date).isoformat()
     prov: dict[str, Any] = {"class": decisions.MACHINE, "model": a.model}
     if a.critic:

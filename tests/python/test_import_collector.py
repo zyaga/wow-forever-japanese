@@ -4,6 +4,7 @@ importers keeping collector lines."""
 from pathlib import Path
 
 from test_collector_dump import dump, entry, gossip
+
 from wfj.cmd.import_ import run
 from wfj.cmd.import_english import fills_name_slot
 from wfj.core.hashing import key
@@ -397,8 +398,12 @@ def test_a_name_glued_to_the_name_slot_keeps_the_template(tmp_path: Path, monkey
     assert line["en"] == template and line["src"] == "vmangos@1"
 
 
-def test_fills_name_slot_needs_a_name_slot_and_the_same_words():
-    assert fills_name_slot("Hello, $N. Go.", "Hello, Thrall. Go.")
-    assert not fills_name_slot("Hello, $N. Go.", "Hello, Thrall. Stay.")
+def test_fills_name_slot_only_for_a_glued_slot_and_the_same_words():
+    assert fills_name_slot("Take it from me, $nama, go.", "Take it from me, Elmargieama, go.")
+    assert fills_name_slot("Hail, $Nson.", "Hail, Thrallson.")
+    assert fills_name_slot("Take it from me, $nama, go.", "Take it from me, Élmarama, go.")
+    assert not fills_name_slot("Take it from me, $nama, go.", "Take it from me, Elmargieama, stay.")
+    # a whole word where a free-standing $N stood is the game's own change, never a sender's name
+    assert not fills_name_slot("Hello, $N. Go.", "Hello, Champion. Go.")
     assert not fills_name_slot("Hello, friend. Go.", "Hello, friend. Go.")
-    assert not fills_name_slot("Hello, $N. Go.", "Hello, thrall. Go.")
+    assert not fills_name_slot("", "")

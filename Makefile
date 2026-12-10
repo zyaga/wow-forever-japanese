@@ -431,7 +431,7 @@ import-collector: ## add one collector dump to data/english/ (replaces stand-in 
 
 # A machine draft (ADR-014): DRAFT=<file.jsonl> TYPE=<type> NAME=<draft name> MODEL=<model id> [CRITIC=<id>] DATE=<YYYY-MM-DD>
 # [REVERIFY=1] (ui, quest, objective, item, spell): every named line records the current English, so a stale line is judged fresh.
-import-draft: ## merge machine-drafted text into data/ as `machine` variants (never edits hand-written text), then check and remake the voice of changed lines
+import-draft: ## merge machine-drafted text into data/ as `machine` variants (never edits hand-written text), then check, tooltip words, names and the voice files owed (no audio)
 	@test -n "$(DRAFT)" -a -n "$(TYPE)" -a -n "$(NAME)" -a -n "$(MODEL)" -a -n "$(DATE)" || { echo "usage: make import-draft DRAFT=<file> TYPE=<type> NAME=<name> MODEL=<id> [CRITIC=<id>] DATE=<YYYY-MM-DD> [REVERIFY=1]"; exit 2; }
 	cd pipeline && $(PY) -m wfj import draft $(TYPE) $(abspath $(DRAFT)) --model $(MODEL) $(if $(CRITIC),--critic $(CRITIC)) --date $(DATE) --name $(NAME) $(if $(REVERIFY),--reverify)
 	$(MAKE) -s check tooltip-words names voice-owed
@@ -454,7 +454,7 @@ report-intake: ## a player's fix report (GitHub issue ISSUE=N, or a saved body R
 	@test -n "$(ISSUE)" || { echo "usage: make report-intake ISSUE=<n> [REPORT=<saved issue body>] [CREDIT=<name>] [FORCE=1]"; exit 2; }
 	cd pipeline && $(PY) -m wfj report intake $(if $(REPORT),--file $(abspath $(REPORT)) --number $(ISSUE),--issue $(ISSUE)) $(if $(CREDIT),--credit "$(CREDIT)") $(if $(FORCE),--force)
 
-report-apply: ## batches/reports/issue-N/decisions.jsonl → data/ + readings + ATTRIBUTION.md + reply.md, then check / generate / voice / validate / coverage
+report-apply: ## batches/reports/issue-N/decisions.jsonl → data/ + readings + ATTRIBUTION.md + reply.md, then check / generate / voice-owed / validate / coverage
 	@test -n "$(ISSUE)" -a -n "$(MODEL)" || { echo "usage: make report-apply ISSUE=<n> MODEL=<id> [DATE=YYYY-MM-DD]"; exit 2; }
 	cd pipeline && $(PY) -m wfj report apply --issue $(ISSUE) --model $(MODEL) $(if $(DATE),--date $(DATE))
 	$(MAKE) -s check tooltip-words names generate voice-owed validate coverage
@@ -563,8 +563,10 @@ voice-sets-apply: ## the picks saved on the listening page → pipeline/voice.to
 VOICE_WAV_ARCHIVE ?=
 # The timing step (ADR-090): both speech models over every voice file not timed yet; ALIGN_DEVICE=cpu keeps the GPU free.
 # No run on Modal's paid cards starts without an explicit go: only `VOICE_GO=1` on the command line sets the
-# variable the Modal scripts ask for (pipeline/wfj/io/modal_go.py); anything else clears it, a shell's included.
-export WFJ_MODAL_GO := $(if $(filter 1,$(VOICE_GO)),1,)
+# variable the Modal scripts ask for (pipeline/wfj/io/modal_go.py); anything else clears it, a VOICE_GO or
+# WFJ_MODAL_GO left in the shell included, so an old go never pays for a later run.
+override WFJ_MODAL_GO := $(if $(and $(filter command line,$(origin VOICE_GO)),$(filter 1,$(VOICE_GO))),1,)
+export WFJ_MODAL_GO
 VOICE_TIME_ARGS = --store "$(VOICE_STORE)" $(if $(VOICE_WAV_ARCHIVE),--archive "$(VOICE_WAV_ARCHIVE)")
 
 voice-time: ## when each voice line's sentences and words are spoken, and where to cut it: every file not timed yet (resumes; LIMIT=n for a trial; MODAL=1 on Modal's cards, MAX_DOLLARS=d)

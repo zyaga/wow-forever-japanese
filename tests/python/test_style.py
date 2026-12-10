@@ -30,6 +30,8 @@ def test_name_version_and_check_name():
         style.check_name("completion-sg2", 3)
     with pytest.raises(ValueError, match=r"1 to 31 characters .*\(33 now\)"):
         style.check_name("r71346-rd-spell-description-x-sg3", 3)
+    with pytest.raises(ValueError):
+        style.check_name("completion-sg3\n", 3)
 
 
 def test_guide_version(tmp_path):

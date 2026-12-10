@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 import subprocess
 from pathlib import Path
 
@@ -45,6 +46,8 @@ def test_the_makefile_gives_the_go_only_from_voice_go():
     assert _exported("VOICE_GO=yes") == ""
     # a variable left in the shell opens nothing
     assert _exported(env={**os.environ, "WFJ_MODAL_GO": "1"}) == ""
+    assert _exported(env={**os.environ, "VOICE_GO": "1"}) == ""
+    assert _exported("WFJ_MODAL_GO=1") == ""
 
 
 def test_both_modal_scripts_ask_before_any_run():
@@ -52,6 +55,12 @@ def test_both_modal_scripts_ask_before_any_run():
         text = (ROOT / "pipeline/wfj/io" / name).read_text(encoding="utf-8")
         main = text[text.index("def main("):]
         assert main.index("_no_go(" if "align" in name else "modal_go.refusal(") < main.index(first_send), name
+
+
+def test_voice_time_asks_before_the_modal_script():
+    text = (ROOT / "pipeline/wfj/cmd/voice_time.py").read_text(encoding="utf-8")
+    models = text[text.index("def run_models("):]
+    assert models.index('modal_go.refusal("voice time"') < models.index("align_modal.py")
 
 
 def _recipe(target: str) -> str:
@@ -71,5 +80,8 @@ def test_no_import_or_report_step_runs_the_voice_step():
     assert "import-draft" in targets and "report-apply" in targets
     for target in targets:
         recipe = _recipe(target)
-        for reaches_modal in ("voice-generate", "voice generate", "voice-run", "qwen_modal", "align_modal", "--modal"):
+        for reaches_modal in ("voice-generate", "voice generate", "voice-run", "voice-time", "qwen_modal", "align_modal",
+                              "--modal"):
             assert reaches_modal not in recipe, (target, reaches_modal)
+        # the bare `voice` target chains the voice step too
+        assert not re.search(r"\$\(MAKE\)[^\n]*\svoice(\s|$)", recipe), target
