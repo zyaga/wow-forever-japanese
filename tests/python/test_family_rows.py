@@ -38,8 +38,8 @@ def test_curated_but_shipped_names_a_curated_row_with_a_shipped_english_only(tmp
     (data / "ui").mkdir()
     daggers = fr.english_hash("Daggers")
     (data / "english" / "ui" / "ui-a.jsonl").write_text(
-        '{"id": "ItemSubClassName:2:15", "field": "text", "en": "Daggers", "hash": "%s"}\n'
-        '{"id": "X", "field": "text", "en": "Staves", "hash": "%s"}\n' % (daggers, fr.english_hash("Staves")),
+        f'{{"id": "ItemSubClassName:2:15", "field": "text", "en": "Daggers", "hash": "{daggers}"}}\n'
+        f'{{"id": "X", "field": "text", "en": "Staves", "hash": "{fr.english_hash("Staves")}"}}\n',
         encoding="utf-8")
     (data / "ui" / "ui-a.jsonl").write_text('{"id": "ItemSubClassName:2:15", "field": "text", "ja": "短剣"}\n',
                                            encoding="utf-8")

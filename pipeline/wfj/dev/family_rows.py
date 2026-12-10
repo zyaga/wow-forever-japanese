@@ -69,9 +69,9 @@ def uncovered(folder: Path, keys: list[str]) -> dict[str, str]:
 
 
 def curated_but_shipped(rows: dict[str, tuple[str, str, str]], data: Path) -> list[str]:
-    """The rows left out as `curated` whose English the addon already ships in Japanese under another key: such a
-    row is a word the family's curation swept up with its names (a recipe group "Daggers" beside the item type
-    "Daggers"), so it is listed in ui_keys.txt or named with its own reason."""
+    """The rows left out as `curated` whose English the addon already ships in Japanese under another key.
+    Such a row is a word the family's curation swept up with its names (a recipe group "Daggers" beside the
+    item type "Daggers"), so it is listed in ui_keys.txt or named with its own reason."""
     english: dict[str, str] = {}
     for path in sorted((data / "english" / "ui").glob("*.jsonl")):
         for line in path.read_text(encoding="utf-8").splitlines():

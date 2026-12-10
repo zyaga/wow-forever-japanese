@@ -786,33 +786,46 @@ local function unseen(region)
   return parent ~= nil and parent.GetEffectiveAlpha ~= nil and parent:GetEffectiveAlpha() == 0
 end
 
--- The other addon that made a frame, or nil: a frame another addon's code made holds only fields written in that
--- addon's name (its own keys, a template's parent keys set while its CreateFrame ran), while a client frame holds
--- fields written securely (a client frame another addon added one field to is still the client's). A frame with
--- no fields of its own (a plain button) is judged by its parent, a few levels up. Its text is that addon's, never a
--- line this addon should translate. [unverified in game: that a template's parent keys carry the creator's taint;
--- the `theirs` record of the next run shows what was attributed]
-local OWN_ADDONS = { WoWForeverJapanese = true, WFJScan = true }
-local function othersFrame(frame)
-  local f = frame
-  for _ = 1, 4 do
-    if type(f) ~= "table" then return nil end
-    local by, seen = nil, 0
+-- Who made a frame, when it is not the client: → the other addon's name (or "no window" for a frame of no client
+-- window), or nil for the client's own; and its chain up to UIParent, one step per frame ("name|-" for an unnamed
+-- one, then how many of its first fields are secure, its own fields, another addon's), for the result to show why.
+-- A frame whose fields were all written by one other addon is that addon's (a grip TabsMover made and filled). A
+-- frame under a named frame is a client window's (a named window another addon added one field to stays the
+-- client's). A chain that reaches UIParent through unnamed frames only, one of which above the text has no fields
+-- at all (a plain frame an addon made to hold its buttons), belongs to no client window: the client's own unnamed frames carry their
+-- mixin's fields. Its text is never a line this addon should translate. [unverified in game: whether a template's
+-- fields carry the taint of the addon whose CreateFrame made it; the chain recorded beside each English line in the
+-- result shows what each frame held]
+function WFJScanOthersFrame(frame)
+  local own, f, chain, named, bare = { WoWForeverJapanese = true, WFJScan = true }, frame, {}, false, false
+  for _ = 1, 8 do
+    if type(f) ~= "table" or f == UIParent then break end
+    local okN, name = pcall(f.GetName, f)
+    named = named or (okN and type(name) == "string")
+    local by, fields, secure, theirs, other = nil, 0, 0, 0, false
     for key in pairs(f) do
       if type(key) == "string" then
+        fields = fields + 1
         local ok, isSecure, owner = pcall(issecurevariable, f, key)
-        if not ok or isSecure or type(owner) ~= "string" or OWN_ADDONS[owner] or (by and owner ~= by) then
-          return nil
+        if ok and isSecure then
+          secure = secure + 1
+        elseif ok and type(owner) == "string" and not own[owner] then
+          theirs = theirs + 1
+          other = other or (by ~= nil and owner ~= by)
+          by = by or owner
         end
-        by, seen = owner, seen + 1
-        if seen >= 12 then break end
+        if fields >= 12 then break end
       end
     end
-    if by then return by end
+    chain[#chain + 1] = ((okN and name) or "-") .. " " .. secure .. "/" .. fields .. "/" .. theirs
+    if by and not other and theirs == fields then return by, table.concat(chain, " < ") end
+    bare = bare or (fields == 0 and f ~= frame)
     local ok, parent = pcall(f.GetParent, f)
     f = ok and parent or nil
   end
-  return nil
+  local path = table.concat(chain, " < ")
+  if f == UIParent and not named and bare then return "no window", path end
+  return nil, path
 end
 
 local function readScreen()
@@ -827,7 +840,7 @@ local function readScreen()
     local kinds = type(Enum) == "table" and Enum.TooltipDataType or nil
     unitTip = type(data) == "table" and kinds ~= nil and data.type == kinds.Unit
   end
-  local record = { english = {}, japanese = 0, boxes = {}, theirs = {} }
+  local record = { english = {}, japanese = 0, boxes = {}, theirs = {}, chains = {} }
   local latin, kept = namesOn() and {} or nil, 0
   record.latin = latin
   local function box(widget, text, ...)
@@ -848,11 +861,12 @@ local function readScreen()
             -- a name plate shows a creature's name and a unit's tooltip under the mouse shows an NPC's title:
             -- names, which stay English, and never part of the window being read (a mob called "Gold" walking
             -- by is not the word Gold left untranslated). Any other tooltip is the window's own and is read.
-            local theirs = othersFrame(frame)
+            local theirs, path = WFJScanOthersFrame(frame)
             if theirs then
-              record.theirs[name] = theirs .. ": " .. plain
+              record.theirs[name] = theirs .. ": " .. plain .. " (" .. path .. ")"
             elseif not name:find("^NamePlate%%d") and not (unitTip and name:find("^GameTooltipText")) then
               record.english[name] = plain
+              record.chains[name] = path
             end
           elseif plain and hasJapanese(plain) then
             record.japanese = record.japanese + 1
@@ -1271,7 +1285,7 @@ do
     for _, addon in ipairs(otherAddons()) do
       if name:sub(1, #addon) == addon then return "another addon's window" end
     end
-    local theirs = othersFrame(frame)
+    local theirs = WFJScanOthersFrame(frame)
     if theirs then return "made by " .. theirs end
     for _, pattern in ipairs(HOVER_DENY) do
       if name:find(pattern) then return pattern end
@@ -4062,8 +4076,14 @@ local HAND_FRAMES = { guild = "CommunitiesFrame", character = "CharacterFrame" }
 -- One window the player opens: `name` as the result files it, `shown` whether it is open, `ASK` what to do.
 local function playerRead(name, shown, ASK, done)
   local db = probeDb()
-  local record = { english = {}, japanese = 0, boxes = {}, latin = namesOn() and {} or nil }
+  local record = { english = {}, japanese = 0, boxes = {}, latin = namesOn() and {} or nil, theirs = {},
+    chains = {}, passing = {} }
   local waited, sinceRead, opened = 0, CHARACTER_READ, false
+  -- English one read found, judged a frame later: a list row laid out in the frame a page first shows has no
+  -- place yet, and the addon writes its Japanese a frame later (a text written before it is placed never draws),
+  -- so that one frame shows the English. A line still English a frame later is kept; one that turned Japanese
+  -- goes in `passing`, which fails nothing.
+  local pending
   local roots = {} -- found when the window opens: the guild window's addon may load only then
   -- said in chat and in the middle of the screen, and again every few seconds until the window opens: one chat
   -- line is easy to miss, and a reload before this step ends leaves the run unfinished
@@ -4088,11 +4108,29 @@ local function playerRead(name, shown, ASK, done)
         if type(top) == "table" then roots[top] = true end
         print("WFJ test: reading the " .. name .. " window. Click its tabs, then close it")
       end
+      if pending then
+        local again = readScreen()
+        for name, text in pairs(pending) do
+          if again.english[name] == text then
+            record.english[name] = text
+            record.chains[name] = again.chains[name]
+          else
+            record.passing[name] = text
+          end
+        end
+        pending = nil
+      end
       sinceRead = sinceRead + elapsed
       if sinceRead >= CHARACTER_READ then
         sinceRead = 0
         local screen = readScreen()
-        for name, text in pairs(screen.english) do record.english[name] = text end
+        for name, text in pairs(screen.english) do
+          if record.english[name] ~= text then
+            pending = pending or {}
+            pending[name] = text
+          end
+        end
+        for name, text in pairs(screen.theirs) do record.theirs[name] = text end
         for name, font in pairs(screen.boxes) do record.boxes[name] = font end
         if record.latin then
           for name, text in pairs(screen.latin or {}) do record.latin[name] = text end
@@ -7224,8 +7262,8 @@ def client_string_hint(strings_csv: Path | None, pipeline_dir: Path) -> Callable
         strings = {r[0]: r[1] for r in csv.reader(f) if len(r) >= 2}
     decided: set[str] = set()
     for name in ("ui_keys.txt", "ui_exclusions.txt"):
-        for line in (pipeline_dir / name).read_text(encoding="utf-8").splitlines():
-            line = line.split("#")[0].strip()
+        for raw in (pipeline_dir / name).read_text(encoding="utf-8").splitlines():
+            line = raw.split("#")[0].strip()
             if line:
                 decided.add(line.split()[0])
 
@@ -7624,7 +7662,7 @@ def _texts(args: argparse.Namespace) -> int:
         problems += hover_problems(hover, hovered)
     failing = _say_errors(problems, args.baseline.with_name("ui_test_game_errors.txt"))
     _say_tail(text, section, (hover, hovered, hover_allowed), (bool(latin), protected, other), new,
-              client_string_hint(args.strings, args.baseline.resolve().parent))
+              client_string_hint(getattr(args, "strings", None), args.baseline.resolve().parent))
     return 1 if new or failing else 0
 
 

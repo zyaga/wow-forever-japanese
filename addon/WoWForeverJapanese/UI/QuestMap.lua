@@ -1102,8 +1102,8 @@ end
 function QuestMap.showDashed(surface, recKey, fs, refit)
   local dash = Compat.resolve("QUEST_DASH")
   local text = type(fs) == "table" and type(fs.GetText) == "function" and fs:GetText() or nil
-  if type(dash) ~= "string" or dash == "" or type(text) ~= "string" or WFJ.Compat.secret(text)
-    or #text <= #dash or text:sub(1, #dash) ~= dash then return 0 end
+  if type(text) ~= "string" or WFJ.Compat.secret(text) then return 0 end
+  if type(dash) ~= "string" or dash == "" or #text <= #dash or text:sub(1, #dash) ~= dash then return 0 end
   return QuestMap.showObjective(surface, recKey, dashed(fs, dash), refit)
 end
 
