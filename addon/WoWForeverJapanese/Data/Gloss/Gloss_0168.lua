@@ -786,7 +786,6 @@ WFJ.Data.add("gloss", {
   [168794] = "聞き回る\tききまわる\tasked around",
   [168795] = "聞く\tきく\tI wish (to) hear",
   [168796] = "聞く\tきく\tI'm listening",
-  [168797] = "聞く\tきく\thad been told",
   [168798] = "聞く\tきく\tsounds like (heard)",
   [168800] = "聞く\tきく\tthe more I get",
   [168801] = "聞く\tきく\twish to hear",

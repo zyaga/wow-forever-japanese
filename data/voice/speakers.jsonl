@@ -6495,6 +6495,7 @@
 {"key": "6601-completion", "speaker": 10182, "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
 {"key": "6601-description", "speaker": 10321, "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
 {"key": "6601-progress", "speaker": 10182, "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
+{"key": "6602-completion", "speaker": 10182, "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
 {"key": "6602-description", "speaker": 10182, "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
 {"key": "6602-progress", "speaker": 10182, "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
 {"key": "6603-completion", "speaker": 9298, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
@@ -8201,6 +8202,7 @@
 {"key": "81919-description", "speaker": 7506, "provenance": {"source": "dondata@fb81129", "imported": "2026-12-09"}}
 {"key": "81924-description", "speaker": 221985, "provenance": {"source": "dondata@fb81129", "imported": "2026-12-09"}}
 {"key": "8193-completion", "speaker": 15077, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-10-06"}}
+{"key": "8193-progress", "speaker": 15077, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"key": "81947-completion", "speaker": 211033, "others": [211022], "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"key": "81947-progress", "speaker": 211033, "others": [211022], "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"key": "81949-completion", "speaker": 211033, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
@@ -10861,6 +10863,7 @@
 {"key": "93160-completion", "speaker": 251684, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"key": "93160-description", "speaker": 251684, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"key": "93160-progress", "speaker": 251684, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
+{"key": "93161-completion", "speaker": 259012, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"key": "93161-description", "speaker": "narrator", "provenance": {"source": "dondata@fb81129", "imported": "2026-12-09"}}
 {"key": "93161-progress", "speaker": 259012, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"key": "93165-completion", "speaker": 254151, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}

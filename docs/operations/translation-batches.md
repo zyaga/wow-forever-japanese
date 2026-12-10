@@ -491,10 +491,15 @@ by `wfj.dev.tooltip_english_changed`, added in this round, which also listed 13 
 template glues the name to "ama" (`$nama`), so the Collector left it in; its English is back to the template and the
 intake now keeps a template a send only fills (`fills_name_slot`). The hand-written description and objectives of
 quests 5063, 5067 and 5068 were cut short (their item lists end part way), so they were ruled reject and drafted
-again. New Japanese: 629 lines and 19 tooltip sentences' words; 16 lines stay as the game writes them (4 gossip lines in
+again. Three lines that shipped on main and stopped shipping were caught only by the checks: quest 6602's turn-in
+(Rexxar's line is rewritten on Forever; the hand-written line and its correction ruled reject, drafted again) and quest
+8193's progress text (now every Sunday, the first 250 people; drafted again) changed English; quest 93161's turn-in
+came back from a Skyborne player's send with "the $R Isles" for the Skyborne Isles, because the intake did not know
+the word a Skyborne character prints for `$R`. The intake now does (`_printed_race`), and 93161 and 94947 keep the
+English and Japanese they had. New Japanese: 631 lines and 19 tooltip sentences' words; 16 lines stay as the game writes them (4 gossip lines in
 in-game languages, listed in `pipeline/gossip_left_english.txt`, the place name "Auberdine" said alone, 11 image-only
 book pages). Names: 28 words spelled (16 of them the `/chathelp` commands, spelled as earlier rounds spelled slash
-commands); the voice's kana lines rebuilt. Voice: 709 files owed, made last on the maintainer's yes.
+commands); the voice's kana lines rebuilt; 20 new speakers given an age. Voice: 710 files owed, made last on the maintainer's yes.
 
 ### 1.60.1.71037 → 1.60.1.71139, with thirty-seven players' sends (2026-11-30)
 

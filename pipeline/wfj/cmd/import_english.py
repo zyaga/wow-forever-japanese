@@ -376,7 +376,7 @@ _WORDS = re.compile(r"\$[A-Za-z]|[A-Za-z']+|[^\sA-Za-z']")
 _PLAYER_TOKENS = {"$C": 0, "$c": 0, "$R": 1, "$r": 1}  # → which of the recording player's (class, race)
 # the words a recording player's class or race can be: only these are put back for a `$C` / `$R`
 _CLASS = ("warrior", "paladin", "hunter", "rogue", "priest", "shaman", "mage", "warlock", "druid")
-_RACE = ("human", "orc", "dwarf", "night elf", "undead", "tauren", "gnome", "troll")
+_RACE = ("human", "orc", "dwarf", "night elf", "undead", "tauren", "gnome", "troll", "skyborne")
 _CLASS_RACE = frozenset(_CLASS + _RACE)
 
 
@@ -410,6 +410,12 @@ def held_by_newer_cache(existing: Iterable[dict[str, Any]], build: str) -> set[A
     }
 
 
+def _printed_race(race: str) -> str:
+    """The word the client prints for `$R`: a race it names longer ("high order skyborne") prints the race
+    word its name ends with ("skyborne"); every other race prints its name."""
+    return next((r for r in _RACE if race.endswith(" " + r)), race) if race not in _RACE else race
+
+
 def _restore_literals(recorded: str, stand_in: str, player: tuple[str, str] | None) -> str:
     """The collector writes the recording player's class and race as `$C` / `$R` wherever the words occur,
     so "a wise druid", recorded by a druid, comes back as "a wise $C". Where the stand-in has that player's
@@ -420,7 +426,7 @@ def _restore_literals(recorded: str, stand_in: str, player: tuple[str, str] | No
 
     if player is None:
         return recorded
-    own = tuple(w.lower() for w in player)
+    own = (player[0].lower(), _printed_race(player[1].lower()))
     ours, theirs = list(_WORDS.finditer(recorded)), list(_WORDS.finditer(stand_in))
     ow, tw = [m.group() for m in ours], [m.group() for m in theirs]
     out, last = [], 0

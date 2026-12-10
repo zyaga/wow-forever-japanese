@@ -138,6 +138,19 @@ def test_restore_literals_puts_back_only_the_recording_player_own_word():
     assert _restore_literals("A wise $C sent you.", "A wise druid sent you.", None) == "A wise $C sent you."
 
 
+def test_restore_literals_knows_the_word_a_skyborne_player_prints():
+    from wfj.cmd.import_english import _restore_literals
+
+    # the client names the race "High Order Skyborne" and prints "Skyborne" for `$R`
+    skyborne = ("Mage", "High Order Skyborne")
+    line = "his work in the $R Isles for centuries."
+    assert _restore_literals(line, "his work in the Skyborne Isles for centuries.", skyborne) == (
+        "his work in the Skyborne Isles for centuries."
+    )
+    # another race's word there means the line follows the reader's race
+    assert _restore_literals("Welcome, $R.", "Welcome, human.", skyborne) == "Welcome, $R."
+
+
 def test_an_older_client_item_or_spell_template_is_kept(tmp_path: Path, monkeypatch, capsys):
     data = _data_dir(tmp_path, monkeypatch)
     english = Store(data, english=True)

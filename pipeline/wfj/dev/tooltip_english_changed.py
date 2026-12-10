@@ -77,7 +77,8 @@ def main(argv: list[str] | None = None) -> int:
         for id_, field, was, now, source in rows:
             print(f"{type_} {id_} {field} ({source})\n  was: {was}\n  now: {now}")
         found += len(rows)
-    print(f"item and spell lines whose English changed since {a.base}: {found} (machine: draft again; hand-written: review)")
+    print(f"item and spell lines whose English changed since {a.base}: {found}"
+          " (machine: draft again; hand-written: review)")
     return 0
 
 

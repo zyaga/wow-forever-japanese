@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Japanese
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-09 at commit `c51824b53`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-09 at commit `6c94c885f`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -9,7 +9,7 @@
 
 | Surface | English lines | Ship Japanese | Nothing to translate | Done | Not yet |
 |---|---|---|---|---|---|
-| Quest text | 24,912 | 24,843 | 62 | 100.0% | 7 |
+| Quest text | 24,912 | 24,846 | 62 | 100.0% | 4 |
 | NPC dialogue (gossip, speech) | 12,243 | 12,238 | 4 | 100.0% | 1 |
 | Book / letter pages | 1,257 | 1,205 | 52 | 100.0% | 0 |
 | Quest objective lines | 721 | 601 | 120 | 100.0% | 0 |
@@ -17,7 +17,7 @@
 | Item descriptions | 10,701 | 10,700 | 0 | 100.0% | 1 |
 | Spell tooltips + auras | 25,982 | 25,933 | 1 | 99.8% | 48 |
 | Interface strings | 16,277 | 16,277 | 0 | 100.0% | 0 |
-| **All** | **92,342** | | | **99.9%** | **57** |
+| **All** | **92,342** | | | **99.9%** | **54** |
 
 Lines shipped as their English under a maintainer ruling (`ruling: accept`, for names, classes,
 professions, internal strings): quest 339, gossip 94, item 926, spell 439, ui 313.
@@ -42,9 +42,6 @@ professions, internal strings): quest 339, gossip 94, item 926, spell 439, ui 31
 |---|---|---|
 | Quest text | rejected: alignment_failed:Orgrimmar | 3 |
 | Quest text | rejected: alignment_failed:Felicia | 1 |
-| Quest text | rejected: duplicate_conflict | 1 |
-| Quest text | rejected: numbers_changed:5 | 1 |
-| Quest text | rejected: alignment_failed:Skyborne | 1 |
 | NPC dialogue (gossip, speech) | rejected: not_japanese | 1 |
 | Item descriptions | no Japanese yet: the template has too many optional parts for one translation | 1 |
 | Spell tooltips + auras | no Japanese yet: the template includes a spell the Forever tables do not hold | 34 |
@@ -367,7 +364,7 @@ Lines are non-empty values; a server cache counts the records this install holds
 
 | Type | Lines that can carry a word list | With one | Done | Stale | Words | With a meaning |
 |---|---|---|---|---|---|---|
-| quest | 23,341 | 23,341 | 100.0% | 206 | 368,858 | 100.0% |
+| quest | 23,344 | 23,344 | 100.0% | 203 | 368,946 | 100.0% |
 | gossip | 12,098 | 12,098 | 100.0% | 0 | 118,716 | 100.0% |
 | ui | 15,449 | 15,449 | 100.0% | 0 | 48,071 | 100.0% |
 | book | 1,167 | 1,167 | 100.0% | 0 | 39,629 | 100.0% |
@@ -384,11 +381,11 @@ translation uses for it. The pairs are read off the meanings the readings alread
 
 | Type | Lines with English and a word list | Words that can take a card | With one | Done |
 |---|---|---|---|---|
-| quest | 23,325 | 477,335 | 434,726 | 91.1% |
+| quest | 23,328 | 477,466 | 434,823 | 91.1% |
 | gossip | 12,092 | 157,191 | 144,263 | 91.8% |
 | ui | 14,470 | 49,077 | 44,096 | 89.9% |
 | book | 1,102 | 44,735 | 40,920 | 91.5% |
-| **All** | | **728,338** | **664,005** | **91.2%** |
+| **All** | | **728,469** | **664,102** | **91.2%** |
 
 A word is counted each time it occurs. Names (a capitalised word inside a sentence) and codes
 the client fills in are not counted, and neither are the words that take no card by design: the
@@ -406,8 +403,8 @@ outnumber lines.
 | Kind | Lines | Files | In step | Stale | Not made | Read by the narrator |
 |---|---|---|---|---|---|---|
 | Quest offer | 4,745 | 4,822 | 4,559 | 8 | 255 | 545 |
-| Quest progress | 3,574 | 3,609 | 3,472 | 4 | 133 | 140 |
-| Quest turn-in | 4,887 | 4,930 | 4,711 | 12 | 207 | 228 |
+| Quest progress | 3,575 | 3,610 | 3,472 | 5 | 133 | 140 |
+| Quest turn-in | 4,889 | 4,932 | 4,713 | 12 | 207 | 228 |
 | NPC talk (greetings, gossip, quest text keyed by its English) | 2,639 | 3,250 | 3,160 | 0 | 90 | 3 |
 | Book and letter pages | 1,102 | 1,102 | 1,102 | 0 | 0 | 1,039 |
 | The character's error lines (one file per race and sex, and per NPC voice) | 50 | 3,600 | 3,600 | 0 | 0 | 0 |
