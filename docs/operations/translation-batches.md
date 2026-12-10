@@ -499,7 +499,7 @@ the word a Skyborne character prints for `$R`. The intake now does (`_printed_ra
 English and Japanese they had. New Japanese: 631 lines and 19 tooltip sentences' words; 16 lines stay as the game writes them (4 gossip lines in
 in-game languages, listed in `pipeline/gossip_left_english.txt`, the place name "Auberdine" said alone, 11 image-only
 book pages). Names: 28 words spelled (16 of them the `/chathelp` commands, spelled as earlier rounds spelled slash
-commands); the voice's kana lines rebuilt; 20 new speakers given an age. Voice: 710 files owed, made last on the maintainer's yes.
+commands); the voice's kana lines rebuilt; 20 new speakers given an age. Voice: 703 files made and timed last, on the maintainer's yes (DonData moved to f3de78e on the way, which cast no line differently).
 
 ### 1.60.1.71037 → 1.60.1.71139, with thirty-seven players' sends (2026-11-30)
 
