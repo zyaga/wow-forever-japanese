@@ -1044,3 +1044,38 @@ def test_the_hint_reads_the_strings_file_and_the_lists(tmp_path):
     assert "TRANSMOGRIFIED_HEADER" in hint("Transmogrified to:")
     assert hint("Close") == "" and hint("Old") == ""
     assert cs.client_string_hint(tmp_path / "missing.csv", tmp_path)("Transmogrified to:") == ""
+
+
+def test_a_frame_another_addon_made_is_that_addons(tmp_path: Path):
+    lua = cs.TEXT_LUA.replace("%%", "%")
+    fn = lua[lua.index("local OWN_ADDONS = "): lua.index("local function readScreen()")]
+    out = _run_lua(tmp_path, '''
+local owners = {}
+-- the client's issecurevariable: a key of a frame → secure, and the addon whose code wrote it
+function issecurevariable(t, key)
+  local by = owners[t] and owners[t][key]
+  if by then return false, by end
+  return true, nil
+end
+-- a frame's methods live behind its metatable, as the client's do; its own keys are fields
+local function frame(fields, by, parent)
+  local f = setmetatable({}, { __index = { GetParent = function() return parent end } })
+  owners[f] = {}
+  for k, v in pairs(fields) do f[k] = v; owners[f][k] = by end
+  return f
+end
+UIParent = frame({ layoutIndex = 1 }, nil, nil)
+local window = frame({ layoutIndex = 1, numTabs = 2 }, nil, UIParent) -- the client's own window
+window.tabsMoverHandle = true; owners[window].tabsMoverHandle = "TabsMover" -- another addon added one field
+local grip = frame({ tabsMoverOwn = true, target = window, Place = true }, "TabsMover", window)
+local bar = frame({}, "TabsMover", UIParent)
+local button = frame({ Left = true, Middle = true }, "TabsMover", bar)
+local text = frame({}, "TabsMover", button) -- a frame with no fields of its own
+local ours = frame({ wfj = true }, "WoWForeverJapanese", window)
+local mixed = frame({ a = true }, "TabsMover", window); mixed.b = true; owners[mixed].b = "Baganator"
+''' + fn + '''
+io.write(tostring(othersFrame(grip)), " ", tostring(othersFrame(window)), " ", tostring(othersFrame(button)), " ",
+  tostring(othersFrame(text)), " ", tostring(othersFrame(ours)), " ", tostring(othersFrame(mixed)), " ",
+  tostring(othersFrame(UIParent)), "\\n")
+''')
+    assert out == ["TabsMover", "nil", "TabsMover", "TabsMover", "nil", "nil", "nil"]

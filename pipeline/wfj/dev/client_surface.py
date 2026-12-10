@@ -786,6 +786,35 @@ local function unseen(region)
   return parent ~= nil and parent.GetEffectiveAlpha ~= nil and parent:GetEffectiveAlpha() == 0
 end
 
+-- The other addon that made a frame, or nil: a frame another addon's code made holds only fields written in that
+-- addon's name (its own keys, a template's parent keys set while its CreateFrame ran), while a client frame holds
+-- fields written securely (a client frame another addon added one field to is still the client's). A frame with
+-- no fields of its own (a plain button) is judged by its parent, a few levels up. Its text is that addon's, never a
+-- line this addon should translate. [unverified in game: that a template's parent keys carry the creator's taint;
+-- the `theirs` record of the next run shows what was attributed]
+local OWN_ADDONS = { WoWForeverJapanese = true, WFJScan = true }
+local function othersFrame(frame)
+  local f = frame
+  for _ = 1, 4 do
+    if type(f) ~= "table" then return nil end
+    local by, seen = nil, 0
+    for key in pairs(f) do
+      if type(key) == "string" then
+        local ok, isSecure, owner = pcall(issecurevariable, f, key)
+        if not ok or isSecure or type(owner) ~= "string" or OWN_ADDONS[owner] or (by and owner ~= by) then
+          return nil
+        end
+        by, seen = owner, seen + 1
+        if seen >= 12 then break end
+      end
+    end
+    if by then return by end
+    local ok, parent = pcall(f.GetParent, f)
+    f = ok and parent or nil
+  end
+  return nil
+end
+
 local function readScreen()
   -- whether the tooltip on screen is a unit's (the creature or player under the mouse)
   local shows, unit = pcall(function() return GameTooltip:IsShown() and GameTooltip:GetUnit() end)
@@ -798,7 +827,7 @@ local function readScreen()
     local kinds = type(Enum) == "table" and Enum.TooltipDataType or nil
     unitTip = type(data) == "table" and kinds ~= nil and data.type == kinds.Unit
   end
-  local record = { english = {}, japanese = 0, boxes = {} }
+  local record = { english = {}, japanese = 0, boxes = {}, theirs = {} }
   local latin, kept = namesOn() and {} or nil, 0
   record.latin = latin
   local function box(widget, text, ...)
@@ -819,7 +848,10 @@ local function readScreen()
             -- a name plate shows a creature's name and a unit's tooltip under the mouse shows an NPC's title:
             -- names, which stay English, and never part of the window being read (a mob called "Gold" walking
             -- by is not the word Gold left untranslated). Any other tooltip is the window's own and is read.
-            if not name:find("^NamePlate%%d") and not (unitTip and name:find("^GameTooltipText")) then
+            local theirs = othersFrame(frame)
+            if theirs then
+              record.theirs[name] = theirs .. ": " .. plain
+            elseif not name:find("^NamePlate%%d") and not (unitTip and name:find("^GameTooltipText")) then
               record.english[name] = plain
             end
           elseif plain and hasJapanese(plain) then
@@ -1239,6 +1271,8 @@ do
     for _, addon in ipairs(otherAddons()) do
       if name:sub(1, #addon) == addon then return "another addon's window" end
     end
+    local theirs = othersFrame(frame)
+    if theirs then return "made by " .. theirs end
     for _, pattern in ipairs(HOVER_DENY) do
       if name:find(pattern) then return pattern end
     end
@@ -6093,6 +6127,11 @@ SEND_ALLOWED = {
                           "every addon registers in, so the box's completion settings are written in the name of "
                           "the addon whose command is being typed (here the test's own), and again on the next "
                           "change of chat type",
+    "oldestFadingLineTimestamp": "the chat window's fade clock: written whenever it lays out its lines or resets "
+                                 "their fade (RefreshDisplay and ResetAllFadeTimes, blizzard_sharedxml/"
+                                 "scrollingmessageframe.lua:328, 664, 789) in the name of whatever code added the "
+                                 "last message or showed the window, and read only by its own fade update to set "
+                                 "each line's alpha (:765); nothing that sends a message reads it",
 }
 
 
@@ -7345,6 +7384,7 @@ def included_lines(saved: str) -> list[str]:
     rows = _included_rows(saved)
     if not rows:
         return []
+    left = _left_spells(saved)
     fixed = sum(1 for _, row in rows if str(row.get("after") or "").startswith("Japanese"))
     out = [f"spliced-in spells: {len(rows)} spells read before the spells they splice in had loaded, {fixed} "
            "shown in Japanese once they had"]
@@ -7355,6 +7395,9 @@ def included_lines(saved: str) -> list[str]:
         after = row.get("includedAfter")
         for sid, state in _by_id(row.get("included")):
             out.append(f"INCL    splices in {sid}: when read, {_line(str(state))}")
+            if str(sid) in left:
+                out.append(f"INCL    splices in {sid}: left English on its own ({left[str(sid)]}), which keeps this "
+                           "line English too")
             if after is not None and after.get(sid) is not None:
                 out.append(f"INCL    splices in {sid}: at the end, {_line(str(after.get(sid)))}")
         for key, label in (("cold", "shown cold"), ("waited", "the same tooltip after a wait"),
@@ -7363,13 +7406,30 @@ def included_lines(saved: str) -> list[str]:
     return out
 
 
+def _left_spells(saved: str) -> dict[str, str]:
+    """The spells this run's tooltip read left English on its own (`left`): id → why."""
+    from wfj.io import lua_reader
+
+    db = lua_reader.parse_assignments(saved).get("WFJScanDB")
+    probe = db.get("probe") if db is not None else None
+    record = probe.get("tooltips") if probe is not None else None
+    left = record.get("left") if record is not None else None
+    return {str(sid): str(row.get("why") or "") for sid, row in _by_id(left) if hasattr(row, "get")}
+
+
 def included_problems(saved: str) -> list[str]:
     """A spell still English when shown again although every spell it splices in was loaded: its Japanese does not
-    fit the client's whole line, so loading them is not what keeps it English. One line each."""
+    fit the client's whole line, so loading them is not what keeps it English. One line each. A spell that splices
+    in a spell the run left English on its own is not one: that spell's own English (listed with its reason) is
+    what keeps the whole line English, and `included_lines` names it."""
     out = []
+    left = _left_spells(saved)
     for spell, row in _included_rows(saved):
         after, loaded = row.get("after"), row.get("includedAfter")
         states = [str(v) for _, v in _by_id(loaded)] if loaded is not None else []
+        spliced = [str(sid) for sid, _ in _by_id(loaded)] if loaded is not None else []
+        if any(sid in left for sid in spliced):
+            continue
         if after and str(after).startswith("English") and states and all(v.startswith("loaded true") for v in states):
             out.append(f"tooltip still English with every spell it splices in loaded: spell {spell} ({after})")
     return out

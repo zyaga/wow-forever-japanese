@@ -2301,3 +2301,25 @@ def test_the_open_step_fails_when_it_did_not_finish_or_a_window_it_opened_was_no
         "open step not finished: the button was not clicked"]
     assert len(client_surface.open_problems(dict(opened, windows=[]), watch)) == 1
     assert len(client_surface.open_problems(None, watch)) == 1
+
+
+def test_the_chat_windows_fade_clock_is_no_send_path_fault():
+    # written in the name of whatever added the last message, read only by the window's own fade update
+    record = {"checked": 3, "tainted": [("ChatFrame1.oldestFadingLineTimestamp", "WoWForeverJapanese"),
+                                        ("ChatFrame1EditBox.text", "WFJScan")],
+              "after_insert": [], "after_open": []}
+    assert client_surface.send_problems(record) == ["chat send path value tainted by WFJScan: ChatFrame1EditBox.text"]
+
+
+def test_a_spell_splicing_in_a_spell_left_english_on_its_own_is_no_separate_fault():
+    still = INCLUDED.replace('"Japanese, the client\'s line holds 2 numbers"',
+                             '"English, the client\'s line holds 2 numbers"')
+    # the spliced-in spell's own tooltip was left English: its live English is not the English its Japanese was
+    # made from ("Shadow damage" on the client, "Nature damage" in the tables)
+    left = still.replace('  } },\n},\n}', '  },\n  ["left"] = { ["24932"] = { ["why"] = "Nature", ["rows"] = 4 } } },\n},\n}')
+    assert left != still
+    assert client_surface.included_problems(left) == []
+    lines = client_surface.included_lines(left)
+    assert ("INCL    splices in 24932: left English on its own (Nature), which keeps this line English too"
+            in lines)
+    assert client_surface.included_problems(still) != []
