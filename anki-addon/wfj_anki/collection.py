@@ -21,6 +21,93 @@ CARD_MARK = "wowForeverJapaneseCard"
 # and, for each place words are saved, the newest word a sync has seen: a word no newer than that with no note
 # was deleted by the player, and stays deleted
 SEEN_MARK = "wowForeverJapaneseSeen"
+# the add-on's own deck and note type, and the deck the player chose, by id: Anki keeps an id through a rename
+# or a move under another deck, and a name does not survive either. They are kept in each collection, since
+# an id means something only in the collection it came from.
+OWN_DECK_MARK = "wowForeverJapaneseDeck"
+NOTE_TYPE_MARK = "wowForeverJapaneseNoteType"
+CHOSEN_DECK_MARK = "wowForeverJapaneseChosenDeck"  # {"id": deck id, 0 for the add-on's own; "name": its name}
+# the note type the player chose, the same way; and each note type's field map by its id, so a rename keeps it
+CHOSEN_NOTE_TYPE_MARK = "wowForeverJapaneseChosenNoteType"
+FIELD_MAPS_MARK = "wowForeverJapaneseFieldMaps"  # {"<note type id>": {field: game value}}
+
+
+def _id(value: Any) -> int:
+    """A stored id, or 0 for anything else a hand-edited config may hold (a bool is not an id)."""
+    return value if type(value) is int and value > 0 else 0
+
+
+def _usable(col: Any, deck_id: int) -> dict[str, Any] | None:
+    """The deck, when it exists and new cards can go into it (a filtered deck only borrows cards)."""
+    deck = col.decks.get(deck_id, default=False) if deck_id else None
+    return deck if deck and not deck["dyn"] else None
+
+
+def own_ids(col: Any) -> tuple[int, int]:
+    """The ids of the add-on's own deck and note type in this collection; 0 for one not kept yet."""
+    return _id(col.get_config(OWN_DECK_MARK, None)), _id(col.get_config(NOTE_TYPE_MARK, None))
+
+
+def chosen_deck(col: Any, legacy: str) -> tuple[int, str]:
+    """The deck the player chose in this collection, as its id (0: the add-on's own) and the name it last had.
+    A collection with no choice yet takes the deck name an earlier version kept in the shared settings, once:
+    a name this collection does not have, the add-on's own deck or a deck that takes no new cards means the
+    add-on's own."""
+    kept = col.get_config(CHOSEN_DECK_MARK, None)
+    if isinstance(kept, dict) and type(kept.get("id")) is int and kept["id"] >= 0:
+        name = kept.get("name")
+        return kept["id"], name if isinstance(name, str) else ""
+    found = col.decks.id_for_name(legacy) if legacy else None
+    own = own_ids(col)[0] or col.decks.id_for_name(notetype.DECK)
+    return choose_deck(col, found if found != own and _usable(col, found) else 0)
+
+
+def choose_deck(col: Any, deck_id: int) -> tuple[int, str]:
+    name = (col.decks.name_if_exists(deck_id) if deck_id else None) or ""
+    # written only when it changed: every write marks the collection as changed for AnkiWeb
+    if col.get_config(CHOSEN_DECK_MARK, None) != {"id": deck_id, "name": name}:
+        col.set_config(CHOSEN_DECK_MARK, {"id": deck_id, "name": name})
+    return deck_id, name
+
+
+def chosen_note_type(col: Any, legacy: str) -> tuple[int, str]:
+    """The note type the player chose in this collection, as its id (0: the add-on's own) and the name it
+    last had. A collection with no choice yet takes the name an earlier version kept in the shared settings,
+    once."""
+    kept = col.get_config(CHOSEN_NOTE_TYPE_MARK, None)
+    if isinstance(kept, dict) and type(kept.get("id")) is int and kept["id"] >= 0:
+        name = kept.get("name")
+        return kept["id"], name if isinstance(name, str) else ""
+    model = col.models.by_name(legacy) if legacy else None
+    own = own_ids(col)[1]
+    return choose_note_type(col, model["id"] if model and model["id"] != own and not _is_own(model) else 0)
+
+
+def choose_note_type(col: Any, type_id: int) -> tuple[int, str]:
+    model = col.models.get(type_id) if type_id else None
+    name = model["name"] if model else ""
+    if col.get_config(CHOSEN_NOTE_TYPE_MARK, None) != {"id": type_id, "name": name}:
+        col.set_config(CHOSEN_NOTE_TYPE_MARK, {"id": type_id, "name": name})
+    return type_id, name
+
+
+def field_maps(col: Any, by_name: dict[str, dict[str, str]]) -> dict[int, dict[str, str]]:
+    """Each note type's field map in this collection, by the note type's id. The shared settings keep the
+    maps by name, as the settings window saves them: a name this collection has updates that note type's map
+    here, and a note type renamed since keeps the map it had."""
+    kept = col.get_config(FIELD_MAPS_MARK, None)
+    maps = {k: dict(v) for k, v in kept.items() if isinstance(v, dict)} if isinstance(kept, dict) else {}
+    for name, mapping in by_name.items():
+        model = col.models.by_name(name)
+        if model is not None and not _is_own(model):
+            maps[str(model["id"])] = dict(mapping)
+    if maps != kept:
+        col.set_config(FIELD_MAPS_MARK, maps)
+    return {int(k): v for k, v in maps.items() if k.isdigit()}
+
+
+def _is_own(model: dict[str, Any]) -> bool:
+    return any(f["name"] == notetype.OWN_FIELD for f in model["flds"])
 
 
 class AnkiNotes:
@@ -36,8 +123,9 @@ class AnkiNotes:
         self.shrink = shrink
         self.model: dict[str, Any] | None = None
         self.target: dict[str, Any] | None = None  # the chosen note type new words are made of, when usable
-        self.deck: Any = None
+        self.deck: Any = None  # where new cards go: the chosen deck, or the add-on's own once a card is made
         self.fallback: list[tuple[str, str]] = []  # why a chosen deck or note type is not used, and its name
+        self.maps: dict[int, dict[str, str]] = {}  # each note type's field map, by its id
         self.records = Records(records)
         self.reset = False  # a reset writes every field from the game, hand edits too
         self._theirs: dict[Any, tuple[str, dict[str, str]]] = {}  # note id → its owner mark and field map
@@ -46,17 +134,26 @@ class AnkiNotes:
     # ── the note type and the deck ───────────────────────────────────────────
 
     def _own(self) -> dict[str, Any] | None:
-        """The add-on's note type. One of the same name that lacks the add-on's own field is the player's, and
-        is
-        left alone: the add-on's then takes a second name."""
+        """The add-on's note type: the one it made, by id, whatever the player renamed it to; else by name.
+        One of the same name that lacks the add-on's own field is the player's, and is left alone: the
+        add-on's then takes a second name."""
+        kept = own_ids(self.col)[1]
+        model = self.col.models.get(kept) if kept else None
+        if model is not None and _is_own(model):
+            return model
         for name in (notetype.NAME, notetype.NAME + " (add-on)"):
             model = self.col.models.by_name(name)
             if model is None:
                 self._name = name
                 return None
-            if any(f["name"] == notetype.OWN_FIELD for f in model["flds"]):
+            if _is_own(model):
                 return model
         raise RuntimeError("two note types use the add-on's names")
+
+    def _keep(self, key: str, value: Any) -> None:
+        # written only when it changed: every write marks the collection as changed for AnkiWeb
+        if self.col.get_config(key, None) != value:
+            self.col.set_config(key, value)
 
     def prepare(self) -> bool:
         """Make the note type, or bring one made earlier up to date: missing fields added (no note loses one),
@@ -77,6 +174,8 @@ class AnkiNotes:
             models.add_dict(model)
             self.col.set_config(CARD_MARK, mark)
             self.model = models.by_name(self._name)
+            self._keep(NOTE_TYPE_MARK, self.model["id"])
+            self._adopt_own_deck()
             self._choose()
             return True
         changed = False
@@ -96,6 +195,8 @@ class AnkiNotes:
         if rewrite:
             self.col.set_config(CARD_MARK, mark)
         self.model = model
+        self._keep(NOTE_TYPE_MARK, model["id"])
+        self._adopt_own_deck()
         self._choose()
         return changed
 
@@ -103,34 +204,82 @@ class AnkiNotes:
         """The deck and note type new words go to: the player's choice when it can be used, else the add-on's
         own, with the reason. Neither the chosen deck nor the chosen note type is ever changed."""
         self.fallback, self.target, self.deck = [], None, None
-        name = self.settings.note_type
-        if name:
-            model = self.col.models.by_name(name)
+        self.maps = field_maps(self.col, self.settings.fields)
+        type_id, name = chosen_note_type(self.col, self.settings.note_type)
+        if type_id:
+            model = self.col.models.get(type_id)
             fields = [f["name"] for f in model["flds"]] if model else []
             if model is None or (self.model and model["id"] == self.model["id"]):
                 self.fallback.append(("note_type_missing", name))
             elif model.get("type") == MODEL_CLOZE:
-                self.fallback.append(("note_type_cloze", name))
-            elif not fieldmap.usable(fields, self.settings.fields.get(name, {})):
-                self.fallback.append(("note_type_unmapped", name))
+                self.fallback.append(("note_type_cloze", model["name"]))
+            elif not fieldmap.usable(fields, self.maps.get(type_id, {})):
+                self.fallback.append(("note_type_unmapped", model["name"]))
             else:
                 self.target = model
-        deck = self.settings.deck
+            if model is not None and model["name"] != name:
+                # the name the notice gives, should the note type go later
+                choose_note_type(self.col, type_id)
+        deck_id, name = chosen_deck(self.col, self.settings.deck)
+        deck = _usable(self.col, deck_id)
         if deck:
-            found = self.col.decks.id_for_name(deck)
-            if found and not self.col.decks.is_filtered(found):
-                self.deck = found
-            else:
-                self.fallback.append(("deck_missing", deck))
+            self.deck = deck_id
+            if deck["name"] != name:
+                # the name the notice gives, should the deck go later
+                choose_deck(self.col, deck_id)
+        elif deck_id:
+            self.fallback.append(("deck_missing", name))
 
     def _fall_back(self, reason: str, name: str) -> None:
         if (reason, name) not in self.fallback:
             self.fallback.append((reason, name))
 
     def _deck(self) -> Any:
-        # a deck Anki cannot put new cards in (filtered), or one gone since the setting was saved: the
-        # add-on's own
-        return self.deck or self.col.decks.id(notetype.DECK)
+        # a chosen deck that is gone or filtered: the add-on's own
+        if not self.deck:
+            self.deck = self._own_deck()
+        return self.deck
+
+    def _own_deck(self) -> Any:
+        """The add-on's own deck (see `_find_own_deck`), made by its name when there is none."""
+        kept = self._find_own_deck() or self.col.decks.id(notetype.DECK)
+        self._keep(OWN_DECK_MARK, kept)
+        return kept
+
+    def _adopt_own_deck(self) -> None:
+        # a collection from a version that kept no id: its deck is kept now, before the player can rename it
+        # and before a chosen deck's name is taken over, whether or not a card goes there this time
+        if not own_ids(self.col)[0]:
+            found = self._find_own_deck()
+            if found:
+                self._keep(OWN_DECK_MARK, found)
+
+    def _find_own_deck(self) -> int:
+        """The add-on's own deck: the one it kept, by id. Else a deck named like it at any level (one moved
+        under another deck before the add-on kept its id), the one holding most of its cards first, then the
+        top-level one. 0 when there is none."""
+        decks = self.col.decks
+        kept = own_ids(self.col)[0]
+        if _usable(self.col, kept):
+            return kept
+        named = [
+            int(d.id)
+            for d in decks.all_names_and_ids(include_filtered=False)
+            if d.name.split("::")[-1] == notetype.DECK
+        ]
+        if not named:
+            return 0
+        assert self.model is not None
+        # a card in a filtered deck still belongs to the deck it came from (odid)
+        held = dict(
+            self.col.db.all(
+                "select case when c.odid then c.odid else c.did end as home, count() from cards c"
+                " join notes n on c.nid = n.id where n.mid = ? group by home",
+                self.model["id"],
+            )
+        )
+        top = decks.id_for_name(notetype.DECK)
+        return max(named, key=lambda d: (held.get(d, 0), d == top))
 
     # ── what a sync asks for ─────────────────────────────────────────────────
 
@@ -162,7 +311,7 @@ class AnkiNotes:
             if not marks or (sync.OWNED, marks[0]) in found:
                 continue
             mark = marks[0]
-            mapping = self.settings.fields.get(note.note_type()["name"], {})
+            mapping = self.maps.get(note.mid, {})
             self._theirs[note_id] = (mark, mapping)
             fields = fieldmap.to_game(dict(note.items()), mapping)
             fields["Sync"] = self.records.get(mark)
@@ -176,7 +325,7 @@ class AnkiNotes:
         if note_id is None:
             if self.target is None:
                 return None
-            return frozenset(self.settings.fields.get(self.target["name"], {}).values())
+            return frozenset(self.maps.get(self.target["id"], {}).values())
         if note_id in self._theirs:
             return frozenset(self._theirs[note_id][1].values())
         return None
@@ -203,7 +352,7 @@ class AnkiNotes:
         self._writing()
         target, mapping = self.target, {}
         if target is not None:
-            mapping = self.settings.fields[target["name"]]
+            mapping = self.maps[target["id"]]
             first = target["flds"][0]["name"]
             if not fieldmap.to_note(fields, mapping).get(first, ""):
                 # Anki would make a card with an empty front

@@ -182,6 +182,8 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
                 "deck": "",
                 "note_type": "",
                 "fields": {},
+                "deck_id": 0,
+                "note_type_chosen": "",
             }
         ]
         assert window["status"].count("\n") == 1
@@ -209,9 +211,13 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
                 "folder": "D:/Games/World of Warcraft",
                 "front": "sentence",
                 "audio": "back",
-                "deck": "Japanese::Mining",
-                "note_type": "Lapis",
+                # the deck and note type go to the profile's collection by id; the shared settings keep the
+                # names an earlier version saved, and the field maps by note type name
+                "deck": "",
+                "note_type": "",
                 "fields": {"Lapis": lapis},
+                "deck_id": 1700000000002,
+                "note_type_chosen": "Lapis",
             }
         ]
         unmapped = states[f"settings-unmapped-{lang}.png"]
@@ -219,20 +225,80 @@ def test_the_settings_window_shows_and_saves_the_choices(tmp_path):
         assert unmapped["saved"] == []
         gone = states[f"gone-{lang}"]
         assert gone["shown"] is True and "Old deck" in gone["text"] and "Old type" in gone["text"]
-        assert gone["deck"] == ""
-        # saving here keeps the names for the profiles that have them
-        assert (gone["kept"]["deck"], gone["kept"]["note_type"]) == ("Old deck", "Old type")
+        assert (tmp_path / f"settings-gone-{lang}.png").stat().st_size > 0
+        assert gone["fits"] == []
+        # a gone deck or note type: Save keeps the add-on's own in this profile
+        assert (gone["deck"], gone["note_type"]) == (0, "")
+        # the shared settings pass on the older names and keep every field map
+        assert (gone["kept"]["deck"], gone["kept"]["note_type"]) == ("Older name", "Older type")
         assert gone["kept"]["fields"] == {"Old type": {"A": "Word"}}
+        assert states[f"chosen-{lang}"] == {
+            "deck": 1700000000002,
+            "shown": "Japanese::Mining",
+            "note_type": "Lapis",
+            "map": {"Sentence": "Sentence (no readings)"},
+        }
     if older is not None:
         assert (tmp_path / "before" / "settings-en.png").stat().st_size > 0
         assert (tmp_path / "before" / "settings-ja.png").stat().st_size > 0
 
 
-def test_new_words_go_into_the_chosen_deck_and_a_missing_one_means_the_add_ons_own(seen):
+def test_a_deck_name_from_an_earlier_version_is_carried_over_once(seen):
     assert seen["deck_chosen"] == "Japanese::Mining"
-    assert seen["deck_gone"] == notetype.DECK
+    # once carried over, the profile keeps its own choice: the shared config's name no longer moves it
+    assert seen["deck_carried"] == "Japanese::Mining"
     assert seen["deck_kept"] == "Japanese::Mining"
-    assert seen["fallback_deck"] == [["deck_missing", "Gone"]]
+    assert seen["fallback_deck"] == []
+    assert seen["carried"] == ["Japanese::Mining", True]
+    # a name this profile does not have means the add-on's own, with no notice: it was never chosen here
+    assert seen["carried_missing"] == [notetype.DECK, [], [0, ""]]
+
+
+def test_moving_the_add_ons_deck_makes_no_second_deck(seen):
+    assert seen["moved_own"] == ["1. Japanese::" + notetype.DECK, False]
+
+
+def test_an_upgrade_finds_the_add_ons_deck_where_its_cards_are(seen):
+    assert seen["upgraded_moved"] == ["1. Japanese::" + notetype.DECK, False, True]
+    assert seen["upgraded_with_stray"] == "1. Japanese::" + notetype.DECK
+    assert seen["upgraded_then_renamed"] == ["1. Japanese::WoW words", False]
+    assert seen["carried_own_name"] == [[0, ""], [], "1. Japanese::WoW words"]
+
+
+def test_a_deleted_add_on_deck_is_made_again(seen):
+    assert seen["own_deleted"] == [notetype.DECK, True]
+
+
+def test_renaming_the_add_ons_note_type_makes_no_second_one(seen):
+    assert seen["renamed_note_type"] == [["My WoW words"], "changed", "My WoW words"]
+
+
+def test_the_window_never_offers_the_add_ons_own_under_a_new_name(seen):
+    decks, note_types = seen["choices_leave_out_own"]
+    assert "1. Japanese::" + notetype.DECK not in decks and "1. Japanese" in decks
+    assert "My WoW words" not in note_types and "Basic" in note_types
+
+
+def test_a_chosen_deck_is_kept_through_a_rename_and_a_move(seen):
+    first, second, fallback, (deck_id, name) = seen["chosen_moved"]
+    assert (first, second, fallback) == ("Study::Mined", "Study::Mined", [])
+    assert deck_id > 1 and name == "Study::Mined"
+
+
+def test_a_chosen_deck_never_relies_on_a_deck_of_the_add_ons_name(seen):
+    # no deck of that name is made while the chosen deck takes the cards
+    assert seen["chosen_made_no_own_deck"] == []
+    # and one that exists, or that name in the shared settings, draws no card away from the chosen deck
+    assert seen["chosen_beside_own_name"] == ["Study::Mined", []]
+
+
+def test_a_chosen_deck_that_is_gone_or_filtered_means_the_add_ons_own(seen):
+    assert seen["chosen_deleted"] == [notetype.DECK, [["deck_missing", "Study::Mined"]]]
+    assert seen["chosen_filtered"] == [notetype.DECK, [["deck_missing", "Filtered"]]]
+
+
+def test_each_profile_keeps_its_own_deck_choice(seen):
+    assert seen["other_profile"] == ["Other's deck", "Other's deck"]
 
 
 def test_a_new_word_on_the_chosen_note_type_fills_the_mapped_fields_and_leaves_the_type_alone(seen):
@@ -275,6 +341,7 @@ def test_mapped_fields_take_the_games_changes_keep_hand_edits_and_reset(seen):
 def test_changing_the_choice_back_moves_nothing(seen):
     assert seen["switched_back"]["added"] == 1
     assert seen["switched_kept"] == [True, "Japanese::Mining", "many"]
+    # the chosen deck holds the add-on's cards: it is not taken for the add-on's own deck
     assert seen["switched_new"] == [notetype.NAME, notetype.DECK]
     assert seen["notes_total"] == 5  # the player's own, three words on the add-on's type, one on theirs
 
@@ -312,3 +379,22 @@ def test_a_word_with_an_empty_first_field_goes_on_the_add_ons_own_type(seen):
 
 def test_a_records_file_that_cannot_be_written_does_not_fail_the_sync(seen):
     assert [reason for reason, _ in seen["records_unsaved"]] == ["records_unsaved"]
+
+
+def test_a_chosen_note_type_and_its_map_are_kept_by_id(seen):
+    # an earlier version's name is taken over once, as the id
+    assert seen["type_carried"] == [["Lapis"], True]
+    # renamed in Anki: new words still go on it with its map, and a game change reaches its older notes
+    names, fallback, meanings, words = seen["type_renamed"]
+    assert names == ["My Lapis", "My Lapis"] and fallback == []
+    assert meanings == ["changed", "living thing"] and words == ["生き物", "生き物"]
+    # the window shows it chosen under its new name, with its map
+    assert seen["type_window"] == [["My Lapis", True], True, True]
+
+
+def test_each_profile_keeps_its_own_note_type_choice(seen):
+    assert seen["type_other"] == [notetype.NAME, 0]
+
+
+def test_a_chosen_note_type_that_is_gone_means_the_add_ons_own(seen):
+    assert seen["type_deleted"] == [notetype.NAME, [["note_type_missing", "My Lapis"]], ["My Lapis", False]]

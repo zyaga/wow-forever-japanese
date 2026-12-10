@@ -18,7 +18,7 @@ ADDON = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ADDON))
 
 from anki.collection import Collection  # noqa: E402
-from wfj_anki import discover, fieldmap, media, notetype, sync  # noqa: E402
+from wfj_anki import collection, discover, fieldmap, media, notetype, sync  # noqa: E402
 from wfj_anki.collection import AnkiNotes  # noqa: E402
 from wfj_anki.settings import Settings  # noqa: E402
 
@@ -136,16 +136,17 @@ def chosen_types(folder: Path, saved: discover.SavedFile, out: dict[str, object]
             d: row(key=d, word="狩る", reading="かる", saved=1790000030),
         }
 
-        # a deck the player chose; then one that is gone
+        # a deck chosen in an earlier version, by name: carried over, and kept once carried over
         notes, _ = run(Settings(deck=MINING), rows[a])
         out["deck_chosen"] = deck_of(notes.notes()[NAMED][0])
         notes, _ = run(Settings(deck="Gone"), rows[a], rows[b])
-        out["deck_gone"] = deck_of(notes.notes()[("Forever", b)][0])
+        out["deck_carried"] = deck_of(notes.notes()[("Forever", b)][0])
         out["deck_kept"] = deck_of(notes.notes()[NAMED][0])
         out["fallback_deck"] = notes.fallback
 
-        # their note type
+        # their note type, chosen in the settings window of this profile
         chosen = Settings(deck=MINING, note_type="Lapis", fields={"Lapis": LAPIS_MAP})
+        collection.choose_note_type(col, model["id"])
         notes, result = run(chosen, rows[a], rows[b], rows[c])
         out["theirs_first"] = vars(result)
         ids = col.find_notes(f"note:Lapis tag:{fieldmap.OWNER_TAG}*")
@@ -213,6 +214,8 @@ def chosen_types(folder: Path, saved: discover.SavedFile, out: dict[str, object]
                 key=c, word="数", reading="スウ", meaning="many", questTitle="別の題", saved=1790000020
             )
             # the settings keep the map of every note type that has notes
+            collection.choose_deck(col, 0)
+            collection.choose_note_type(col, 0)
             notes, result = run(Settings(fields={"Lapis": LAPIS_MAP}), rows[a], rows[b], rows[c], rows[d])
             out["switched_back"] = vars(result)
             out["switched_kept"] = (
@@ -226,6 +229,8 @@ def chosen_types(folder: Path, saved: discover.SavedFile, out: dict[str, object]
             )
             out["notes_total"] = col.db.scalar("select count() from notes")
 
+            collection.choose_deck(col, col.decks.id_for_name(MINING))
+            collection.choose_note_type(col, model["id"])
             # a device without the add-on's record of what it wrote: a filled field is never overwritten
             records.rename(folder / "records-elsewhere.json")
             rows[c] = row(
@@ -308,17 +313,260 @@ def chosen_types(folder: Path, saved: discover.SavedFile, out: dict[str, object]
             out["theirs_back"] = (result.added, len(col.find_notes(f"note:Lapis tag:{fieldmap.OWNER_TAG}*")))
 
         # a chosen note type that cannot be used
-        for name, settings in (
-            ("fallback_missing", Settings(note_type="Gone", fields={"Gone": {"A": "Word"}})),
-            ("fallback_unmapped", Settings(note_type="Lapis", fields={"Lapis": {"Sentence": "Word"}})),
-            ("fallback_cloze", Settings(note_type="Cloze", fields={"Cloze": {"Text": "Word"}})),
+        gone = col.models.copy(col.models.by_name("Basic"))
+        gone["name"] = "Gone"
+        col.models.update_dict(gone)
+        gone = col.models.by_name("Gone")
+        collection.choose_note_type(col, gone["id"])
+        col.models.remove(gone["id"])
+        for name, settings, chosen_type in (
+            ("fallback_missing", Settings(fields={"Gone": {"A": "Word"}}), None),
+            ("fallback_unmapped", Settings(fields={"Lapis": {"Sentence": "Word"}}), model["id"]),
+            (
+                "fallback_cloze",
+                Settings(fields={"Cloze": {"Text": "Word"}}),
+                col.models.by_name("Cloze")["id"],
+            ),
         ):
+            if chosen_type:
+                collection.choose_note_type(col, chosen_type)
             notes = AnkiNotes(col, settings, shrink=media.qt_shrink, records=records)
             notes.prepare()
             out[name] = notes.fallback
             out[name + "_fills"] = notes.fills(None)
     finally:
         col.close()
+
+
+def kept_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) -> None:
+    """The add-on's deck, the chosen deck and the add-on's note type are found by id, in each collection,
+    whatever the player renames or moves."""
+    keys = [f"quest.description:789:w{i}" for i in range(8)]
+    rows = [row(key=key, saved=1790000000 + i) for i, key in enumerate(keys)]
+    nested = "1. Japanese::" + notetype.DECK
+
+    def run(col, settings, *picked):
+        notes = AnkiNotes(col, settings, shrink=media.qt_shrink)
+        notes.prepare()
+        sync.apply(notes, [(saved, table(*picked))])
+        notes.finish()
+        return notes
+
+    def deck_of(col, notes, i):
+        made = notes.notes().get(("Forever", keys[i]))
+        return col.decks.name(col.db.scalar("select did from cards where nid = ?", made[0])) if made else ""
+
+    def top_level_own(col):
+        return col.decks.id_for_name(notetype.DECK) is not None
+
+    # the add-on's deck moved under another deck, then its note type renamed
+    col = Collection(str(folder / "moved.anki2"))
+    try:
+        run(col, Settings(), rows[0])
+        col.decks.rename(col.decks.id_for_name(notetype.DECK), nested)
+        notes = run(col, Settings(), rows[0], rows[1])
+        out["moved_own"] = [deck_of(col, notes, 1), top_level_own(col)]
+        model = notes.model
+        model["name"] = "My WoW words"
+        col.models.update_dict(model)
+        notes = run(col, Settings(), row(key=keys[0], meaning="changed", saved=1790000000), rows[1], rows[2])
+        owned = [
+            m.name
+            for m in col.models.all_names_and_ids()
+            if any(f["name"] == notetype.OWN_FIELD for f in col.models.get(m.id)["flds"])
+        ]
+        found = notes.notes()
+        first, third = found.get(("Forever", keys[0])), found.get(("Forever", keys[2]))
+        out["renamed_note_type"] = [
+            owned,
+            first[1]["Meaning"] if first else "",
+            col.get_note(third[0]).note_type()["name"] if third else "",
+        ]
+
+        # the settings window offers neither of them as the player's own, under their new names
+        from wfj_anki import ui
+
+        offered = ui.choices(col, Settings())
+        out["choices_leave_out_own"] = [
+            [name for name, _ in offered.decks],
+            [name for name, _ in offered.note_types],
+        ]
+
+        # the add-on's deck deleted with its cards: made again by its name
+        col.decks.remove([col.decks.id_for_name(nested)])
+        notes = run(col, Settings(), rows[3])
+        stored = col.get_config(collection.OWN_DECK_MARK, None)
+        out["own_deleted"] = [deck_of(col, notes, 3), stored == col.decks.id_for_name(notetype.DECK)]
+
+    finally:
+        col.close()
+
+    # upgrading from a version that kept no id, with the deck already moved
+    col = Collection(str(folder / "upgrade.anki2"))
+    try:
+        run(col, Settings(), rows[0])
+        col.remove_config(collection.OWN_DECK_MARK)
+        col.remove_config(collection.NOTE_TYPE_MARK)
+        col.decks.rename(col.decks.id_for_name(notetype.DECK), nested)
+        notes = run(col, Settings(), rows[0], rows[1])
+        out["upgraded_moved"] = [
+            deck_of(col, notes, 1),
+            top_level_own(col),
+            col.get_config(collection.OWN_DECK_MARK, None) == col.decks.id_for_name(nested),
+        ]
+
+        # and with the second deck an earlier version made beside it: the one holding the add-on's cards
+        col.decks.id(notetype.DECK)
+        col.remove_config(collection.OWN_DECK_MARK)
+        notes = run(col, Settings(), rows[0], rows[1], rows[2])
+        out["upgraded_with_stray"] = deck_of(col, notes, 2)
+    finally:
+        col.close()
+
+    # upgrading, then renaming the deck before any new word goes there: the first sync already kept its id
+    col = Collection(str(folder / "upgrade-rename.anki2"))
+    try:
+        run(col, Settings(), rows[0])
+        col.remove_config(collection.OWN_DECK_MARK)
+        AnkiNotes(col, Settings()).prepare()
+        col.decks.rename(col.decks.id_for_name(notetype.DECK), "1. Japanese::WoW words")
+        notes = run(col, Settings(), rows[0], rows[1])
+        out["upgraded_then_renamed"] = [deck_of(col, notes, 1), top_level_own(col)]
+
+        # an earlier version's setting that named the add-on's own deck: no choice, so no "gone" line
+        col.remove_config(collection.CHOSEN_DECK_MARK)
+        notes = run(col, Settings(deck="1. Japanese::WoW words"), rows[0], rows[1], rows[2])
+        out["carried_own_name"] = [collection.chosen_deck(col, ""), notes.fallback, deck_of(col, notes, 2)]
+    finally:
+        col.close()
+
+    # a chosen deck renamed and moved, then deleted; a filtered deck
+    col = Collection(str(folder / "chosen.anki2"))
+    other = Collection(str(folder / "other.anki2"))
+    try:
+        theirs = other.decks.id("Other's deck")
+        collection.choose_deck(other, theirs)
+        mining = col.decks.id(MINING)
+        collection.choose_deck(col, mining)
+        notes = run(col, Settings(), rows[0])
+        col.decks.rename(mining, "Study::Mined")
+        notes = run(col, Settings(), rows[0], rows[1])
+        out["chosen_moved"] = [
+            deck_of(col, notes, 0),
+            deck_of(col, notes, 1),
+            notes.fallback,
+            collection.chosen_deck(col, ""),
+        ]
+        out["chosen_made_no_own_deck"] = [
+            d.name for d in col.decks.all_names_and_ids() if d.name.split("::")[-1] == notetype.DECK
+        ]
+        # a deck of the add-on's name beside the chosen one, and that name in the shared settings: neither
+        # draws new cards away from the chosen deck
+        col.decks.id(notetype.DECK)
+        notes = run(col, Settings(deck=notetype.DECK), rows[0], rows[1], rows[4])
+        out["chosen_beside_own_name"] = [deck_of(col, notes, 4), notes.fallback]
+        col.decks.remove([mining])
+        notes = run(col, Settings(), rows[5])
+        out["chosen_deleted"] = [deck_of(col, notes, 5), notes.fallback]
+        collection.choose_deck(col, col.decks.new_filtered("Filtered"))
+        notes = run(col, Settings(), rows[6])
+        out["chosen_filtered"] = [deck_of(col, notes, 6), notes.fallback]
+
+        # another profile: its own choice, untouched by every change in the first
+        notes = run(other, Settings(), rows[0])
+        out["other_profile"] = [deck_of(other, notes, 0), collection.chosen_deck(other, "")[1]]
+    finally:
+        col.close()
+        other.close()
+
+    # a deck name saved by an earlier version: carried over once, or the add-on's own when not here
+    col = Collection(str(folder / "carried.anki2"))
+    other = Collection(str(folder / "carried-other.anki2"))
+    try:
+        mining = col.decks.id(MINING)
+        notes = run(col, Settings(deck=MINING), rows[0])
+        out["carried"] = [deck_of(col, notes, 0), collection.chosen_deck(col, MINING)[0] == mining]
+        notes = run(other, Settings(deck=MINING), rows[0])
+        out["carried_missing"] = [
+            deck_of(other, notes, 0),
+            notes.fallback,
+            collection.chosen_deck(other, MINING),
+        ]
+    finally:
+        col.close()
+        other.close()
+
+
+def note_type_by_id(folder: Path, saved: discover.SavedFile, out: dict[str, object]) -> None:
+    """The note type the player chose, and its field map, are kept by id in each collection: a rename keeps
+    both, a deleted one means the add-on's own, with its last name."""
+    from wfj_anki import ui
+
+    keys = [f"quest.description:790:n{i}" for i in range(4)]
+    rows = [row(key=key, saved=1790000100 + i) for i, key in enumerate(keys)]
+    legacy = Settings(note_type="Lapis", fields={"Lapis": LAPIS_MAP})
+
+    def run(col, settings, *picked):
+        # with the add-on's record of what it wrote, which lets a game change reach a field it filled
+        notes = AnkiNotes(col, settings, shrink=media.qt_shrink, records=folder / f"records-{id(col)}.json")
+        notes.prepare()
+        sync.apply(notes, [(saved, table(*picked))])
+        notes.finish()
+        return notes
+
+    def theirs(col):
+        return [col.get_note(i) for i in sorted(col.find_notes(f"tag:{fieldmap.OWNER_TAG}*"))]
+
+    def type_of(col, notes, i):
+        made = notes.notes().get(("Forever", keys[i]))
+        return col.get_note(made[0]).note_type()["name"] if made else ""
+
+    col = Collection(str(folder / "type.anki2"))
+    other = Collection(str(folder / "type-other.anki2"))
+    try:
+        # an earlier version's choice, by name: taken over once, as the note type's id
+        model = lapis(col)
+        run(col, legacy, rows[0])
+        out["type_carried"] = [
+            [n.note_type()["name"] for n in theirs(col)],
+            collection.chosen_note_type(col, "")[0] == model["id"],
+        ]
+
+        # renamed in Anki: new words still go on it, with its map, and a game change still reaches its notes
+        renamed = col.models.get(model["id"])
+        renamed["name"] = "My Lapis"
+        col.models.update_dict(renamed)
+        rows[0] = row(key=keys[0], meaning="changed", saved=1790000100)
+        notes = run(col, legacy, rows[0], rows[1])
+        out["type_renamed"] = [
+            [n.note_type()["name"] for n in theirs(col)],
+            notes.fallback,
+            [n["MainDefinition"] for n in theirs(col)],
+            [n["Expression"] for n in theirs(col)],
+        ]
+        offered = ui.choices(col, legacy)
+        out["type_window"] = [
+            list(offered.note_type[1:]),
+            (offered.maps or {}).get("My Lapis") == LAPIS_MAP,
+            "My Lapis" in [name for name, _ in offered.note_types],
+        ]
+
+        # another profile: its own choice
+        lapis(other)
+        notes = run(other, Settings(), rows[0])
+        out["type_other"] = [type_of(other, notes, 0), collection.chosen_note_type(other, "Lapis")[0]]
+
+        # deleted in Anki: new words go on the add-on's own, and the notice and the window give its last name
+        col.models.remove(model["id"])
+        notes = run(col, legacy, rows[0], rows[1], rows[2])
+        out["type_deleted"] = [
+            type_of(col, notes, 2),
+            notes.fallback,
+            list(ui.choices(col, legacy).note_type[1:]),
+        ]
+    finally:
+        col.close()
+        other.close()
 
 
 def main() -> None:
@@ -475,6 +723,8 @@ def main() -> None:
     finally:
         col.close()
     chosen_types(folder, saved, out)
+    kept_by_id(folder, saved, out)
+    note_type_by_id(folder, saved, out)
     print(json.dumps(out, ensure_ascii=False, default=str))
 
 

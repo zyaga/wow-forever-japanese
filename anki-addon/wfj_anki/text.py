@@ -56,20 +56,18 @@ T = {
         "のカードの見た目は、そのノートタイプのテンプレートで決まります。",
     ),
     "gone_deck": (
-        "The deck {name} is not in this profile: here new words go into the add-on's own deck. Other profiles"
-        " keep {name} unless you choose another deck.",
-        "デッキ {name} はこのプロファイルにありません。ここでは新しい単語はこのアドオン専用のデッキに入ります。"
-        "ほかのデッキを選ばない限り、ほかのプロファイルでは {name} のままです。",
+        "The deck {name} is gone or cannot take new cards: new words go into the add-on's own deck until you"
+        " choose another.",
+        "デッキ {name} はもうないか、新しいカードを入れられません。ほかのデッキを選ぶまで、新しい単語はこのアドオン専用の"
+        "デッキに入ります。",
     ),
     "gone_note_type": (
-        "The note type {name} is not in this profile: here new words use the add-on's own note type. Other"
-        " profiles keep {name} unless you choose another note type.",
-        "ノートタイプ {name} はこのプロファイルにありません。ここでは新しい単語はこのアドオン専用のノートタイプになります。"
-        "ほかのノートタイプを選ばない限り、ほかのプロファイルでは {name} のままです。",
+        "The note type {name} is gone: new words use the add-on's own note type until you choose another.",
+        "ノートタイプ {name} はもうありません。ほかのノートタイプを選ぶまで、新しい単語はこのアドオン専用のノートタイプになります。",
     ),
     "fallback_note_type_missing": (
-        "New words used the add-on's own note type: {name} is not in this profile.",
-        "新しい単語はこのアドオン専用のノートタイプになりました：{name} はこのプロファイルにありません。",
+        "New words used the add-on's own note type: {name} is gone.",
+        "新しい単語はこのアドオン専用のノートタイプになりました：{name} はもうありません。",
     ),
     "fallback_note_type_cloze": (
         "New words used the add-on's own note type: {name} is a cloze type, which needs markup the game does not write.",
