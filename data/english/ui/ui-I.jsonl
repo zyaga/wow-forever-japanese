@@ -463,7 +463,24 @@
 {"id": "ItemNameDescription:13967", "field": "text", "en": "Blue", "hash": "08f48606219811ea", "src": "db2@1.60.1.71346"}
 {"id": "ItemNameDescription:13968", "field": "text", "en": "Green", "hash": "edaec63b5c5355aa", "src": "db2@1.60.1.71346"}
 {"id": "ItemNameDescription:14120", "field": "text", "en": "White", "hash": "0534370fd4ceb206", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14194", "field": "text", "en": "Draconic", "hash": "57a5313b6b99bd40", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14202", "field": "text", "en": "Shadowflame", "hash": "bc8240b7fa3eb332", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14232", "field": "text", "en": "Rank 1", "hash": "45ebbbf80065f00d", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14233", "field": "text", "en": "Rank 2", "hash": "45ebbbf90065f00e", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14234", "field": "text", "en": "Rank 3", "hash": "45ebbbfa0065f00f", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14235", "field": "text", "en": "Rank 4", "hash": "45ebbbfb0065f010", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14236", "field": "text", "en": "Rank 5", "hash": "45ebbbfc0065f011", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14237", "field": "text", "en": "Rank 6", "hash": "45ebbbfd0065f012", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14238", "field": "text", "en": "Rank 7", "hash": "45ebbbfe0065f013", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14239", "field": "text", "en": "Rank 8", "hash": "45ebbbff0065f014", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14240", "field": "text", "en": "Rank 9", "hash": "45ebbc000065f015", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14241", "field": "text", "en": "Rank 10", "hash": "c7a130c7b1a98f69", "src": "db2@1.60.1.71346"}
 {"id": "ItemNameDescription:14245", "field": "text", "en": "Grey", "hash": "09a19427fc6f6e91", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14361", "field": "text", "en": "Charm", "hash": "a61fdf6b4aba5edb", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14479", "field": "text", "en": "Apprentice", "hash": "1e52811fc7aded50", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14480", "field": "text", "en": "Journeyman", "hash": "b8b3b7cb833773c0", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14481", "field": "text", "en": "Expert", "hash": "14327962e68248d4", "src": "db2@1.60.1.71346"}
+{"id": "ItemNameDescription:14482", "field": "text", "en": "Artisan", "hash": "e4afd5b3d500f9b6", "src": "db2@1.60.1.71346"}
 {"id": "ItemSubClass:1:0", "field": "text", "en": "Bag", "hash": "00117a5c060d8c7b", "src": "db2@1.60.1.71346"}
 {"id": "ItemSubClass:1:1", "field": "text", "en": "Soul Bag", "hash": "72e396f62f3c28cd", "src": "db2@1.60.1.71346"}
 {"id": "ItemSubClass:1:10", "field": "text", "en": "Cooking Bag", "hash": "c5106d2789c24121", "src": "db2@1.60.1.71346"}

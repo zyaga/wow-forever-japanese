@@ -13,7 +13,7 @@ AchievementCategory:15578  curated  d1d584f25f1a3a7a  # Hunter
 AchievementCategory:15579  curated  0a6af3220962e6ac  # Mage
 AchievementCategory:15580  curated  39db41bad090d69c  # Paladin
 AchievementCategory:15581  curated  789f549d50160e6f  # Priest
-AchievementCategory:15582  curated  ae5f41235021794c  # Rogue
+AchievementCategory:15582  name  ae5f41235021794c  # Rogue
 AchievementCategory:15583  curated  ba92ba82440a51db  # Shaman
 AchievementCategory:15584  curated  958c9f67a04f8df2  # Warlock
 AchievementCategory:15585  curated  9658e4fed8ef2e2c  # Warrior
@@ -27,8 +27,8 @@ AchievementDescription:64208  curated  ab05f52823f73945  # Once earned, the play
 AchievementTitle:15578  curated  90de63ccf80d5aa9  # <Hidden> Adventure Awaits - Hit 60 with Buff Adventure Awaits
 AchievementTitle:19563  curated  83d486b25813d8ff  # UNUSED Bael'Gar Defeated (Daily)
 AchievementTitle:41008  curated  110d4f44d7150c26  # Rune Learned - Shared Acquisition - Illari Duskfeather (40)
-AchievementTitle:41009  curated  b42ec7637b4199ab  # Rune Learned - Shared Acquisition - Dark Riders (40)
-AchievementTitle:41010  curated  d1152a578e3756d3  # Rune Learned - Shared Acquisition - Leylines (50)
+AchievementTitle:41009  developer  b42ec7637b4199ab  # Rune Learned - Shared Acquisition - Dark Riders (40)
+AchievementTitle:41010  developer  d1152a578e3756d3  # Rune Learned - Shared Acquisition - Leylines (50)
 AchievementTitle:61515  curated  1a4120ef2a9e14bb  # 1.60.0 - Lost Ones Tracking Achievement <HIDDEN>
 AchievementTitle:64048  curated  64adcf7264c47947  # Hidden: Rank 3
 AchievementTitle:64051  curated  64adcf7664c4794b  # Hidden: Rank 7
@@ -60,8 +60,8 @@ AreaPoiDescription:1697  curated  af1d80cbad893110  # Azshara
 AreaPoiDescription:1698  curated  03a79f46dc154161  # Blasted Lands
 AreaPoiDescription:1699  curated  b3f774926f02484a  # Burning Steppes
 AreaPoiDescription:1701  curated  6b3fed213b5ef5f4  # Eastern Plaguelands
-AreaPoiDescription:1754  curated  fed8faa4c6a149e9  # Horde
-AreaPoiDescription:1755  curated  eb41bc3608906055  # Alliance
+AreaPoiDescription:1754  name  fed8faa4c6a149e9  # Horde
+AreaPoiDescription:1755  name  eb41bc3608906055  # Alliance
 BroadcastText:7057  gossip  b695ffafa64ff0b3  # The skinners usually take all their hides into Ironforge to dry out. Why don't you head th...
 BroadcastText:7834  gossip  42b9563da3718ea6  # You can learn from me in time... but not yet! Why don't you start out by talking to Sprite...
 BroadcastText:292961  gossip  f9b15e4ac8aae775  # Professions are divided between two main categories: primary and secondary. You are limite...
@@ -156,7 +156,6 @@ CriteriaText:602  curated  c4528bc22536de0b  # Shard of the Flame
 CriteriaText:604  curated  b9df1c5503d659d5  # Essence of the Firelord
 CriteriaText:605  curated  16990255398dafcd  # Netherwind Pants
 CriteriaText:606  curated  96e5b6f6062fabc6  # Bonereaver's Edge
-CriteriaText:648  curated  d7a9bca58dee6e8c  # Defeat Onyxia.
 CriteriaText:650  curated  700c7e24d3136377  # The Forging of Quel'Serrar
 CriteriaText:651  curated  c2d464965785f216  # Victory for the Alliance
 CriteriaText:652  curated  38b9f21d4b26f3a9  # Eskhandar's Collar
@@ -258,10 +257,10 @@ CriteriaText:91542  curated  9cba970e554b8069  # Defeat Kel'Thuzad
 CriteriaText:91543  curated  152aa682df2a6b90  # Kill Kel'Thuzad
 CriteriaText:91544  curated  e510ae675846e6de  # Kel'Thuzad kills (Naxxramas)
 CriteriaText:91545  curated  ef6a7937243ba6df  # Kel'Thuzad
-CriteriaText:94292  curated  114e50535835d333  # Survivor of the Firelord
-CriteriaText:94311  curated  8fd81ea3ac13c0b0  # Survivor of the Shadow Flame
-CriteriaText:94313  curated  711b5cc9aa48edd4  # Survivor of the Old God
-CriteriaText:94315  curated  be96e156d484d7e0  # Survivor of the Damned
+CriteriaText:94292  name  114e50535835d333  # Survivor of the Firelord
+CriteriaText:94311  name  8fd81ea3ac13c0b0  # Survivor of the Shadow Flame
+CriteriaText:94313  name  711b5cc9aa48edd4  # Survivor of the Old God
+CriteriaText:94315  name  be96e156d484d7e0  # Survivor of the Damned
 CriteriaText:95513  curated  4f6cf2b5a1d979ea  # Lesser Deathstones collected
 CriteriaText:95515  curated  264c38bdb0a690e5  # Deathstone collected
 CriteriaText:121234  curated  5b5e5636a7ad3a6f  # Ruins of Alterac
@@ -296,7 +295,7 @@ CriteriaText:121484  curated  4f9c6e5c7aed1a9f  # Patchwerk
 CriteriaText:121485  curated  9dee5c687b9004e3  # Sapphiron
 CriteriaText:121487  curated  b3a6d6d71e25a446  # Lady Blaymeux
 CriteriaText:121489  curated  3871514c24b18df8  # Sir Zeliek
-CriteriaText:121490  curated  1efb3bf71d758286  # Malygos
+CriteriaText:121490  name  1efb3bf71d758286  # Malygos
 CriteriaText:121491  curated  d417c43bb159f4f4  # Noth the Plaguebringer
 CriteriaText:121492  curated  cfd578b021e377cd  # Thaddius
 CriteriaText:121493  curated  0637d7d13c33bc9c  # Sartharion
@@ -377,22 +376,10 @@ CriteriaText:121771  curated  97d83894b0ba9053  # Warsong Gulch Silk Bandage
 CriteriaText:121772  curated  2c3ba9c86d051cfb  # Arathi Basin Silk Bandage
 CriteriaText:121773  curated  d41366cf0cde33b2  # Warsong Gulch Mageweave Bandage
 CriteriaText:121774  curated  c77b7be574fdcb32  # Runecloth Bandage
-CriteriaText:121785  curated  09a261d7085958c8  # Guns
 CriteriaText:121786  curated  08d554b5c3d14ce4  # Axes
-CriteriaText:121787  curated  f137139d29b02e29  # Two-Handed Axes
 CriteriaText:121788  curated  54b95ece29fa9676  # Maces
-CriteriaText:121789  curated  3ebe11d9b024a8c9  # Two-Handed Maces
-CriteriaText:121790  curated  dd615228307192c9  # Fist Weapons
-CriteriaText:121791  curated  08f550352d811cfd  # Bows
-CriteriaText:121792  curated  6a846977c756763a  # Daggers
-CriteriaText:121793  curated  04455edd0ace5a9d  # Wands
-CriteriaText:121794  curated  b85ebec1016e7558  # Thrown
-CriteriaText:121795  curated  99199da40079c34e  # Crossbows
 CriteriaText:121796  curated  c8434204940cffe9  # Unarmed
-CriteriaText:121797  curated  c2cab6137eb3c8fb  # Polearms
 CriteriaText:121798  curated  c3c1f87b2350d4d5  # Swords
-CriteriaText:121799  curated  842996e5268418cd  # Two-Handed Swords
-CriteriaText:121800  curated  8d39a3b5dac32ccf  # Staves
 CriteriaText:121810  curated  e820c05e766590e7  # Nagrand 5v5 Matches
 CriteriaText:121811  curated  7fabaa1dece4c0ca  # Blade's Edge 5v5 Matches
 CriteriaText:121812  curated  fa4664c4986d102a  # Dalara 5v5 Matches
@@ -471,8 +458,6 @@ CriteriaText:122110  curated  9c86bd6f3e918acc  # Lung Juice Cocktail
 CriteriaText:122111  curated  4f8f43068ff8be4b  # Spirit of Zanza
 CriteriaText:122114  curated  5c9f8fbbf8e6c78e  # Elixir of Greater Defense
 CriteriaText:122117  curated  25b01cf04261fbe0  # Juju Might
-CriteriaText:122189  curated  22648ba454d81efc  # Elemental
-CriteriaText:122196  curated  ec79044553cbd149  # Giant
 CriteriaText:122210  curated  15f70c97fbaed3db  # Eye of the Storm flag captures
 CriteriaText:122214  curated  3255ba4d1a1818b0  # Highest 5 man team rating
 CriteriaText:122216  curated  dce8d4bf9a1fa272  # Highest 3 man personal rating
@@ -887,7 +872,7 @@ CriteriaText:123848  curated  5bc42eb5456bb67f  # Badges of Justice acquired
 CriteriaText:123850  curated  2a0de6f821fec8ee  # Emblems of Valor acquired
 CriteriaText:123919  curated  fa0642cfefab4648  # Pathaleon the Calculator
 CriteriaText:123921  curated  e768239a95784034  # Zul'jin
-CriteriaText:123924  curated  4e95d3bcfd7d75d3  # Resurrection
+CriteriaText:123924  name  4e95d3bcfd7d75d3  # Resurrection
 CriteriaText:123932  curated  e2ded3a3af9061f7  # Rebirth
 CriteriaText:123941  curated  f4e5b99e34393279  # Broken Pillar
 CriteriaText:123942  curated  dc54c41341e0756a  # Southmoon Ruins
@@ -1815,7 +1800,7 @@ CriteriaText:133054  curated  5c721aa20285f1c6  # Hyacinth Macaw
 CriteriaText:133055  curated  a597864113596aed  # Leaping Hatchling
 CriteriaText:133056  curated  0a6e9f3340f6fae7  # Mojo
 CriteriaText:133057  curated  05266baf33221480  # Scorchling
-CriteriaText:133058  curated  32d919b785778a26  # Toothy
+CriteriaText:133058  name  32d919b785778a26  # Toothy
 CriteriaText:133059  curated  ec493a1479940312  # Muckbreath
 CriteriaText:133060  curated  23e6554691640027  # Snarly
 CriteriaText:133203  curated  9b42e55ab41a2405  # Flame Leviathan + 2 (25)
@@ -2130,7 +2115,7 @@ CustomizationCategory:9  curated  b41f2b6ace135a55  # Aquatic Form
 CustomizationCategory:10  curated  58d91c0a877e9258  # Travel Form
 CustomizationCategory:11  curated  4694181f23847f94  # Flight Form
 CustomizationCategory:12  curated  f766891746133e10  # Moonkin Form
-CustomizationCategory:21  curated  001355c821d8e557  # Imp
+CustomizationCategory:21  name  001355c821d8e557  # Imp
 CustomizationCategory:22  curated  62fe9833566757f2  # Body (Dracthyr)
 CustomizationCategory:24  curated  33148bedc0d03ae8  # Armor 1 (Dracthyr)
 CustomizationCategory:26  curated  8c18fdb07510dc4e  # Armor 2 (Dracthyr)
@@ -2141,15 +2126,15 @@ CustomizationCategory:30  curated  93e7ba2dd6f13b1d  # Head 2 (Dragonriding)
 CustomizationCategory:31  curated  f6fe6d5fe5b6b987  # Accessories (Dracthyr)
 CustomizationCategory:32  curated  287d514704fd36e6  # Face (Dracthyr)
 CustomizationCategory:33  curated  223be6dd97ee978a  # Mirror (Dracthyr)
-CustomizationCategory:37  curated  1d88b221b615cf47  # Felhunter
-CustomizationCategory:39  curated  afd782c7d407330a  # Voidwalker
-CustomizationCategory:42  curated  2f25a9e1172fe909  # Felguard
-CustomizationCategory:43  curated  9ca4c2247430250e  # Doomguard
+CustomizationCategory:37  name  1d88b221b615cf47  # Felhunter
+CustomizationCategory:39  name  afd782c7d407330a  # Voidwalker
+CustomizationCategory:42  name  2f25a9e1172fe909  # Felguard
+CustomizationCategory:43  name  9ca4c2247430250e  # Doomguard
 CustomizationCategory:44  curated  42e6e05d3dbc893e  # Sayaad
-CustomizationCategory:45  curated  e729bf315e08b4bf  # Infernal
+CustomizationCategory:45  name  e729bf315e08b4bf  # Infernal
 CustomizationCategory:46  curated  3ce0cb8560e4eddf  # Body (Moonkin)
-CustomizationCategory:47  curated  3a4a625f6d7aa8d4  # Darkglare
-CustomizationCategory:48  curated  e2c42b14976c18df  # Tyrant
+CustomizationCategory:47  name  3a4a625f6d7aa8d4  # Darkglare
+CustomizationCategory:48  name  e2c42b14976c18df  # Tyrant
 CustomizationCategory:51  curated  0f10488f1b1d89ba  # Body (Aquatic)
 CustomizationCategory:52  curated  35a1e4e8c8cfe95b  # Renewed Proto-Drake
 CustomizationCategory:53  curated  de186f454704563d  # Windborne Velocidrake
@@ -2167,32 +2152,32 @@ CustomizationCategory:68  curated  06c259f0fc90aada  # Chihuahua
 CustomizationCategory:69  curated  e73421952874d1bb  # Mirror (Haranir)
 CustomizationCategory:70  curated  3f91fddedd6e9bae  # Mechanical Prototype Panther MK-0
 CustomizationCategory:71  curated  90ac11f218b7268e  # Steel Prototype Panther MK-0
-CustomizationChoice:55  curated  414ffaefe4539abd  # Samson
-CustomizationChoice:154  curated  465566add0590985  # Raquel
-CustomizationChoice:614  curated  ca216af15ce3dd5b  # Grimbeard
-CustomizationChoice:1212  curated  45e5ffe1a3cf5180  # Blade's Edge
-CustomizationChoice:1402  curated  0a6ea44340f839a3  # Mota
-CustomizationChoice:1853  curated  f3f08fb14c420c5d  # Dreadlord
-CustomizationChoice:2581  curated  34458d255d612ae0  # The Sokka
-CustomizationChoice:3020  curated  7688947fd2f5a288  # De King
-CustomizationChoice:3021  curated  1652448a82658e4c  # Zocalo
-CustomizationChoice:3024  curated  1061c01750b18336  # The Gral
-CustomizationChoice:3066  curated  dc6cec1b06c95243  # Arcanital
-CustomizationChoice:3069  curated  20aba19906f6ed88  # Rastari
-CustomizationChoice:3119  curated  89ac0051ed446013  # Caspian
-CustomizationChoice:3154  curated  193cb4fe3307ce6b  # Clydesdale
-CustomizationChoice:3496  curated  66a369e7c6d96f8b  # G.O.A.T.
-CustomizationChoice:3513  curated  2f323556183dccf2  # Tuskarr
-CustomizationChoice:8370  curated  fcf7bb52fb139fcb  # Hanzo
-CustomizationChoice:15379  curated  42752f81e9d6934e  # Druid of the Flame
-CustomizationChoice:15406  curated  1368350e2c252141  # Moonkin
-CustomizationChoice:15593  curated  eaf618205d871e5e  # Pterrordax
-CustomizationChoice:15603  curated  2f4b2b42fd6371f2  # Thistlehawk
-CustomizationChoice:18267  curated  3cad886a64f9903c  # Talbuk
-CustomizationChoice:18864  curated  679ddfda8d4e3f13  # Suramar
-CustomizationChoice:18874  curated  5b424dbb15e15957  # Duskwatch
-CustomizationChoice:19020  curated  6b05732818d7e274  # Gloomstalker Dredbat
-CustomizationChoice:19536  curated  05832031044ec3e2  # Shimada
+CustomizationChoice:55  name  414ffaefe4539abd  # Samson
+CustomizationChoice:154  name  465566add0590985  # Raquel
+CustomizationChoice:614  name  ca216af15ce3dd5b  # Grimbeard
+CustomizationChoice:1212  name  45e5ffe1a3cf5180  # Blade's Edge
+CustomizationChoice:1402  name  0a6ea44340f839a3  # Mota
+CustomizationChoice:1853  name  f3f08fb14c420c5d  # Dreadlord
+CustomizationChoice:2581  name  34458d255d612ae0  # The Sokka
+CustomizationChoice:3020  name  7688947fd2f5a288  # De King
+CustomizationChoice:3021  name  1652448a82658e4c  # Zocalo
+CustomizationChoice:3024  name  1061c01750b18336  # The Gral
+CustomizationChoice:3066  name  dc6cec1b06c95243  # Arcanital
+CustomizationChoice:3069  name  20aba19906f6ed88  # Rastari
+CustomizationChoice:3119  name  89ac0051ed446013  # Caspian
+CustomizationChoice:3154  name  193cb4fe3307ce6b  # Clydesdale
+CustomizationChoice:3496  name  66a369e7c6d96f8b  # G.O.A.T.
+CustomizationChoice:3513  name  2f323556183dccf2  # Tuskarr
+CustomizationChoice:8370  name  fcf7bb52fb139fcb  # Hanzo
+CustomizationChoice:15379  name  42752f81e9d6934e  # Druid of the Flame
+CustomizationChoice:15406  name  1368350e2c252141  # Moonkin
+CustomizationChoice:15593  name  eaf618205d871e5e  # Pterrordax
+CustomizationChoice:15603  name  2f4b2b42fd6371f2  # Thistlehawk
+CustomizationChoice:18267  name  3cad886a64f9903c  # Talbuk
+CustomizationChoice:18864  name  679ddfda8d4e3f13  # Suramar
+CustomizationChoice:18874  name  5b424dbb15e15957  # Duskwatch
+CustomizationChoice:19020  name  6b05732818d7e274  # Gloomstalker Dredbat
+CustomizationChoice:19536  name  05832031044ec3e2  # Shimada
 CustomizationChoice:19760  curated  9f3285bb04d6fe66  # New 00
 CustomizationChoice:26931  curated  9f3285bc04d6fe67  # New 01
 CustomizationChoice:26932  curated  9f3285bd04d6fe68  # New 02
@@ -2228,59 +2213,59 @@ CustomizationChoice:29564  curated  b7f16ea236248ab3  # Primalist - Earth
 CustomizationChoice:29608  curated  a1ca64b496b602af  # Primalist - Fire
 CustomizationChoice:29652  curated  bec984a115d3c295  # Primalist - Air
 CustomizationChoice:29696  curated  f3e8bec8ea902a83  # Primalist - Water
-CustomizationChoice:30696  curated  ad14900ded7ac590  # Crimson Gladiator
-CustomizationChoice:45294  curated  116b88ee5de941b6  # Obsidian Gladiator
-CustomizationChoice:45310  curated  2cde7a934ccac8c9  # Elementium Drake
-CustomizationChoice:50548  curated  daec5a0884c260c2  # Fiend
-CustomizationChoice:54202  curated  1d88b221b615cf47  # Felhunter
-CustomizationChoice:54204  curated  8de37f5895ccceb1  # Dreadhound
-CustomizationChoice:54521  curated  fccd489b895b4c1b  # Alexstrasza
-CustomizationChoice:54522  curated  1efb3bf71d758286  # Malygos
-CustomizationChoice:54523  curated  2cd77083122c5b3b  # Neltharion
-CustomizationChoice:54524  curated  85765b7be62de301  # Nozdormu
-CustomizationChoice:54525  curated  29c7ec2c9639de8d  # Ysera
-CustomizationChoice:54643  curated  8cd1bc797331bf6e  # Voidlord
-CustomizationChoice:54653  curated  afd782c7d407330a  # Voidwalker
-CustomizationChoice:54685  curated  2f25a9e1172fe909  # Felguard
-CustomizationChoice:54688  curated  32b281281cf65979  # Wrathguard
-CustomizationChoice:54690  curated  9ca4c2247430250e  # Doomguard
-CustomizationChoice:54691  curated  9971e51a0d9a44d5  # Terrorguard
-CustomizationChoice:54695  curated  6d373db6116633dc  # Succubus
-CustomizationChoice:54696  curated  73625c5fcb61f1d9  # Incubus
-CustomizationChoice:54700  curated  7018958d60c6dedd  # Shivarra
-CustomizationChoice:54706  curated  e729bf315e08b4bf  # Infernal
-CustomizationChoice:54707  curated  8586b3599d0a5e51  # Abyssal
-CustomizationChoice:54730  curated  58e96c42f43a3d15  # Hallow's End
-CustomizationChoice:54741  curated  070d0e532bb2dc78  # Voidseeker
-CustomizationChoice:54750  curated  b4ae87fc14df97da  # Brewfest
-CustomizationChoice:54895  curated  e2a84a0668712dc0  # Day of the Dead
-CustomizationChoice:54981  curated  3733127dfe7a0d8b  # Plumicorns
-CustomizationChoice:55106  curated  f01941d4a10ba380  # Pirates' Day
-CustomizationChoice:55432  curated  a4a626b191a0c0df  # Draconic Gladiator
-CustomizationChoice:55495  curated  89252bd1d0c26f32  # Verdant Gladiator
-CustomizationChoice:55496  curated  369a0d6dd4e6adb4  # Winter Veil
-CustomizationChoice:55640  curated  a8f700b2d0c1fe5a  # Anu'relos, Flames Guidance
-CustomizationChoice:55655  curated  12207c3970e45731  # Dreaming Nae'dra
-CustomizationChoice:55664  curated  d6297bd0390e6283  # Azure Somnowl
-CustomizationChoice:55665  curated  4a946bea00b1e669  # Slumbering Somnowl
-CustomizationChoice:55666  curated  74d6f90468f6c121  # Love is in the Air
-CustomizationChoice:55668  curated  012c5f405f301afe  # Observer
-CustomizationChoice:55669  curated  3a4a625f6d7aa8d4  # Darkglare
-CustomizationChoice:55670  curated  5093045df2a2b55a  # Ancient Observer
-CustomizationChoice:55685  curated  87259714427642fa  # Lunar Festival
-CustomizationChoice:55687  curated  e2c42b14976c18df  # Tyrant
-CustomizationChoice:56670  curated  6c4ea872d08af332  # Skardyn
-CustomizationChoice:56989  curated  eb41bc3608906055  # Alliance
-CustomizationChoice:56991  curated  fed8faa4c6a149e9  # Horde
-CustomizationChoice:57292  curated  98c3a9b0eec511c7  # Midsummer Fire Festival
-CustomizationChoice:57804  curated  9bbf514a27b1c855  # Skardyn 01
-CustomizationChoice:57856  curated  9bbf514b27b1c856  # Skardyn 02
-CustomizationChoice:57928  curated  194f93abe116d036  # Flame's Radiance
-CustomizationChoice:58289  curated  bfeec9324ad4f3fb  # Sonny
-CustomizationChoice:59178  curated  fcf5d94bdf46a88e  # Hagar
-CustomizationChoice:60713  curated  3a576edf8552a359  # Scornwing
+CustomizationChoice:30696  name  ad14900ded7ac590  # Crimson Gladiator
+CustomizationChoice:45294  name  116b88ee5de941b6  # Obsidian Gladiator
+CustomizationChoice:45310  name  2cde7a934ccac8c9  # Elementium Drake
+CustomizationChoice:50548  name  daec5a0884c260c2  # Fiend
+CustomizationChoice:54202  name  1d88b221b615cf47  # Felhunter
+CustomizationChoice:54204  name  8de37f5895ccceb1  # Dreadhound
+CustomizationChoice:54521  name  fccd489b895b4c1b  # Alexstrasza
+CustomizationChoice:54522  name  1efb3bf71d758286  # Malygos
+CustomizationChoice:54523  name  2cd77083122c5b3b  # Neltharion
+CustomizationChoice:54524  name  85765b7be62de301  # Nozdormu
+CustomizationChoice:54525  name  29c7ec2c9639de8d  # Ysera
+CustomizationChoice:54643  name  8cd1bc797331bf6e  # Voidlord
+CustomizationChoice:54653  name  afd782c7d407330a  # Voidwalker
+CustomizationChoice:54685  name  2f25a9e1172fe909  # Felguard
+CustomizationChoice:54688  name  32b281281cf65979  # Wrathguard
+CustomizationChoice:54690  name  9ca4c2247430250e  # Doomguard
+CustomizationChoice:54691  name  9971e51a0d9a44d5  # Terrorguard
+CustomizationChoice:54695  name  6d373db6116633dc  # Succubus
+CustomizationChoice:54696  name  73625c5fcb61f1d9  # Incubus
+CustomizationChoice:54700  name  7018958d60c6dedd  # Shivarra
+CustomizationChoice:54706  name  e729bf315e08b4bf  # Infernal
+CustomizationChoice:54707  name  8586b3599d0a5e51  # Abyssal
+CustomizationChoice:54730  name  58e96c42f43a3d15  # Hallow's End
+CustomizationChoice:54741  name  070d0e532bb2dc78  # Voidseeker
+CustomizationChoice:54750  name  b4ae87fc14df97da  # Brewfest
+CustomizationChoice:54895  name  e2a84a0668712dc0  # Day of the Dead
+CustomizationChoice:54981  name  3733127dfe7a0d8b  # Plumicorns
+CustomizationChoice:55106  name  f01941d4a10ba380  # Pirates' Day
+CustomizationChoice:55432  name  a4a626b191a0c0df  # Draconic Gladiator
+CustomizationChoice:55495  name  89252bd1d0c26f32  # Verdant Gladiator
+CustomizationChoice:55496  name  369a0d6dd4e6adb4  # Winter Veil
+CustomizationChoice:55640  name  a8f700b2d0c1fe5a  # Anu'relos, Flames Guidance
+CustomizationChoice:55655  name  12207c3970e45731  # Dreaming Nae'dra
+CustomizationChoice:55664  name  d6297bd0390e6283  # Azure Somnowl
+CustomizationChoice:55665  name  4a946bea00b1e669  # Slumbering Somnowl
+CustomizationChoice:55666  name  74d6f90468f6c121  # Love is in the Air
+CustomizationChoice:55668  name  012c5f405f301afe  # Observer
+CustomizationChoice:55669  name  3a4a625f6d7aa8d4  # Darkglare
+CustomizationChoice:55670  name  5093045df2a2b55a  # Ancient Observer
+CustomizationChoice:55685  name  87259714427642fa  # Lunar Festival
+CustomizationChoice:55687  name  e2c42b14976c18df  # Tyrant
+CustomizationChoice:56670  name  6c4ea872d08af332  # Skardyn
+CustomizationChoice:56989  name  eb41bc3608906055  # Alliance
+CustomizationChoice:56991  name  fed8faa4c6a149e9  # Horde
+CustomizationChoice:57292  name  98c3a9b0eec511c7  # Midsummer Fire Festival
+CustomizationChoice:57804  name  9bbf514a27b1c855  # Skardyn 01
+CustomizationChoice:57856  name  9bbf514b27b1c856  # Skardyn 02
+CustomizationChoice:57928  name  194f93abe116d036  # Flame's Radiance
+CustomizationChoice:58289  name  bfeec9324ad4f3fb  # Sonny
+CustomizationChoice:59178  name  fcf5d94bdf46a88e  # Hagar
+CustomizationChoice:60713  name  3a576edf8552a359  # Scornwing
 CustomizationChoice:62834  curated  9f32874504d75e0a  # New 31
-CustomizationChoice:77685  curated  e5a37bea35cfb290  # Van Dyke
+CustomizationChoice:77685  name  e5a37bea35cfb290  # Van Dyke
 CustomizationOption:901  curated  d74361bb63f15e0f  # Bear Form
 CustomizationOption:911  curated  ed928dc95b5c5fa4  # Cat Form
 CustomizationOption:922  curated  de7db4a55b4ab156  # Full Transformation
@@ -2290,7 +2275,6 @@ CustomizationOption:966  curated  4694181f23847f94  # Flight Form
 Difficulty:202  curated  af0b0d86a133df33  # Difficulty A
 Difficulty:203  curated  af0b0d87a133df34  # Difficulty B
 Difficulty:204  curated  af0b0d88a133df35  # Difficulty C
-DispelType:0  curated  0a90eed0ce5f6e60  # None
 DispelType:5  curated  87e718bee5e635c1  # Stealth
 DispelType:6  curated  757e6c9bba4b0fca  # Invisibility
 DispelType:7  curated  d651075e38c17514  # All(M+C+D+P)
@@ -2303,22 +2287,10 @@ FactionDescription:2807  curated  465c1365d21ab162  # Will it break? Let's find 
 ItemNameDescription:13921  curated  e1294fcb3ac123bf  # Raid Unique (3)
 ItemNameDescription:14184  curated  51d41df2a27ba7e3  # Molten
 ItemNameDescription:14193  curated  197c885e346f5653  # Core Forged
-ItemNameDescription:14194  curated  57a5313b6b99bd40  # Draconic
 ItemNameDescription:14201  curated  bef8026940742a61  # Bloodied
-ItemNameDescription:14202  curated  bc8240b7fa3eb332  # Shadowflame
 ItemNameDescription:14219  curated  62d6c080bf60d8b4  # Timeworn
 ItemNameDescription:14221  curated  83bab019a1accc70  # Void-Touched
 ItemNameDescription:14231  curated  7d99824ae0770271  # Sanctified
-ItemNameDescription:14232  curated  45ebbbf80065f00d  # Rank 1
-ItemNameDescription:14233  curated  45ebbbf90065f00e  # Rank 2
-ItemNameDescription:14234  curated  45ebbbfa0065f00f  # Rank 3
-ItemNameDescription:14235  curated  45ebbbfb0065f010  # Rank 4
-ItemNameDescription:14236  curated  45ebbbfc0065f011  # Rank 5
-ItemNameDescription:14237  curated  45ebbbfd0065f012  # Rank 6
-ItemNameDescription:14238  curated  45ebbbfe0065f013  # Rank 7
-ItemNameDescription:14239  curated  45ebbbff0065f014  # Rank 8
-ItemNameDescription:14240  curated  45ebbc000065f015  # Rank 9
-ItemNameDescription:14241  curated  c7a130c7b1a98f69  # Rank 10
 ItemNameDescription:14242  curated  9da859697c02e350  # Soulfrost
 ItemNameDescription:14248  curated  8c340534cca4d2ee  # Season of Discovery
 ItemNameDescription:14263  curated  f8dad21642fadee3  # Scarlet Uniform
@@ -2369,17 +2341,12 @@ ItemNameDescription:14345  curated  ec7e8ee2594e82c6  # of Fire Resistance
 ItemNameDescription:14346  curated  cd7a908be998091b  # of Frost Resistance
 ItemNameDescription:14347  curated  27ab3586b5f7113d  # of Nature Resistance
 ItemNameDescription:14348  curated  654b69e58c0e08c1  # of Shadow Resistance
-ItemNameDescription:14361  curated  a61fdf6b4aba5edb  # Charm
 ItemNameDescription:14411  curated  2f7cf70e0d499bfb  # Vessel of Transmutation
 ItemNameDescription:14451  curated  6ae585f9197214ec  # PTR Only
 ItemNameDescription:14454  curated  0b5c24b6f71d2077  # Test
 ItemNameDescription:14455  curated  12567dac41cb8489  # of the Monkey
 ItemNameDescription:14472  curated  87aace90a0e87fae  # Max Rank
 ItemNameDescription:14473  curated  852144391c25ee25  # of the Prophet
-ItemNameDescription:14479  curated  1e52811fc7aded50  # Apprentice
-ItemNameDescription:14480  curated  b8b3b7cb833773c0  # Journeyman
-ItemNameDescription:14481  curated  14327962e68248d4  # Expert
-ItemNameDescription:14482  curated  e4afd5b3d500f9b6  # Artisan
 ItemNameDescription:14483  curated  62cf7b17fd4f66f2  # Scarce
 ItemNameDescription:14527  curated  002a0f915087953b  # Crafted
 ItemSubClassName:7:8  curated  0405cc66241b896d  # Cooking
@@ -2502,7 +2469,7 @@ QuestSort:101  curated  82d40f960f176e4a  # Fishing
 QuestSort:121  curated  c2c99fc3326f57d9  # Blacksmithing
 QuestSort:141  curated  39db41bad090d69c  # Paladin
 QuestSort:161  curated  0a6af3220962e6ac  # Mage
-QuestSort:162  curated  ae5f41235021794c  # Rogue
+QuestSort:162  name  ae5f41235021794c  # Rogue
 QuestSort:181  curated  d50702a3593a5c4d  # Alchemy
 QuestSort:182  curated  5e66ee4e5d824461  # Leatherworking
 QuestSort:201  curated  3481b5cc37605013  # Engineering
@@ -2512,9 +2479,9 @@ QuestSort:263  curated  b909d5daff1892c3  # Druid
 QuestSort:264  curated  5a228ddab4a8787b  # Tailoring
 QuestSort:304  curated  0405cc66241b896d  # Cooking
 QuestSort:324  curated  ea1f79a44f1fdabb  # First Aid
-QuestSort:364  curated  a5548691fddcf6e9  # Darkmoon Faire
+QuestSort:364  name  a5548691fddcf6e9  # Darkmoon Faire
 QuestSort:365  curated  44c3d84384d4d7d1  # Ahn'Qiraj War
-QuestSort:366  curated  87259714427642fa  # Lunar Festival
+QuestSort:366  name  87259714427642fa  # Lunar Festival
 QuestSort:369  curated  fddda20915ec25f1  # Midsummer
 QuestSort:641  curated  a7bad6b78b9949ca  # Nightmare Incursions
 QuestSort:644  curated  1c525ddf19fe6b35  # Blackrock Eruption
@@ -2545,21 +2512,9 @@ SharedString:1169  curated  e8c3966e5822c8b8  # Mining
 SharedString:1170  curated  037e8f0a74c325b3  # Skinning
 SharedString:1171  curated  5a228ddab4a8787b  # Tailoring
 SharedString:1214  curated  c8da9a5fc6535675  # Poisons
-SkillCategory:12  curated  868e93607807adf1  # Not Displayed
+SkillCategory:12  developer  868e93607807adf1  # Not Displayed
 SkillLineDescription:40  curated  e5a0494e28a3e21c  # Higher poison skill allows more powerful poisons to be crafted. Reagents can be purchased ...
 SkillLineDescription:934  curated  b4518d00f4e57797  # Misc specialization handling spells go here.
-SkillLineDescription:2937  curated  ee63324eac1a28f3  # Higher alchemy skill allows you to learn higher level alchemy recipes. Alchemy recipes can...
-SkillLineDescription:2938  curated  98ae6496ac9f5ae0  # Higher smithing skill allows you to learn higher level smithing plans. Blacksmithing plans...
-SkillLineDescription:2939  curated  b681ef9e709d1efc  # Higher cooking skill allows you to learn higher level cooking recipes. Recipes can be foun...
-SkillLineDescription:2940  curated  4bddfa1e257bc756  # Higher enchanting skill allows you to learn more powerful formulae. Formulae can be found ...
-SkillLineDescription:2941  curated  486c03fa7187f448  # Higher engineering skill allows you to learn higher level engineering schematics. Schemati...
-SkillLineDescription:2942  curated  74fc8993b3cae26a  # Higher first aid skill allows you to learn higher level first aid abilities. First aid abi...
-SkillLineDescription:2943  curated  0904c11f9945ec0f  # Higher fishing skill increases your chance of catching fish in bodies of water around the ...
-SkillLineDescription:2944  curated  3df49217cb846bb4  # Higher herbalism skill allows you to harvest more difficult herbs around the world. If you...
-SkillLineDescription:2945  curated  8e47360f70b29095  # Higher leatherworking skill allows you to learn higher level leatherworking patterns. Leat...
-SkillLineDescription:2946  curated  b959646eb0121440  # Higher mining skill allows you to harvest more difficult minerals nodes around the world. ...
-SkillLineDescription:2947  curated  ea74f326447b0b55  # Higher skinning skill allows you to skin hides from higher level monsters around the world...
-SkillLineDescription:2948  curated  fafad0775d4e9df8  # Higher tailoring skill allows you to learn higher level tailoring patterns. Tailoring patt...
 SkillLineDescription:3012  curated  3b1afa9356fe4187  # Higher comprehension skill allows more powerful magical scrolls to be deciphered. Scrolls ...
 TradeSkillCategory:2399  curated  18fde2c6dfe11b53  # Jewelcrafting (PROTOTYPE)
 TradeSkillCategory:2424  curated  d50702a3593a5c4d  # Alchemy
@@ -2574,15 +2529,6 @@ TradeSkillCategory:2432  curated  5e66ee4e5d824461  # Leatherworking
 TradeSkillCategory:2433  curated  e8c3966e5822c8b8  # Mining
 TradeSkillCategory:2434  curated  037e8f0a74c325b3  # Skinning
 TradeSkillCategory:2435  curated  5a228ddab4a8787b  # Tailoring
-TradeSkillCategory:2477  curated  f137139d29b02e29  # Two-Handed Axes
-TradeSkillCategory:2478  curated  3ebe11d9b024a8c9  # Two-Handed Maces
-TradeSkillCategory:2479  curated  c2cab6137eb3c8fb  # Polearms
-TradeSkillCategory:2480  curated  842996e5268418cd  # Two-Handed Swords
-TradeSkillCategory:2482  curated  6a846977c756763a  # Daggers
-TradeSkillCategory:2483  curated  dd615228307192c9  # Fist Weapons
-TradeSkillCategory:2511  curated  8d39a3b5dac32ccf  # Staves
-TradeSkillCategory:2512  curated  04455edd0ace5a9d  # Wands
-TradeSkillCategory:2572  curated  99199da40079c34e  # Crossbows
 TradeSkillCategory:2607  curated  d7a01873d7053970  # Alchemy - NYI / PH
 TradeSkillCategory:2608  curated  4f029da3ca769b25  # Blacksmithing - NYI / PH
 TradeSkillCategory:2609  curated  a16d9b321d51e83a  # Cooking - NYI / PH
@@ -2598,7 +2544,6 @@ TradeSkillCategory:2618  curated  95f920b85d2e7218  # Skinning - NYI / PH
 TradeSkillCategory:2619  curated  da40a06b1c361361  # Tailoring - NYI / PH
 TradeSkillCategory:2733  curated  c8da9a5fc6535675  # Poisons
 TradeSkillCategory:2757  curated  86a5f87182b4fbe0  # Comprehension
-TradeSkillCategory:2770  curated  b85ebec1016e7558  # Thrown
 WidgetText:4431  curated  79ff9aea59650a6d  # %1581w/%1601w
 WidgetText:4434  curated  991583d8426bab87  # %1582w/%1601w
 WidgetText:4443  curated  21644d544d7212e1  # %2313w/%2317w

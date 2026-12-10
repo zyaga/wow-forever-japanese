@@ -9474,6 +9474,18 @@ SkillLineDescription:778  # Your companions.
 SkillLineDescription:2851  # Higher engraving skill allows you to learn higher level runes and apply them to your ar...
 SkillLineDescription:2933  # Higher skill allows you to learn higher level recipes.  Recipes can be found on trainer... (+1)
 SkillLineDescription:2934  # Higher skill allows you to learn higher level recipes. Recipes can be found on traine...
+SkillLineDescription:2937  # Higher alchemy skill allows you to learn higher level alchemy recipes. Alchemy recipes can...
+SkillLineDescription:2938  # Higher smithing skill allows you to learn higher level smithing plans. Blacksmithing plans...
+SkillLineDescription:2939  # Higher cooking skill allows you to learn higher level cooking recipes. Recipes can be foun...
+SkillLineDescription:2940  # Higher enchanting skill allows you to learn more powerful formulae. Formulae can be found ...
+SkillLineDescription:2941  # Higher engineering skill allows you to learn higher level engineering schematics. Schemati...
+SkillLineDescription:2942  # Higher first aid skill allows you to learn higher level first aid abilities. First aid abi...
+SkillLineDescription:2943  # Higher fishing skill increases your chance of catching fish in bodies of water around the ...
+SkillLineDescription:2944  # Higher herbalism skill allows you to harvest more difficult herbs around the world. If you...
+SkillLineDescription:2945  # Higher leatherworking skill allows you to learn higher level leatherworking patterns. Leat...
+SkillLineDescription:2946  # Higher mining skill allows you to harvest more difficult minerals nodes around the world. ...
+SkillLineDescription:2947  # Higher skinning skill allows you to skin hides from higher level monsters around the world...
+SkillLineDescription:2948  # Higher tailoring skill allows you to learn higher level tailoring patterns. Tailoring patt...
 # SkillCategory (SkillLineCategory.Name_lang)
 SkillCategory:5  # Attributes
 SkillCategory:6  # Weapon Skills
@@ -10829,6 +10841,7 @@ CurrencyCategory:2  # Player vs. Player
 CurrencyCategory:22  # Dungeon and Raid
 CurrencyCategory:273  # Professions & Tradeskills
 # DispelType (SpellDispelType.Name_lang)
+DispelType:0  # None
 DispelType:1  # Magic
 DispelType:2  # Curse
 DispelType:3  # Disease
@@ -12567,7 +12580,24 @@ WidgetText:22134  # Horde has captured Camp
 ItemNameDescription:13967  # Blue
 ItemNameDescription:13968  # Green
 ItemNameDescription:14120  # White
+ItemNameDescription:14194  # Draconic
+ItemNameDescription:14202  # Shadowflame
+ItemNameDescription:14232  # Rank 1
+ItemNameDescription:14233  # Rank 2
+ItemNameDescription:14234  # Rank 3
+ItemNameDescription:14235  # Rank 4
+ItemNameDescription:14236  # Rank 5
+ItemNameDescription:14237  # Rank 6
+ItemNameDescription:14238  # Rank 7
+ItemNameDescription:14239  # Rank 8
+ItemNameDescription:14240  # Rank 9
+ItemNameDescription:14241  # Rank 10
 ItemNameDescription:14245  # Grey
+ItemNameDescription:14361  # Charm
+ItemNameDescription:14479  # Apprentice
+ItemNameDescription:14480  # Journeyman
+ItemNameDescription:14481  # Expert
+ItemNameDescription:14482  # Artisan
 # the barber shop's own words around the customization text
 CHARACTER_CUSTOMIZE_POPOUT_UNSELECTED_OPTION
 CHARACTER_CUSTOMIZATION_CHOICE_TOOLTIP
@@ -12644,6 +12674,7 @@ SPELL_FAILED_CUSTOM_ERROR_667
 # criteria of the achievements' own trees; a criterion that is only a name ships as its English. ──
 # CriteriaText (CriteriaTree.Description_lang)
 CriteriaText:276  # Chief Ukorz Sandscalp kills (Zul'Farrak)
+CriteriaText:648  # Defeat Onyxia.
 CriteriaText:3820  # Onyxia kills (Onyxia's Lair)
 CriteriaText:6549  # Lord Godfrey
 CriteriaText:9942  # General Drakkisath kills (Blackrock Spire)
@@ -12689,6 +12720,18 @@ CriteriaText:121762  # Heavy Netherweave Bandage (+1)
 CriteriaText:121764  # Thick Frostweave Bandage (+1)
 CriteriaText:121781  # Total Killing Blows
 CriteriaText:121784  # Weapon skills at maximum skill
+CriteriaText:121785  # Guns
+CriteriaText:121787  # Two-Handed Axes
+CriteriaText:121789  # Two-Handed Maces
+CriteriaText:121790  # Fist Weapons
+CriteriaText:121791  # Bows
+CriteriaText:121792  # Daggers
+CriteriaText:121793  # Wands
+CriteriaText:121794  # Thrown
+CriteriaText:121795  # Crossbows
+CriteriaText:121797  # Polearms
+CriteriaText:121799  # Two-Handed Swords
+CriteriaText:121800  # Staves
 CriteriaText:121801  # Total kills that grant experience or honor
 CriteriaText:121802  # Kill an NPC that yields XP
 CriteriaText:121803  # Honorable Kills (+2)
@@ -12722,12 +12765,14 @@ CriteriaText:122184  # Total quests (+1)
 CriteriaText:122185  # Daily quests (+1)
 CriteriaText:122187  # Demons (+2)
 CriteriaText:122188  # Beasts (+2)
+CriteriaText:122189  # Elemental
 CriteriaText:122190  # Humanoid (+2)
 CriteriaText:122191  # Mechanical (+2)
 CriteriaText:122192  # Undead (+2)
 CriteriaText:122193  # Unspecified (+2)
 CriteriaText:122194  # Totems (+2)
 CriteriaText:122195  # Dragonkin (+2)
+CriteriaText:122196  # Giant
 CriteriaText:122212  # Warsong Gulch flags returned
 CriteriaText:122233  # Largest heal cast
 CriteriaText:122235  # Largest hit dealt
@@ -13350,7 +13395,13 @@ TradeSkillCategory:2473  # Plate Gauntlets
 TradeSkillCategory:2474  # Plate Belts
 TradeSkillCategory:2475  # Plate Legguards
 TradeSkillCategory:2476  # Plate Boots
+TradeSkillCategory:2477  # Two-Handed Axes
+TradeSkillCategory:2478  # Two-Handed Maces
+TradeSkillCategory:2479  # Polearms
+TradeSkillCategory:2480  # Two-Handed Swords
 TradeSkillCategory:2481  # One-Handed Axes
+TradeSkillCategory:2482  # Daggers
+TradeSkillCategory:2483  # Fist Weapons
 TradeSkillCategory:2484  # One-Handed Maces
 TradeSkillCategory:2485  # One-Handed Swords
 TradeSkillCategory:2486  # Shields
@@ -13375,6 +13426,8 @@ TradeSkillCategory:2507  # Ring Enchants
 TradeSkillCategory:2508  # Trinket Enchants
 TradeSkillCategory:2509  # Relics
 TradeSkillCategory:2510  # Curios
+TradeSkillCategory:2511  # Staves
+TradeSkillCategory:2512  # Wands
 TradeSkillCategory:2513  # Off-Hands
 TradeSkillCategory:2515  # Parts
 TradeSkillCategory:2516  # Explosives
@@ -13419,6 +13472,7 @@ TradeSkillCategory:2560  # Leather Boots
 TradeSkillCategory:2569  # Armor Kits
 TradeSkillCategory:2570  # Quivers
 TradeSkillCategory:2571  # Ammo Pouches
+TradeSkillCategory:2572  # Crossbows
 TradeSkillCategory:2573  # Arrows
 TradeSkillCategory:2575  # Smelted Bars
 TradeSkillCategory:2577  # Embroideries
@@ -13451,6 +13505,7 @@ TradeSkillCategory:2644  # Fisherman's Delights
 TradeSkillCategory:2645  # Delightful Drinks
 TradeSkillCategory:2646  # Soothing Drinks
 TradeSkillCategory:2651  # Draughts
+TradeSkillCategory:2770  # Thrown
 TradeSkillCategory:2771  # Armor Food
 # MailBody (MailTemplate.Body_lang)
 MailBody:83  # this is a test

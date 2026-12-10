@@ -561,7 +561,13 @@
 {"id": "TradeSkillCategory:2474", "field": "text", "en": "Plate Belts", "hash": "5774beb45f745f8d", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2475", "field": "text", "en": "Plate Legguards", "hash": "e082c83ac4a35f1c", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2476", "field": "text", "en": "Plate Boots", "hash": "58cc8fddf16cb31b", "src": "db2@1.60.1.71346"}
+{"id": "TradeSkillCategory:2477", "field": "text", "en": "Two-Handed Axes", "hash": "f137139d29b02e29", "src": "db2@1.60.1.71346"}
+{"id": "TradeSkillCategory:2478", "field": "text", "en": "Two-Handed Maces", "hash": "3ebe11d9b024a8c9", "src": "db2@1.60.1.71346"}
+{"id": "TradeSkillCategory:2479", "field": "text", "en": "Polearms", "hash": "c2cab6137eb3c8fb", "src": "db2@1.60.1.71346"}
+{"id": "TradeSkillCategory:2480", "field": "text", "en": "Two-Handed Swords", "hash": "842996e5268418cd", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2481", "field": "text", "en": "One-Handed Axes", "hash": "11e3a286f24718bb", "src": "db2@1.60.1.71346"}
+{"id": "TradeSkillCategory:2482", "field": "text", "en": "Daggers", "hash": "6a846977c756763a", "src": "db2@1.60.1.71346"}
+{"id": "TradeSkillCategory:2483", "field": "text", "en": "Fist Weapons", "hash": "dd615228307192c9", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2484", "field": "text", "en": "One-Handed Maces", "hash": "f70b30d5433229c6", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2485", "field": "text", "en": "One-Handed Swords", "hash": "d3a073af08003389", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2486", "field": "text", "en": "Shields", "hash": "047394cec4ba0cf2", "src": "db2@1.60.1.71346"}
@@ -586,6 +592,8 @@
 {"id": "TradeSkillCategory:2508", "field": "text", "en": "Trinket Enchants", "hash": "1c256295508e1071", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2509", "field": "text", "en": "Relics", "hash": "8bdd967f5957d67c", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2510", "field": "text", "en": "Curios", "hash": "e8c664fad1600dba", "src": "db2@1.60.1.71346"}
+{"id": "TradeSkillCategory:2511", "field": "text", "en": "Staves", "hash": "8d39a3b5dac32ccf", "src": "db2@1.60.1.71346"}
+{"id": "TradeSkillCategory:2512", "field": "text", "en": "Wands", "hash": "04455edd0ace5a9d", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2513", "field": "text", "en": "Off-Hands", "hash": "6169368b1b274b18", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2515", "field": "text", "en": "Parts", "hash": "896676f50247eb65", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2516", "field": "text", "en": "Explosives", "hash": "a523f6b229cb0256", "src": "db2@1.60.1.71346"}
@@ -630,6 +638,7 @@
 {"id": "TradeSkillCategory:2569", "field": "text", "en": "Armor Kits", "hash": "3f1d977ecba332e9", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2570", "field": "text", "en": "Quivers", "hash": "630b5f7885a99e1b", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2571", "field": "text", "en": "Ammo Pouches", "hash": "a221706579b9697f", "src": "db2@1.60.1.71346"}
+{"id": "TradeSkillCategory:2572", "field": "text", "en": "Crossbows", "hash": "99199da40079c34e", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2573", "field": "text", "en": "Arrows", "hash": "bd164115a95fd0bf", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2575", "field": "text", "en": "Smelted Bars", "hash": "a23b1f0d395f5285", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2577", "field": "text", "en": "Embroideries", "hash": "0513c5c2c2bd71bf", "src": "db2@1.60.1.71346"}
@@ -662,6 +671,7 @@
 {"id": "TradeSkillCategory:2645", "field": "text", "en": "Delightful Drinks", "hash": "e98ba53f847e39ed", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2646", "field": "text", "en": "Soothing Drinks", "hash": "917948ef6debdffd", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2651", "field": "text", "en": "Draughts", "hash": "928809959506dbac", "src": "db2@1.60.1.71346"}
+{"id": "TradeSkillCategory:2770", "field": "text", "en": "Thrown", "hash": "b85ebec1016e7558", "src": "db2@1.60.1.71346"}
 {"id": "TradeSkillCategory:2771", "field": "text", "en": "Armor Food", "hash": "3e73a30f206c65de", "src": "db2@1.60.1.71346"}
 {"id": "TransmogSituation:1", "field": "text", "en": "All Specializations", "hash": "4cd9d3a591935eb8", "src": "db2@1.60.1.71346"}
 {"id": "TransmogSituation:10", "field": "text", "en": "Raids", "hash": "ac7f80169c608a71", "src": "db2@1.60.1.71346"}

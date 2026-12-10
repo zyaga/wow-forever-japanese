@@ -1376,6 +1376,18 @@
 {"id": "CriteriaText:121764", "field": "text", "en": "Thick Frostweave Bandage", "hash": "33febbc023a06d6f", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:121781", "field": "text", "en": "Total Killing Blows", "hash": "7afc2e54b0b61c67", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:121784", "field": "text", "en": "Weapon skills at maximum skill", "hash": "fb7342642dd4c9b1", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:121785", "field": "text", "en": "Guns", "hash": "09a261d7085958c8", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:121787", "field": "text", "en": "Two-Handed Axes", "hash": "f137139d29b02e29", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:121789", "field": "text", "en": "Two-Handed Maces", "hash": "3ebe11d9b024a8c9", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:121790", "field": "text", "en": "Fist Weapons", "hash": "dd615228307192c9", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:121791", "field": "text", "en": "Bows", "hash": "08f550352d811cfd", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:121792", "field": "text", "en": "Daggers", "hash": "6a846977c756763a", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:121793", "field": "text", "en": "Wands", "hash": "04455edd0ace5a9d", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:121794", "field": "text", "en": "Thrown", "hash": "b85ebec1016e7558", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:121795", "field": "text", "en": "Crossbows", "hash": "99199da40079c34e", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:121797", "field": "text", "en": "Polearms", "hash": "c2cab6137eb3c8fb", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:121799", "field": "text", "en": "Two-Handed Swords", "hash": "842996e5268418cd", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:121800", "field": "text", "en": "Staves", "hash": "8d39a3b5dac32ccf", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:121801", "field": "text", "en": "Total kills that grant experience or honor", "hash": "77a5212bcafa68b9", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:121802", "field": "text", "en": "Kill an NPC that yields XP", "hash": "2ea02b1bf5132171", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:121803", "field": "text", "en": "Honorable Kills", "hash": "0b78aa59ca38af14", "src": "db2@1.60.1.71346"}
@@ -1409,12 +1421,14 @@
 {"id": "CriteriaText:122185", "field": "text", "en": "Daily quests", "hash": "5e8da698f16674e0", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:122187", "field": "text", "en": "Demons", "hash": "cac55931890b72c0", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:122188", "field": "text", "en": "Beasts", "hash": "d2222de354fa7c87", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:122189", "field": "text", "en": "Elemental", "hash": "22648ba454d81efc", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:122190", "field": "text", "en": "Humanoid", "hash": "fa796906cd30de18", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:122191", "field": "text", "en": "Mechanical", "hash": "9ba1209258c08413", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:122192", "field": "text", "en": "Undead", "hash": "1b52682ca91260d1", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:122193", "field": "text", "en": "Unspecified", "hash": "1ca7b602c3a70ae4", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:122194", "field": "text", "en": "Totems", "hash": "3380b2c00cf3f564", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:122195", "field": "text", "en": "Dragonkin", "hash": "c799ea1f7e22e87d", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:122196", "field": "text", "en": "Giant", "hash": "ec79044553cbd149", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:122212", "field": "text", "en": "Warsong Gulch flags returned", "hash": "d88d9755929cf9a6", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:122233", "field": "text", "en": "Largest heal cast", "hash": "2d692c9e7a0cc2ad", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:122235", "field": "text", "en": "Largest hit dealt", "hash": "73150f2bc618544d", "src": "db2@1.60.1.71346"}
@@ -1929,6 +1943,7 @@
 {"id": "CriteriaText:236490", "field": "text", "en": "Darkspear Islands flags captured", "hash": "ef4a51db68d741be", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:276", "field": "text", "en": "Chief Ukorz Sandscalp kills (Zul'Farrak)", "hash": "352d649489037e50", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:3820", "field": "text", "en": "Onyxia kills (Onyxia's Lair)", "hash": "8329a649352f634f", "src": "db2@1.60.1.71346"}
+{"id": "CriteriaText:648", "field": "text", "en": "Defeat Onyxia.", "hash": "d7a9bca58dee6e8c", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:6549", "field": "text", "en": "Lord Godfrey", "hash": "cb9fb48bc9859fe6", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:91546", "field": "text", "en": "Bazzalan kills (Ragefire Chasm)", "hash": "d18e3a6d167df08d", "src": "db2@1.60.1.71346"}
 {"id": "CriteriaText:91548", "field": "text", "en": "Mutanus the Devourer kills (Wailing Caverns)", "hash": "7282e9443a66b9a8", "src": "db2@1.60.1.71346"}
