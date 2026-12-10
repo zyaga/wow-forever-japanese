@@ -538,6 +538,7 @@
 {"creature": 3008, "male": "taurenmaleeldernpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 3009, "female": "taurenfemaleshamannpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 3011, "male": "taurenmaleshamannpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
+{"creature": 3013, "male": "taurenmalewarriornpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 3024, "male": "taurenmaleeldernpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 3026, "female": "taurenfemaleshamannpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 3028, "male": "taurenmaleeldernpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
@@ -1658,6 +1659,7 @@
 {"creature": 11821, "male": "orcmaleguardnpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 11823, "male": "taurenmalewarriornpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 11826, "female": "humanfemalewarriornpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
+{"creature": 11827, "female": "humanfemaleofficialnpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 11833, "male": "taurenmalewarriornpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 11834, "male": "taurenmalewarriornpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 11835, "male": "undeadmalestandardnpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
@@ -2232,6 +2234,7 @@
 {"creature": 251374, "male": "skybourneelfmale3776npc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 251376, "female": "skybourneelffemale3773npc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 251379, "female": "skybourneelffemale3773npc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
+{"creature": 251389, "male": "skybourneelfmale3776npc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 251487, "female": "skybourneelffemale3773npc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 251493, "male": "humanmalestandardnpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 251507, "female": "humanfemalestandardnpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
@@ -2446,6 +2449,8 @@
 {"creature": 272526, "male": "goblinmalezanynpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 272633, "female": "taurenfemalestandardnpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 273017, "male": "skybourneelfmale3775npc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
+{"creature": 275210, "male": "humanmaleofficialnpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
+{"creature": 275212, "female": "humanfemaleofficialnpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 275269, "male": "skybourneelfmale3776npc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 275270, "male": "skybourneelfmale3776npc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}
 {"creature": 275491, "male": "humanmalestandardnpc", "provenance": {"source": "spoken@0b92cdf", "imported": "2026-12-09"}}

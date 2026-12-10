@@ -455,10 +455,10 @@ display id. The new lines were drafted with their word lists; three turn-in text
 merge had dropped were drafted again. A creature pass in game answered 428 of 428 NPCs the voice had no model for;
 their displays, races and sexes come from the client's creature cache.
 
-### 1.60.1.71139 → 1.60.1.71346, with thirty-eight players' sends (2026-12-09)
+### 1.60.1.71139 → 1.60.1.71346, with thirty-nine players' sends (2026-12-09)
 
 The sends showed two builds since 71139: 1.60.1.71309 and 1.60.1.71346. They were imported first, while the scan
-ran: issues #255 to #258, #260 to #289, #291 to #293 and #295, none rejected. Then the tables, first from the archive
+ran: issues #255 to #258, #260 to #289, #291 to #293, #295 and #297, none rejected. Then the tables, first from the archive
 alone (the hotfix cache on disk was 71139's and is refused), with `forever_QUEST_BUILD` set to 71139, and again with
 the hotfix cache the scan's exit wrote.
 
@@ -480,7 +480,7 @@ The import order of 70888: no line fell back to Classic Era's English. The maint
 newer than 71139 (214 entries). Against main, English added: 200 NPC lines, 555 quest texts (327 from the sends, 214
 from pfQuest for quests this build serves, 14 from VMaNGOS), 4 objectives, 15 item and 42 spell tooltips, 1 interface
 line and 173 creature names; changed: 15 quest texts, 14 item and 39 spell tooltips (the Tier 1 set bonuses reworked,
-stat lines worded "Increases Spirit by $s1."). 1,614 quest NPC records were added.
+stat lines worded "Increases Spirit by $s1."). 1,627 quest NPC records were added.
 
 Stale: quest 153's hand-written turn-in kept (the English is back to `$R`); 43 machine lines redrafted. Two
 hand-written item lines whose English changed without going stale were rejected and drafted again (13392, 12967), found

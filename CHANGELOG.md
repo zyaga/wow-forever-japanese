@@ -10,7 +10,7 @@ an old setting stops working). A release moves those lines under its version num
 ## Unreleased
 
 ### Added
-- Japanese for what Forever 1.60.1.71309 and 1.60.1.71346 added and for what players sent with the English Collector in 38 sends: 193 NPC lines, 324 quest progress and turn-in texts, new quest titles with their objectives and descriptions (with word cards), the new Emerald Dream encounter spells and item tooltips.
+- Japanese for what Forever 1.60.1.71309 and 1.60.1.71346 added and for what players sent with the English Collector in 39 sends: 193 NPC lines, 324 quest progress and turn-in texts, new quest titles with their objectives and descriptions (with word cards), the new Emerald Dream encounter spells and item tooltips.
 - The Anki add-on can put new words into a deck of your own and onto a note type of your own, such as Lapis. In its settings (Tools → WoW Forever Japanese), pick the deck and the note type, then choose what fills each field: the word, its reading, the meaning, the sentence with or without readings, the screenshot, the audio and more. New cards then look like the ones you already mine. Nothing changes if you keep the defaults. The add-on still only updates notes it made itself, marked with a tag, and keeps any field you edit.
 
 ### Changed

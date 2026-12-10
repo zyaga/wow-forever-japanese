@@ -30,6 +30,7 @@
 {"quest": 14, "field": "progress", "creature": 234, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 15, "field": "completion", "creature": 197, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 15, "field": "description", "creature": 197, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
+{"quest": 15, "field": "progress", "creature": 197, "sex": "male", "provenance": {"source": "collector@1.60.1.71346", "imported": "2026-12-09"}}
 {"quest": 16, "field": "completion", "creature": 255, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 16, "field": "progress", "creature": 255, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 18, "field": "completion", "creature": 823, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
@@ -1808,7 +1809,9 @@
 {"quest": 1220, "field": "completion", "creature": 4944, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 1220, "field": "description", "creature": 4947, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 1220, "field": "progress", "creature": 4944, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
+{"quest": 1221, "field": "completion", "creature": 3446, "sex": "male", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
 {"quest": 1221, "field": "description", "creature": 3446, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
+{"quest": 1221, "field": "progress", "creature": 3446, "sex": "male", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
 {"quest": 1222, "field": "completion", "creature": 4794, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 1222, "field": "description", "creature": 4880, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 1241, "field": "completion", "creature": 4959, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-11-30"}}
@@ -4264,6 +4267,11 @@
 {"quest": 94768, "field": "progress", "creature": 258570, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-11-30"}}
 {"quest": 94774, "field": "completion", "creature": 376, "sex": "female", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 94774, "field": "description", "creature": 377, "sex": "female", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
+{"quest": 94792, "field": "completion", "creature": 251507, "sex": "female", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
+{"quest": 94792, "field": "description", "creature": 251507, "sex": "female", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
+{"quest": 94792, "field": "progress", "creature": 251507, "sex": "female", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
+{"quest": 94793, "field": "completion", "creature": 258930, "sex": "male", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
+{"quest": 94793, "field": "description", "creature": 251507, "sex": "female", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
 {"quest": 94824, "field": "completion", "creature": 258785, "sex": "female", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 94832, "field": "completion", "creature": 264521, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 94832, "field": "description", "creature": 244517, "sex": "female", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
@@ -4278,6 +4286,11 @@
 {"quest": 94857, "field": "description", "creature": 258935, "sex": "male", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
 {"quest": 94861, "field": "completion", "creature": 256438, "sex": "male", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
 {"quest": 94861, "field": "description", "creature": 258963, "sex": "male", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
+{"quest": 94863, "field": "completion", "creature": 251507, "sex": "female", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
+{"quest": 94863, "field": "description", "creature": 251507, "sex": "female", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
+{"quest": 94863, "field": "progress", "creature": 251507, "sex": "female", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
+{"quest": 94864, "field": "completion", "creature": 251507, "sex": "female", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
+{"quest": 94864, "field": "description", "creature": 251507, "sex": "female", "provenance": {"source": "collector@1.60.1.71309", "imported": "2026-12-09"}}
 {"quest": 94872, "field": "completion", "creature": 253139, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 94872, "field": "description", "creature": 5412, "sex": "female", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"quest": 94872, "field": "progress", "creature": 253139, "sex": "male", "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
