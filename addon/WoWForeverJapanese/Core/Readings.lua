@@ -69,9 +69,9 @@ local function inside(guards, s, e)
   return false
 end
 
-function Readings.locate(words, text, guards)
+local function locateFrom(words, text, guards, start)
   local out, cursor = {}, 1
-  for i = 1, #words - 2, 3 do
+  for i = start, #words - 2, 3 do
     local s, e = text:find(words[i], cursor, true)
     while s and guards and inside(guards, s, e) do
       s, e = text:find(words[i], s + 1, true)
@@ -82,6 +82,23 @@ function Readings.locate(words, text, guards)
     end
   end
   return out
+end
+
+-- A text may hold only a later part of its line (a tooltip lays a description over several rows): read from the
+-- first word, a word that stands in both parts (依頼) anchors in this part and every word listed before it is
+-- passed over. So when words are left unfound, each later word is tried as the start and the reading that finds
+-- the most words is kept (the earliest start on a tie). A whole line finds every word from the first and is read
+-- once.
+function Readings.locate(words, text, guards)
+  local best = locateFrom(words, text, guards, 1)
+  local total = math.floor(#words / 3)
+  if #best == total then return best end
+  for start = 4, #words - 2, 3 do
+    if total - (start - 1) / 3 <= #best then break end -- no later start can find more
+    local out = locateFrom(words, text, guards, start)
+    if #out > #best then best = out end
+  end
+  return best
 end
 
 function Readings.lookup(kind, id, text)
