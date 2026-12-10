@@ -413,6 +413,21 @@
 {"id": "CHAT_FLAG_AFK", "field": "text", "en": "<Away>", "hash": "7808bbbff2416769", "src": "db2@1.60.1.69913"}
 {"id": "CHAT_FLAG_DND", "field": "text", "en": "<Busy>", "hash": "89568d7cfdd0c267", "src": "db2@1.60.1.69913"}
 {"id": "CHAT_GUILD_SEND", "field": "text", "en": "Guild: ", "hash": "d5a39c482ac68e1f", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE1", "field": "text", "en": "Chat commands:", "hash": "4011a87439c06edf", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE11", "field": "text", "en": "/cinvite, /chatinvite <channel> <player> - invite a player to a channel", "hash": "f10d91806dd12732", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE12", "field": "text", "en": "/ckick <channel> <player> - kick a player off a channel", "hash": "ddd6ce2d9812557b", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE13", "field": "text", "en": "/ban, /unban <channel> <player> - ban/unban a player from a channel", "hash": "63bddf6db8be453d", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE14", "field": "text", "en": "/announce, /ann <channel> - toggle join/leave announcements on a channel", "hash": "7f9e31cccbfe2d5a", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE16", "field": "text", "en": "/away, /busy - Set your Away or Busy flags", "hash": "295fd4f7a343634d", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE17", "field": "text", "en": "/tts - enable/disable your chat messages read out loud", "hash": "6f1336554f392667", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE2", "field": "text", "en": "/#, /c, /csay - Send text to channel # (E.G. /1 Hi!)", "hash": "03ee467fdbb97ed4", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE3", "field": "text", "en": "/chat, /chathelp - This help", "hash": "01a7b5830a554bbb", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE4", "field": "text", "en": "/join, /channel, /chan - Join a channel", "hash": "c657f4c022afe45b", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE5", "field": "text", "en": "/leave, /chatleave, /chatexit [channel] - Leave a channel (or all channels)", "hash": "6e82ba4522708705", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE6", "field": "text", "en": "/chatlist, /chatwho, /chatinfo [channel] - List channels, or channel members", "hash": "3a24c3cab2f5a89a", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE7", "field": "text", "en": "/password, /pass <channel> <password> - Change password", "hash": "924da9075969b0ad", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE8", "field": "text", "en": "/owner <channel> [player] - Display or change channel owner", "hash": "496df798c10b618b", "src": "db2@1.60.1.71346"}
+{"id": "CHAT_HELP_TEXT_LINE9", "field": "text", "en": "/mod, /moderator, /unmod, /unmoderator <channel> <player> - change a player's moderator status", "hash": "b0c291a59a3a213d", "src": "db2@1.60.1.71346"}
 {"id": "CHAT_IGNORED", "field": "text", "en": "%s is ignoring you.", "hash": "bd32e91be76a3123", "src": "db2@1.60.1.71346"}
 {"id": "CHAT_INSTANCE_CHAT_SEND", "field": "text", "en": "Instance: ", "hash": "09c7c2dc0d9e7f95", "src": "db2@1.60.1.71346"}
 {"id": "CHAT_INVALID_NAME_NOTICE", "field": "text", "en": "Invalid channel name", "hash": "175587e614586641", "src": "db2@1.60.1.71346"}

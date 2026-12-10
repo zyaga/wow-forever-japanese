@@ -124,7 +124,7 @@ The rules catch a changed number, a missing name, a cut-off paragraph, never a w
 
 `apply_review` has three more scopes. `--scope stale` (the default) reviews stale hand-written lines after a client build moved their English: `keep` re-stamps the English baseline and leaves the Japanese alone; `correct` edits the person's Japanese as little as the new English needs, never retranslating it. `--scope templates` rewrites a hand-written tooltip line with `$N` / `$D` / `$I` placeholders (and the branch skeleton where the English has one) as a correction. `--scope stat-words` takes the rows `draft_stat_words --corrections` writes (below).
 
-An item or spell line remembers only the item's or spell's name, so a changed description or aura never makes it stale. After every import of English, list the hand-written ones whose English changed: `cd pipeline && python -m wfj.dev.hand_written_changed --base origin/main` prints each line with its English before and after, for the same keep, correct or reject-and-redraft review.
+An item or spell line remembers only the item's or spell's name, so a changed description or aura never makes it stale. After every import of English, list the ones whose English changed: `cd pipeline && python -m wfj.dev.tooltip_english_changed --base origin/main` prints each line with its English before and after and who wrote its Japanese. Draft a machine line again from the new English (`translate_batch cut --ids --redraft`, then import with `--reverify`); give a hand-written one the same keep, correct or reject-and-redraft review. Items whose stats come from a random roll change English with each send that shows another roll, so expect them here.
 
 ## Included text and branches
 
@@ -477,18 +477,24 @@ Served text: no new column. Client-table rows: 89 NPC lines only 71139's hotfix 
 family list (their English stays).
 
 The import order of 70888: no line fell back to Classic Era's English. The maintainer's Collector file held nothing
-newer than 71139 (214 entries). Against main, English added: 200 NPC lines, 555 quest texts (327 from the sends, 214
-from pfQuest for quests this build serves, 14 from VMaNGOS), 4 objectives, 15 item and 42 spell tooltips, 1 interface
-line and 173 creature names; changed: 15 quest texts, 14 item and 39 spell tooltips (the Tier 1 set bonuses reworked,
+newer than 71139 (214 entries). The quest cache itself was imported last, once the checks showed it had only been read:
+it stamped every quest text it answers with 71346 and brought English for seven quests no other source had (82016,
+82093, 82094, 93314, 96917, 100360 to 100363). Against main, English added: 200 NPC lines, 414 quest texts (324 from
+the sends, 37 from the quest cache, 39 from pfQuest, 14 from VMaNGOS), 9 objectives, 15 item and 42 spell tooltips, 22
+interface lines (21 of them lines the client writes into chat that the sends found: `/chathelp`, the duel countdown,
+a game pad joining, a pet added to the journal, a raid icon set, an instance reset notice) and 173 creature names; changed: 15 quest texts, 14 item and 39 spell tooltips (the Tier 1 set bonuses reworked,
 stat lines worded "Increases Spirit by $s1."). 1,627 quest NPC records were added.
 
 Stale: quest 153's hand-written turn-in kept (the English is back to `$R`); 43 machine lines redrafted. Two
 hand-written item lines whose English changed without going stale were rejected and drafted again (13392, 12967), found
-by `wfj.dev.hand_written_changed`, added in this round. Quest 257's turn-in held a player's name ("Elmargieama"): the
+by `wfj.dev.tooltip_english_changed`, added in this round, which also listed 13 machine tooltip lines (ten random-roll rings among them) that were drafted again. Quest 257's turn-in held a player's name ("Elmargieama"): the
 template glues the name to "ama" (`$nama`), so the Collector left it in; its English is back to the template and the
-intake now keeps a template a send only fills (`fills_name_slot`). New Japanese: 572 lines and 18 tooltip sentences'
-words; 15 lines stay as the game writes them (4 gossip lines in in-game languages, 11 image-only book pages). Names:
-12 words spelled; kana: 23 lines written. Voice: 664 files owed, made last on the maintainer's yes.
+intake now keeps a template a send only fills (`fills_name_slot`). The hand-written description and objectives of
+quests 5063, 5067 and 5068 were cut short (their item lists end part way), so they were ruled reject and drafted
+again. New Japanese: 629 lines and 19 tooltip sentences' words; 16 lines stay as the game writes them (4 gossip lines in
+in-game languages, listed in `pipeline/gossip_left_english.txt`, the place name "Auberdine" said alone, 11 image-only
+book pages). Names: 28 words spelled (16 of them the `/chathelp` commands, spelled as earlier rounds spelled slash
+commands); the voice's kana lines rebuilt. Voice: 709 files owed, made last on the maintainer's yes.
 
 ### 1.60.1.71037 → 1.60.1.71139, with thirty-seven players' sends (2026-11-30)
 

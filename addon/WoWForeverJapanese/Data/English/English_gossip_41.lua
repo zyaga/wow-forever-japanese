@@ -46,6 +46,7 @@ WFJ.Data.add("english", {
   ["gossip:41c28d4c93a11143"] = { text = "breach=12 break=4 broken=9 colossal=7 creatures=8 crust=3 crystals=2 freshly=10 land=11 made=6 massive=1 obsidian=5" },
   ["gossip:41c56b032ee85f7c"] = { text = "demands=2 what=1" },
   ["gossip:41cd51d7e2e5dc22"] = { text = "armies=4 escape=9 fate=8 hunt=6 interlopers=3 no=1 upon=2 you=5 your=7" },
+  ["gossip:41d28573f7a24dc1"] = { text = "stables=1" },
   ["gossip:41df1882b13c1bb4"] = { text = "build=4 defense=8 energy=3 feel=5 left=1 minutes=2" },
   ["gossip:41dfbe0b2c3d9763"] = { text = "farewell=1 friend=2" },
   ["gossip:41e3db8b69356c4d"] = { text = "guys=1 her=2 see=3 tonight=5 where=6 wonder=8" },

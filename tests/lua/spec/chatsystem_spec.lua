@@ -62,6 +62,12 @@ local UI = {
     "|Hplayer:%s|h[%s]|h: レベル %d %s %s <%s> - %s" },
   WHO_NUM_RESULTS = { "%d |4player:players; total", "合計%d人" },
   HELP_TEXT_LINE2 = { "- 'x' to sit/stand", "- 'x'で座る・立つ" },
+  CHAT_HELP_TEXT_LINE3 = { "/chat, /chathelp - This help", "/chat, /chathelp - このヘルプ" },
+  DUEL_COUNTDOWN = { "Duel starting: %d", "決闘開始まで：%d" },
+  GAMEPAD_CONNECTED = { "GamePad %d connected: %s", "ゲームパッド%dが接続されました：%s" },
+  BATTLE_PET_NEW_PET = { "%s has been added to your pet journal!", "%sがペット図鑑に追加されました！" },
+  TARGET_ICON_SET = { "|Hplayer:%s|h[%s]|h sets |TInterface\\TargetingFrame\\UI-RaidTargetingIcon_%d:0|t on %s.",
+    "|Hplayer:%s|h[%s]|hが|TInterface\\TargetingFrame\\UI-RaidTargetingIcon_%d:0|tを%sに付けました。" },
 }
 local NAMES = { "CHAT_FRAMES", "ChatTypeInfo", "ChatFrame1", "ChatFrame2", "FCF_OpenTemporaryWindow",
   "issecretvalue" }
@@ -181,6 +187,17 @@ describe("SYSTEM chat lines", function()
     assert.are.equal("合計1人", f:Last())
     system(f, "- 'x' to sit/stand")
     assert.are.equal("- 'x'で座る・立つ", f:Last())
+    system(f, "/chat, /chathelp - This help")
+    assert.are.equal("/chat, /chathelp - このヘルプ", f:Last())
+    system(f, "Duel starting: 3")
+    assert.are.equal("決闘開始まで：3", f:Last())
+    system(f, "GamePad 1 connected: Xbox Controller")
+    assert.are.equal("ゲームパッド1が接続されました：Xbox Controller", f:Last())
+    system(f, "Mechanical Squirrel has been added to your pet journal!")
+    assert.are.equal("Mechanical Squirrelがペット図鑑に追加されました！", f:Last())
+    system(f, "|Hplayer:Reyn|h[Reyn]|h sets |TInterface\\TargetingFrame\\UI-RaidTargetingIcon_8:0|t on Hogger.")
+    assert.are.equal("|Hplayer:Reyn|h[Reyn]|hが|TInterface\\TargetingFrame\\UI-RaidTargetingIcon_8:0|tをHoggerに付けました。",
+      f:Last())
   end)
 
   it("a server notice is its ServerMessages row, the time kept as the client wrote it", function()

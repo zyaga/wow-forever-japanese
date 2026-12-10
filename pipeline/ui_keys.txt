@@ -15490,6 +15490,29 @@ HELP_TEXT_LINE16
 WHO_LIST_FORMAT
 WHO_LIST_GUILD_FORMAT
 WHO_NUM_RESULTS
+# the /chathelp lines, the duel countdown, a controller connected or gone, a raid target icon set, a pet added to
+# the pet journal and the instance reset notice: more lines the C client writes into chat, found by Collectors
+CHAT_HELP_TEXT_LINE1
+CHAT_HELP_TEXT_LINE2
+CHAT_HELP_TEXT_LINE3
+CHAT_HELP_TEXT_LINE4
+CHAT_HELP_TEXT_LINE5
+CHAT_HELP_TEXT_LINE6
+CHAT_HELP_TEXT_LINE7
+CHAT_HELP_TEXT_LINE8
+CHAT_HELP_TEXT_LINE9
+CHAT_HELP_TEXT_LINE11
+CHAT_HELP_TEXT_LINE12
+CHAT_HELP_TEXT_LINE13
+CHAT_HELP_TEXT_LINE14
+CHAT_HELP_TEXT_LINE16
+CHAT_HELP_TEXT_LINE17
+BATTLE_PET_NEW_PET
+DUEL_COUNTDOWN
+GAMEPAD_CONNECTED
+GAMEPAD_DISCONNECTED
+RESET_FAILED_NOTIFY
+TARGET_ICON_SET
 
 # ── The friends window the client shows when its social system is on (SocialUIFrame) and the add-friend box ──
 ENTER_CHARACTER_NAME_OR_BATTLETAG

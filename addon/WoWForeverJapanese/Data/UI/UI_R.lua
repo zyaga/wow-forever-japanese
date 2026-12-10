@@ -310,6 +310,7 @@ WFJ.Data.add("ui", {
   ["RESET_CHAT_POSITION"] = { "チャットの位置をリセット", 0x63d1205a, "." },
   ["RESET_CHAT_WINDOW"] = { "チャットウィンドウを初期設定に戻します。\nカスタム設定はすべて失われます。", 0x9064aca0, "." },
   ["RESET_CHAT_WINDOW_POSITIONS"] = { "チャットの位置をリセット", 0x14038f80, "." },
+  ["RESET_FAILED_NOTIFY"] = { "パーティーリーダーが、あなたのいるインスタンスをリセットしようとしました。インスタンスをリセットできるよう、ゾーンの外に出てください。", 0x40b8d91f, "." },
   ["RESET_INSTANCES"] = { "すべてのインスタンスをリセット", 0x5b03b930, "." },
   ["RESET_POSITION"] = { "位置をリセット", 0x4a936dc1, "." },
   ["RESET_TO_DEFAULT"] = { "デフォルトに戻す", 0x0ad88897, "." },

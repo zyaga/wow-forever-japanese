@@ -86,6 +86,7 @@ WFJ.Data.add("english", {
   ["ui:BATTLE_PETS_TOTAL_PETS_TOOLTIP"] = { text = "number=3 owned=1 pets=2" },
   ["ui:BATTLE_PETS_UNWRAP_TOOLTIP"] = { text = "new=2 open=1 pet=3 receive=4" },
   ["ui:BATTLE_PET_FAVORITE"] = { text = "set=2" },
+  ["ui:BATTLE_PET_NEW_PET"] = { text = "added=2 journal=1" },
   ["ui:BATTLE_PET_NOT_TRADABLE"] = { text = "pet=2 this=1 tradeable=3" },
   ["ui:BATTLE_PET_SUMMON"] = { text = "summon=1" },
   ["ui:BATTLE_PET_UNFAVORITE"] = { text = "remove=2" },

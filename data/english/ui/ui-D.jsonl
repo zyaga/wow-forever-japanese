@@ -170,6 +170,7 @@
 {"id": "DUAL_SPEC_PRIMARY", "field": "text", "en": "Primary", "hash": "ba96033132ed6779", "src": "db2@1.60.1.71346"}
 {"id": "DUAL_SPEC_SECONDARY", "field": "text", "en": "Secondary", "hash": "bbbf56ded9fff809", "src": "db2@1.60.1.71346"}
 {"id": "DUEL", "field": "text", "en": "Duel", "hash": "093b746460205db9", "src": "db2@1.60.1.71346"}
+{"id": "DUEL_COUNTDOWN", "field": "text", "en": "Duel starting: %d", "hash": "b27c497c5363992a", "src": "db2@1.60.1.71346"}
 {"id": "DUEL_OUTOFBOUNDS_TIMER", "field": "text", "en": "Exiting duel area, you will forfeit in %d %s.", "hash": "f593ee01c3fee397", "src": "db2@1.60.1.71346"}
 {"id": "DUEL_REQUESTED", "field": "text", "en": "%s has challenged you to a duel.", "hash": "9a28cdc512aab28b", "src": "db2@1.60.1.71346"}
 {"id": "DUEL_TO_DEATH", "field": "text", "en": "Duel to the Death", "hash": "c247f7d5f0c3b234", "src": "db2@1.60.1.71346"}

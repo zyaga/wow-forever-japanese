@@ -26,6 +26,7 @@ WFJ.Data.add("gossip", {
   ["ce5b2e29fdb11538"] = { "遠方から旅してきたようだな、{race}。", "." },
   ["ce5f433dd2cc9065"] = { "館ではあなた様のご到着の話で持ちきりでございます、{name}様。あなた様にお越しいただき、私ども一同、大変光栄に存じます。", "." },
   ["ce67150164b11669"] = { "Snowfall Graveyardは、Winterax Holdの東、Field of Strifeの丘の上にある。\n\n現在はHordeが支配している。", "." },
+  ["ce6b30286ccb49f2"] = { "孤児院", "." },
   ["ce6d5adfcd0fcdc6"] = { "おまえ、Royal Quarterに行く。Sir Malory Wheelerに会う。あいつ怖い。", "." },
   ["ce6eea9eb93b73d3"] = { "「Garona: A Study in Stealth and Treachery」はどこだ！これらの本は返してもらわねばならん！", "." },
   ["ce719502444e19e3"] = { "釣りを始めたのも無理はないな。MulgoreにはSouthern Kalimdorでも指折りの釣り場があるし、上の高台にあるMountaintop Bait & Tackleには、それを活かすのに必要な道具が何でも揃っている。\n\nKah Mistrunnerに、俺が寄越したと伝えてくれ！", "." },

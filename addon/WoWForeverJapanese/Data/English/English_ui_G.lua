@@ -24,6 +24,8 @@ WFJ.Data.add("english", {
   ["ui:GAMEPAD_BIND_FAILURE_NON_PET_ACTION"] = { text = "actions=4 only=5 pet=3 slot=2 this=1" },
   ["ui:GAMEPAD_BIND_FAILURE_NO_ACTION_ON_CURSOR"] = { text = "action=4 bind=3 gamepad=1 pick=5 slot=2" },
   ["ui:GAMEPAD_BIND_FAILURE_NO_ACTIVE_PET"] = { text = "action=5 active=1 assigned=6 because=4 pet=2" },
+  ["ui:GAMEPAD_CONNECTED"] = { text = "connected=2 gamepad=1" },
+  ["ui:GAMEPAD_DISCONNECTED"] = { text = "disconnected=3 gamepad=1" },
   ["ui:GAMEPAD_EDIT_FRAME_ABORT_BIND_PET_NOT_ACTIVE"] = { text = "action=4 active=2 because=3 binding=5 canceled=6 pet=1" },
   ["ui:GAMEPAD_EDIT_FRAME_ABORT_MOVE_PET_NOT_ACTIVE"] = { text = "action=4 active=2 because=3 canceled=6 movement=5 pet=1" },
   ["ui:GAMEPAD_EDIT_FRAME_ATTEMPTED_MOVE_EMPTY_SLOT"] = { text = "action=4 contain=5 move=3 selected=1 slot=2" },

@@ -98,6 +98,11 @@ UIStrings.ARGS = {
   -- written, the zone a game name
   WHO_LIST_FORMAT = { [1] = "text", [2] = "text", [4] = "spec", [5] = "class", [6] = "name" },
   WHO_LIST_GUILD_FORMAT = { [1] = "text", [2] = "text", [4] = "spec", [5] = "class", [6] = "text", [7] = "name" },
+  -- a pet added to the pet journal is a game name; a controller's name and the players around a raid target icon
+  -- as written, the marked unit too (a player or a creature)
+  BATTLE_PET_NEW_PET = { [1] = "name" },
+  GAMEPAD_CONNECTED = { [2] = "text" }, GAMEPAD_DISCONNECTED = { [2] = "text" },
+  TARGET_ICON_SET = { [1] = "text", [2] = "text", [4] = "text" },
   COMBATLOG_XPGAIN_EXHAUSTION2 = { [1] = "name", [3] = "text", [4] = "text" },
   ERR_AUCTION_WON_S = { [1] = "name" }, ERR_AUCTION_SOLD_S = { [1] = "name" },
   ERR_AUCTION_OUTBID_S = { [1] = "name" }, ERR_AUCTION_EXPIRED_S = { [1] = "name" },
@@ -747,6 +752,7 @@ UIStrings.CHAT_FAMILIES = { "^LOOT_ITEM$", "^LOOT_ITEM_", "^LOOT_ROLL_", "^CREAT
   -- lines the C client writes itself that players' English Collectors found in chat
   "^FEEDPET_LOG_", "^SPELLDISMISSPETOTHER$", "^GUILD_NEWS_FORMAT2$", "^FACTION_STANDING_CHANGED$",
   "^FACTION_STANDING_CHANGED_GUILDNAME$", "^WHO_LIST_FORMAT$", "^WHO_LIST_GUILD_FORMAT$", "^WHO_NUM_RESULTS$",
+  "^BATTLE_PET_NEW_PET$", "^DUEL_COUNTDOWN$", "^GAMEPAD_CONNECTED$", "^GAMEPAD_DISCONNECTED$", "^TARGET_ICON_SET$",
   -- the lines Blizzard's Lua prints into chat (ui_inventory chat_call_keys), each by name
   "^EVENT_SCHEDULER_CHAT_REMINDER_", "^GENERIC_MONEY_GAINED_RECEIPT$", "^QUEST_SESSION_REPLAY_QUEST_REMOVED$",
   "^ROLE_CHANGED_INFORM", "^ROLE_REMOVED_INFORM", "^SLASH_COMMENTATOR", "^BN_UNABLE_TO_RESOLVE_NAME$",

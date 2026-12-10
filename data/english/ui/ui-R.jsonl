@@ -307,6 +307,7 @@
 {"id": "RESET_CHAT_POSITION", "field": "text", "en": "Reset Chat Position", "hash": "63d1205ab2d7d678", "src": "db2@1.60.1.71346"}
 {"id": "RESET_CHAT_WINDOW", "field": "text", "en": "This will reset your chat windows to default settings.\nYou will lose any custom settings.", "hash": "9064aca0bb410b03", "src": "db2@1.60.1.71346"}
 {"id": "RESET_CHAT_WINDOW_POSITIONS", "field": "text", "en": "Reset Chat Positions", "hash": "14038f8052ad8280", "src": "db2@1.60.1.71346"}
+{"id": "RESET_FAILED_NOTIFY", "field": "text", "en": "The party leader has attempted to reset the instance you are in.  Please zone out to allow the instance to reset.", "hash": "40b8d91fd42abea1", "src": "db2@1.60.1.71346"}
 {"id": "RESET_INSTANCES", "field": "text", "en": "Reset all instances", "hash": "5b03b930a3e08a0b", "src": "db2@1.60.1.71346"}
 {"id": "RESET_POSITION", "field": "text", "en": "Reset Position", "hash": "4a936dc1f0a99e08", "src": "db2@1.60.1.71346"}
 {"id": "RESET_TO_DEFAULT", "field": "text", "en": "Reset To Default", "hash": "0ad88897414ae2bd", "src": "db2@1.60.1.71346"}

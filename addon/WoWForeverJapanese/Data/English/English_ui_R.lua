@@ -286,6 +286,7 @@ WFJ.Data.add("english", {
   ["ui:RESET_CHAT_POSITION"] = { text = "reset=3" },
   ["ui:RESET_CHAT_WINDOW"] = { text = "chat=1 custom=5 reset=4 settings=3 windows=2" },
   ["ui:RESET_CHAT_WINDOW_POSITIONS"] = { text = "reset=3" },
+  ["ui:RESET_FAILED_NOTIFY"] = { text = "allow=8 instance=4 leader=1 reset=5 you=2 zone=9" },
   ["ui:RESET_INSTANCES"] = { text = "all=1 instances=2 reset=3" },
   ["ui:RESET_POSITION"] = { text = "reset=2" },
   ["ui:RESET_TO_DEFAULT"] = { text = "reset=2" },

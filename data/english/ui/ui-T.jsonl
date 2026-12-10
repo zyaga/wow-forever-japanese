@@ -61,6 +61,7 @@
 {"id": "TARGETFPS", "field": "text", "en": "Target FPS", "hash": "114c8470406ce40f", "src": "db2@1.60.1.71346"}
 {"id": "TARGETICONS", "field": "text", "en": "Target Icons", "hash": "d99681c0c8f7682a", "src": "db2@1.60.1.71346"}
 {"id": "TARGETING_HEADER", "field": "text", "en": "Targeting", "hash": "1b90d93d84ea51ee", "src": "db2@1.60.1.71346"}
+{"id": "TARGET_ICON_SET", "field": "text", "en": "|Hplayer:%s|h[%s]|h sets |TInterface\\TargetingFrame\\UI-RaidTargetingIcon_%d:0|t on %s.", "hash": "33d5dd1200bb5de8", "src": "db2@1.60.1.71346"}
 {"id": "TARGET_TOOLTIP_OPTION", "field": "text", "en": "Show Target Tooltip", "hash": "2e52119fa43f32fd", "src": "db2@1.60.1.71346"}
 {"id": "TAXINODEYOUAREHERE", "field": "text", "en": "You are here", "hash": "f8f247b6918cd44c", "src": "db2@1.60.1.71346"}
 {"id": "TAXI_CANCEL", "field": "text", "en": "Request Stop", "hash": "4259160b8509b1e3", "src": "db2@1.60.1.71346"}

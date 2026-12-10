@@ -32,7 +32,7 @@ prefers it as text), apart from the Ko-fi button, which is Ko-fi's own image and
 - **Item and spell tooltips**, and buff and debuff text, with the game's live numbers filled in.
 - **The interface:** windows, labels, menus, popups and messages.
 
-In numbers: **5,864** quests, **12,236** NPC dialogue lines, **923** book pages, **209** letter pages, **11,244** item tooltips, **20,380** spell tooltips, **16,256** UI.
+In numbers: **5,873** quests, **12,240** NPC dialogue lines, **923** book pages, **209** letter pages, **11,244** item tooltips, **20,380** spell tooltips, **16,277** UI.
 
 Names of people, places, creatures, items and spells, and quest titles, show the way you choose. The welcome window asks: **English names**, so you can still talk with other players, read guides and search by name, or **Japanese names**, which shows them in katakana. You can change it in the settings.
 
@@ -145,7 +145,7 @@ This addon is made by fans. It is not affiliated with or endorsed by Blizzard En
 - **アイテムと呪文のツールチップ**、バフ・デバフの説明（数値はゲームの実際の値が入ります）
 - **インターフェース:** ウィンドウ、ラベル、メニュー、ポップアップ、メッセージ
 
-数で見ると: クエスト **5,864**、NPC の会話 **12,236** 行、本 **923** ページ、手紙 **209** ページ、アイテムのツールチップ **11,244**、呪文のツールチップ **20,380**、UI **16,256**。
+数で見ると: クエスト **5,873**、NPC の会話 **12,240** 行、本 **923** ページ、手紙 **209** ページ、アイテムのツールチップ **11,244**、呪文のツールチップ **20,380**、UI **16,277**。
 
 人物・地名・モンスター・アイテム・呪文の名前とクエストのタイトルは、表示を選べます。ようこそ画面で、ほかのプレイヤーとの会話や攻略情報の検索にそのまま使える **英語の名前** か、カタカナで表示する **日本語の名前** を選びます。設定であとから変更できます。
 

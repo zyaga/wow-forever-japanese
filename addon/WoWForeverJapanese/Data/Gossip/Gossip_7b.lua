@@ -41,6 +41,7 @@ WFJ.Data.add("gossip", {
   ["7b8b2b3c0fe42039"] = { "この宿屋を拠点にする。", "." },
   ["7b8d8beda8e60f80"] = { "下の段にあるThunder Bluff Bankのすぐ南の建物で、Innkeeper Palaを探しなさい。", "." },
   ["7b8efbf16bf26d70"] = { "Elder Primestoneは長年、SilithusのCrystal Valeで過ごしてきた。", "." },
+  ["7b959da84b136192"] = { "（Illariと戦う）", "." },
   ["7b9e35f83fde79b8"] = { "警告！警告！侵入者警報！侵入者警報！", "." },
   ["7ba42398c3cc7e9f"] = { "たぁすけてぇ……あ……あばら……お……折れた。", "." },
   ["7ba8478828b74ca7"] = { "定命の者たちよ、この解放に祝福を……Hakkarはもはや我を操れぬ！", "." },

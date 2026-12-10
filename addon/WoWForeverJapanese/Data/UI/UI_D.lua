@@ -173,6 +173,7 @@ WFJ.Data.add("ui", {
   ["DUAL_SPEC_PRIMARY"] = { "メイン", 0xba960331, "." },
   ["DUAL_SPEC_SECONDARY"] = { "サブ", 0xbbbf56de, "." },
   ["DUEL"] = { "決闘", 0x093b7464, "." },
+  ["DUEL_COUNTDOWN"] = { "決闘開始まで：%d", 0xb27c497c, "." },
   ["DUEL_OUTOFBOUNDS_TIMER"] = { "決闘エリアから出ています。%d%s後に敗北となります。", 0xf593ee01, "." },
   ["DUEL_REQUESTED"] = { "%sがあなたに決闘を申し込みました。", 0x9a28cdc5, "." },
   ["DUEL_TO_DEATH"] = { "死の決闘", 0xc247f7d5, "." },

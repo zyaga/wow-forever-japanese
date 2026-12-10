@@ -1140,6 +1140,7 @@ WFJ.Data.add("english", {
   ["ui:SPELL_FAILED_CUSTOM_ERROR_6012"] = { text = "cultivate=2 herbs=3 nearby=1" },
   ["ui:SPELL_FAILED_CUSTOM_ERROR_6013"] = { text = "active=1" },
   ["ui:SPELL_FAILED_CUSTOM_ERROR_6014"] = { text = "enough=2 items=1" },
+  ["ui:SPELL_FAILED_CUSTOM_ERROR_6017"] = { text = "cannot=6 group=2 party=1 that=5 while=4" },
   ["ui:SPELL_FAILED_CUSTOM_ERROR_602"] = { text = "knowledge=1 requires=2" },
   ["ui:SPELL_FAILED_CUSTOM_ERROR_603"] = { text = "companion=2 present=3 steward=1" },
   ["ui:SPELL_FAILED_CUSTOM_ERROR_604"] = { text = "already=3 companion=2 steward=1 transformed=4" },

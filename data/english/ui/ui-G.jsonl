@@ -24,6 +24,8 @@
 {"id": "GAMEPAD_BIND_FAILURE_NON_PET_ACTION", "field": "text", "en": "Only pet actions can be assigned to this slot.", "hash": "02e125d3aa370b5e", "src": "db2@1.60.1.71346"}
 {"id": "GAMEPAD_BIND_FAILURE_NO_ACTION_ON_CURSOR", "field": "text", "en": "Failed to pick up an action to bind to the gamepad slot.", "hash": "3263275fc1a36717", "src": "db2@1.60.1.71346"}
 {"id": "GAMEPAD_BIND_FAILURE_NO_ACTIVE_PET", "field": "text", "en": "The action cannot be assigned because there is no active pet.", "hash": "9f0132f13be449f5", "src": "db2@1.60.1.71346"}
+{"id": "GAMEPAD_CONNECTED", "field": "text", "en": "GamePad %d connected: %s", "hash": "eede2a32bf68c1ee", "src": "db2@1.60.1.71346"}
+{"id": "GAMEPAD_DISCONNECTED", "field": "text", "en": "GamePad %d disconnected: %s", "hash": "2003d8d24dc1898f", "src": "db2@1.60.1.71346"}
 {"id": "GAMEPAD_EDIT_FRAME_ABORT_BIND_PET_NOT_ACTIVE", "field": "text", "en": "Action binding canceled because pet is no longer active.", "hash": "d06d1ff1e9852978", "src": "db2@1.60.1.71346"}
 {"id": "GAMEPAD_EDIT_FRAME_ABORT_MOVE_PET_NOT_ACTIVE", "field": "text", "en": "Action movement canceled because pet is no longer active.", "hash": "78628037de1088bd", "src": "db2@1.60.1.71346"}
 {"id": "GAMEPAD_EDIT_FRAME_ATTEMPTED_MOVE_EMPTY_SLOT", "field": "text", "en": "Selected slot did not contain an action to move.", "hash": "b118f4a4ba54c1f3", "src": "db2@1.60.1.71346"}

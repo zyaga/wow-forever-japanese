@@ -160,6 +160,7 @@ WFJ.Data.add("reading", {
   ["ui:DUAL_SPEC_PRIMARY"] = { text = "メイン=メイン=35162" },
   ["ui:DUAL_SPEC_SECONDARY"] = { text = "サブ=サブ=33054" },
   ["ui:DUEL"] = { text = "決闘=けっとう=95274" },
+  ["ui:DUEL_COUNTDOWN"] = { text = "決闘=けっとう=95274 開始=かいし=171524" },
   ["ui:DUEL_OUTOFBOUNDS_TIMER"] = { text = "決闘=けっとう=95274 エリア=エリア=32128 出ています=でています=49089 後=ご=71990 敗北=はいぼく=85395 なります=なります=23378" },
   ["ui:DUEL_REQUESTED"] = { text = "あなた=あなた=506 決闘=けっとう=95274 申し込みました=もうしこみました=102006" },
   ["ui:DUEL_TO_DEATH"] = { text = "死=し=92675 決闘=けっとう=95274" },

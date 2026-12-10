@@ -64,6 +64,7 @@ WFJ.Data.add("ui", {
   ["TARGETFPS"] = { "目標FPS", 0x114c8470, "." },
   ["TARGETICONS"] = { "ターゲットアイコン", 0xd99681c0, "." },
   ["TARGETING_HEADER"] = { "ターゲティング", 0x1b90d93d, "." },
+  ["TARGET_ICON_SET"] = { "|Hplayer:%s|h[%s]|hが|TInterface\\TargetingFrame\\UI-RaidTargetingIcon_%d:0|tを%sに付けました。", 0x33d5dd12, "." },
   ["TARGET_TOOLTIP_OPTION"] = { "ターゲットのツールチップを表示", 0x2e52119f, "." },
   ["TAXINODEYOUAREHERE"] = { "現在地", 0xf8f247b6, "." },
   ["TAXI_CANCEL"] = { "停止を要求", 0x4259160b, "." },

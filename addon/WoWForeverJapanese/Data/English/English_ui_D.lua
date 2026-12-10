@@ -137,6 +137,7 @@ WFJ.Data.add("english", {
   ["ui:DUAL_SPEC_PRIMARY"] = { text = "primary=1" },
   ["ui:DUAL_SPEC_SECONDARY"] = { text = "secondary=1" },
   ["ui:DUEL"] = { text = "duel=1" },
+  ["ui:DUEL_COUNTDOWN"] = { text = "duel=1 starting=2" },
   ["ui:DUEL_OUTOFBOUNDS_TIMER"] = { text = "area=2 duel=1 exiting=3 forfeit=5" },
   ["ui:DUEL_REQUESTED"] = { text = "challenged=3 duel=2 you=1" },
   ["ui:DUEL_TO_DEATH"] = { text = "duel=2" },

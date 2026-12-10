@@ -6,6 +6,7 @@ WFJ.Data.add("english", {
   ["quest:82068"] = { title = "fight=3", objectives = "complete=2 mission=1", description = "complete=3 earn=6 extra=4 mission=2 reward=5 today=1" },
   ["quest:82081"] = { objectives = "bring=2", description = "defeated=6 happened=9 hear=11 inside=8 more=10 scapula=2 summoned=5 trolls=7 world=4" },
   ["quest:82084"] = { objectives = "collect=6 librarian=1 materials=4 requested=2 spellbook=3 track=5", description = "and=24 arts=1 author=11 derived=19 exemplary=5 finest=26 ink=20 own=8 pages=25 progress=4 quill=16 ready=12 resin=18 see=15 spellbook=10 that=22 think=14 yes=21 your=3" },
+  ["quest:82094"] = { title = "signets=1" },
   ["quest:82135"] = { description = "hands=5 merely=3 nothing=1 orb=4 says=2 turns=6" },
   ["quest:82656"] = { objectives = "bring=4", description = "and=24 armor=2 certainly=31 easy=27 frame=6 garment=15 it=7 lesson=28 magic=14 maximum=11 one=25 pattern=21 potent=13 produces=19 product=18 set=3 sets=3 skill=33 staple=4 this=20 torso=10 vest=1 vests=1 way=17 within=8 you=30" },
   ["quest:82657"] = { objectives = "bring=4", description = "and=22 armor=2 blends=7 but=27 frame=6 garment=13 magic=12 maximum=9 one=23 order=26 pattern=19 potent=11 produce=17 product=16 set=3 sets=3 should=32 staple=4 tall=25 this=18 torso=8 vest=1 vests=1 way=15 you=28" },
