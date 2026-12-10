@@ -1096,6 +1096,17 @@ local function dashed(fs, dash)
   return a
 end
 
+-- One tooltip line written as QUEST_DASH .. an objective (the quest log title's tooltip here; the map's quest, blob
+-- and task pins through UI/MapPins: questdataprovider.lua:252–267, questblobdataprovider.lua:226,
+-- gametooltip.lua:705–723): the dash kept, the rest through showObjective. → 1 | 0 (not a dash line, or no match)
+function QuestMap.showDashed(surface, recKey, fs, refit)
+  local dash = Compat.resolve("QUEST_DASH")
+  local text = type(fs) == "table" and type(fs.GetText) == "function" and fs:GetText() or nil
+  if type(dash) ~= "string" or dash == "" or type(text) ~= "string" or WFJ.Compat.secret(text)
+    or #text <= #dash or text:sub(1, #dash) ~= dash then return 0 end
+  return QuestMap.showObjective(surface, recKey, dashed(fs, dash), refit)
+end
+
 -- The EventRegistry callback (owner, button, questID). Line 1 is the quest's title (the list row's lookup); the
 -- description line under it is the quest's objectives (GetQuestLogQuestText) or, once finished, its completion line
 -- (questmapframe.lua:2248–2256), each shown only when it is that quest's own English. → the number of lines shown
@@ -1124,7 +1135,7 @@ function QuestMap.onTitleTooltip(_, button, questID)
     local skip = type(text) ~= "string" or text:match("^%s*$")
       or (rec and rec.fs == fs and (rec.applied == text or (rec.applied == nil and rec.en == text)))
     if not skip and #text > #dash and text:sub(1, #dash) == dash then
-      n = n + QuestMap.showObjective(help.SURFACE, "L" .. i, dashed(fs, dash), help.refit)
+      n = n + QuestMap.showDashed(help.SURFACE, "L" .. i, fs, help.refit)
     elseif not skip then
       local shown = QuestMap.showObjective(help.SURFACE, "L" .. i, fs, help.refit)
       if shown == 0 and type(questID) == "number" and text == objectives then
