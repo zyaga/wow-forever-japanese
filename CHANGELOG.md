@@ -17,6 +17,7 @@ an old setting stops working). A release moves those lines under its version num
 - The Tier 1 set bonuses and the other spell and item tooltips the game reworded on 1.60.1.71346 follow the new wording. Two old hand-written item lines that described another effect (The Postmaster's Seal, and an item with Defense +3) are written again from the game's English.
 
 ### Fixed
+- More of the game shows in Japanese: the professions window's recipe groups (Daggers, Two-Handed Axes and the other weapon groups), the recipe favorite button's tooltip (also on a recipe opened from a chat link), quest objective rows such as "1/8 Dark Iron Geologist slain" on the world map's quest tooltips, and the "Transmogrified to:" line on item tooltips. A tooltip row that holds only a later part of a line now gets word cards on all of its words.
 - The Anki add-on no longer makes a second WoW Forever Japanese deck when you move its deck under another deck or rename it, and no longer makes a second note type when you rename its note type. A deck or note type you chose in its settings keeps getting new words after you rename it or move it, the note type keeps its field map, and each Anki profile keeps its own choice. If the add-on already made a second deck, move its cards into the one you want and delete the empty one.
 
 ## 0.16.1 - 2026-12-01
