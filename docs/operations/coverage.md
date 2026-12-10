@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Japanese
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-09 at commit `6c94c885f`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-09 at commit `b24fa3ee9`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -20,7 +20,7 @@
 | **All** | **92,342** | | | **99.9%** | **54** |
 
 Lines shipped as their English under a maintainer ruling (`ruling: accept`, for names, classes,
-professions, internal strings): quest 339, gossip 94, item 926, spell 439, ui 313.
+professions, internal strings): quest 340, gossip 94, item 926, spell 439, ui 313.
 
 ### Nothing to translate (counted as done)
 
