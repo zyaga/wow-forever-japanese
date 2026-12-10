@@ -362,7 +362,7 @@ def import_rows(
             where = f"{type_} {k[0]}/{k[1]}"
             ja = japanese.get(k)
             if ja is None:
-                rejected.append(f"{where}: no shipped Japanese for this id and field")
+                rejected.append(f"{where}: no shipped Japanese for this id and field (a draft just imported ships after `make check`)")
                 continue
             if rec["ja_hash"] != readings.ja_hash(ja):
                 # words written for a stored variant that does not ship (a draft merged as a

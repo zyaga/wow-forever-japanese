@@ -469,6 +469,25 @@ def names_a_shipped_line(en: str, keys: set[str]) -> bool:
     return False
 
 
+_NAME_TOKEN = re.compile(r"(\$[nN])")
+_LINE_BREAK = re.compile(r"\s*\$[bB]\s*")
+
+
+def _spacing(text: str) -> str:
+    return re.sub(r"\s+", " ", _LINE_BREAK.sub("$B", text)).strip()
+
+
+def fills_name_slot(template: str, en: str) -> bool:
+    """Whether `en` is `template` with one player's name where its `$N` goes. The Collector writes `$N` back
+    only for a whole word, so a template that glues the name to more letters (quest 257's "$nama") comes back
+    with the sender's name in it; such a line is the template, never new English."""
+    if not _NAME_TOKEN.search(template):
+        return False
+    parts = _NAME_TOKEN.split(_spacing(template))
+    pattern = "".join(r"[A-Z][A-Za-z']*" if _NAME_TOKEN.fullmatch(p) else re.escape(p) for p in parts)
+    return re.fullmatch(pattern, _spacing(en)) is not None
+
+
 def _merge_entry(
     type_: str,
     en: Any,
@@ -502,6 +521,8 @@ def _merge_entry(
         # it, so it would cost the drafts their codes and ship that player's numbers as the English
         c["differs"] += 1
         notes["differs"].append(f"  {type_} {en.id_} {en.field} (kept the template from {cur['src']})")
+    elif fills_name_slot(cur["en"], en.en):
+        c["unchanged"] += 1
     elif source_name(cur) == "collector" or not _same_client(cur["src"], en.build):
         text = _restore_literals(en.en, cur["en"], en.player)
         # an earlier dump's line may hold a literal word put back from a stand-in: kept as it is

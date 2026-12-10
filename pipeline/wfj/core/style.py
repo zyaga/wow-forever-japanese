@@ -56,5 +56,8 @@ def source_version(provenance: dict[str, Any]) -> int:
 
 def check_name(name: str, version: int) -> None:
     """A draft name for server-only text must end in `-sg<version>` (the current style guide)."""
+    if not DRAFT_NAME.match(name):
+        raise ValueError(f"draft name {name!r} must be 1 to 31 characters of a-z, 0-9 and '-' ({len(name)} now), "
+                         f"ending in -sg{version}")
     if name_version(name) != version:
         raise ValueError(f"draft name {name!r} must end in -sg{version} (the style guide's version)")

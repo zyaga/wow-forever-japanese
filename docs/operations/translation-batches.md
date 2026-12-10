@@ -54,10 +54,10 @@ One batch goes from untranslated English to imported, checked, generated `machin
    make generate
    make validate
    ```
-   `make import-draft` runs `make check` and the voice step itself. `TYPE` is `quest`, `gossip`, `book`, `objective`, `area`, `item` or `spell`. The import refuses a name whose `-sg<N>` is not the style guide's current version, and refuses to run without a style guide. It prints `added · unchanged · replaced · appended`. Provenance becomes `{class: machine, model, source: draft-<name>@<date>, imported}`. Pass `CRITIC=<model id>` only when a second model actually reviewed the draft.
+   `make import-draft` runs `make check`, the tooltip words and `make names`, and lists the voice files owed; it never makes audio. Readings are imported after it, since a line ships only after the check. A draft name is at most 31 characters of a-z, 0-9 and '-'. `TYPE` is `quest`, `gossip`, `book`, `objective`, `area`, `item` or `spell`. The import refuses a name whose `-sg<N>` is not the style guide's current version, and refuses to run without a style guide. It prints `added · unchanged · replaced · appended`. Provenance becomes `{class: machine, model, source: draft-<name>@<date>, imported}`. Pass `CRITIC=<model id>` only when a second model actually reviewed the draft.
 6. **Import the readings**, when the batch wrote `words` ([Readings for a batch](#readings-for-a-batch)), then `make generate` and `make validate` again.
 7. **Coverage.** `make coverage` rewrites [Coverage](coverage.md); a test fails while the committed file is out of date.
-8. **Voice.** The import already remade the voice of the changed lines ([Voice for a batch](#voice-for-a-batch)); commit the audio record and the pin with the batch.
+8. **Voice.** The import made no audio. The voice is the round's last step, after every batch, readings and names: count the lines, characters and cost, wait for the maintainer's yes, then `make voice-generate VOICE_GO=1` ([Voice for a batch](#voice-for-a-batch)); commit the audio record and the pin with the round.
 9. **Look in the game.** Copy the addon into the Forever client's `Interface/AddOns/WoWForeverJapanese/` and read the lines ([Testing strategy](../testing/strategy.md)).
 9. **The pull request** states, under its Data table:
    - lines added / changed / removed by provenance class (`human` / `correction` / `machine`), and that no hand-written line was overwritten by machine output;
@@ -124,6 +124,8 @@ The rules catch a changed number, a missing name, a cut-off paragraph, never a w
 
 `apply_review` has three more scopes. `--scope stale` (the default) reviews stale hand-written lines after a client build moved their English: `keep` re-stamps the English baseline and leaves the Japanese alone; `correct` edits the person's Japanese as little as the new English needs, never retranslating it. `--scope templates` rewrites a hand-written tooltip line with `$N` / `$D` / `$I` placeholders (and the branch skeleton where the English has one) as a correction. `--scope stat-words` takes the rows `draft_stat_words --corrections` writes (below).
 
+An item or spell line remembers only the item's or spell's name, so a changed description or aura never makes it stale. After every import of English, list the hand-written ones whose English changed: `cd pipeline && python -m wfj.dev.hand_written_changed --base origin/main` prints each line with its English before and after, for the same keep, correct or reject-and-redraft review.
+
 ## Included text and branches
 
 Some tooltip English includes another spell's text (`$@spelldesc<id>`, `$@spelltooltip<id>`, `$@spellaura<id>`, `$@spellname<id>`, `$@spellicon<id>`; the id bare or in angle brackets) or branches on a condition (`$?<cond>[A][B]`) ([ADR-043](../adr/043-included-text-icons-and-branch-variants.md), [ADR-064](../adr/064-aura-inclusions-list-tails-and-variant-keys.md); the style guide's **Included text and inline icons**, **Branches** and **Name-list tails** sections).
@@ -188,6 +190,7 @@ Read, in this order:
 - pipeline/batches/<batch>.jsonl          (the rows: {"ref", "kind", "en", "targets"}; quest rows also "items", the quest's objective item names; tooltip and quest title / objectives / description rows also "slots" (write $N1..$N<slots> for the values the game fills in, never the number) and, when present, "durations" (write $D1..$D<durations> for each duration, never a unit); quest_title, objective and area rows also "names", which stay in English letters; book rows are one page each, HTML pages keep every tag)
 
 Task: translate every row's "en" per the style guide and the glossary.
+A capitalised word in "en" that is no game name and sits where the player is addressed is a player's name a Collector send left in (the game glued it to other letters: "Take it from me, Elmargieama"). Write {name} there, never the word.
 Write pipeline/batches/<batch>.draft.jsonl: one JSON object per line, {"ref": "<the row's ref>", "ja": "<Japanese>"}.
 Every ref exactly once. Nothing else in the file. Do not print the translations back; reply only with the row count written.
 ```

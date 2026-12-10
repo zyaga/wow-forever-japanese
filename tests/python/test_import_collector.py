@@ -4,8 +4,8 @@ importers keeping collector lines."""
 from pathlib import Path
 
 from test_collector_dump import dump, entry, gossip
-
 from wfj.cmd.import_ import run
+from wfj.cmd.import_english import fills_name_slot
 from wfj.core.hashing import key
 from wfj.core.model import english_line, validate_line
 from wfj.core.normalize import normalize_v1
@@ -379,3 +379,26 @@ def test_a_later_dump_fills_what_an_earlier_one_did_not_know_and_another_npc_is_
     assert run(["english", "collector", _write(tmp_path, dump(entry("questnpc", 9, "description", "600:2:0")))]) == 0
     assert [(r["quest"], r["field"], r["creature"], r.get("sex")) for r in _quest_npcs(data)] == [
         (9, "description", 500, "female"), (9, "description", 600, "male")]
+
+
+def test_a_name_glued_to_the_name_slot_keeps_the_template(tmp_path: Path, monkeypatch, capsys):
+    """Quest 257's turn-in glues the player's name to "ama" ("$nama"). The Collector writes `$N` back only for
+    a whole word, so each send carries its sender's name; the intake keeps the template and counts it
+    unchanged, whatever the name and the spacing around a line break."""
+    data = _data_dir(tmp_path, monkeypatch)
+    english = Store(data, english=True)
+    template = "What? Success?$b$bTake it from me, $nama, you don't let it get to your head. Extinct. $B$BWell."
+    english.save("quest", [english_line(257, "completion", template, key(normalize_v1(template)), "vmangos@1")])
+    sent = "What? Success?$B$BTake it from me, Elmargieama, you don't let it get to your head. Extinct.$B$BWell."
+    other = "What? Success?$B$BTake it from me, Raama, you don't let it get to your head. Extinct.$B$BWell."
+    assert run(["english", "collector", _write(tmp_path, dump(entry("quest", 257, "completion", sent)))]) == 0
+    assert run(["english", "collector", _write(tmp_path, dump(entry("quest", 257, "completion", other)), "b.lua")]) == 0
+    (line,) = english.load("quest")
+    assert line["en"] == template and line["src"] == "vmangos@1"
+
+
+def test_fills_name_slot_needs_a_name_slot_and_the_same_words():
+    assert fills_name_slot("Hello, $N. Go.", "Hello, Thrall. Go.")
+    assert not fills_name_slot("Hello, $N. Go.", "Hello, Thrall. Stay.")
+    assert not fills_name_slot("Hello, friend. Go.", "Hello, friend. Go.")
+    assert not fills_name_slot("Hello, $N. Go.", "Hello, thrall. Go.")
