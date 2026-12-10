@@ -7,6 +7,7 @@
 {"id": "e223e014d4a6ab51", "field": "text", "en": "I can teach you the finer points of Ram Riding, provided you have enough gold to cover the lesson!", "hash": "e223e014d4a6ab51", "src": "vmangos@13b49dc"}
 {"id": "e224216677008c70", "field": "text", "en": "I should have taken the translucent pill.", "hash": "e224216677008c70", "src": "vmangos@13b49dc"}
 {"id": "e22587f076d8f42d", "field": "text", "en": "Dadanga!  Attack!", "hash": "e22587f076d8f42d", "src": "vmangos@13b49dc"}
+{"id": "e227cf87f2299d6e", "field": "text", "en": "Welcome to the Stranglethorn Fishing Extravaganza where each week we choose the finest fisherman to be the Master Angler!$B$BWhen the tournament is being held, schools of tastyfish will appear up and down the coast of Stranglethorn. While fishing, if your fishing bobber lands in a tastyfish school, then you will catch something from the school rather than the normal Stranglethorn fishing fare.", "hash": "e227cf87f2299d6e", "src": "collector@1.60.1.71139", "npcs": [15077]}
 {"id": "e229564f1ba180dd", "field": "text", "en": "Stupid box! Stupid, stupid box! OPEN! GRURK SAY YOU OPEN!", "hash": "e229564f1ba180dd", "src": "vmangos@13b49dc"}
 {"id": "e22ae8892164faeb", "field": "text", "en": "Eh? Ya have business with Nimboya?", "hash": "e22ae8892164faeb", "src": "collector@1.60.1.71037", "npcs": [2497]}
 {"id": "e241c2b3c011d615", "field": "text", "en": "Oh, quite succulent. Many thanks, Mrs. Chambers.", "hash": "e241c2b3c011d615", "src": "vmangos@13b49dc"}

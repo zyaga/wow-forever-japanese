@@ -26,6 +26,7 @@ WFJ.Data.add("english", {
   ["gossip:594dee2b726b9d12"] = { text = "all=5 backpack=17 climb=19 deliver=12 forsaken=10 give=26 holy=1 i=14 inside=18 land=11 leave=21 love=6 mouth=23 place=20 please=7 teeth=25 tell=13 this=9 us=8 your=16" },
   ["gossip:595352a77b064e3d"] = { text = "dragged=3 get=4" },
   ["gossip:59613702719d34e1"] = { text = "certainly=10 faster=11 go=7 journeys=6 learn=2 mount=4 preference=13 ride=1 running=9 stop=14 with=5 world=3" },
+  ["gossip:596822230767cbae"] = { text = "activate=2 panel=1" },
   ["gossip:596a1dd1b8319a67"] = { text = "claims=2 control=6 mill=1 minute=4 unchallenged=3" },
   ["gossip:596bb1a26dea2225"] = { text = "forest=5 growls=3 into=6 straightening=4" },
   ["gossip:597a1671045ed8ca"] = { text = "air=1 sniffs=2" },

@@ -14,6 +14,7 @@
 {"id": "1f638bba0ecbffc0", "field": "text", "en": "Stop giving me that look. I may not be an adventurer like you, but that doesn't mean I can't have a few muscles. All that stirring makes your arms strong.", "hash": "1f638bba0ecbffc0", "src": "vmangos@13b49dc"}
 {"id": "1f6774b05569de28", "field": "text", "en": "In position!", "hash": "1f6774b05569de28", "src": "vmangos@13b49dc"}
 {"id": "1f6908c8eb32224e", "field": "text", "en": "Over there! Can it be?", "hash": "1f6908c8eb32224e", "src": "vmangos@13b49dc"}
+{"id": "1f6eb40212d3fae7", "field": "text", "en": "That trainer can be found on the southeastern edge of town, near the High Order's dock.", "hash": "1f6eb40212d3fae7", "src": "collector@1.60.1.71309", "npcs": [253474]}
 {"id": "1f7271056e391c59", "field": "text", "en": "Greetings, $c.  Welcome to Cenarion Hold.  From here we will strike against the silithid where they're at their strongest.  I hope you've come to lend a hand.", "hash": "1f7271056e391c59", "src": "vmangos@13b49dc"}
 {"id": "1f7692eb8ab0a701", "field": "text", "en": "Jarad, you are up first for us.", "hash": "1f7692eb8ab0a701", "src": "vmangos@13b49dc"}
 {"id": "1f7c780a3ad66050", "field": "text", "en": "Hey, that's actually not so bad. Alrighty, then. How'd you like to run an errand for me?", "hash": "1f7c780a3ad66050", "src": "vmangos@13b49dc"}

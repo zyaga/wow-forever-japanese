@@ -23,6 +23,32 @@ def test_every_left_out_row_has_a_reason(root: Path):
     assert not unknown, f"reasons not described in the file's header: {unknown}"
 
 
+def test_a_curated_row_whose_english_ships_japanese_gives_its_real_reason(root: Path):
+    # "curated" is the reason a whole family was cut down by; a row whose English the addon already shows in
+    # Japanese elsewhere (a recipe group "Daggers" beside the item type "Daggers") is a word, not a name: it is
+    # listed in ui_keys.txt, or the row says why it is a name, a developer row or not shown.
+    _, rows = fr.read(root / "pipeline" / "family_rows.txt")
+    lumped = fr.curated_but_shipped(rows, root / "data")
+    assert not lumped, f"curated rows whose English ships Japanese under another key: list each or name why: {lumped}"
+
+
+def test_curated_but_shipped_names_a_curated_row_with_a_shipped_english_only(tmp_path: Path):
+    data = tmp_path / "data"
+    (data / "english" / "ui").mkdir(parents=True)
+    (data / "ui").mkdir()
+    daggers = fr.english_hash("Daggers")
+    (data / "english" / "ui" / "ui-a.jsonl").write_text(
+        f'{{"id": "ItemSubClassName:2:15", "field": "text", "en": "Daggers", "hash": "{daggers}"}}\n'
+        f'{{"id": "X", "field": "text", "en": "Staves", "hash": "{fr.english_hash("Staves")}"}}\n',
+        encoding="utf-8")
+    (data / "ui" / "ui-a.jsonl").write_text('{"id": "ItemSubClassName:2:15", "field": "text", "ja": "短剣"}\n',
+                                           encoding="utf-8")
+    rows = {"TradeSkillCategory:2482": ("curated", daggers, "Daggers"),
+            "TradeSkillCategory:2511": ("curated", fr.english_hash("Staves"), "Staves"),
+            "CustomizationChoice:1": ("name", daggers, "Daggers")}
+    assert fr.curated_but_shipped(rows, data) == ["TradeSkillCategory:2482"]
+
+
 def test_the_rows_are_taken_on_the_pinned_build(root: Path):
     pinned = forever_build(root)
     build, _ = fr.read(root / "pipeline" / "family_rows.txt")

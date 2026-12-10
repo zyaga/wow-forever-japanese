@@ -54,6 +54,7 @@ WFJ.Data.add("english", {
   ["gossip:43d26914a5849adf"] = { text = "double=4 time=1" },
   ["gossip:43d86777bfd306e1"] = { text = "ahead=4 fates=2 lie=5 our=1" },
   ["gossip:43db7a267f63bdd8"] = { text = "focus=6 if=5 our=1 spawn=4" },
+  ["gossip:43df306eba5239b2"] = { text = "care=1 thank=2" },
   ["gossip:43e049092393e40a"] = { text = "destroy=6 rise=1 servants=2 survivors=8 this=4 world=5" },
   ["gossip:43e8edf00728577b"] = { text = "egg=1 lays=2" },
   ["gossip:43f313a38df56747"] = { text = "defenses=1 failing=2 light=3 prevail=6 we=5" },

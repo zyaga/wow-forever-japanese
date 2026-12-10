@@ -11,6 +11,7 @@
 {"id": "c0221279c87311e6", "field": "text", "en": "By the way, thanks for watching my back.", "hash": "c0221279c87311e6", "src": "vmangos@13b49dc"}
 {"id": "c02faf632a8cf7b7", "field": "text", "en": "I am willing to try but I will require instruction.", "hash": "c02faf632a8cf7b7", "src": "vmangos@13b49dc"}
 {"id": "c0321f9b56e0a162", "field": "text", "en": "I'd like to train to ride a Galestrider.", "hash": "c0321f9b56e0a162", "src": "collector@1.60.1.70790", "npcs": [265756]}
+{"id": "c04638eede33a230", "field": "text", "en": "Ok! Chow time!", "hash": "c04638eede33a230", "src": "collector@1.60.1.71139"}
 {"id": "c055e1dda330d27d", "field": "text", "en": "Why don't we see just what you're capable of? If you complete the task I shall be happy to further your training! ", "hash": "c055e1dda330d27d", "src": "vmangos@13b49dc"}
 {"id": "c05ccf9b831fab75", "field": "text", "en": "Don't let the humans in the Bazaar fool ye $g lad : lass;, with the subway those gnomes built it's easier than ye might think to transport goods from Ironforge. If they try to tack on import fees just tell them yer gonna buy yer gear from me.", "hash": "c05ccf9b831fab75", "src": "vmangos@13b49dc"}
 {"id": "c064fe05df6d0302", "field": "text", "en": "Sweep the leg... Do you have a problem with that?", "hash": "c064fe05df6d0302", "src": "vmangos@13b49dc"}
@@ -18,6 +19,7 @@
 {"id": "c0679703d482a68a", "field": "text", "en": "Listen to the stories of an elder. $n. I have many to speak of...", "hash": "c0679703d482a68a", "src": "vmangos@13b49dc"}
 {"id": "c068094d09f9e091", "field": "text", "en": "It's hard to imagine that so much death and despair could be confined to such a small area; yet beyond the swamp is a land plagued by chaos and destruction.$B$BWatch your step, adventurer. The Blasted Lands are the final resting place to far greater beings than you.", "hash": "c068094d09f9e091", "src": "vmangos@13b49dc"}
 {"id": "c06f6b683854899b", "field": "text", "en": "The Silverwing Sentinels can use all the help they can get in their fight against the Warsong Outriders. $n, go to Stormwind Keep and speak with Elfarran if you wish to assist them.", "hash": "c06f6b683854899b", "src": "vmangos@13b49dc"}
+{"id": "c06fcdac0a597da0", "field": "text", "en": "Ok-hoga Ganrokh - Rugosh we mok Gimil", "hash": "c06fcdac0a597da0", "src": "collector@1.60.1.71139"}
 {"id": "c072ab6285231085", "field": "text", "en": "It will be done.", "hash": "c072ab6285231085", "src": "vmangos@13b49dc"}
 {"id": "c073a98356d5d920", "field": "text", "en": "My apologies, but you have already learned everything I know. The night elf Faldron could offer you further training, however. Look for him in the Craftsmen's Terrace of Darnassus.", "hash": "c073a98356d5d920", "src": "vmangos@13b49dc"}
 {"id": "c0770bb7cca1c43e", "field": "text", "en": "Which would explain why you're sitting in a jail cell at the bottom of a mountain, right, dwarf?", "hash": "c0770bb7cca1c43e", "src": "vmangos@13b49dc"}
@@ -46,6 +48,8 @@
 {"id": "c0d4299e60bbdef8", "field": "text", "en": "Hail $c. Didn't I see you recently at an exclusive gathering? You look familiar, but then again this city is a busy place.$B$BIf you attended that convention, then surely you were given a secret code. Tell me your code and I will give you a special prize in return.", "hash": "c0d4299e60bbdef8", "src": "vmangos@13b49dc"}
 {"id": "c0d858998362fda2", "field": "text", "en": "Teach me how to create and apply a Heavy Runecloth Bandage, Doctor.", "hash": "c0d858998362fda2", "src": "vmangos@13b49dc"}
 {"id": "c0d89e006589bdb4", "field": "text", "en": "We, the Zandalarian trolls, traveled here from distant islands, for we cannot ignore the threat that now faces our world.", "hash": "c0d89e006589bdb4", "src": "vmangos@13b49dc"}
+{"id": "c0d9f5a4846603b7", "field": "text", "en": "As good as any!", "hash": "c0d9f5a4846603b7", "src": "collector@1.60.1.71139"}
+{"id": "c0e169a6ee139775", "field": "text", "en": "My strength returns! Thank you, underwing. Seek me out when you can, we have much to discuss!", "hash": "c0e169a6ee139775", "src": "collector@1.60.1.71139"}
 {"id": "c0e26b50e8e5bda1", "field": "text", "en": "Greetings, soldier. Intelligence has reported that the Winterax trolls to the west have taken a master goblin engineer prisoner. Perhaps you should investigate?", "hash": "c0e26b50e8e5bda1", "src": "vmangos@13b49dc"}
 {"id": "c0e44c2848bbb57f", "field": "text", "en": "Have you seen the befouled water elementals in our lake, $n? It is a sorry sight, but I do not know where they are coming from.$B$BYour name has been mentioned in conversations past, perhaps you could help me with this problem.$B$BThe first thing we must learn is who is in control of these elementals.", "hash": "c0e44c2848bbb57f", "src": "vmangos@13b49dc"}
 {"id": "c0e6f0c234226241", "field": "text", "en": "Overlord Mok'Morokk boss. You do what I say.", "hash": "c0e6f0c234226241", "src": "vmangos@13b49dc"}

@@ -124,7 +124,7 @@ CLIENTS := classic-era forever
 classic-era_BUILD   := 1.15.9.69722
 classic-era_SRC     := wago
 classic-era_PRODUCT := wow_classic_era
-forever_BUILD       := 1.60.1.71139
+forever_BUILD       := 1.60.1.71346
 forever_SRC         := db2
 forever_PRODUCT     := wowf
 # Set only while the quest cache data/ holds is older than the tables: a quest cache needs the scan in game, the
@@ -413,6 +413,7 @@ window-test: ## the in-game window test's result (/wfjtest, then /reload) agains
 	@test -n "$(SAVED)" || { echo "usage: make window-test SAVED=<.../SavedVariables/WFJScan.lua>"; exit 2; }
 	@s="$(SAVED)"; case "$$s" in /*) ;; *) s="$(CURDIR)/$$s" ;; esac; \
 		ui=""; if [ -d "$(FOREVER_UI)" ]; then ui="--ui $(FOREVER_UI)"; fi; \
+		gs="$(call client_dir,forever)/GlobalStrings.csv"; if [ -f "$$gs" ]; then ui="$$ui --strings $$gs"; fi; \
 		cd pipeline && $(PY) -m wfj.dev.client_surface texts --saved "$$s" --baseline ui_window_baseline.txt $$ui
 
 forever-titles: ## list every SetTitle( call site in the camelot load sets (the input of pipeline/forever_titles.txt): [FOREVER_UI=<Interface/AddOns>]
@@ -431,10 +432,10 @@ import-collector: ## add one collector dump to data/english/ (replaces stand-in 
 
 # A machine draft (ADR-014): DRAFT=<file.jsonl> TYPE=<type> NAME=<draft name> MODEL=<model id> [CRITIC=<id>] DATE=<YYYY-MM-DD>
 # [REVERIFY=1] (ui, quest, objective, item, spell): every named line records the current English, so a stale line is judged fresh.
-import-draft: ## merge machine-drafted text into data/ as `machine` variants (never edits hand-written text), then check and remake the voice of changed lines
+import-draft: ## merge machine-drafted text into data/ as `machine` variants (never edits hand-written text), then check, tooltip words, names and the voice files owed (no audio)
 	@test -n "$(DRAFT)" -a -n "$(TYPE)" -a -n "$(NAME)" -a -n "$(MODEL)" -a -n "$(DATE)" || { echo "usage: make import-draft DRAFT=<file> TYPE=<type> NAME=<name> MODEL=<id> [CRITIC=<id>] DATE=<YYYY-MM-DD> [REVERIFY=1]"; exit 2; }
 	cd pipeline && $(PY) -m wfj import draft $(TYPE) $(abspath $(DRAFT)) --model $(MODEL) $(if $(CRITIC),--critic $(CRITIC)) --date $(DATE) --name $(NAME) $(if $(REVERIFY),--reverify)
-	$(MAKE) -s check tooltip-words names voice-generate
+	$(MAKE) -s check tooltip-words names voice-owed
 
 check: ## assign statuses to every data/ line (pure rules); --report prints the yield
 	cd pipeline && $(PY) -m wfj check --report
@@ -454,10 +455,10 @@ report-intake: ## a player's fix report (GitHub issue ISSUE=N, or a saved body R
 	@test -n "$(ISSUE)" || { echo "usage: make report-intake ISSUE=<n> [REPORT=<saved issue body>] [CREDIT=<name>] [FORCE=1]"; exit 2; }
 	cd pipeline && $(PY) -m wfj report intake $(if $(REPORT),--file $(abspath $(REPORT)) --number $(ISSUE),--issue $(ISSUE)) $(if $(CREDIT),--credit "$(CREDIT)") $(if $(FORCE),--force)
 
-report-apply: ## batches/reports/issue-N/decisions.jsonl → data/ + readings + ATTRIBUTION.md + reply.md, then check / generate / voice / validate / coverage
+report-apply: ## batches/reports/issue-N/decisions.jsonl → data/ + readings + ATTRIBUTION.md + reply.md, then check / generate / voice-owed / validate / coverage
 	@test -n "$(ISSUE)" -a -n "$(MODEL)" || { echo "usage: make report-apply ISSUE=<n> MODEL=<id> [DATE=YYYY-MM-DD]"; exit 2; }
 	cd pipeline && $(PY) -m wfj report apply --issue $(ISSUE) --model $(MODEL) $(if $(DATE),--date $(DATE))
-	$(MAKE) -s check tooltip-words names generate voice-generate validate coverage
+	$(MAKE) -s check tooltip-words names generate voice-owed validate coverage
 
 # Voice over (ADR-061; runbook docs/operations/voice.md). Generation needs the local AivisSpeech Engine unpacked in
 # build/aivis/ (started and stopped by voice generate) and `lame`; the audio and the pack are build output under build/, never committed.
@@ -562,6 +563,11 @@ voice-sets-apply: ## the picks saved on the listening page → pipeline/voice.to
 # Where each remote run's uncompressed WAVs are kept (set in local.mk; empty: not archived).
 VOICE_WAV_ARCHIVE ?=
 # The timing step (ADR-090): both speech models over every voice file not timed yet; ALIGN_DEVICE=cpu keeps the GPU free.
+# No run on Modal's paid cards starts without an explicit go: only `VOICE_GO=1` on the command line sets the
+# variable the Modal scripts ask for (pipeline/wfj/io/modal_go.py); anything else clears it, a VOICE_GO or
+# WFJ_MODAL_GO left in the shell included, so an old go never pays for a later run.
+override WFJ_MODAL_GO := $(if $(and $(filter command line,$(origin VOICE_GO)),$(filter 1,$(VOICE_GO))),1,)
+export WFJ_MODAL_GO
 VOICE_TIME_ARGS = --store "$(VOICE_STORE)" $(if $(VOICE_WAV_ARCHIVE),--archive "$(VOICE_WAV_ARCHIVE)")
 
 voice-time: ## when each voice line's sentences and words are spoken, and where to cut it: every file not timed yet (resumes; LIMIT=n for a trial; MODAL=1 on Modal's cards, MAX_DOLLARS=d)

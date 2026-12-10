@@ -7,6 +7,7 @@ WFJ.Data.add("english", {
   ["gossip:491bd43b002a6e73"] = { text = "finish=28 he=8 him=25 i=14 just=20 me=3 outside=21 see=24 send=5 son=23 surely=1 teach=15 training=27 understanding=17 what=16 with=26 yet=13 you=2" },
   ["gossip:491e13730759a957"] = { text = "bound=12 find=17 little=3 rim=13 see=11 shop=4 shops=4 sort=8 stick=15 strange=9 sure=16 through=6 tucked=1 way=7" },
   ["gossip:49212b505322a208"] = { text = "demons=1 fear=2" },
+  ["gossip:4928132535233e0e"] = { text = "coming=4 here=3 idea=6 probably=5 retrospect=1" },
   ["gossip:492a3b94c57c26a1"] = { text = "aid=7 deal=3 my=5 research=6 work=2" },
   ["gossip:4938875a67b733da"] = { text = "owned=1" },
   ["gossip:493f07ec33ac4a6d"] = { text = "battle=5 cowardly=2 flees=6 notes=4 tactics=3 your=1" },
@@ -27,6 +28,7 @@ WFJ.Data.add("english", {
   ["gossip:497f560353808768"] = { text = "battle=29 before=38 call=19 death=33 die=12 dream=2 dreams=2 each=34 enemies=35 fall=39 glorious=41 i=1 me=37 my=15 nightmares=18 not=25 oh=4 own=32 some=20 such=16 thick=30 times=13 ways=11 would=22 yes=5" },
   ["gossip:497fc36e3df7a504"] = { text = "armor=24 around=15 bank=12 box=20 day=11 gathered=17 know=3 magic=6 mailbox=5 mailboxes=5 must=9 next=13 people=16 portals=7 pulling=25 shields=22 small=19 something=8 swords=21 that=18 those=4 various=23 why=10" },
   ["gossip:499b5330403da3ef"] = { text = "aim=10 blasted=3 bullseye=1 dwarf=4 gun=7 know=6 only=11 that=2 thing=9 wrong=8" },
+  ["gossip:49a199adb26fa3d7"] = { text = "indexing=1" },
   ["gossip:49abe2c645224d52"] = { text = "adventurer=13 create=11 enchanted=6 final=2 imbued=8 sanctum=3 scarlet=9 they=5 uniforms=10 zealots=1" },
   ["gossip:49ad68a926009f2f"] = { text = "laugh=2 loose=3 sinister=1" },
   ["gossip:49af4aa89722ad27"] = { text = "believe=12 can=46 clearly=22 communication=10 elemental=47 fragments=42 hear=36 hushed=39 i=8 key=11 left=25 many=3 melody=41 our=28 planes=48 point=1 power=29 quiet=27 rang=23 salvation=54 see=49 simple=9 so=21 something=35 songs=18 spirits=13 still=14 strength=52 they=24 those=37 tone=40 us=19 weakened=30 when=16 wind=17" },
@@ -49,5 +51,6 @@ WFJ.Data.add("english", {
   ["gossip:49f571bee726d514"] = { text = "going=1 need=2" },
   ["gossip:49f646642d40903e"] = { text = "death=3 future=1 holds=5 much=2 past=6 uncertainty=4 unlike=7" },
   ["gossip:49f66c6d1cecc229"] = { text = "now=3 payed=2 price=1 secrets=5 teach=6 your=4" },
+  ["gossip:49f8afb56967eaf9"] = { text = "contestant=4 debut=6 gentlemen=1 make=7 new=3 ring=5" },
   ["gossip:49f9248ee79d3593"] = { text = "almost=16 any=17 appear=18 around=11 beasts=3 concentration=14 crawler=22 dungeon=21 encampment=15 filthy=2 good=13 hearty=20 hunting=7 likely=19 lot=23 most=10 outdoors=6 place=4 prefer=9 those=1 variety=25" },
 })

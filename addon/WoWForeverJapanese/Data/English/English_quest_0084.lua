@@ -80,6 +80,7 @@ WFJ.Data.add("english", {
   ["quest:84338"] = { objectives = "plans=1 receive=2 turn=3", description = "acknowledges=33 all=41 also=12 any=26 attempting=21 build=14 come=25 contract=35 create=17 declares=11 delivering=2 eat=20 facsimile=7 fault=30 find=16 forge=15 genuine=4 harm=27 hereby=10 herein=39 ingot=3 or=19 responsibility=28 result=22 sell=18 signing=36 terms=42 thereof=6 this=34 undersigned=1 you=38" },
   ["quest:84377"] = { title = "end=1", description = "dead=5 deed=1 done=2 feet=4 head=7 his=6 present=10 take=8" },
   ["quest:84394"] = { title = "greater=2" },
+  ["quest:84396"] = { progress = "add=3 brought=5 collection=2 our=1 something=4", completion = "benefit=9 bring=17 discover=13 efforts=3 expands=7 knowledge=6 library=8 magical=10 me=15 more=12 our=5 please=14 thank=1 works=11 your=2" },
   ["quest:84414"] = { objectives = "moves=2 world=1", description = "get=9 hear=6 mind=1 voice=5" },
   ["quest:84495"] = { objectives = "bring=5 need=7 turn=6", description = "all=32 beard=1 collect=31 deal=34 exact=26 find=5 gesture=14 give=19 how=24 i=43 importantly=6 list=38 make=23 narrow=28 naturally=11 noble=13 own=21 part=8 parts=8 recipe=27 set=22 such=12 teach=25 them=4 those=18 will=9 willing=9 you=20" },
   ["quest:84550"] = { objectives = "book=1 owners=3 return=4 rightful=2", description = "carries=3 mark=2 tome=1" },

@@ -28,6 +28,8 @@ local UI = {
   PROFESSIONS_REAGENT_CONTAINER_ENCHANT_LABEL = { "Optional Target:", "任意の対象:" },
   PROFESSIONS_CRAFTING_FINISHING_HEADER = { "Finishing Reagents:", "仕上げ材料:" },
   PROFESSIONS_FIRST_CRAFT = { "First Craft", "初回製作" },
+  BATTLE_PET_FAVORITE = { "Set Favorite", "お気に入りに設定" },
+  BATTLE_PET_UNFAVORITE = { "Remove Favorite", "お気に入りを解除" },
   TRADESKILL_NEXT_RANK_HEADER = { "Next Rank", "次のランク" },
   TRADESKILL_UNLEARNED_RECIPE_HEADER = { "Recipe Unlearned", "未習得のレシピ" },
   COOLDOWN_EXPIRES_AT_MIDNIGHT = { "Cooldown resets daily", "クールダウンは毎日リセットされます" },
@@ -116,6 +118,7 @@ local function loadProfessions()
   form.OptionalReagents = { Label = fs(en("PROFESSIONS_OPTIONAL_REAGENT_CONTAINER_LABEL")) }
   form.FinishingReagents = { Label = fs(en("PROFESSIONS_CRAFTING_FINISHING_HEADER")) }
   form.FirstCraftBonus = { Text = fs(en("PROFESSIONS_FIRST_CRAFT")) }
+  form.FavoriteButton = CreateFrame("Button", nil, form)
   form.RecipeSourceButton = { Text = fs("Recipe Unlearned") }
   form.OutputText, form.OutputSubText, form.Description = fs(""), fs(""), fs("")
   form.RecraftingOutputText, form.Cooldown = fs(""), fs("")
@@ -492,6 +495,22 @@ describe("the crafting page on the Forever client: list rows, enchant slot, help
     assert.are.equal("このレシピを初めて製作すると、新しいことを覚えます。", hover(form().FirstCraftBonus, text))
     assert.are.equal("このレシピには特別な道具が必要です。", hover(form(), _G.PROFESSIONS_REQUIREMENT_TOOL))
     assert.are.equal(text, hover(form(), text)) -- the form's `only` is the two requirement lines
+  end)
+
+  it("the favorite button's tooltip renders on the window's form and on the chat link's form", function()
+    local inspect
+    setup(true, function()
+      inspect = { SchematicForm = { FavoriteButton = CreateFrame("Button"), FirstCraftBonus = CreateFrame("Frame"),
+        Init = function() end } }
+      _G.InspectRecipeFrame = inspect
+    end)
+    for _, f in ipairs({ form(), inspect.SchematicForm }) do
+      assert.are.equal("お気に入りに設定", hover(f.FavoriteButton, _G.BATTLE_PET_FAVORITE))
+      assert.are.equal("お気に入りを解除", hover(f.FavoriteButton, _G.BATTLE_PET_UNFAVORITE))
+    end
+    local text = _G.PROFESSIONS_FIRST_CRAFT_DESCRIPTION
+    assert.are.equal("このレシピを初めて製作すると、新しいことを覚えます。", hover(inspect.SchematicForm.FirstCraftBonus, text))
+    _G.InspectRecipeFrame = nil
   end)
 
   it("a moved list, a missing ScrollUtil or rows of the wrong shape degrade to English with no error", function()

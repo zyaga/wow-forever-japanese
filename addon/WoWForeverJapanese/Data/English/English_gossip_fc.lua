@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:fc0512bc6654c09f"] = { text = "calls=2 master=1" },
+  ["gossip:fc06730197224bcb"] = { text = "forgive=2 you=1" },
   ["gossip:fc094251053c2cff"] = { text = "it=2 knowledge=1 those=6 tool=8 use=3 weapon=10 will=4 with=5" },
   ["gossip:fc0a633df460d182"] = { text = "come=9 gonna=3 guild=1 it's=11 luck=5 make=2 right=10 talk=8 then=4" },
   ["gossip:fc0b9e03154e3f94"] = { text = "horrors=7 me=2 night=5 speak=3 stars=1 waiting=6 whisper=8" },

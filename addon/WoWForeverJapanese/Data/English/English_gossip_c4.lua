@@ -28,6 +28,7 @@ WFJ.Data.add("english", {
   ["gossip:c494d60540081065"] = { text = "doomed=2 you=1" },
   ["gossip:c4999d7cecfce3f4"] = { text = "bandages=6 close=2 concentrating=10 falling=7 good=22 he=13 hope=25 keeping=8 little=14 look=5 looks=5 moment=12 seems=11 sorry=20 startled=15 time=23 understand=24 you=1" },
   ["gossip:c49b6a1b06928f02"] = { text = "fool=2 meaning=6 now=4 pain=5 pathetic=1 teach=7" },
+  ["gossip:c4a2742e506e76d9"] = { text = "against=2 druid=3 glowing=7 hands=6 his=5 lashes=4 magic=1 snatching=9 staff=8" },
   ["gossip:c4b4329f9662464b"] = { text = "abandoning=8 actions=16 alone=42 associate=32 brother=34 brought=26 clearly=28 come=15 free=43 from=17 garnered=18 he=37 here=5 i=4 itself=38 know=1 me=23 mortal=2 my=31 nightmare=40 number=6 pretenses=7 purpose=21 recommend=12 rest=36 same=10 this=29 trapped=41 what=19 within=39 you=9" },
   ["gossip:c4b7ead0a4fe73e1"] = { text = "return=3 shortly=2 understood=1" },
   ["gossip:c4c134bf40860194"] = { text = "transport=2" },

@@ -1,0 +1,5 @@
+{"id": 1335243, "field": "name", "en": "(DNT) Onyxia Enrage Timer", "hash": "76ca89e3d4e8ad08", "src": "db2@1.60.1.71346"}
+{"id": 1335330, "field": "name", "en": "Fireball", "hash": "c16308c21a375f45", "src": "db2@1.60.1.71346"}
+{"id": 1335330, "field": "description", "en": "Inflicts $s1 Fire damage to all enemies in a selected area.", "hash": "ee6c0689890eac39", "src": "db2@1.60.1.71346"}
+{"id": 1335338, "field": "name", "en": "Breath", "hash": "b6d8efc4950e0225", "src": "db2@1.60.1.71346"}
+{"id": 1335423, "field": "name", "en": "(DNT) Wild King Portal Cosmetic Aura", "hash": "5449bf72d17e19e6", "src": "db2@1.60.1.71346"}

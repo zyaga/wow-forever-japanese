@@ -1713,6 +1713,12 @@ def test_every_row_of_every_tooltip_is_read_and_any_english_fails_the_run():
 # A stand-in client for the hover read: frames with enter and leave scripts that build GameTooltip line by line,
 # the way a list row's script does, and a log of what ran. Each test adds its own window and drives the read.
 HOVER_STUBS = r"""
+-- every field of these frames is the client's own unless a scenario says another addon wrote it
+theirs = {}
+function issecurevariable(t, key)
+  if theirs[t] then return false, theirs[t] end
+  return true, nil
+end
 local log, frames = {}, {}
 local combat = false
 function InCombatLockdown() return combat end
@@ -1807,6 +1813,7 @@ def _hover_piece() -> str:
         return sweep[sweep.index(start):sweep.index(end)]
 
     return (cut("local function hasJapanese", "local function boxed")
+            + cut("function WFJScanOthersFrame", "local function readScreen()")
             + cut("local function unaddressed", "-- The action word a name holds")
             + cut("local function under", "-- A button as its place in the window")
             + cut("-- How a tooltip's rows are judged", "local TAB_TICKS"))
@@ -1998,6 +2005,57 @@ print("part after " .. saved.test.part)
 """)
     assert lines == ["client runs OnEnter", "enter Window.Row true hover", "client runs OnLeave",
                      "leave Window.Row true", "part after live"]
+
+
+def test_the_hand_read_keeps_an_english_line_only_if_it_is_still_english_a_frame_later(tmp_path):
+    """A list row laid out in the frame its page first shows has no place yet, and the addon writes its Japanese a
+    frame later: the read that lands in that frame sees the English. The hand read keeps a line English on a read
+    only when it is still English on the next frame; one that turned Japanese goes in `passing`."""
+    lua = client_surface.TEXT_LUA.replace("%%", "%")
+    step = lua[lua.index("local characterReader = CreateFrame"):lua.index("-- Two chat lines before the done line")]
+    script = tmp_path / "hand.lua"
+    script.write_text(r"""
+local CHARACTER_WAIT, CHARACTER_READ, CHARACTER_ASK = 30, 0.5, 6
+local db = { live = {} }
+local function probeDb() return db end
+local function namesOn() return false end
+local function hoverStep() end
+local function hoverBegin() end
+function print() end
+UIErrorsFrame = { AddMessage = function() end }
+CharacterFrame = {}
+local onUpdate
+function CreateFrame()
+  return { SetScript = function(_, which, fn) if which == "OnUpdate" then onUpdate = fn end end,
+    RegisterEvent = function() end, UnregisterEvent = function() end }
+end
+-- what each read finds: the first read lands in the frame the page shows, the next a frame later
+local screens = {
+  { english = { ["Rep.Row1.Bar.Text"] = "Friendly", ["Holder.Reset"] = "Reset" }, japanese = 3, boxes = {},
+    theirs = {}, chains = { ["Holder.Reset"] = "a" } },
+  { english = { ["Holder.Reset"] = "Reset" }, japanese = 4, boxes = {}, theirs = {}, chains = { ["Holder.Reset"] = "a" } },
+}
+local reads = 0
+local function readScreen()
+  reads = reads + 1
+  return screens[math.min(reads, #screens)]
+end
+""" + step + r"""
+local open, finished = true, false
+playerRead("character", function() return open end, "open it", function() finished = true end)
+onUpdate(nil, 0)    -- the window shows: the first read
+onUpdate(nil, 0.01) -- a frame later
+open = false
+onUpdate(nil, 0.01)
+local r = db.live.character
+for name, text in pairs(r.english) do io.write("english ", name, " ", text, "\n") end
+for name, text in pairs(r.passing) do io.write("passing ", name, " ", text, "\n") end
+io.write("chain ", tostring(r.chains["Holder.Reset"]), " finished ", tostring(finished), "\n")
+""", encoding="utf-8")
+    out = subprocess.run([_lua(), str(script)], check=False, capture_output=True, text=True, timeout=60)
+    assert out.returncode == 0, out.stderr
+    assert sorted(out.stdout.splitlines()) == ["chain a finished true", "english Holder.Reset Reset",
+                                               "passing Rep.Row1.Bar.Text Friendly"]
 
 
 def test_the_sweep_hovers_each_page_before_the_next_click_and_the_hand_read_hovers_its_windows():
@@ -2301,3 +2359,25 @@ def test_the_open_step_fails_when_it_did_not_finish_or_a_window_it_opened_was_no
         "open step not finished: the button was not clicked"]
     assert len(client_surface.open_problems(dict(opened, windows=[]), watch)) == 1
     assert len(client_surface.open_problems(None, watch)) == 1
+
+
+def test_the_chat_windows_fade_clock_is_no_send_path_fault():
+    # written in the name of whatever added the last message, read only by the window's own fade update
+    record = {"checked": 3, "tainted": [("ChatFrame1.oldestFadingLineTimestamp", "WoWForeverJapanese"),
+                                        ("ChatFrame1EditBox.text", "WFJScan")],
+              "after_insert": [], "after_open": []}
+    assert client_surface.send_problems(record) == ["chat send path value tainted by WFJScan: ChatFrame1EditBox.text"]
+
+
+def test_a_spell_splicing_in_a_spell_left_english_on_its_own_is_no_separate_fault():
+    still = INCLUDED.replace('"Japanese, the client\'s line holds 2 numbers"',
+                             '"English, the client\'s line holds 2 numbers"')
+    # the spliced-in spell's own tooltip was left English: its live English is not the English its Japanese was
+    # made from ("Shadow damage" on the client, "Nature damage" in the tables)
+    left = still.replace('  } },\n},\n}', '  },\n  ["left"] = { ["24932"] = { ["why"] = "Nature", ["rows"] = 4 } } },\n},\n}')
+    assert left != still
+    assert client_surface.included_problems(left) == []
+    lines = client_surface.included_lines(left)
+    assert ("INCL    splices in 24932: left English on its own (Nature), which keeps this line English too"
+            in lines)
+    assert client_surface.included_problems(still) != []

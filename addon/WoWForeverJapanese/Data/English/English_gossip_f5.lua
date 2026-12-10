@@ -13,6 +13,7 @@ WFJ.Data.add("english", {
   ["gossip:f5367e4b7b73da17"] = { text = "deep=1" },
   ["gossip:f53a0a0f496a10f2"] = { text = "city=6 fellow=4 free=14 friend=3 greetings=2 leisure=13 offer=9 passage=8 portal=12 quick=7 utilize=15 wind's=1" },
   ["gossip:f53dea4e0237027e"] = { text = "becomes=13 concentrated=6 essence=7 form=4 i=11 incantation=9 it=5 power=2 powers=2 reflect=19 supernatural=1 transform=12 unfocused=3 use=15 using=10 you=14 yourself=18" },
+  ["gossip:f54587a7c9ae9a73"] = { text = "right=1" },
   ["gossip:f55c5d42b7a92173"] = { text = "daddy=1" },
   ["gossip:f561c1fd220de8b4"] = { text = "appearances=19 catastrophe=16 city=10 council=15 decreed=23 delusions=26 disruption=6 enter=1 guards=3 if=2 important=22 keeping=20 let=11 met=4 orders=13 outsiders=9 preventing=17 rampant=7 such=25 suffer=27 this=5 while=8" },
   ["gossip:f5628678fffdcb4f"] = { text = "about=4 assistance=9 collecting=30 commander=40 create=25 deal=8 effort=3 gathering=32 goods=29 hail=1 help=35 helping=35 impending=16 masters=15 materiel=24 need=10 our=39 prepare=18 tasks=33 their=14 these=31 trust=6 united=20 vast=27 war=2 we=7 your=34" },

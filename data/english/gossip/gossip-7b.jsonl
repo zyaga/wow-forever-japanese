@@ -11,6 +11,7 @@
 {"id": "7b3746a6fa1054a0", "field": "text", "en": "Ok, here I go!", "hash": "7b3746a6fa1054a0", "src": "vmangos@13b49dc"}
 {"id": "7b37489608f5c27a", "field": "text", "en": "Make it quick, $C. Observing and guiding the growth of Teldrassil leaves me with little time to waste to idle banter.", "hash": "7b37489608f5c27a", "src": "collector@1.60.1.70790", "npcs": [3516]}
 {"id": "7b37b76d848b7700", "field": "text", "en": "Am I busy? What's that supposed to mean? Do you think I just stand here all day, twiddling my thumbs? If you're here to buy something, talk to Handor.", "hash": "7b37b76d848b7700", "src": "vmangos@13b49dc"}
+{"id": "7b3956b6b1d6c110", "field": "text", "en": "An aging, finely detailed leather scabbard rests on the stone.", "hash": "7b3956b6b1d6c110", "src": "collector@1.60.1.71139"}
 {"id": "7b3ea0b1ce0be3e9", "field": "text", "en": "So what has led you to Naxxramas?", "hash": "7b3ea0b1ce0be3e9", "src": "vmangos@13b49dc"}
 {"id": "7b4b7418fe6a8683", "field": "text", "en": "Haha! Perfect!", "hash": "7b4b7418fe6a8683", "src": "vmangos@13b49dc"}
 {"id": "7b4c0c7cdecf3b44", "field": "text", "en": "The Argent Dawn salutes you, $c.  I am Hasana - one of but a few authorized equipment and materiel quartermasters for the Dawn.$B$BAs you fight evil under our commission - all the while earning our respect and trust - you'll earn valor tokens from Officer Garush.  Tokens serve two purposes: use them to gain increased standing within our ranks, or use them as tender in acquiring special items.$B$BAs you improve your standing with the Dawn, you'll discover that more items will be made available to you.", "hash": "7b4c0c7cdecf3b44", "src": "vmangos@13b49dc"}
@@ -33,6 +34,7 @@
 {"id": "7b8b2b3c0fe42039", "field": "text", "en": "Make this inn my home.", "hash": "7b8b2b3c0fe42039", "src": "vmangos@13b49dc"}
 {"id": "7b8d8beda8e60f80", "field": "text", "en": "Look for Innkeeper Pala in the building just south of the Thunder Bluff Bank on the lower rise.", "hash": "7b8d8beda8e60f80", "src": "vmangos@13b49dc"}
 {"id": "7b8efbf16bf26d70", "field": "text", "en": "Elder Primestone has spent many years in the Crystal Vale in Silithus.", "hash": "7b8efbf16bf26d70", "src": "vmangos@13b49dc"}
+{"id": "7b959da84b136192", "field": "text", "en": "(Fight Illari)", "hash": "7b959da84b136192", "src": "collector@1.60.1.71139", "npcs": [215655]}
 {"id": "7b9e35f83fde79b8", "field": "text", "en": "Warning! Warning! Intruder alert! Intruder alert!", "hash": "7b9e35f83fde79b8", "src": "vmangos@13b49dc"}
 {"id": "7ba42398c3cc7e9f", "field": "text", "en": "Heeellp meee... ri... ribss... bro... broken.", "hash": "7ba42398c3cc7e9f", "src": "vmangos@13b49dc"}
 {"id": "7ba8478828b74ca7", "field": "text", "en": "Bless you, mortals, for this release...Hakkar controls me no longer!", "hash": "7ba8478828b74ca7", "src": "vmangos@13b49dc"}

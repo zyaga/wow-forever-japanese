@@ -1,4 +1,4 @@
-{"id": "0303e0179ca9211b", "field": "text", "en": "Crafting a battle-ready blade is the key to victory. I won't rest until I've mastered my craft.", "hash": "0303e0179ca9211b", "src": "collector@1.60.1.71037"}
+{"id": "0303e0179ca9211b", "field": "text", "en": "Crafting a battle-ready blade is the key to victory. I won't rest until I've mastered my craft.", "hash": "0303e0179ca9211b", "src": "collector@1.60.1.71037", "npcs": [256658]}
 {"id": "0307eea487624bfd", "field": "text", "en": "Would you like a flight to Thunder Bluff, courtesy of the Cenarion Circle?", "hash": "0307eea487624bfd", "src": "vmangos@13b49dc"}
 {"id": "0310089941202749", "field": "text", "en": "Another entrepreneur, eh? Well, the Auction House can be found in the Trade District.  Not far from the bank.", "hash": "0310089941202749", "src": "vmangos@13b49dc"}
 {"id": "031845e9b2cfdbc7", "field": "text", "en": "What can these old bones do for you, $C? Perhaps you would like to hear of a troll legend?", "hash": "031845e9b2cfdbc7", "src": "collector@1.60.1.71037", "npcs": [2519]}

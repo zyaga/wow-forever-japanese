@@ -21,6 +21,7 @@ WFJ.Data.add("english", {
   ["gossip:5067b283d56d6030"] = { text = "citizen=2 welcome=1" },
   ["gossip:506d41844d8c249e"] = { text = "armed=1 combat=3 come=6 seeking=5 training=4" },
   ["gossip:506f1064a78c71b9"] = { text = "know=2 why=1" },
+  ["gossip:506f9ed9260409ac"] = { text = "balancing=5 books=4 construction=2 impossible=7 never=10 open=11 rate=9 this=8" },
   ["gossip:507c889f221aa5ef"] = { text = "assistance=3 piece=1 recovering=2" },
   ["gossip:5084e1037f7e4dcc"] = { text = "because=48 business=16 but=25 charming=28 digits=43 female=20 hands=42 here=2 him=27 his=18 honor=4 i=1 longer=33 lucky=38 me=32 offers=12 pride=10 pursue=35 real=15 rejected=13 short=46 still=14 stop=29 though=31 warriors=21 women=19" },
   ["gossip:50893d2b328d942b"] = { text = "hear=2 obey=3 us=1" },

@@ -516,7 +516,6 @@ WFJ.Data.add("gloss", {
   [100513] = "獲物\tえもの\thaul (catch)",
   [100514] = "獲物\tえもの\thauls (catch)",
   [100515] = "獲物\tえもの\thunt (prey)",
-  [100516] = "獲物\tえもの\tkill",
   [100517] = "獲物\tえもの\tkill (prey)",
   [100518] = "獲物\tえもの\tkills (prey)",
   [100519] = "獲物\tえもの\tmorsels (prey)",

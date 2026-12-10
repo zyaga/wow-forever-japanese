@@ -32,6 +32,7 @@
 {"id": "c58faf96d93d0b13", "field": "text", "en": "Well met, $n. It is good to see that $cs like yourself are taking an active part in protecting the groves.", "hash": "c58faf96d93d0b13", "src": "vmangos@13b49dc"}
 {"id": "c59a8937df8f9c49", "field": "text", "en": "What staff?", "hash": "c59a8937df8f9c49", "src": "vmangos@13b49dc"}
 {"id": "c59c349346d5f580", "field": "text", "en": "Thank you. The Light be with you both.", "hash": "c59c349346d5f580", "src": "vmangos@13b49dc"}
+{"id": "c59e7ecee221885f", "field": "text", "en": "The town medic can be found inside the tower on the northeast edge of town.", "hash": "c59e7ecee221885f", "src": "collector@1.60.1.71309", "npcs": [252477]}
 {"id": "c5a2345b3c6de6af", "field": "text", "en": "Uh huh.  Unholies in War Quarter standing around main building on outer ring of city.", "hash": "c5a2345b3c6de6af", "src": "vmangos@13b49dc"}
 {"id": "c5a3a864057a792e", "field": "text", "en": "You need to be exalted with the Forsaken of the Undercity before I will teach you a riding skill, $c.", "hash": "c5a3a864057a792e", "src": "vmangos@13b49dc"}
 {"id": "c5a3c1e66ae64f1d", "field": "text", "en": "NO! What have they done to you!?", "hash": "c5a3c1e66ae64f1d", "src": "vmangos@13b49dc"}

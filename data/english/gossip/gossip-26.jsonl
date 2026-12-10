@@ -41,6 +41,7 @@
 {"id": "26ba31492039da7e", "field": "text", "en": "Watcher, inform Althea that a dire threat is marshalling against our town.  We must prepare!", "hash": "26ba31492039da7e", "src": "vmangos@13b49dc"}
 {"id": "26bda30ddc190222", "field": "text", "en": "Okay, let's get out of here quick quick! Try and keep up. I'm going to make a break for it.", "hash": "26bda30ddc190222", "src": "vmangos@13b49dc"}
 {"id": "26bde686b21b60c3", "field": "text", "en": "Your Horde is nothing to the Kolkar!", "hash": "26bde686b21b60c3", "src": "vmangos@13b49dc"}
+{"id": "26cc78919c54f5d0", "field": "text", "en": "Show me the prizes!", "hash": "26cc78919c54f5d0", "src": "collector@1.60.1.71139", "npcs": [15078]}
 {"id": "26cd2f8854be0afb", "field": "text", "en": "I'll follow you back to the camp. If you speak with my assistant, Hornizz, he'll have your payment.", "hash": "26cd2f8854be0afb", "src": "vmangos@13b49dc"}
 {"id": "26ce8e1581f800f5", "field": "text", "en": "Regret. It is all I have now. One bad decision resulting in several horrible outcomes. If only I had waited for those orders. Maybe they would have detailed the horrors that awaited us in those cursed lands! Maybe they were to redirect us to another detail? Ultimately, it was my fault. All of it was my fault.", "hash": "26ce8e1581f800f5", "src": "vmangos@13b49dc"}
 {"id": "26d197178c22ada1", "field": "text", "en": "Do not stand in our way, Windshaper!", "hash": "26d197178c22ada1", "src": "collector@1.60.1.70790"}

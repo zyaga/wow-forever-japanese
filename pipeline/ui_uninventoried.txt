@@ -155,3 +155,26 @@ HELP_TEXT_LINE16  # a line of the /help text the C client writes into chat itsel
 WHO_LIST_FORMAT  # a /who result line the C client writes into chat itself; found by the English Collector, no scanned file names it
 WHO_LIST_GUILD_FORMAT  # the /who result line of a player in a guild, the same chat line as WHO_LIST_FORMAT; no scanned file names it
 WHO_NUM_RESULTS  # the /who total the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE1  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE2  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE3  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE4  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE5  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE6  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE7  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE8  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE9  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE11  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE12  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE13  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE14  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE16  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+CHAT_HELP_TEXT_LINE17  # a line of the /chathelp text the C client writes into chat itself; found by the English Collector, no scanned file names it
+BATTLE_PET_NEW_PET  # a pet added to the pet journal, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+DUEL_COUNTDOWN  # the duel countdown, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+GAMEPAD_CONNECTED  # a game controller connected, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+GAMEPAD_DISCONNECTED  # a game controller disconnected, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+RESET_FAILED_NOTIFY  # the instance reset notice to players still inside, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+TARGET_ICON_SET  # a raid target icon set by a player, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+TRANSMOGRIFIED_HEADER  # a line the C client writes into an item tooltip ("Transmogrified to:" over the appearance's name): no Lua names it; UI/Tooltip's structural pass matches it
+WILL_BE_TRANSMOGRIFIED_HEADER  # a line the C client writes into an item tooltip ("To be transmogrified to:" while a change is pending): no Lua names it; UI/Tooltip's structural pass matches it

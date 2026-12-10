@@ -569,7 +569,6 @@ WFJ.Data.add("gloss", {
   [36571] = "一番下\tいちばんした\tbottom (very bottom)",
   [36572] = "一番下\tいちばんした\tthe bottom (very bottom)",
   [36573] = "一番下\tいちばんした\tthe very bottom",
-  [36574] = "一番乗り\tいちばんのり\tfirst (to arrive)",
   [36575] = "一番乗り\tいちばんのり\tfirst crack (first in)",
   [36576] = "一番弟子\tいちばんでし\tmain apprentice",
   [36577] = "一番弟子\tいちばんでし\tstar pupil",

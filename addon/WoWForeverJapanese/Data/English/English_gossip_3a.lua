@@ -6,6 +6,7 @@ WFJ.Data.add("english", {
   ["gossip:3a0eeeb302f3dc03"] = { text = "book=10 cannot=4 consult=11 find=7 go=5 home=6 leatherworking=1 once=8 teach=2" },
   ["gossip:3a0f5540d793983f"] = { text = "dungeons=1 taken=2" },
   ["gossip:3a17cf73ed6f9d5c"] = { text = "blood=4 enemy=3 flourishing=6 lands=5 plains=1" },
+  ["gossip:3a1b7035eea3365b"] = { text = "own=1 troops=2 upon=3" },
   ["gossip:3a1bba19686a460c"] = { text = "access=30 assimilation=20 attuned=10 available=17 begin=34 cognizant=7 complete=24 consider=26 copy=16 cursory=22 data=14 discs=32 here=12 housed=4 information=5 knowledge=19 leisure=29 magnitude=6 once=11 portable=15 repository=3 requirements=23 stored=13 subsequently=8 synthesis=33 this=2 you=9 your=31" },
   ["gossip:3a249af523cac25a"] = { text = "bone=2 easy=7 flesh=1 mortals=4 only=3 prey=8 such=6" },
   ["gossip:3a27409188a3ab7a"] = { text = "all=1 driven=3 earn=14 not=4 ourselves=12 power=8 some=10 true=7 us=5 will=2" },

@@ -10,6 +10,7 @@ WFJ.Data.add("english", {
   ["gossip:e223e014d4a6ab51"] = { text = "enough=5 finer=1 gold=6 lesson=4 points=2 provided=7 teach=3" },
   ["gossip:e224216677008c70"] = { text = "pill=2 taken=3 translucent=1" },
   ["gossip:e22587f076d8f42d"] = { text = "attack=1" },
+  ["gossip:e227cf87f2299d6e"] = { text = "appear=14 bobber=17 catch=26 choose=6 coast=11 fare=21 finest=4 fisherman=5 fishing=15 held=9 lands=19 normal=20 rather=22 school=13 schools=13 something=25 tournament=8 week=3 welcome=1 while=10" },
   ["gossip:e229564f1ba180dd"] = { text = "box=1 open=4 stupid=2" },
   ["gossip:e22ae8892164faeb"] = { text = "business=2 eh=1" },
   ["gossip:e241c2b3c011d615"] = { text = "oh=1 quite=2 succulent=3 thanks=4" },

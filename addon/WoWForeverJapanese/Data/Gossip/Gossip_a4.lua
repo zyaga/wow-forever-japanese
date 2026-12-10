@@ -48,6 +48,7 @@ WFJ.Data.add("gossip", {
   ["a4afa885ddfb6779"] = { "そなたは我らの敵を自らの敵とした。喜んで水を分かち合おう。", "." },
   ["a4b2b07cded87133"] = { "Valley of Honorへ行き、厩舎の近くにいるXon'chaを探せ。", "." },
   ["a4b96a71bec35493"] = { "%sは汚染された水を猫に注いだ。", "." },
+  ["a4b9759e6b80ccb1"] = { "精霊がお前と共にあるように、{class}。Xar'Tiとの訓練を終えたようで嬉しいぜ。\n\nあいつはraptorsの扱いと、raptorと乗り手の絆を教えるのが見事にうまい。この美しい生き物に乗るのは、気の弱い奴にはできねえことさ。", "." },
   ["a4c32965a4d1f8e3"] = { "%sは害獣どもが逃げていくのを眺めて笑った。", "." },
   ["a4cc040b853164ba"] = { "俺ら、Tanarisのogreどもよりずっと綺麗だぞ。砂漠中、見渡す限り、ogreのフンだらけ。ここは違う、絶対違うぞ、お客さん！", "." },
   ["a4de044414909735"] = { "Scepter of the Shifting Sandsは再びひとつになった、{name}。\n\n軍勢を率いて呪われた要塞都市Ahn'Qirajへ乗り込み、その住人たちに裁きを下すのはお前だ。\n\nSilithusへ赴き、Scepter of the Shifting SandsをJonathan the Revelatorに示すのだ。", "." },

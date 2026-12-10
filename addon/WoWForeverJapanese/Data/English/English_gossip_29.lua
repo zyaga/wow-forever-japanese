@@ -35,5 +35,6 @@ WFJ.Data.add("english", {
   ["gossip:29cd7a2943d11720"] = { text = "assistance=17 bit=16 brawl=3 but=5 foe=7 good=2 heat=9 like=14 love=4 need=18 och=1 shield=10 skull=8 sometimes=6 thicker=11 times=12" },
   ["gossip:29d8a20ef6e35cfe"] = { text = "milord=4 thank=5 time=1 use=3 wisely=2" },
   ["gossip:29db4ac3fde21f99"] = { text = "back=12 before=24 bring=18 brother=1 but=6 come=14 didn't=26 die=25 finest=19 if=15 living=8 me=9 meat=20 money=4 moving=22 route=3 said=5 sell=21 side=7 something=16 sure=28 tell=10 this=2 use=29 way=13 weeks=23" },
+  ["gossip:29efb5e7bba8fbd8"] = { text = "but=9 can=2 creature=8 dear=1 flighty=7 helps=4 she=5 small=6 when=3" },
   ["gossip:29f81c8ae83030ee"] = { text = "across=6 artisans=26 claims=2 clean=11 commonfolk=27 conflict=8 erupt=15 extreme=7 fell=23 ground=14 holy=12 honor=25 known=4 legend=1 may=17 named=28 now=3 places=10 springs=13 those=19 war=22 water=21" },
 })

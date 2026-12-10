@@ -40,6 +40,7 @@ WFJ.Data.add("english", {
   ["gossip:11cae6efdbd5f332"] = { text = "alas=14 all=17 already=16 anticipation=9 any=27 check=31 collection=28 gathered=18 here=23 knife=11 make=22 me=4 necessary=15 other=25 others=25 pity=2 sharpened=12 skins=6 slicing=8 special=10 such=1 tasks=29 though=19 useful=21" },
   ["gossip:11d1a8b89718d066"] = { text = "arrives=1 located=4 when=2 where=3" },
   ["gossip:11d5d27703a591ef"] = { text = "balance=21 brother=3 call=10 clear=28 continually=26 delighted=7 hearts=29 helps=36 i=9 keep=31 minds=27 my=2 never=17 one's=13 place=14 preservers=22 strive=33 strong=30 teach=8 this=20 train=4 training=4 we=25 welcome=1 what=11 within=12" },
+  ["gossip:11ddc4ba698539c4"] = { text = "attack=3 awakens=2 slumber=1" },
   ["gossip:11de0c91a16745fe"] = { text = "attack=4 what=1" },
   ["gossip:11de61f909305612"] = { text = "cleanse=5 come=4 save=3 this=1 world=2" },
   ["gossip:11e1703b3eae47b7"] = { text = "taste=2" },

@@ -11,6 +11,7 @@ for _, f in ipairs(H.UI_FILES) do FILES[#FILES + 1] = f end
 FILES[#FILES + 1] = "Core/Objectives.lua"
 FILES[#FILES + 1] = "UI/QuestFrame.lua"
 FILES[#FILES + 1] = "UI/QuestMap.lua"
+FILES[#FILES + 1] = "UI/MapPins.lua"
 
 local UI = {
   QUEST_MONSTERS_KILLED = { "%2$d/%3$d %1$s slain", "%1$sを倒す: %2$d/%3$d" },
@@ -498,6 +499,30 @@ describe("UI/QuestMap: objective lines", function()
       assert.are.equal("- 0/1 Archiveを焼き払う", _G.GameTooltipTextLeft3:GetText())
       tt:Hide()
       assert.are.equal("- 0/1 Archive Burned", _G.GameTooltipTextLeft3:GetText())
+      _G.QUEST_DASH = nil
+    end)
+
+    it("a map pin's QUEST_DASH objective lines, on a quest pin, a quest blob and a task pin no other line is "
+      .. "listed for: the dash kept, the objective in Japanese, the title and other lines as written", function()
+      _G.QUEST_DASH = "- "
+      assert.is_true(WFJ.MapPins.init())
+      local Maps = require("tests.lua.spec.stub_maps")
+      for _, template in ipairs({ "QuestPinTemplate", "QuestBlobPinTemplate", "BonusObjectivePinTemplate" }) do
+        Maps.tooltip(Maps.pin(template), { "Kobold Vermin slain", "- 3/10 Kobold Vermin slain", "- 0/1 Archive Burned",
+          "- Find the lost relic" })
+        assert.are.equal("Kobold Vermin slain", Maps.line(1), template)
+        assert.are.equal("- Kobold Verminを倒す: 3/10", Maps.line(2), template)
+        assert.are.equal("- 0/1 Archiveを焼き払う", Maps.line(3), template)
+        assert.are.equal("- Find the lost relic", Maps.line(4), template)
+        Stub.keys.alt = true; WFJ.Modifier.refresh()
+        assert.are.equal("- 3/10 Kobold Vermin slain", Maps.line(2), template)
+        Stub.keys.alt = false; WFJ.Modifier.refresh()
+        assert.are.equal("- Kobold Verminを倒す: 3/10", Maps.line(2), template)
+        _G.GameTooltip:Hide()
+        assert.are.equal("- 3/10 Kobold Vermin slain", Maps.line(2), template)
+      end
+      Maps.tooltip(CreateFrame("Frame"), { "Title", "- 3/10 Kobold Vermin slain" }) -- not a pin: not ours
+      assert.are.equal("- 3/10 Kobold Vermin slain", Maps.line(2))
       _G.QUEST_DASH = nil
     end)
 

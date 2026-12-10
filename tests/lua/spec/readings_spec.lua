@@ -150,6 +150,26 @@ describe("Readings", function()
       assert.are.equal("生き物", text:sub(spans[3].first, spans[3].last))
     end)
 
+    it("a row holding a later part of the line finds every word of that part, a word repeated earlier included",
+      function()
+        -- item 262890: the tooltip shows the description over two rows, and 依頼 stands in both parts
+        local packed = "封筒=ふうとう 依頼=いらい 職人=しょくにん 配送中=はいそうちゅう 未処理=みしょり 製作=せいさく 依頼=いらい"
+          .. " 目的=もくてき"
+        local ns = { Data = { reading = { ["item:262890"] = { description = packed } } } }
+        H.loadPure("Core/Readings.lua", nil, ns)
+        local second = "\"配送中に横取りされた、未処理の製作依頼です。目的を果たす。\""
+        local spans = ns.Readings.lookup("item.description", 262890, second)
+        local found = {}
+        for _, sp in ipairs(spans) do found[#found + 1] = second:sub(sp.first, sp.last) end
+        assert.are.same({ "配送中", "未処理", "製作", "依頼", "目的" }, found)
+        local first = "封筒の依頼は職人向けです。"
+        local whole = {}
+        for _, sp in ipairs(ns.Readings.lookup("item.description", 262890, first)) do
+          whole[#whole + 1] = first:sub(sp.first, sp.last)
+        end
+        assert.are.same({ "封筒", "依頼", "職人" }, whole)
+      end)
+
     it("the packed row parses back to the word list", function()
       local ns = { Data = { reading = { ["quest:456"] = { description = PACKED } } } }
       H.loadPure("Core/Readings.lua", nil, ns)

@@ -36,6 +36,7 @@
 {"id": "11bfa7da06fda8d5", "field": "text", "en": "Both the Horde and Alliance captains have taken to the field.  Our Captain Galvangar directs the Frostwolves from Iceblood Garrison, and his rival, Captain Balinda Stonehearth, hides in her Stonehearth Outpost.$B$BThe battle has begun!", "hash": "11bfa7da06fda8d5", "src": "vmangos@13b49dc"}
 {"id": "11cae6efdbd5f332", "field": "text", "en": "Such a pity, and here I'll wager that you sharpened your knife special in anticipation of slicing a few skins for me. Alas, we've already gathered all of the rugged leather necessary, $c. Do make yourself useful though, and check with the others here to see if they have any other collection tasks to send you on.", "hash": "11cae6efdbd5f332", "src": "vmangos@13b49dc"}
 {"id": "11d1a8b89718d066", "field": "text", "en": "When the Darkmoon Faire arrives, where will it be located?", "hash": "11d1a8b89718d066", "src": "vmangos@13b49dc"}
+{"id": "11ddc4ba698539c4", "field": "text", "en": "%s awakens from its slumber to attack.", "hash": "11ddc4ba698539c4", "src": "collector@1.60.1.71139"}
 {"id": "11de0c91a16745fe", "field": "text", "en": "What have we here?  $n the $C?  Attack!", "hash": "11de0c91a16745fe", "src": "vmangos@13b49dc"}
 {"id": "11de61f909305612", "field": "text", "en": "Have you come to save this world? To cleanse it?", "hash": "11de61f909305612", "src": "vmangos@13b49dc"}
 {"id": "11e1703b3eae47b7", "field": "text", "en": "TASTE THE FLAMES OF SULFURON!", "hash": "11e1703b3eae47b7", "src": "vmangos@13b49dc"}

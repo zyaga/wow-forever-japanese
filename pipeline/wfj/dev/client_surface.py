@@ -46,7 +46,7 @@ import hashlib
 import json
 import re
 import sys
-from collections.abc import Iterable, Mapping, Sequence
+from collections.abc import Callable, Iterable, Mapping, Sequence
 from pathlib import Path
 from typing import Any
 
@@ -786,6 +786,48 @@ local function unseen(region)
   return parent ~= nil and parent.GetEffectiveAlpha ~= nil and parent:GetEffectiveAlpha() == 0
 end
 
+-- Who made a frame, when it is not the client: → the other addon's name (or "no window" for a frame of no client
+-- window), or nil for the client's own; and its chain up to UIParent, one step per frame ("name|-" for an unnamed
+-- one, then how many of its first fields are secure, its own fields, another addon's), for the result to show why.
+-- A frame whose fields were all written by one other addon is that addon's (a grip TabsMover made and filled). A
+-- frame under a named frame is a client window's (a named window another addon added one field to stays the
+-- client's). A chain that reaches UIParent through unnamed frames only, one of which above the text has no fields
+-- at all (a plain frame an addon made to hold its buttons), belongs to no client window: the client's own unnamed frames carry their
+-- mixin's fields. Its text is never a line this addon should translate. [unverified in game: whether a template's
+-- fields carry the taint of the addon whose CreateFrame made it; the chain recorded beside each English line in the
+-- result shows what each frame held]
+function WFJScanOthersFrame(frame)
+  local own, f, chain, named, bare = { WoWForeverJapanese = true, WFJScan = true }, frame, {}, false, false
+  for _ = 1, 8 do
+    if type(f) ~= "table" or f == UIParent then break end
+    local okN, name = pcall(f.GetName, f)
+    named = named or (okN and type(name) == "string")
+    local by, fields, secure, theirs, other = nil, 0, 0, 0, false
+    for key in pairs(f) do
+      if type(key) == "string" then
+        fields = fields + 1
+        local ok, isSecure, owner = pcall(issecurevariable, f, key)
+        if ok and isSecure then
+          secure = secure + 1
+        elseif ok and type(owner) == "string" and not own[owner] then
+          theirs = theirs + 1
+          other = other or (by ~= nil and owner ~= by)
+          by = by or owner
+        end
+        if fields >= 12 then break end
+      end
+    end
+    chain[#chain + 1] = ((okN and name) or "-") .. " " .. secure .. "/" .. fields .. "/" .. theirs
+    if by and not other and theirs == fields then return by, table.concat(chain, " < ") end
+    bare = bare or (fields == 0 and f ~= frame)
+    local ok, parent = pcall(f.GetParent, f)
+    f = ok and parent or nil
+  end
+  local path = table.concat(chain, " < ")
+  if f == UIParent and not named and bare then return "no window", path end
+  return nil, path
+end
+
 local function readScreen()
   -- whether the tooltip on screen is a unit's (the creature or player under the mouse)
   local shows, unit = pcall(function() return GameTooltip:IsShown() and GameTooltip:GetUnit() end)
@@ -798,7 +840,7 @@ local function readScreen()
     local kinds = type(Enum) == "table" and Enum.TooltipDataType or nil
     unitTip = type(data) == "table" and kinds ~= nil and data.type == kinds.Unit
   end
-  local record = { english = {}, japanese = 0, boxes = {} }
+  local record = { english = {}, japanese = 0, boxes = {}, theirs = {}, chains = {} }
   local latin, kept = namesOn() and {} or nil, 0
   record.latin = latin
   local function box(widget, text, ...)
@@ -819,8 +861,12 @@ local function readScreen()
             -- a name plate shows a creature's name and a unit's tooltip under the mouse shows an NPC's title:
             -- names, which stay English, and never part of the window being read (a mob called "Gold" walking
             -- by is not the word Gold left untranslated). Any other tooltip is the window's own and is read.
-            if not name:find("^NamePlate%%d") and not (unitTip and name:find("^GameTooltipText")) then
+            local theirs, path = WFJScanOthersFrame(frame)
+            if theirs then
+              record.theirs[name] = theirs .. ": " .. plain .. " (" .. path .. ")"
+            elseif not name:find("^NamePlate%%d") and not (unitTip and name:find("^GameTooltipText")) then
               record.english[name] = plain
+              record.chains[name] = path
             end
           elseif plain and hasJapanese(plain) then
             record.japanese = record.japanese + 1
@@ -1239,6 +1285,8 @@ do
     for _, addon in ipairs(otherAddons()) do
       if name:sub(1, #addon) == addon then return "another addon's window" end
     end
+    local theirs = WFJScanOthersFrame(frame)
+    if theirs then return "made by " .. theirs end
     for _, pattern in ipairs(HOVER_DENY) do
       if name:find(pattern) then return pattern end
     end
@@ -4028,8 +4076,14 @@ local HAND_FRAMES = { guild = "CommunitiesFrame", character = "CharacterFrame" }
 -- One window the player opens: `name` as the result files it, `shown` whether it is open, `ASK` what to do.
 local function playerRead(name, shown, ASK, done)
   local db = probeDb()
-  local record = { english = {}, japanese = 0, boxes = {}, latin = namesOn() and {} or nil }
+  local record = { english = {}, japanese = 0, boxes = {}, latin = namesOn() and {} or nil, theirs = {},
+    chains = {}, passing = {} }
   local waited, sinceRead, opened = 0, CHARACTER_READ, false
+  -- English one read found, judged a frame later: a list row laid out in the frame a page first shows has no
+  -- place yet, and the addon writes its Japanese a frame later (a text written before it is placed never draws),
+  -- so that one frame shows the English. A line still English a frame later is kept; one that turned Japanese
+  -- goes in `passing`, which fails nothing.
+  local pending
   local roots = {} -- found when the window opens: the guild window's addon may load only then
   -- said in chat and in the middle of the screen, and again every few seconds until the window opens: one chat
   -- line is easy to miss, and a reload before this step ends leaves the run unfinished
@@ -4054,11 +4108,29 @@ local function playerRead(name, shown, ASK, done)
         if type(top) == "table" then roots[top] = true end
         print("WFJ test: reading the " .. name .. " window. Click its tabs, then close it")
       end
+      if pending then
+        local again = readScreen()
+        for name, text in pairs(pending) do
+          if again.english[name] == text then
+            record.english[name] = text
+            record.chains[name] = again.chains[name]
+          else
+            record.passing[name] = text
+          end
+        end
+        pending = nil
+      end
       sinceRead = sinceRead + elapsed
       if sinceRead >= CHARACTER_READ then
         sinceRead = 0
         local screen = readScreen()
-        for name, text in pairs(screen.english) do record.english[name] = text end
+        for name, text in pairs(screen.english) do
+          if record.english[name] ~= text then
+            pending = pending or {}
+            pending[name] = text
+          end
+        end
+        for name, text in pairs(screen.theirs) do record.theirs[name] = text end
         for name, font in pairs(screen.boxes) do record.boxes[name] = font end
         if record.latin then
           for name, text in pairs(screen.latin or {}) do record.latin[name] = text end
@@ -6093,6 +6165,11 @@ SEND_ALLOWED = {
                           "every addon registers in, so the box's completion settings are written in the name of "
                           "the addon whose command is being typed (here the test's own), and again on the next "
                           "change of chat type",
+    "oldestFadingLineTimestamp": "the chat window's fade clock: written whenever it lays out its lines or resets "
+                                 "their fade (RefreshDisplay and ResetAllFadeTimes, blizzard_sharedxml/"
+                                 "scrollingmessageframe.lua:328, 664, 789) in the name of whatever code added the "
+                                 "last message or showed the window, and read only by its own fade update to set "
+                                 "each line's alpha (:765); nothing that sends a message reads it",
 }
 
 
@@ -7152,14 +7229,58 @@ def tooltip_row_problems(saved: str) -> list[str]:
     return []
 
 
-def _say_rows(saved: str) -> None:
+_NUMBER = re.compile(r"\d[\d.,]*")
+_NUMBER_SPEC = re.compile(r"%(?:\d+\$)?(?:\.\d+)?[df]")
+
+
+def unlisted_client_strings(text: str, strings: Mapping[str, str], decided: set[str] | frozenset[str]) -> list[str]:
+    """The client strings (GlobalStrings key → English) no list decides whose English is exactly this row, numbers
+    aside: the C client writes some lines of a tooltip itself ("Transmogrified to:"), so no interface file names
+    their key and the key sweep never lists them. A string with a %s is too loose to name a row and is skipped."""
+    row = _NUMBER.sub("#", text.strip())
+    out = []
+    for key, english in strings.items():
+        if key in decided or "%s" in english or "$s" in english:
+            continue
+        if _NUMBER.sub("#", _NUMBER_SPEC.sub("#", english.replace("\\n", "\n"))).strip() == row:
+            out.append(key)
+    return sorted(out)
+
+
+def _no_hint(_text: str) -> str:
+    return ""
+
+
+def client_string_hint(strings_csv: Path | None, pipeline_dir: Path) -> Callable[[str], str]:
+    """A row's note naming the unlisted client string it is (see `unlisted_client_strings`), from the client's
+    GlobalStrings.csv; no note when the file is missing."""
+    if strings_csv is None or not strings_csv.is_file():
+        return _no_hint
+    import csv
+
+    with strings_csv.open(encoding="utf-8", newline="") as f:
+        strings = {r[0]: r[1] for r in csv.reader(f) if len(r) >= 2}
+    decided: set[str] = set()
+    for name in ("ui_keys.txt", "ui_exclusions.txt"):
+        for raw in (pipeline_dir / name).read_text(encoding="utf-8").splitlines():
+            line = raw.split("#")[0].strip()
+            if line:
+                decided.add(line.split()[0])
+
+    def hint(text: str) -> str:
+        keys = unlisted_client_strings(text, strings, decided)
+        return f"\t[client string {' '.join(keys)}: list it in ui_keys.txt]" if keys else ""
+    return hint
+
+
+def _say_rows(saved: str, hint: Callable[[str], str] = _no_hint) -> None:
     tooltips, english, runs = read_tooltip_rows(saved)
     if not tooltips:
         return
     print(f"tooltip rows: {tooltips} tooltips read row by row; {len(english)} kinds of row with no Japanese, "
           f"{len(runs)} English words inside Japanese rows")
     for n, text, at in english[:ROWS_SHOWN]:
-        print(f"ROW   x{n}\t{text}\t({at})")
+        print(f"ROW   x{n}\t{text}\t({at}){hint(text)}")
     if len(english) > ROWS_SHOWN:
         print(f"ROW   (and {len(english) - ROWS_SHOWN} more kinds)")
     for n, text, at in runs[:ROWS_SHOWN]:
@@ -7257,7 +7378,7 @@ def hover_problems(hover: Mapping[str, Mapping[str, Any]] | None,
 
 
 def _say_hover(hover: Mapping[str, Mapping[str, Any]] | None, faults: list[tuple[str, int, str, str, str]],
-               allowed: int) -> None:
+               allowed: int, hint: Callable[[str], str] = _no_hint) -> None:
     if hover is None:
         return
     for window, entry in sorted(hover.items()):
@@ -7268,7 +7389,7 @@ def _say_hover(hover: Mapping[str, Mapping[str, Any]] | None, faults: list[tuple
     print(f"hovered tooltips: {len(faults)} English rows or words fail the run, {allowed} allowed (a name while "
           "Japanese names are off, a word kept as written, or the baseline)")
     for window, n, text, frame, raw in faults[:ROWS_SHOWN]:
-        print(f"HOVER x{n} {text} ({window} {frame}: {raw})")
+        print(f"HOVER x{n} {text} ({window} {frame}: {raw}){hint(raw)}")
     if len(faults) > ROWS_SHOWN:
         print(f"HOVER (and {len(faults) - ROWS_SHOWN} more)")
 
@@ -7301,6 +7422,7 @@ def included_lines(saved: str) -> list[str]:
     rows = _included_rows(saved)
     if not rows:
         return []
+    left = _left_spells(saved)
     fixed = sum(1 for _, row in rows if str(row.get("after") or "").startswith("Japanese"))
     out = [f"spliced-in spells: {len(rows)} spells read before the spells they splice in had loaded, {fixed} "
            "shown in Japanese once they had"]
@@ -7311,6 +7433,9 @@ def included_lines(saved: str) -> list[str]:
         after = row.get("includedAfter")
         for sid, state in _by_id(row.get("included")):
             out.append(f"INCL    splices in {sid}: when read, {_line(str(state))}")
+            if str(sid) in left:
+                out.append(f"INCL    splices in {sid}: left English on its own ({left[str(sid)]}), which keeps this "
+                           "line English too")
             if after is not None and after.get(sid) is not None:
                 out.append(f"INCL    splices in {sid}: at the end, {_line(str(after.get(sid)))}")
         for key, label in (("cold", "shown cold"), ("waited", "the same tooltip after a wait"),
@@ -7319,13 +7444,30 @@ def included_lines(saved: str) -> list[str]:
     return out
 
 
+def _left_spells(saved: str) -> dict[str, str]:
+    """The spells this run's tooltip read left English on its own (`left`): id → why."""
+    from wfj.io import lua_reader
+
+    db = lua_reader.parse_assignments(saved).get("WFJScanDB")
+    probe = db.get("probe") if db is not None else None
+    record = probe.get("tooltips") if probe is not None else None
+    left = record.get("left") if record is not None else None
+    return {str(sid): str(row.get("why") or "") for sid, row in _by_id(left) if hasattr(row, "get")}
+
+
 def included_problems(saved: str) -> list[str]:
     """A spell still English when shown again although every spell it splices in was loaded: its Japanese does not
-    fit the client's whole line, so loading them is not what keeps it English. One line each."""
+    fit the client's whole line, so loading them is not what keeps it English. One line each. A spell that splices
+    in a spell the run left English on its own is not one: that spell's own English (listed with its reason) is
+    what keeps the whole line English, and `included_lines` names it."""
     out = []
+    left = _left_spells(saved)
     for spell, row in _included_rows(saved):
         after, loaded = row.get("after"), row.get("includedAfter")
         states = [str(v) for _, v in _by_id(loaded)] if loaded is not None else []
+        spliced = [str(sid) for sid, _ in _by_id(loaded)] if loaded is not None else []
+        if any(sid in left for sid in spliced):
+            continue
         if after and str(after).startswith("English") and states and all(v.startswith("loaded true") for v in states):
             out.append(f"tooltip still English with every spell it splices in loaded: spell {spell} ({after})")
     return out
@@ -7438,14 +7580,14 @@ def _say_errors(problems: list[str], listed: Path) -> list[str]:
 
 
 def _say_tail(text: str, section: str | None, hover: tuple[Any, Any, Any], latin: tuple[Any, Any, Any],
-              new: list[str]) -> None:
+              new: list[str], hint: Callable[[str], str] = _no_hint) -> None:
     """Prints the lists that end a result, those of the parts the run ran: tooltip rows, hovered tooltips, traces,
     included text, Latin words in windows and the lines left English."""
     windows = section in (None, "live", "closed")
     if section in (None, "tooltips"):
-        _say_rows(text)
+        _say_rows(text, hint)
     if section in (None, "live"):
-        _say_hover(*hover)
+        _say_hover(*hover, hint=hint)
     if section in (None, "tooltips"):
         _say_traces(text)
         _say_included(text)
@@ -7519,7 +7661,8 @@ def _texts(args: argparse.Namespace) -> int:
     if section in (None, "live"):
         problems += hover_problems(hover, hovered)
     failing = _say_errors(problems, args.baseline.with_name("ui_test_game_errors.txt"))
-    _say_tail(text, section, (hover, hovered, hover_allowed), (bool(latin), protected, other), new)
+    _say_tail(text, section, (hover, hovered, hover_allowed), (bool(latin), protected, other), new,
+              client_string_hint(getattr(args, "strings", None), args.baseline.resolve().parent))
     return 1 if new or failing else 0
 
 
@@ -7541,6 +7684,8 @@ def _parser() -> argparse.ArgumentParser:
     t.add_argument("--saved", required=True, type=Path, help="the client's WFJScan.lua SavedVariables file")
     t.add_argument("--baseline", required=True, type=Path)
     t.add_argument("--ui", type=Path, help="the client's UI extract (Interface/AddOns), for the names its code uses")
+    t.add_argument("--strings", type=Path, help="the client's GlobalStrings.csv, to name the unlisted client "
+                   "string an English row is")
     t.add_argument("--log", type=Path, help="the shipped addon's SavedVariables file, for its recorded errors "
                    "(default: WoWForeverJapanese.lua beside --saved)")
     r = sub.add_parser("report")

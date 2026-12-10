@@ -46,6 +46,7 @@ from wfj.cmd.generate import female_index, quest_text_aliases
 from wfj.core import casting, kana, names, readings, voice, voice_sets, voice_text
 from wfj.core import voice_packs as vp
 from wfj.emit.lua_writer import shipped
+from wfj.io import modal_go
 from wfj.io.aivis import Engine, EngineDown, EngineError, running
 from wfj.io.jsonl_store import Store, dumps
 from wfj.io.names_store import load_lines
@@ -1075,6 +1076,10 @@ def remote_round(root: Path, cfg: dict[str, Any], scope: str, store: Path,
     if not lines:
         shutil.rmtree(run, ignore_errors=True)
         return None
+    refused = modal_go.refusal("voice generate", lines)
+    if refused:
+        shutil.rmtree(run, ignore_errors=True)
+        raise ValueError(refused)
     python = main / cfg.get("modal", MODAL_PYTHON)
     if not python.is_file() or not (Path.home() / ".modal.toml").is_file():
         raise ValueError(f"no Modal client or login ({python}, ~/.modal.toml): make voice-modal-setup, "

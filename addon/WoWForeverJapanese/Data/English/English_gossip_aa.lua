@@ -43,6 +43,7 @@ WFJ.Data.add("english", {
   ["gossip:aaba3d1f901064e8"] = { text = "but=5 leave=8 moonlight=2 party=7 send=4 this=1 you=3" },
   ["gossip:aac0240547a347fe"] = { text = "accomplished=6 all=2 await=16 collectively=3 completion=15 confront=12 confronts=12 even=8 gathering=14 great=4 greater=9 masters=21 now=7 only=13 task=5 then=18 together=20 us=1" },
   ["gossip:aacfb5cab16a76ce"] = { text = "but=1 dead=4 his=2 son=3" },
+  ["gossip:aad2f789c68d7920"] = { text = "begins=6 cannot=17 enemy=18 energy=22 fury=19 heal=2 heart=7 help=30 injuries=25 inside=5 land=28 match=20 mind=9 old=24 poison=8 rebuild=1 restore=29 spent=23 summit=14 this=13 unwind=26 us=4 vengeance=10 walk=15 we=33 with=11 work=3" },
   ["gossip:aad4769c0344732e"] = { text = "done=1 fine=4 here=2 remember=7 return=5 talk=6" },
   ["gossip:aad78abfa10ba7f6"] = { text = "get=3 ok=1 work=2" },
   ["gossip:aae0a55d50c2df33"] = { text = "insects=1" },

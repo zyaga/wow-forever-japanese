@@ -37,6 +37,7 @@ WFJ.Data.add("english", {
   ["gossip:c5918075f13e22c3"] = { text = "goes=3 heart=1 love=8 pain=2 scars=5" },
   ["gossip:c59a8937df8f9c49"] = { text = "staff=2" },
   ["gossip:c59c349346d5f580"] = { text = "both=3 thank=1 with=4" },
+  ["gossip:c59e7ecee221885f"] = { text = "edge=5 found=9 inside=8 medic=2 northeast=4 tower=7 town=1" },
   ["gossip:c5a2345b3c6de6af"] = { text = "around=9 building=8 city=3 huh=1 main=7 outer=4 ring=5 standing=10" },
   ["gossip:c5a3a864057a792e"] = { text = "before=4 exalted=5 need=8 riding=1 skill=2 teach=3" },
   ["gossip:c5a3c1e66ae64f1d"] = { text = "done=5 no=1 they=2 what=4 you=3" },

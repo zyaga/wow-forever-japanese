@@ -235,7 +235,6 @@ WFJ.Data.add("gloss", {
   [74233] = "思う\tおもう\tasking yourself (think)",
   [74234] = "思う\tおもう\tassumed (thought)",
   [74235] = "思う\tおもう\tassuming (thought)",
-  [74236] = "思う\tおもう\tbe (proud)",
   [74237] = "思う\tおもう\tbe hopin' (think)",
   [74238] = "思う\tおもう\tbe thinkin'",
   [74239] = "思う\tおもう\tbelieve",

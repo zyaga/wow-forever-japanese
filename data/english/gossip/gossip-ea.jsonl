@@ -32,6 +32,7 @@
 {"id": "ea6809cd554445a1", "field": "text", "en": "Be on the alert! The Blackwood furbolgs are numerous in this area...", "hash": "ea6809cd554445a1", "src": "vmangos@13b49dc"}
 {"id": "ea6f3c131e96e1cf", "field": "text", "en": "You dare to command me, mortal? No, I think not. Begone, insignificant elf!", "hash": "ea6f3c131e96e1cf", "src": "collector@1.60.1.70790"}
 {"id": "ea7b8e4c8960f808", "field": "text", "en": "Sure, why not? (Train Engineering, whatever that is?)", "hash": "ea7b8e4c8960f808", "src": "collector@1.60.1.70790", "npcs": [251684]}
+{"id": "ea8b10b6aa7dac5f", "field": "text", "en": "No! You can't take my power!", "hash": "ea8b10b6aa7dac5f", "src": "collector@1.60.1.71139"}
 {"id": "ea8b6f1f7d62b8e3", "field": "text", "en": "Welcome to my shop, it's good to see another Tailor here in Stormwind. Are you here for a lesson perhaps?", "hash": "ea8b6f1f7d62b8e3", "src": "vmangos@13b49dc"}
 {"id": "ea8c62887c49ced3", "field": "text", "en": "Return the amulet! Return to me what was stolen!!", "hash": "ea8c62887c49ced3", "src": "vmangos@13b49dc"}
 {"id": "ea8e8790634a0f7c", "field": "text", "en": "Good day, $glad:lass;! Perhaps you could help me with some things that need to be taken care of.", "hash": "ea8e8790634a0f7c", "src": "vmangos@13b49dc"}
@@ -50,6 +51,7 @@
 {"id": "eadc8682795d6390", "field": "text", "en": "Sure, sure.  We have a Mining Trainer right here in town.  Look for Krunn over in the northwest corner alongside the inn.", "hash": "eadc8682795d6390", "src": "vmangos@13b49dc"}
 {"id": "eadd51340effa30c", "field": "text", "en": "I am not worthy, sir.", "hash": "eadd51340effa30c", "src": "vmangos@13b49dc"}
 {"id": "eadde088653f7dc7", "field": "text", "en": "Hear ye, denizens of Tanaris! Let it be known that $n is an exalted member of the Mithril Order. A blacksmith of honor, dedication, and infinite patience. Three cheers for $n!", "hash": "eadde088653f7dc7", "src": "vmangos@13b49dc"}
+{"id": "eae671f6e987f267", "field": "text", "en": "You're too late, shaman. The storm grows and there's nothing you can do to stop it!", "hash": "eae671f6e987f267", "src": "collector@1.60.1.71139"}
 {"id": "eaf5d7b612a775cb", "field": "text", "en": "Brash. Master Ravenholdt does not like brash.", "hash": "eaf5d7b612a775cb", "src": "vmangos@13b49dc"}
 {"id": "eaff521f0eb86ea1", "field": "text", "en": "%s howls in delight at the sight of his lunch!", "hash": "eaff521f0eb86ea1", "src": "collector@1.60.1.70862"}
 {"id": "eaff9284e1e3663c", "field": "text", "en": "Blast these kobolds. I can't get any work done with them running back and forth, getting in my way. Well, I've got nothing better to do. Would you like to learn about mining techniques? Or perhaps you just need some new tools?", "hash": "eaff9284e1e3663c", "src": "collector@1.60.1.70205", "npcs": [247226]}

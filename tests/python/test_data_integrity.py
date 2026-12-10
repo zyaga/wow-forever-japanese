@@ -169,7 +169,10 @@ def test_every_correction_is_attributed_and_ships(root):
         assert p["source"].startswith("correction@")
         # the correction names the variant it corrects: same source AND translator, so the structural
         # first-paragraph rule judges it by the real layer (a misattributed correction cannot bypass it)
-        imported = [c["provenance"] for c in line["conflicts"] if c["provenance"].get("class") != "correction"]
+        # (the corrected variant ships itself once the correction is ruled reject)
+        imported = [
+            c["provenance"] for c in (line, *line["conflicts"]) if c["provenance"].get("class") != "correction"
+        ]
         assert any(q["source"] == p["corrects"] and q.get("translator") == p["translator"] for q in imported), (
             line["id"],
             line["field"],

@@ -22,6 +22,7 @@ WFJ.Data.add("english", {
   ["gossip:427609bc26578b8e"] = { text = "defeated=1 lost=2" },
   ["gossip:42778da898ec6614"] = { text = "bars=4 big=8 bugs=14 collect=25 doubt=7 everyone=19 help=29 here=20 hey=1 mithril=3 mon=2 stop=15 them=13 time=12 trouble=9 war=23 we=11" },
   ["gossip:427792f0efd2800f"] = { text = "anything=15 barbershop=2 colorings=5 cuts=4 groom=10 hair=9 my=1 offer=8 piercings=11 seat=18 tattoos=12 welcome=3" },
+  ["gossip:427ba3e37a2f611c"] = { text = "bright=17 customers=23 elves=1 er=22 eyed=18 fallin'=6 gaggle=3 heard=7 i=9 impressionable=20 literally=4 myself=10 need=15 new=2 sky=5 society=25 suckers=21 when=8 where=16 whole=26" },
   ["gossip:427cc287e7272380"] = { text = "find=6 northwest=1 section=2 straight=3 there=5" },
   ["gossip:42a354f3ad27d654"] = { text = "berserker=1 rage=2" },
   ["gossip:42a41b5d749d499a"] = { text = "beetles=2 but=6 fast=4 faster=9 quite=10 spiders=1 they=5 treat=11 you=7" },

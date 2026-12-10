@@ -5262,7 +5262,6 @@ WFJ.Data.add("pron", {
   ["exterminating"] = "ikˈstəːrməˌneitiŋ",
   ["extermination"] = "ikˌstəːrməˈneiʃən",
   ["external"] = "ikˈstəːrnəl",
-  ["extinct"] = "ikˈstiŋkt",
   ["extinction"] = "ikˈstiŋkʃən",
   ["extinguish"] = "ikˈstiŋgwiʃ",
   ["extinguished"] = "ikˈstiŋgwiʃt",

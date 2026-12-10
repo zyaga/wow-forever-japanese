@@ -26,6 +26,7 @@ WFJ.Data.add("english", {
   ["gossip:da99f8662d8b5854"] = { text = "bridge=5 controls=10 currently=9 cut=2 east=4 mountains=1" },
   ["gossip:da9f0ffa8889dd82"] = { text = "blow=7 chief=4 door=6 get=3 help=1 here=2 leads=5" },
   ["gossip:daa1d45ccd51afff"] = { text = "attack=1" },
+  ["gossip:daa97c2abb42c7e0"] = { text = "about=4 agree=14 always=18 dropped=31 follow=20 food=30 help=38 here=40 i=13 instructions=9 interact=7 interfering=42 just=27 know=5 let=39 little=29 looking=24 lot=16 mountain=36 other=44 outside=28 plans=46 rules=19 says=17 sometimes=32 specific=8 survivors=3 them=6 things=15 village=2 want=43 when=25 why=11 yeah=1" },
   ["gossip:daaa0a59904ead20"] = { text = "amongst=21 call=9 delighted=6 forms=20 hibernate=17 hold=11 many=15 place=26 purest=19 sister=2 soon=8 that=27 time=12 train=3 training=3 ultimate=24 walk=22 welcome=1 years=16 you=10 your=23" },
   ["gossip:daab03fd650fd222"] = { text = "anvils=6 course=2 dwarf=17 fine=14 help=19 only=11 smith=4 think=13 way=15 weight=8 what=5 worth=7 yeah=1" },
   ["gossip:dabe28023df107fb"] = { text = "farm=3 help=1 husband=6 know=7 safe=4 sure=5 thank=2" },

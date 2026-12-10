@@ -698,6 +698,7 @@ def test_the_archive_keeps_every_wav_checked_and_leaves_the_local_run(tmp_path):
 
 def test_a_remote_round_exports_reads_on_modal_and_archives(tmp_path, monkeypatch):
     calls = []
+    monkeypatch.setenv("WFJ_MODAL_GO", "1")  # the go; the Modal call itself is a stand-in below
     monkeypatch.setattr(voice_make, "_main_checkout", lambda: tmp_path)
     monkeypatch.setattr(voice_make.Path, "home", lambda: tmp_path)
     (tmp_path / ".modal.toml").write_text("")
@@ -718,6 +719,24 @@ def test_a_remote_round_exports_reads_on_modal_and_archives(tmp_path, monkeypatc
     run = voice_make.remote_round(tmp_path, {}, "all", tmp_path / "store", tmp_path / "archive", [("human", "m")])
     assert run is not None and calls == [(str(run), "1")]
     assert (tmp_path / "archive" / run.name / "SHA256SUMS").is_file()
+
+
+def test_a_remote_round_without_the_go_sends_nothing(tmp_path, monkeypatch):
+    monkeypatch.delenv("WFJ_MODAL_GO", raising=False)
+    monkeypatch.setattr(voice_make, "_main_checkout", lambda: tmp_path)
+
+    def export(root, cfg, scope, store, out, players):
+        _run_with_wavs(tmp_path, 3).rename(out)
+        return 3
+
+    def never(*a, **k):
+        raise AssertionError("nothing may run on Modal without the go")
+
+    monkeypatch.setattr(voice_make, "export_remote", export)
+    monkeypatch.setattr(voice_make.subprocess, "run", never)
+    with pytest.raises(ValueError, match="not started"):
+        voice_make.remote_round(tmp_path, {}, "all", tmp_path / "store", None, [("human", "m")])
+    assert not list((tmp_path / "build").glob("voice-remote/*"))
 
 
 def test_a_remote_round_with_nothing_cloned_to_make_reads_nothing(tmp_path, monkeypatch):

@@ -2,6 +2,7 @@
 {"id": "050757fc2aaea724", "field": "text", "en": "The forest spirits are uneasy...", "hash": "050757fc2aaea724", "src": "vmangos@13b49dc"}
 {"id": "0512aebdd47e463f", "field": "text", "en": "Gaze upon the enemy, $r. See what the might of the Horde reduces even the most powerful of dragons to! All that oppose us shall meet a similar fate!", "hash": "0512aebdd47e463f", "src": "vmangos@13b49dc"}
 {"id": "0512d6a66edf753e", "field": "text", "en": "Be brave, friends. The reptile will thrash wildly. It is an act of desperation. When you are ready, give me the word.", "hash": "0512d6a66edf753e", "src": "vmangos@13b49dc"}
+{"id": "0518f0d65bb9142c", "field": "text", "en": "I'm bored already.", "hash": "0518f0d65bb9142c", "src": "collector@1.60.1.71139", "npcs": [255683]}
 {"id": "0519343ef6609bcc", "field": "text", "en": "Come speak with me if you are a purveyor of the unusual, or if you have any Darkmoon Faire Cards.", "hash": "0519343ef6609bcc", "src": "vmangos@13b49dc"}
 {"id": "051d84b7eb10786c", "field": "text", "en": "The memory of my beauty makes its loss unbearable!", "hash": "051d84b7eb10786c", "src": "vmangos@13b49dc"}
 {"id": "052050fc7f01b624", "field": "text", "en": "I should get back before Rema starts to worry...", "hash": "052050fc7f01b624", "src": "vmangos@13b49dc"}
@@ -14,6 +15,7 @@
 {"id": "0539777c35f2814c", "field": "text", "en": "There is a pile of wrapped gifts here.", "hash": "0539777c35f2814c", "src": "vmangos@13b49dc"}
 {"id": "05409cbc9ec0973c", "field": "text", "en": "I sense danger deep within the grove...", "hash": "05409cbc9ec0973c", "src": "vmangos@13b49dc"}
 {"id": "0542b54afd94b60c", "field": "text", "en": "Flame consumes all!", "hash": "0542b54afd94b60c", "src": "collector@1.60.1.71139"}
+{"id": "05464e40f0de1624", "field": "text", "en": "Greetings, $C! What brings ye all the way out here?", "hash": "05464e40f0de1624", "src": "collector@1.60.1.71309", "npcs": [240482]}
 {"id": "0548e40805990a8d", "field": "text", "en": "Hmmm, this one looks like something that would be better off as a windchime. Take notes class... This is NOT what you want to summon in the heat of battle.", "hash": "0548e40805990a8d", "src": "vmangos@13b49dc"}
 {"id": "0549a0847cf42369", "field": "text", "en": "The Razza just made more fertilizer for Mushgog!", "hash": "0549a0847cf42369", "src": "vmangos@13b49dc"}
 {"id": "055549f04f048bf2", "field": "text", "en": "I am 100% confident that I wish to learn in the ways of goblin engineering.", "hash": "055549f04f048bf2", "src": "vmangos@13b49dc"}
@@ -24,6 +26,7 @@
 {"id": "056b3adc8317e5b7", "field": "text", "en": "Gnomes can be hard to hit due to their size. However, they have a pinchant for dancing around and thrusting their hips. When they do this, strike at them like so...", "hash": "056b3adc8317e5b7", "src": "vmangos@13b49dc"}
 {"id": "0576391e86c79352", "field": "text", "en": "%s emerges from the darkness, drawn out by the divination scryer!", "hash": "0576391e86c79352", "src": "vmangos@13b49dc"}
 {"id": "05777ffd3aa9369a", "field": "text", "en": "Your meddling ends here, $n!  Lord Valthalak shall have his revenge!", "hash": "05777ffd3aa9369a", "src": "vmangos@13b49dc"}
+{"id": "0581ea57e61634c3", "field": "text", "en": "<Give Felflick the iron key.>", "hash": "0581ea57e61634c3", "src": "collector@1.60.1.71139", "npcs": [263757]}
 {"id": "058847dfa3bd67cf", "field": "text", "en": "You wish to learn the old craft?  You wish to smelt dark iron?$B$BAppease me, $r.  Show me a sacrifice and I will consider it!", "hash": "058847dfa3bd67cf", "src": "vmangos@13b49dc"}
 {"id": "058ac63036845401", "field": "text", "en": "Our forces in Alterac Valley need wisdom to achieve victory $c.  You look like the one to lead them.", "hash": "058ac63036845401", "src": "vmangos@13b49dc"}
 {"id": "058db46af9f3c19e", "field": "text", "en": "My weapon be thirsty!", "hash": "058db46af9f3c19e", "src": "vmangos@13b49dc"}

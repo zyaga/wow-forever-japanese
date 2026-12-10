@@ -32,6 +32,7 @@ WFJ.Data.add("english", {
   ["gossip:afae813357def975"] = { text = "bread=3 buns=2 fresh=4 rolls=1" },
   ["gossip:afb71b417c494309"] = { text = "find=7 kiss=2 know=8 one=3 use=4 where=6" },
   ["gossip:afbcc8845c745012"] = { text = "i=2 safe=6 way=4 welcome=1" },
+  ["gossip:afbe349abed2aa9c"] = { text = "aligned=3 conflux=2 prismatic=1" },
   ["gossip:afbf809c23e03b6b"] = { text = "adventurer=12 ain't=37 already=18 authorized=7 become=32 copy=5 exchange=1 far=22 forge=2 grant=6 hammer=25 i=8 like=11 missy=30 need=27 one=21 own=19 plans=4 probably=17 superior=23 tell=29 thinking=16 what=20 yourself=10" },
   ["gossip:afc6232e03eb7e57"] = { text = "shrugs=1" },
   ["gossip:afcd3a9e3132d1a3"] = { text = "island=3 known=1 ruined=2" },

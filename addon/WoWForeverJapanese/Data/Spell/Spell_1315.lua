@@ -8,7 +8,7 @@ WFJ.Data.add("spell", {
   [1315213] = { "Scarlet Hearthstoneを作成します。", nil, 0x27ea7a0d, nil, "um", 0 },
   [1315217] = { "ターゲットを祝祭の喜びで満たします。", nil, 0x0d3345d6, nil, "um", 0 },
   [1315218] = { "ターゲットを祝祭の喜びで満たします。", nil, 0x0d3345d6, nil, "um", 0 },
-  [1315237] = { "腐敗と腐朽の息を吐き、$N2ヤード以内のすべてのプレイヤーに$N1のNatureダメージを与えます。", nil, 0x8a69f23d, nil, "um", 2 },
+  [1315237] = { "腐敗と崩壊の息を吐き、$N2ヤード以内のすべてのプレイヤーに$N1のNatureダメージを与えます。\n\n受けるNatureダメージが$N3%増加します。", "受けるNatureダメージが$N1%増加しています。", 0x312f89a7, 0xd1873f36, "uu", 3, 1 },
   [1315267] = { "Right ClickでTallstrider Hatchlingを召喚、または解放します。", nil, 0x097b71e8, nil, "um", 0 },
   [1315286] = { nil, "スタン状態。受けるFireダメージが$N1%増加します。", nil, 0xec527bc0, "mu", nil, 1 },
   [1315307] = { "ランダムな場所にMist-Forgotten Horrorを召喚します。", nil, 0xf0755ac2, nil, "um", 0 },

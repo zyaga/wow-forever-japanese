@@ -94,6 +94,7 @@ WFJ.Data.add("ui", {
   ["BATTLE_PETS_TOTAL_PETS_TOOLTIP"] = { "所有しているペットの総数です。", 0x6ff5d722, "." },
   ["BATTLE_PETS_UNWRAP_TOOLTIP"] = { "開封して新しいペットを受け取ります。", 0xe00c38f6, "." },
   ["BATTLE_PET_FAVORITE"] = { "お気に入りに設定", 0x3c52bfc8, "." },
+  ["BATTLE_PET_NEW_PET"] = { "%sがペット図鑑に追加されました！", 0x39770182, "." },
   ["BATTLE_PET_NOT_TRADABLE"] = { "このペットは取引できません。", 0xd7bba089, "." },
   ["BATTLE_PET_SUMMON"] = { "呼び出す", 0xa060a712, "." },
   ["BATTLE_PET_UNFAVORITE"] = { "お気に入りを解除", 0x575757be, "." },

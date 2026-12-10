@@ -10,6 +10,7 @@ WFJ.Data.add("gossip", {
   ["e223e014d4a6ab51"] = { "Ram Ridingの細かいコツを教えてやれるぞ。レッスン代に足りるゴールドがあればの話だがな！", "." },
   ["e224216677008c70"] = { "半透明の薬を飲むべきだった。", "." },
   ["e22587f076d8f42d"] = { "Dadanga！攻撃だ！", "." },
+  ["e227cf87f2299d6e"] = { "Stranglethorn Fishing Extravaganzaへようこそ！ここでは毎週、最高の釣り人を選んでMaster Anglerにするんだ！\n\n大会が開かれている間は、Stranglethornの海岸のあちこちにtastyfishの群れが現れる。釣りの最中に浮きがtastyfishの群れに落ちたら、いつものStranglethornの釣果じゃなく、その群れから何かが釣れるよ。", "." },
   ["e229564f1ba180dd"] = { "バカ箱！バカ、バカ箱め！開け！GRURK開けと言ってる！", "." },
   ["e22ae8892164faeb"] = { "ん？Nimboyaに用かい？", "." },
   ["e241c2b3c011d615"] = { "おお、実にうまい。どうもありがとう、Mrs. Chambers。", "." },

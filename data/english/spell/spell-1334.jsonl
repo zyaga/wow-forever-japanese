@@ -1,19 +1,51 @@
-{"id": 1334174, "field": "name", "en": "Might of the Alliance", "hash": "c9a15eea4ab5d875", "src": "db2@1.60.1.71139"}
-{"id": 1334174, "field": "description", "en": "Increases health by $s1%, Attack speed by $s2%, and Damage done by $s3%.", "hash": "25f2ad5944933e62", "src": "db2@1.60.1.71139"}
-{"id": 1334174, "field": "aura", "en": "Health increased by $s1%\r\nAttack speed increased by $s2%\r\nDamage done increased by $s3%.", "hash": "bd554263816efcf9", "src": "db2@1.60.1.71139"}
-{"id": 1334175, "field": "name", "en": "Might of the Horde", "hash": "029183080e8ba121", "src": "db2@1.60.1.71139"}
-{"id": 1334175, "field": "description", "en": "Increases health by $s1%, Attack speed by $s2%, and Damage done by $s3%.", "hash": "25f2ad5944933e62", "src": "db2@1.60.1.71139"}
-{"id": 1334175, "field": "aura", "en": "Health increased by $s1%\r\nAttack speed increased by $s2%\r\nDamage done increased by $s3%.", "hash": "bd554263816efcf9", "src": "db2@1.60.1.71139"}
-{"id": 1334176, "field": "name", "en": "Remove Stack", "hash": "effa422451cc79e2", "src": "db2@1.60.1.71139"}
-{"id": 1334177, "field": "name", "en": "Remove Stack", "hash": "effa422451cc79e2", "src": "db2@1.60.1.71139"}
-{"id": 1334284, "field": "name", "en": "Cleave", "hash": "490af681ad18ef1f", "src": "db2@1.60.1.71139"}
-{"id": 1334284, "field": "description", "en": "Inflicts normal damage plus $s1 to an enemy and its nearest allies, affecting up to $x1 targets.", "hash": "b36a844fa91760b7", "src": "db2@1.60.1.71139"}
-{"id": 1334285, "field": "name", "en": "Whirlwind", "hash": "ac9b02bdb51dc78d", "src": "db2@1.60.1.71139"}
-{"id": 1334295, "field": "name", "en": "Enrage", "hash": "64ece3953c46c879", "src": "db2@1.60.1.71139"}
-{"id": 1334295, "field": "description", "en": "Increases the caster's attack speed by $s2% and the Physical damage it deals by $s1 for $d.", "hash": "1d3f8a492f089bd8", "src": "db2@1.60.1.71139"}
-{"id": 1334295, "field": "aura", "en": "Physical damage dealt is increased by $s1.\r\nAttack speed increased by $s2%.", "hash": "bc6c8e1d090dadea", "src": "db2@1.60.1.71139"}
-{"id": 1334297, "field": "name", "en": "Avatar", "hash": "010736fdd4f92f80", "src": "db2@1.60.1.71139"}
-{"id": 1334297, "field": "description", "en": "Increases the Physical damage dealt by the caster by $s1% and enhances its armor by $s2% for $d.", "hash": "e8bc8bd570640313", "src": "db2@1.60.1.71139"}
-{"id": 1334297, "field": "aura", "en": "Physical damage dealt is increased by $s1%.\r\nArmor increased by $s2%.", "hash": "c9b08b16789c88fe", "src": "db2@1.60.1.71139"}
-{"id": 1334458, "field": "name", "en": "Alliance Alterac Valley", "hash": "60240e19352a3581", "src": "db2@1.60.1.71139"}
-{"id": 1334459, "field": "name", "en": "Horde Alterac Valley", "hash": "7758fc523978b9ed", "src": "db2@1.60.1.71139"}
+{"id": 1334153, "field": "name", "en": "(DNT) Mist Stealth", "hash": "9688f9ae2214fce8", "src": "db2@1.60.1.71346"}
+{"id": 1334174, "field": "name", "en": "Might of the Alliance", "hash": "c9a15eea4ab5d875", "src": "db2@1.60.1.71346"}
+{"id": 1334174, "field": "description", "en": "Increases health by $s1%, Attack speed by $s2%, and Damage done by $s3%.", "hash": "25f2ad5944933e62", "src": "db2@1.60.1.71346"}
+{"id": 1334174, "field": "aura", "en": "Health increased by $s1%\r\nAttack speed increased by $s2%\r\nDamage done increased by $s3%.", "hash": "bd554263816efcf9", "src": "db2@1.60.1.71346"}
+{"id": 1334175, "field": "name", "en": "Might of the Horde", "hash": "029183080e8ba121", "src": "db2@1.60.1.71346"}
+{"id": 1334175, "field": "description", "en": "Increases health by $s1%, Attack speed by $s2%, and Damage done by $s3%.", "hash": "25f2ad5944933e62", "src": "db2@1.60.1.71346"}
+{"id": 1334175, "field": "aura", "en": "Health increased by $s1%\r\nAttack speed increased by $s2%\r\nDamage done increased by $s3%.", "hash": "bd554263816efcf9", "src": "db2@1.60.1.71346"}
+{"id": 1334176, "field": "name", "en": "Remove Stack", "hash": "effa422451cc79e2", "src": "db2@1.60.1.71346"}
+{"id": 1334177, "field": "name", "en": "Remove Stack", "hash": "effa422451cc79e2", "src": "db2@1.60.1.71346"}
+{"id": 1334241, "field": "name", "en": "Rootbound Agony", "hash": "167b0ac95fcf02ca", "src": "db2@1.60.1.71346"}
+{"id": 1334241, "field": "description", "en": "$@spelldesc1270257", "hash": "db3960f3eb80d422", "src": "db2@1.60.1.71346"}
+{"id": 1334244, "field": "name", "en": "Rootbound Agony", "hash": "167b0ac95fcf02ca", "src": "db2@1.60.1.71346"}
+{"id": 1334244, "field": "description", "en": "$@spelldesc1270257", "hash": "db3960f3eb80d422", "src": "db2@1.60.1.71346"}
+{"id": 1334244, "field": "aura", "en": "Inflicts $1270260s1 Nature damage every  $1270257t1 sec.", "hash": "def1093be50d3ce4", "src": "db2@1.60.1.71346"}
+{"id": 1334278, "field": "name", "en": "Crushing Embrace", "hash": "2afb920437003bd3", "src": "db2@1.60.1.71346"}
+{"id": 1334278, "field": "description", "en": "Brambles constrict their target, stunning them. ", "hash": "b907cd7d7b21f956", "src": "db2@1.60.1.71346"}
+{"id": 1334278, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71346"}
+{"id": 1334284, "field": "name", "en": "Cleave", "hash": "490af681ad18ef1f", "src": "db2@1.60.1.71346"}
+{"id": 1334284, "field": "description", "en": "Inflicts normal damage plus $s1 to an enemy and its nearest allies, affecting up to $x1 targets.", "hash": "b36a844fa91760b7", "src": "db2@1.60.1.71346"}
+{"id": 1334285, "field": "name", "en": "Whirlwind", "hash": "ac9b02bdb51dc78d", "src": "db2@1.60.1.71346"}
+{"id": 1334295, "field": "name", "en": "Enrage", "hash": "64ece3953c46c879", "src": "db2@1.60.1.71346"}
+{"id": 1334295, "field": "description", "en": "Increases the caster's attack speed by $s2% and the Physical damage it deals by $s1 for $d.", "hash": "1d3f8a492f089bd8", "src": "db2@1.60.1.71346"}
+{"id": 1334295, "field": "aura", "en": "Physical damage dealt is increased by $s1.\r\nAttack speed increased by $s2%.", "hash": "bc6c8e1d090dadea", "src": "db2@1.60.1.71346"}
+{"id": 1334297, "field": "name", "en": "Avatar", "hash": "010736fdd4f92f80", "src": "db2@1.60.1.71346"}
+{"id": 1334297, "field": "description", "en": "Increases the Physical damage dealt by the caster by $s1% and enhances its armor by $s2% for $d.", "hash": "e8bc8bd570640313", "src": "db2@1.60.1.71346"}
+{"id": 1334297, "field": "aura", "en": "Physical damage dealt is increased by $s1%.\r\nArmor increased by $s2%.", "hash": "c9b08b16789c88fe", "src": "db2@1.60.1.71346"}
+{"id": 1334308, "field": "name", "en": "Portal Effect: Emerald Dream", "hash": "a2e62ac80d139996", "src": "db2@1.60.1.71346"}
+{"id": 1334458, "field": "name", "en": "Alliance Alterac Valley", "hash": "60240e19352a3581", "src": "db2@1.60.1.71346"}
+{"id": 1334459, "field": "name", "en": "Horde Alterac Valley", "hash": "7758fc523978b9ed", "src": "db2@1.60.1.71346"}
+{"id": 1334648, "field": "name", "en": "Smash", "hash": "bfa6c905fc6a3a62", "src": "db2@1.60.1.71346"}
+{"id": 1334648, "field": "description", "en": "Smashes the ground, inflicting $s1 damage to nearby enemies.", "hash": "5f3f516bb94830de", "src": "db2@1.60.1.71346"}
+{"id": 1334649, "field": "name", "en": "Knock Away", "hash": "697513aca16168c8", "src": "db2@1.60.1.71346"}
+{"id": 1334649, "field": "description", "en": "Inflicts normal damage plus $s1 to an enemy and knocks it back.", "hash": "cfea664613593cf0", "src": "db2@1.60.1.71346"}
+{"id": 1334651, "field": "name", "en": "Frost Breath", "hash": "b3bb9f9f3387d03a", "src": "db2@1.60.1.71346"}
+{"id": 1334651, "field": "description", "en": "Inflicts $s1 Frost damage to nearby enemies.", "hash": "da96ca74265bb291", "src": "db2@1.60.1.71346"}
+{"id": 1334652, "field": "name", "en": "Prayer of Healing", "hash": "d7ec9a965e73201e", "src": "db2@1.60.1.71346"}
+{"id": 1334652, "field": "description", "en": "Invokes Holy magic to heal nearby party members.", "hash": "8cfd0247e89793e4", "src": "db2@1.60.1.71346"}
+{"id": 1334653, "field": "name", "en": "Send Event", "hash": "b171372686a1b1c8", "src": "db2@1.60.1.71346"}
+{"id": 1334663, "field": "name", "en": "(DNT) Watchers Reputation + 700", "hash": "276a6c07475eb8ee", "src": "db2@1.60.1.71346"}
+{"id": 1334681, "field": "name", "en": "Fixate", "hash": "097a77e983ad4bc9", "src": "db2@1.60.1.71346"}
+{"id": 1334681, "field": "aura", "en": "Fixated.", "hash": "62b071f288f69619", "src": "db2@1.60.1.71346"}
+{"id": 1334683, "field": "name", "en": "Frost Aura", "hash": "7f8f155767220e97", "src": "db2@1.60.1.71346"}
+{"id": 1334683, "field": "description", "en": "Inflicts $1300230s1 Frost damage every $t1 sec.\r\n", "hash": "336ed0eac276afa4", "src": "db2@1.60.1.71346"}
+{"id": 1334683, "field": "aura", "en": "Inflicts $1300230s1 Frost damage every $t1 sec to enemies within $1300230a1 yds.", "hash": "e58189f486e85fa4", "src": "db2@1.60.1.71346"}
+{"id": 1334687, "field": "name", "en": "Coiled Gallows", "hash": "4508bad772a8ad53", "src": "db2@1.60.1.71346"}
+{"id": 1334689, "field": "name", "en": "Rend Flesh", "hash": "d971b5d24327bb13", "src": "db2@1.60.1.71346"}
+{"id": 1334689, "field": "description", "en": "Inflicts $s1 damage to an enemy every $t1 sec. for $d.", "hash": "02f9cbe1eebffb1c", "src": "db2@1.60.1.71346"}
+{"id": 1334689, "field": "aura", "en": "$s1 damage inflicted every $t1 sec.", "hash": "2613e2e65d0025e0", "src": "db2@1.60.1.71346"}
+{"id": 1334954, "field": "name", "en": "Out of breath!", "hash": "a5ec024a5d674bd3", "src": "db2@1.60.1.71346"}
+{"id": 1334954, "field": "description", "en": "Exhausted.", "hash": "0c78d8908a3f42c3", "src": "db2@1.60.1.71346"}
+{"id": 1334954, "field": "aura", "en": "Exhausted.", "hash": "0c78d8908a3f42c3", "src": "db2@1.60.1.71346"}

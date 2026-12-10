@@ -829,7 +829,6 @@ WFJ.Data.add("gloss", {
   [27833] = "もたらす\tもたらす\tresult in (bring)",
   [27834] = "もたらす\tもたらす\tsent (brought)",
   [27835] = "もたらす\tもたらす\tspell (bring)",
-  [27836] = "もたらす\tもたらす\tto unleash (bring)",
   [27837] = "もたらす\tもたらす\tvisited (brought)",
   [27838] = "もたらす\tもたらす\tvisited upon (brought)",
   [27839] = "もたらす\tもたらす\twas painful (brought)",

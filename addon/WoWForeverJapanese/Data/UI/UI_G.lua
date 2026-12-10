@@ -27,6 +27,8 @@ WFJ.Data.add("ui", {
   ["GAMEPAD_BIND_FAILURE_NON_PET_ACTION"] = { "このスロットにはペットのアクションしか割り当てられません。", 0x02e125d3, "." },
   ["GAMEPAD_BIND_FAILURE_NO_ACTION_ON_CURSOR"] = { "ゲームパッドのスロットに割り当てるアクションを拾えませんでした。", 0x3263275f, "." },
   ["GAMEPAD_BIND_FAILURE_NO_ACTIVE_PET"] = { "アクティブなペットがいないため、アクションを割り当てられません。", 0x9f0132f1, "." },
+  ["GAMEPAD_CONNECTED"] = { "ゲームパッド%dが接続されました：%s", 0xeede2a32, "." },
+  ["GAMEPAD_DISCONNECTED"] = { "ゲームパッド%dの接続が切れました：%s", 0x2003d8d2, "." },
   ["GAMEPAD_EDIT_FRAME_ABORT_BIND_PET_NOT_ACTIVE"] = { "ペットがアクティブでなくなったため、アクションの割り当てを取り消しました。", 0xd06d1ff1, "." },
   ["GAMEPAD_EDIT_FRAME_ABORT_MOVE_PET_NOT_ACTIVE"] = { "ペットがアクティブでなくなったため、アクションの移動を取り消しました。", 0x78628037, "." },
   ["GAMEPAD_EDIT_FRAME_ATTEMPTED_MOVE_EMPTY_SLOT"] = { "選んだスロットには移動するアクションがありませんでした。", 0xb118f4a4, "." },

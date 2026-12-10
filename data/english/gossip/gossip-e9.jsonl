@@ -19,10 +19,12 @@
 {"id": "e973e1a4be4b1c43", "field": "text", "en": "Mind yourself in the presence of the Warchief, $C. The Kor'kron will suffer no insolence or insult here.", "hash": "e973e1a4be4b1c43", "src": "collector@1.60.1.70790", "npcs": [3230]}
 {"id": "e97ae1d9e9ff75fb", "field": "text", "en": "I'm as sane as the next guy, $g fella:lady;. Believe what you will, but I AM capable of fashioning this armor. If you're interested, maybe we can make a deal. The sooner I can get out of the assassination business, the better.", "hash": "e97ae1d9e9ff75fb", "src": "vmangos@13b49dc"}
 {"id": "e97b0c3a1ec019ce", "field": "text", "en": "First drink's on me! The coin to pay for it, that is. On my hand. From you.", "hash": "e97b0c3a1ec019ce", "src": "collector@1.60.1.70938", "npcs": [2832]}
+{"id": "e98177a0ff3ac0f9", "field": "text", "en": "Assimilation protocol activated.", "hash": "e98177a0ff3ac0f9", "src": "collector@1.60.1.71309"}
 {"id": "e9963b6518819362", "field": "text", "en": "Good people of Goldshire, come take advantage of my incredible prices on rare goods. I shall not return for some time!", "hash": "e9963b6518819362", "src": "vmangos@13b49dc"}
 {"id": "e99751536d055949", "field": "text", "en": "%s begins to combine different colored crystals together.", "hash": "e99751536d055949", "src": "vmangos@13b49dc"}
 {"id": "e99ceb739facfd5c", "field": "text", "en": "Well, well. Looks like we got ourselves some competition. Get 'em boys!", "hash": "e99ceb739facfd5c", "src": "vmangos@13b49dc"}
 {"id": "e99e1de84780ecc4", "field": "text", "en": "Welcome back to the Great Forge, $n. Ye come to visit an old Dwarf or do ye think yer ready for the next step in yer training?", "hash": "e99e1de84780ecc4", "src": "vmangos@13b49dc"}
+{"id": "e9a55e94b8a3fe22", "field": "text", "en": "What can these old bones do for you, $C? Perhaps you would like to hear of a $R legend?", "hash": "e9a55e94b8a3fe22", "src": "collector@1.60.1.71139", "npcs": [2519]}
 {"id": "e9a77b7501f46f51", "field": "text", "en": "I wish to become an armorsmith.", "hash": "e9a77b7501f46f51", "src": "vmangos@13b49dc"}
 {"id": "e9aa0d184306099a", "field": "text", "en": "I submit myself for further training my master.", "hash": "e9aa0d184306099a", "src": "vmangos@13b49dc"}
 {"id": "e9b37c1fba48f211", "field": "text", "en": "%s is released and now bound to you, $n.", "hash": "e9b37c1fba48f211", "src": "vmangos@13b49dc"}

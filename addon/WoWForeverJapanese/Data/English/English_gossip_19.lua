@@ -18,6 +18,7 @@ WFJ.Data.add("english", {
   ["gossip:193a86649c8b1e30"] = { text = "behalf=2 enclave=18 i=1 invited=4 parts=9 place=6 reach=19 seek=16 teach=21 this=5 unsettling=10 wondrous=7 yet=14 young=13" },
   ["gossip:193cc5d66a3526ca"] = { text = "day=1 hand=3 i'd=5 middle=7 see=6 something=9" },
   ["gossip:193d520777365b4d"] = { text = "destiny=1 earth=16 first=7 forever=2 found=30 fully=10 gave=18 give=25 gone=31 lead=4 paths=5 promised=23 stone=19 totem=24 way=29 welcome=11 wish=14 you=3" },
+  ["gossip:194d6869924d22f8"] = { text = "adjusting=4 gigantic=1 preoccupied=5 telescope=2 viewfinder=3" },
   ["gossip:19554cea2a9c2385"] = { text = "death=2 honorable=1" },
   ["gossip:196235cc0620c841"] = { text = "again=1 building=2 move=8 now=5 one=6 waypoint=7" },
   ["gossip:1965faa48265406a"] = { text = "captives=1 summon=2" },

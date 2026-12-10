@@ -4,6 +4,7 @@ WFJ.Data.add("english", {
   ["gossip:0b0d0f32c1670c68"] = { text = "mercy=1" },
   ["gossip:0b1bb72e1bd0d4d1"] = { text = "run=1" },
   ["gossip:0b1eebc6273d9449"] = { text = "acceptance=43 all=16 anyone=32 cats=15 difficult=21 earn=38 exalted=24 feral=19 find=7 hello=1 i=29 it=37 may=28 me=6 most=18 mount=12 mounts=12 name=11 no=36 not=35 ride=26 sell=33 subdue=20 such=30 themselves=42 this=4 train=13 traveler=3 trusted=23 will=34 work=39" },
+  ["gossip:0b20f7cd0ed1d6c5"] = { text = "commander=1 fight=4 together=3" },
   ["gossip:0b2398aa942bb30d"] = { text = "better=9 blast=1 done=7 forth=3 just=19 learn=14 mining=12 need=18 new=16 nothing=11 perhaps=15 running=4 techniques=13 them=2 tools=17 way=5 well=8" },
   ["gossip:0b25f7899e783f2b"] = { text = "food=8 guess=5 hungry=4 make=9 own=7 that=2 time=6 yourself=1" },
   ["gossip:0b2e1cdc63445569"] = { text = "failed=1" },

@@ -42,6 +42,8 @@
 -- quest's tag line is QuestUtils_AddQuestTypeToTooltip's: C_QuestLog.GetQuestTagInfo(questID).tagName, a QuestTag
 -- row's English, after an atlas markup and a space unless the tag icons are hidden (blizzard_framexmlutil/mainline/
 -- questutils.lua:37–58, 670–678); the atlas is kept.
+-- Every pin, listed or not, is registered on its first tooltip: a quest's objective lines (QUEST_DASH .. objective,
+-- written by quest, blob and task pins) take UI/QuestMap's objective lookup on any of them (objectiveLines).
 -- Another module adds its own map's templates with MapPins.add (UI/FlightMap: the flight map's node pins).
 -- Names, while Japanese names are on: on the templates whose line 1 is a place's or a creature's name (NAMED), that
 -- line shows the name's Japanese after every Show (UI/NameLabels, on the help surface under the walk's own record
@@ -102,12 +104,12 @@ local function nameLine(tt)
   return WFJ.HelpTooltip.nameAt(tt, 1)
 end
 
--- The `opts` a listed pin is registered with. A family pin is registered even with no keys of its own, so
--- UI/HelpTooltip tracks its lines (forgotten when the tooltip passes to another owner). → opts | nil
+-- The `opts` a pin is registered with. A pin with no keys of its own is registered too (any pin may show a quest's
+-- objective lines, and a family pin its rows), so UI/HelpTooltip tracks its lines (forgotten when the tooltip passes
+-- to another owner). → opts
 local function pinOpts(template)
   local keys = PIN_KEYS[template]
-  if keys then return { only = keys } end
-  return LINE_FAMILIES[template] and { only = NO_KEYS } or nil
+  return { only = keys or NO_KEYS }
 end
 
 -- A family pin's lines after the title: a line that is one of its families' rows, or a QuestTag row after an atlas
@@ -148,6 +150,24 @@ local function questTitle(tt, owner)
   return QuestMap.showTitle(help.SURFACE, questID, Compat.resolve(name .. "TextLeft1"), help.refit)
 end
 
+-- A pin's objective lines, QUEST_DASH .. an objective (a quest pin's, a quest blob's and every task pin's through
+-- TaskPOI_OnEnter: questdataprovider.lua:252–267, questblobdataprovider.lua:226, gametooltip.lua:705–723), through
+-- UI/QuestMap's objective lookup, the dash kept, from line 2 on (line 1 is the quest's title). A line the walk
+-- already holds as a dictionary line (a vignette's "- Defeat %s") is left to it. → the number shown
+function MapPins.objectiveLines(tt)
+  local QuestMap, help = WFJ.QuestMap, WFJ.HelpTooltip
+  if not QuestMap or type(tt.GetName) ~= "function" or type(tt.NumLines) ~= "function" then return 0 end
+  local name = tt:GetName()
+  if type(name) ~= "string" then return 0 end
+  local n = 0
+  for i = 2, tt:NumLines() or 0 do
+    local fs = Compat.resolve(name .. "TextLeft" .. i)
+    local rec = WFJ.SurfaceState.get(help.SURFACE, "L" .. i)
+    if not (rec and rec.fs == fs) then n = n + QuestMap.showDashed(help.SURFACE, "L" .. i, fs, help.refit) end
+  end
+  return n
+end
+
 -- Lists the keys a pin template's tooltip may show (a map module's own pins). A template already listed is kept.
 function MapPins.add(template, keys)
   if type(template) ~= "string" or type(keys) ~= "table" or PIN_KEYS[template] then return false end
@@ -170,13 +190,12 @@ function MapPins.onShow(tt)
   if type(template) ~= "string" then return 0 end
   local n = 0
   if not WFJ.HelpTooltip.registered(owner) then
-    local opts = pinOpts(template)
-    if not opts then return 0 end
-    WFJ.HelpTooltip.register(owner, opts)
+    WFJ.HelpTooltip.register(owner, pinOpts(template))
     n = WFJ.HelpTooltip.walk(tt)
   end
   local families = LINE_FAMILIES[template]
   if families then n = n + MapPins.familyLines(tt, families) end
+  n = n + MapPins.objectiveLines(tt)
   if NAMED[template] then n = n + nameLine(tt) end
   if template == "QuestPinTemplate" then n = n + questTitle(tt, owner) end
   return n

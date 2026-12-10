@@ -22,6 +22,7 @@ WFJ.Data.add("english", {
   ["gossip:6f5aa93197116f47"] = { text = "beast=3" },
   ["gossip:6f5dad2dae96d1f6"] = { text = "arm=9 can=5 handy=3 once=6 sew=10 very=1" },
   ["gossip:6f5e368d1cb14897"] = { text = "ours=3 promise=2" },
+  ["gossip:6f5f3d898b2e2fde"] = { text = "adventures=15 affairs=17 against=5 but=7 conversation=8 end=26 forgive=34 go=13 hold=30 if=22 meddle=18 members=3 not=11 peace=12 personally=4 poorly=27 quick=33 sacred=29 strongly=20 such=2 transgressions=32 urge=21 we=28 you=24 yourself=1" },
   ["gossip:6f60be90f8412be9"] = { text = "ancient=8 coding=3 dragon=9 tablets=2 these=1 this=5 thought=4 tongue=10" },
   ["gossip:6f612f738a448cf4"] = { text = "assassins=1 save=2" },
   ["gossip:6f61b2ff6d504160"] = { text = "cannon=1 how=2 use=3" },

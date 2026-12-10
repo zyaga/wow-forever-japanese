@@ -17,6 +17,7 @@
 {"id": "1d48f89d05495122", "field": "text", "en": "Stop whining!", "hash": "1d48f89d05495122", "src": "vmangos@13b49dc"}
 {"id": "1d4a5b1e03b31f3c", "field": "text", "en": "Yes, yes, all of the Horde's and Alliance's war materiel is being shipped over to Silithus and should be there within $2113w days. Do you know what happens then, $c? We hurry up and wait. Hopefully someone is gathering the pieces of the Scepter of the Shifting Sands, because in order to open the gates of Ahn'Qiraj it needs to be rung against the gong on the Scarab Dais.", "hash": "1d4a5b1e03b31f3c", "src": "vmangos@13b49dc"}
 {"id": "1d5a4dcc2a27b5e0", "field": "text", "en": "You have come to me for instruction, and in return I have a favor to ask of you. See it done, and you will be rewarded.", "hash": "1d5a4dcc2a27b5e0", "src": "vmangos@13b49dc"}
+{"id": "1d5c5f6a5929d441", "field": "text", "en": "Greetings, outsider. Light be with you.", "hash": "1d5c5f6a5929d441", "src": "collector@1.60.1.71139", "npcs": [244517]}
 {"id": "1d5c6a4e852cb1f0", "field": "text", "en": "My purpose is to regulate access to the Uldum complex for the Creators.  I allow entry into the compound only when the solicitor exhibits for access the proper sequencing discs.$B$BYour disc set currently does not contain the Plates of Uldum, the primary prerequisite for entry.  Access is not granted unless the Plates of Uldum are present.", "hash": "1d5c6a4e852cb1f0", "src": "vmangos@13b49dc"}
 {"id": "1d5ccab5d719577b", "field": "text", "en": "You want Zamja at Borstan's Firepit on the upper level of The Drag.  Go up the stairs on the left as you enter The Drag from the Valley of Strength.", "hash": "1d5ccab5d719577b", "src": "vmangos@13b49dc"}
 {"id": "1d5da07a687d0910", "field": "text", "en": "Gimme the tiger cub!", "hash": "1d5da07a687d0910", "src": "vmangos@13b49dc"}
@@ -25,11 +26,13 @@
 {"id": "1d6d88812e540c56", "field": "text", "en": "Tower Point was taken by the Horde!", "hash": "1d6d88812e540c56", "src": "vmangos@13b49dc"}
 {"id": "1d7170fdc0fe7d03", "field": "text", "en": "%s start pushing each other back and forth.", "hash": "1d7170fdc0fe7d03", "src": "vmangos@13b49dc"}
 {"id": "1d7662c7123434f1", "field": "text", "en": "So ye want to be a Blacksmith eh? Grab an apron and a hammer $g lad : lass;, let's see what ye've got.", "hash": "1d7662c7123434f1", "src": "vmangos@13b49dc"}
+{"id": "1d7d7e368afa1520", "field": "text", "en": "Min'loth betrayed us!", "hash": "1d7d7e368afa1520", "src": "collector@1.60.1.71309"}
 {"id": "1d8262e6b4a0a9cf", "field": "text", "en": "No more play?", "hash": "1d8262e6b4a0a9cf", "src": "vmangos@13b49dc"}
 {"id": "1d89aebebd69b2fc", "field": "text", "en": "I hope that you're here to help us take back Arathi Basin from The Defilers.  What do you say $n?", "hash": "1d89aebebd69b2fc", "src": "vmangos@13b49dc"}
 {"id": "1d8d69574681c6c7", "field": "text", "en": "Let me go get you a set of tools, $n.", "hash": "1d8d69574681c6c7", "src": "vmangos@13b49dc"}
 {"id": "1d8f64e6927547eb", "field": "text", "en": "Some among us must leave this plane of existence. We must travel to Azeroth to rediscover what we've lost, and bring that knowledge back as a tool to save our home.", "hash": "1d8f64e6927547eb", "src": "collector@1.60.1.70790"}
 {"id": "1d93073e4d28d015", "field": "text", "en": "What goods have I earned the right to purchase from the League of Arathor?", "hash": "1d93073e4d28d015", "src": "vmangos@13b49dc"}
+{"id": "1d952df0194de1f2", "field": "text", "en": "We are last of our kind. Barkskin still stand, with no rot like Deadwood. Yet same doom weigh on us. You folk think all furbolg foul.$B$BDoubt makes hearts hard. My kin strike at all who come near, in fear of tricks.$B$BBut, you may walk soft, show true, grow trust. Prove self strong. Then Barkskin call you friend, not foe.", "hash": "1d952df0194de1f2", "src": "collector@1.60.1.71139", "npcs": [256978]}
 {"id": "1da18296ce265106", "field": "text", "en": "Aber?  Is that you...?  Oh...I'm so hungry, Aber!  SO HUNGRY!!", "hash": "1da18296ce265106", "src": "vmangos@13b49dc"}
 {"id": "1da4910b947eb570", "field": "text", "en": "Here to visit the family?  Die, fool!", "hash": "1da4910b947eb570", "src": "vmangos@13b49dc"}
 {"id": "1da618a5c391a87e", "field": "text", "en": "Red wins! Prepare for next round.", "hash": "1da618a5c391a87e", "src": "vmangos@13b49dc"}
@@ -43,6 +46,7 @@
 {"id": "1dc14a62130fa887", "field": "text", "en": "I miss the dwarven ale we used to get at that inn in Lordaeron. Remember that fight we started there?", "hash": "1dc14a62130fa887", "src": "vmangos@13b49dc"}
 {"id": "1dc51b3e0f1f3e85", "field": "text", "en": "Your fortune is cast, $c.  For the next few hours, you will find your spirit in tune with your true nature.  Be careful, as your fortune - and your fate - are never as clear as you might think them to be.$B$BIf you would like a small glimpse of something to ponder in your future, by all means let me know.  I'd be happy to give you a written fortune, provided you have room in your inventory.  It is one drawn from the insight you have shown in answering my questions.", "hash": "1dc51b3e0f1f3e85", "src": "vmangos@13b49dc"}
 {"id": "1dcd64b5ae728402", "field": "text", "en": "Revenge shall be mine at last!", "hash": "1dcd64b5ae728402", "src": "vmangos@13b49dc"}
+{"id": "1dcd98696f90b692", "field": "text", "en": "Who the heck wrote these lines?", "hash": "1dcd98696f90b692", "src": "collector@1.60.1.71309"}
 {"id": "1dd4ae0a97be2fb2", "field": "text", "en": "What was that noise? It sounded like a roar.", "hash": "1dd4ae0a97be2fb2", "src": "vmangos@13b49dc"}
 {"id": "1dd57f161bc69942", "field": "text", "en": "You're never going to stop coming after me, are you?  Fine, but you won't take me down without a fight!", "hash": "1dd57f161bc69942", "src": "vmangos@13b49dc"}
 {"id": "1dd5bd420fc3b22d", "field": "text", "en": "I can sense it now, $n. Ashenvale lies down this path.", "hash": "1dd5bd420fc3b22d", "src": "vmangos@13b49dc"}

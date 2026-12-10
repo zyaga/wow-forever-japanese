@@ -30,6 +30,7 @@ WFJ.Data.add("english", {
   ["gossip:cb60e184345828fa"] = { text = "crates=7 expert=5 her=10 lot=11 myself=2 really=1 standing=9 student=4" },
   ["gossip:cb6ec7510c3ca0c0"] = { text = "come=9 essentials=1 help=6 learned=3 more=2 ready=7 until=4 you=5" },
   ["gossip:cb74f02ebf151f3d"] = { text = "but=8 clothed=12 correct=11 know=2 me=3 mocking=4 mortal=7 mostly=10 think=5 yes=9" },
+  ["gossip:cb77915772f0e3ca"] = { text = "help=3 here=2 learn=1 show=5" },
   ["gossip:cb833365167dae8f"] = { text = "beacon=10 his=6 light=11 lost=5 master=2 our=1 power=17 preserve=14 remains=3 shows=9 that=12 us=7 way=8 we=16" },
   ["gossip:cb8eb0440a902e7b"] = { text = "fangs=3 food=1 ice=10 sink=4 stored=11 subject=5 told=6" },
   ["gossip:cb980fdd910df36c"] = { text = "appreciate=10 former=3 haunted=6 hope=11 majesty=9 place=8 remains=1 self=4 shell=7" },

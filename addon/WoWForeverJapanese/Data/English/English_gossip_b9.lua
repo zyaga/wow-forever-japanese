@@ -42,6 +42,7 @@ WFJ.Data.add("english", {
   ["gossip:b9dca4c04a838e95"] = { text = "yes=1" },
   ["gossip:b9de3732a0afa032"] = { text = "rejoin=4 well=1" },
   ["gossip:b9edb4682b074a59"] = { text = "awareness=8 concentration=7 dominated=5 her=10 like=1 loss=9 seen=3 subject=4 what=11 while=6" },
+  ["gossip:b9ee27f6c973968b"] = { text = "another=3 bloodbath=8 contender=2 fearless=1 sure=7 today=5 victory=4" },
   ["gossip:b9f6cf1a94a0f20c"] = { text = "down=13 dwells=15 follow=3 if=4 most=8 path=2 seek=5 she=7 spiraling=12 tree=10 within=11" },
   ["gossip:b9fa9b1f944ce6c3"] = { text = "argh=1 like=4 not=7 supposed=6 what=3 work=5" },
 })

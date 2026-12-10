@@ -6,6 +6,7 @@
 {"id": "ec0c47d8f2393da2", "field": "text", "en": "I am here!", "hash": "ec0c47d8f2393da2", "src": "vmangos@13b49dc"}
 {"id": "ec12e21f3b9c1c98", "field": "text", "en": "What can I do for you?", "hash": "ec12e21f3b9c1c98", "src": "vmangos@13b49dc"}
 {"id": "ec15cd69e926bad5", "field": "text", "en": "What?  But how?  No!  This is not possible!  I have been so careful... he could not know!$B$BYou lie!  You lie, and now you'll die for your deceit!", "hash": "ec15cd69e926bad5", "src": "vmangos@13b49dc"}
+{"id": "ec16534a3bea8ea3", "field": "text", "en": "They have lost their way. Falling to depravity and mindless looting.", "hash": "ec16534a3bea8ea3", "src": "collector@1.60.1.71139"}
 {"id": "ec2e6a3763077e1e", "field": "text", "en": "Who controls the Stonehearth Graveyard?", "hash": "ec2e6a3763077e1e", "src": "vmangos@13b49dc"}
 {"id": "ec2fca36c82aa905", "field": "text", "en": "You lost your home?", "hash": "ec2fca36c82aa905", "src": "collector@1.60.1.70790", "npcs": [256930]}
 {"id": "ec363f0f323d4961", "field": "text", "en": "Greetings $c -- if you're looking for leather goods and leatherworking supplies, you've come to the right semi-retired Paladin.", "hash": "ec363f0f323d4961", "src": "vmangos@13b49dc"}

@@ -779,12 +779,13 @@ def test_every_translation_round_gives_tooltip_lines_the_words_already_written()
     assert words.index("wfj readings spread") < words.index("wfj readings export-tooltips")
 
 
-def test_every_translation_round_ends_by_remaking_its_voice():
-    """A batch import and a fix report remake the voice of the lines they changed, after `check` decided what
-    ships; the voice step pushes and pins only when it made audio."""
+def test_every_translation_round_lists_the_voice_it_owes():
+    """A batch import and a fix report list the voice files their lines owe, after `check` decided what ships;
+    the audio itself is the round's last step, on its own go. The voice step pushes and pins only when it made
+    audio."""
     makefile = (ROOT / "Makefile").read_text(encoding="utf-8")
-    assert "$(MAKE) -s check tooltip-words names voice-generate" in _recipe(makefile, "import-draft")
-    assert ("$(MAKE) -s check tooltip-words names generate voice-generate validate coverage"
+    assert "$(MAKE) -s check tooltip-words names voice-owed" in _recipe(makefile, "import-draft")
+    assert ("$(MAKE) -s check tooltip-words names generate voice-owed validate coverage"
             in _recipe(makefile, "report-apply"))
     generate = _recipe(makefile, "voice-generate")
     assert "wfj voice generate --scope all --players all" in generate

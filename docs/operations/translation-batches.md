@@ -54,10 +54,10 @@ One batch goes from untranslated English to imported, checked, generated `machin
    make generate
    make validate
    ```
-   `make import-draft` runs `make check` and the voice step itself. `TYPE` is `quest`, `gossip`, `book`, `objective`, `area`, `item` or `spell`. The import refuses a name whose `-sg<N>` is not the style guide's current version, and refuses to run without a style guide. It prints `added · unchanged · replaced · appended`. Provenance becomes `{class: machine, model, source: draft-<name>@<date>, imported}`. Pass `CRITIC=<model id>` only when a second model actually reviewed the draft.
+   `make import-draft` runs `make check`, the tooltip words and `make names`, and lists the voice files owed; it never makes audio. Readings are imported after it, since a line ships only after the check. A draft name is at most 31 characters of a-z, 0-9 and '-'. `TYPE` is `quest`, `gossip`, `book`, `objective`, `area`, `item` or `spell`. The import refuses a name whose `-sg<N>` is not the style guide's current version, and refuses to run without a style guide. It prints `added · unchanged · replaced · appended`. Provenance becomes `{class: machine, model, source: draft-<name>@<date>, imported}`. Pass `CRITIC=<model id>` only when a second model actually reviewed the draft.
 6. **Import the readings**, when the batch wrote `words` ([Readings for a batch](#readings-for-a-batch)), then `make generate` and `make validate` again.
 7. **Coverage.** `make coverage` rewrites [Coverage](coverage.md); a test fails while the committed file is out of date.
-8. **Voice.** The import already remade the voice of the changed lines ([Voice for a batch](#voice-for-a-batch)); commit the audio record and the pin with the batch.
+8. **Voice.** The import made no audio. The voice is the round's last step, after every batch, readings and names: count the lines, characters and cost, wait for the maintainer's yes, then `make voice-generate VOICE_GO=1` ([Voice for a batch](#voice-for-a-batch)); commit the audio record and the pin with the round.
 9. **Look in the game.** Copy the addon into the Forever client's `Interface/AddOns/WoWForeverJapanese/` and read the lines ([Testing strategy](../testing/strategy.md)).
 9. **The pull request** states, under its Data table:
    - lines added / changed / removed by provenance class (`human` / `correction` / `machine`), and that no hand-written line was overwritten by machine output;
@@ -124,6 +124,8 @@ The rules catch a changed number, a missing name, a cut-off paragraph, never a w
 
 `apply_review` has three more scopes. `--scope stale` (the default) reviews stale hand-written lines after a client build moved their English: `keep` re-stamps the English baseline and leaves the Japanese alone; `correct` edits the person's Japanese as little as the new English needs, never retranslating it. `--scope templates` rewrites a hand-written tooltip line with `$N` / `$D` / `$I` placeholders (and the branch skeleton where the English has one) as a correction. `--scope stat-words` takes the rows `draft_stat_words --corrections` writes (below).
 
+An item or spell line remembers only the item's or spell's name, so a changed description or aura never makes it stale. After every import of English, list the ones whose English changed: `cd pipeline && python -m wfj.dev.tooltip_english_changed --base origin/main` prints each line with its English before and after and who wrote its Japanese. Draft a machine line again from the new English (`translate_batch cut --ids --redraft`, then import with `--reverify`); give a hand-written one the same keep, correct or reject-and-redraft review. Items whose stats come from a random roll change English with each send that shows another roll, so expect them here.
+
 ## Included text and branches
 
 Some tooltip English includes another spell's text (`$@spelldesc<id>`, `$@spelltooltip<id>`, `$@spellaura<id>`, `$@spellname<id>`, `$@spellicon<id>`; the id bare or in angle brackets) or branches on a condition (`$?<cond>[A][B]`) ([ADR-043](../adr/043-included-text-icons-and-branch-variants.md), [ADR-064](../adr/064-aura-inclusions-list-tails-and-variant-keys.md); the style guide's **Included text and inline icons**, **Branches** and **Name-list tails** sections).
@@ -188,6 +190,7 @@ Read, in this order:
 - pipeline/batches/<batch>.jsonl          (the rows: {"ref", "kind", "en", "targets"}; quest rows also "items", the quest's objective item names; tooltip and quest title / objectives / description rows also "slots" (write $N1..$N<slots> for the values the game fills in, never the number) and, when present, "durations" (write $D1..$D<durations> for each duration, never a unit); quest_title, objective and area rows also "names", which stay in English letters; book rows are one page each, HTML pages keep every tag)
 
 Task: translate every row's "en" per the style guide and the glossary.
+A capitalised word in "en" that is no game name and sits where the player is addressed is a player's name a Collector send left in (the game glued it to other letters: "Take it from me, Elmargieama"). Write {name} there, never the word.
 Write pipeline/batches/<batch>.draft.jsonl: one JSON object per line, {"ref": "<the row's ref>", "ja": "<Japanese>"}.
 Every ref exactly once. Nothing else in the file. Do not print the translations back; reply only with the row count written.
 ```
@@ -334,7 +337,7 @@ make generate
 
 ## Voice for a batch
 
-Every batch that changes shipped Japanese the voice reads (quest offers, progress and turn-ins, greetings, gossip, plain-text book pages) also remakes that audio, the way it writes readings ([Voice over](voice.md), ADR-062). `make import-draft` ends with `make check` and `make voice-generate`: it makes exactly the files whose Japanese changed or that are missing, then, when it made any, commits and pushes them to the audio repository and writes the audio pin. Commit `data/voice/audio.jsonl` and `pipeline/voice-audio-commit.txt` with the batch. With nothing voiced in the batch (items, spells, interface text) the step makes nothing and needs neither the engine nor the audio store, and the pin stays as it is. With voiced lines it needs both: a way to read the cloned voices (the Modal client and login set up by `make voice-modal-setup`, or `VOICE_LOCAL=1` with the engine environment from `make voice-qwen-setup` to read them on this machine), and the audio store (`build/voice`, a checkout of the voice audio repository) on its `main` branch. Without either it stops and says what is missing. Then run `make voice-generate`. `test_audio_in_step` fails a pull request whose voiced lines have no audio, or audio made from other Japanese.
+Every batch that changes shipped Japanese the voice reads (quest offers, progress and turn-ins, greetings, gossip, plain-text book pages) also remakes that audio, the way it writes readings ([Voice over](voice.md), ADR-062). `make import-draft` never makes audio: it ends with `make check`, the tooltip words, `make names` and `make voice-owed`, which lists the files the batch now owes. The audio is the round's last step, after every batch, readings and names are in: count the lines, characters and cost, wait for the maintainer's yes, then `make voice-generate VOICE_GO=1`. It makes exactly the files whose Japanese changed or that are missing, then commits and pushes them to the audio repository and writes the audio pin. Commit `data/voice/audio.jsonl` and `pipeline/voice-audio-commit.txt` with the round. It needs a way to read the cloned voices (the Modal client and login set up by `make voice-modal-setup`, or `VOICE_LOCAL=1` with the engine environment from `make voice-qwen-setup` to read them on this machine) and the audio store (`build/voice`, a checkout of the voice audio repository) on its `main` branch; without either it stops and says what is missing. Without `VOICE_GO=1` nothing is sent to Modal ([Voice over](voice.md), "Estimating time and money"). `test_audio_in_step` fails a pull request whose voiced lines have no audio, or audio made from other Japanese.
 
 ## Names for a batch
 
@@ -351,7 +354,7 @@ A name's Japanese is never drafted or translated. It is the katakana spelling of
 | `wfj names respell` | Every name a person did not write is written again from the spellings of its words, its reading with it. A new name whose words all have a spelling is finished here, with no drafting. A player's own fix (`correction`) is kept. A name with a word nobody has spelled is left and counted. |
 | `wfj voice kana` | Every voiced line's kana line, from the readings and the names. |
 
-`make import-english`, `make import-collector`, `make collector-intake`, `make import-draft` (before `voice-generate`) and `make report-apply` run it. While a name has a word with no spelling, `tests/python/test_names.py` fails, and so does `tests/python/test_voice.py::test_no_voiced_line_hands_the_engine_latin_letters` when a voiced line says that name; a translation that adds an English name to prose brings a new name too. CI checks the names from `data/english` and prose; the VMaNGOS names (creatures, objects, areas, factions, maps, NPC titles) and the client-table names (suffixes, flight points, item sets) are only gathered when `make names` runs on a machine with those inputs, so run it there after a database update or a re-pull.
+`make import-english`, `make import-collector`, `make collector-intake`, `make import-draft` and `make report-apply` run it. While a name has a word with no spelling, `tests/python/test_names.py` fails, and so does `tests/python/test_voice.py::test_no_voiced_line_hands_the_engine_latin_letters` when a voiced line says that name; a translation that adds an English name to prose brings a new name too. CI checks the names from `data/english` and prose; the VMaNGOS names (creatures, objects, areas, factions, maps, NPC titles) and the client-table names (suffixes, flight points, item sets) are only gathered when `make names` runs on a machine with those inputs, so run it there after a database update or a re-pull.
 
 **After a readings import, `make names` again.** A kana line is built from the readings too, so a batch whose readings are imported after `make import-draft` (the usual order) leaves its changed voiced lines without kana until `make names` runs once more; `tests/python/test_kana.py` fails until it does. Run the names and kana commands one at a time: each loads the whole store, changes it and writes it back.
 
@@ -451,6 +454,52 @@ quest line in its own NPC's voice was merged. The sends also carry, for each que
 display id. The new lines were drafted with their word lists; three turn-in texts and one objectives text that the
 merge had dropped were drafted again. A creature pass in game answered 428 of 428 NPCs the voice had no model for;
 their displays, races and sexes come from the client's creature cache.
+
+### 1.60.1.71139 → 1.60.1.71346, with thirty-nine players' sends (2026-12-09)
+
+The sends showed two builds since 71139: 1.60.1.71309 and 1.60.1.71346. They were imported first, while the scan
+ran: issues #255 to #258, #260 to #289, #291 to #293, #295 and #297, none rejected. Then the tables, first from the archive
+alone (the hotfix cache on disk was 71139's and is refused), with `forever_QUEST_BUILD` set to 71139, and again with
+the hotfix cache the scan's exit wrote.
+
+Quest cache: 5,578 records, the WFJScan sweep without the slow recheck; read with 71139's layout and pinned again for
+71346 (eight records carry 96 after their string lengths). 35 quest ids it holds that 71139's cache did not (5063,
+5067, 5068, 5524, 7907, 7927 to 7929, 7939, 7941 to 7943, 8115, 8122, 8223, 8484, 8999 to 9002, 9004 to 9006, 82016,
+82081, 82093, 82094, 93314, 95751, 96916, 96917, 100360 to 100363), and 171 that 71139's held and this scan did not
+answer (the slow recheck was skipped); their English stays at the build that last answered them. The creature cache:
+26 records (no creature pass), all read with 71139's layout, pinned again for 71346; for the 20 creatures VMaNGOS also
+has, 19 first displays agree. Client tables: the wago.tools cross-check finds no value that differs; the rows wago has
+and ours lacks are the encrypted sections again (ItemSparse 26, Spell and SpellName 356, ItemEffect 24, QuestV2 12,
+GlobalStrings 1, SpellItemEnchantment 1); QuestV2's highest id 100,363 with the hotfixes (99,670 in wago). The UI
+extract: 8 files differ from 71139 (Edit Mode's raid size options, a nil guard on the navigation distance text,
+generated API docs); none is a window the addon hooks. One new interface string, `SPELL_FAILED_CUSTOM_ERROR_6017`.
+Served text: no new column. Client-table rows: 89 NPC lines only 71139's hotfix cache carried are gone from the
+family list (their English stays).
+
+The import order of 70888: no line fell back to Classic Era's English. The maintainer's Collector file held nothing
+newer than 71139 (214 entries). The quest cache itself was imported last, once the checks showed it had only been read:
+it stamped every quest text it answers with 71346 and brought English for seven quests no other source had (82016,
+82093, 82094, 93314, 96917, 100360 to 100363). Against main, English added: 200 NPC lines, 414 quest texts (324 from
+the sends, 37 from the quest cache, 39 from pfQuest, 14 from VMaNGOS), 9 objectives, 15 item and 42 spell tooltips, 22
+interface lines (21 of them lines the client writes into chat that the sends found: `/chathelp`, the duel countdown,
+a game pad joining, a pet added to the journal, a raid icon set, an instance reset notice) and 173 creature names; changed: 15 quest texts, 14 item and 39 spell tooltips (the Tier 1 set bonuses reworked,
+stat lines worded "Increases Spirit by $s1."). 1,627 quest NPC records were added.
+
+Stale: quest 153's hand-written turn-in kept (the English is back to `$R`); 43 machine lines redrafted. Two
+hand-written item lines whose English changed without going stale were rejected and drafted again (13392, 12967), found
+by `wfj.dev.tooltip_english_changed`, added in this round, which also listed 13 machine tooltip lines (ten random-roll rings among them) that were drafted again. Quest 257's turn-in held a player's name ("Elmargieama"): the
+template glues the name to "ama" (`$nama`), so the Collector left it in; its English is back to the template and the
+intake now keeps a template a send only fills (`fills_name_slot`). The hand-written description and objectives of
+quests 5063, 5067 and 5068 were cut short (their item lists end part way), so they were ruled reject and drafted
+again. Three lines that shipped on main and stopped shipping were caught only by the checks: quest 6602's turn-in
+(Rexxar's line is rewritten on Forever; the hand-written line and its correction ruled reject, drafted again) and quest
+8193's progress text (now every Sunday, the first 250 people; drafted again) changed English; quest 93161's turn-in
+came back from a Skyborne player's send with "the $R Isles" for the Skyborne Isles, because the intake did not know
+the word a Skyborne character prints for `$R`. The intake now does (`_printed_race`), and 93161 and 94947 keep the
+English and Japanese they had. New Japanese: 631 lines and 19 tooltip sentences' words; 16 lines stay as the game writes them (4 gossip lines in
+in-game languages, listed in `pipeline/gossip_left_english.txt`, the place name "Auberdine" said alone, 11 image-only
+book pages). Names: 28 words spelled (16 of them the `/chathelp` commands, spelled as earlier rounds spelled slash
+commands); the voice's kana lines rebuilt; 20 new speakers given an age. Voice: 703 files made and timed last, on the maintainer's yes (DonData moved to f3de78e on the way, which cast no line differently).
 
 ### 1.60.1.71037 → 1.60.1.71139, with thirty-seven players' sends (2026-11-30)
 

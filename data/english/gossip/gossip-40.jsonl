@@ -11,14 +11,17 @@
 {"id": "4031b475cbf1fe9e", "field": "text", "en": "How may I help you?", "hash": "4031b475cbf1fe9e", "src": "collector@1.60.1.70888", "npcs": [4048]}
 {"id": "40331f17ae98f7ae", "field": "text", "en": "No, I'm not, but lots of others are looking for love.  You should buy my love tokens, put on some cologne or perfume, and then pass them around!", "hash": "40331f17ae98f7ae", "src": "vmangos@13b49dc"}
 {"id": "4039189e338975dc", "field": "text", "en": "I regret that I must fight this $n.", "hash": "4039189e338975dc", "src": "vmangos@13b49dc"}
+{"id": "404360839f819983", "field": "text", "en": "Well, that should do it. Your lines are looking pretty sharp, Jast!", "hash": "404360839f819983", "src": "collector@1.60.1.71139"}
 {"id": "4043beab63369b8a", "field": "text", "en": "The Shattered Hand will see the Horde to their former glory, unhindered by the timidness of the Warchief.", "hash": "4043beab63369b8a", "src": "vmangos@13b49dc"}
 {"id": "40468351fdde1838", "field": "text", "en": "What? No, I don't do armor repairs. Everlook is about a mile to the north, $g brother : sister;.$B$BNow buy something, or move along before I summon my warlock to deal with you!", "hash": "40468351fdde1838", "src": "vmangos@13b49dc"}
 {"id": "405040b0daee1aa7", "field": "text", "en": "Major Domo Enabled.", "hash": "405040b0daee1aa7", "src": "vmangos@13b49dc"}
 {"id": "405487abc40c2395", "field": "text", "en": "Welcome to our humble abode!  It's always nice to see a friendly face.  And what strong arms you have.  My husband and I are always looking for help around the farm.  Now that most the good folk have left, it's hard to find an able body to help out.", "hash": "405487abc40c2395", "src": "vmangos@13b49dc"}
 {"id": "40576de393172213", "field": "text", "en": "I not-so-quietly ignore the insult, hoping to instill a fear in the ruler that he may have gaffed.  I then inform my liege of the insult when I return.", "hash": "40576de393172213", "src": "vmangos@13b49dc"}
+{"id": "405a1503500d18da", "field": "text", "en": "Stormwind Harbor houses our mighty fleet. You can find it between the Cathedral District and the Park.$B$BWere you looking for a specific destination?", "hash": "405a1503500d18da", "src": "collector@1.60.1.71309", "npcs": [267007]}
 {"id": "405e4334c05eb11c", "field": "text", "en": "Ok, let's get started.", "hash": "405e4334c05eb11c", "src": "vmangos@13b49dc"}
 {"id": "40605e12ed1cd1d8", "field": "text", "en": "Hello, $n.", "hash": "40605e12ed1cd1d8", "src": "vmangos@13b49dc"}
 {"id": "4061a4eb8dd6db3f", "field": "text", "en": "Rest now, my daughter.", "hash": "4061a4eb8dd6db3f", "src": "vmangos@13b49dc"}
+{"id": "40628610c9f66e3e", "field": "text", "en": "What are you doing out here, and what's going on?", "hash": "40628610c9f66e3e", "src": "collector@1.60.1.71139", "npcs": [255151]}
 {"id": "40641a604c81c1d6", "field": "text", "en": "Alright, everything looks in order. Let's get this show on the road.", "hash": "40641a604c81c1d6", "src": "vmangos@13b49dc"}
 {"id": "406c4041a414dfb2", "field": "text", "en": "Aye sure, just as long as we get to hit the arena right after!", "hash": "406c4041a414dfb2", "src": "vmangos@13b49dc"}
 {"id": "406d862eea862968", "field": "text", "en": "%s goes into a frenzy at the sight of his fallen troops.", "hash": "406d862eea862968", "src": "vmangos@13b49dc"}
@@ -38,6 +41,7 @@
 {"id": "40bdbb8fe7dc2866", "field": "text", "en": "Off to the Undercity with you, $n! Try not to catch the plague...", "hash": "40bdbb8fe7dc2866", "src": "vmangos@13b49dc"}
 {"id": "40befd091302d915", "field": "text", "en": "There we go!", "hash": "40befd091302d915", "src": "vmangos@13b49dc"}
 {"id": "40c3226ca81df904", "field": "text", "en": "Now is the time, Davil.  Now is the time of your death!", "hash": "40c3226ca81df904", "src": "vmangos@13b49dc"}
+{"id": "40c93b3a461015a7", "field": "text", "en": "Thanks. Are you sure that isn't a magical sigil you've made there?", "hash": "40c93b3a461015a7", "src": "collector@1.60.1.71139"}
 {"id": "40cabb293092160c", "field": "text", "en": "We owe $N a debt of gratitude, that's for sure. I wasn't sure how much longer the wards would hold!", "hash": "40cabb293092160c", "src": "collector@1.60.1.70862"}
 {"id": "40cb0d9bfbb9dd40", "field": "text", "en": "Ye've come further than many, $N. Respect the elements around ye and ye shall fare far greater than most.", "hash": "40cb0d9bfbb9dd40", "src": "forever-vo@025070f", "npcs": [258043]}
 {"id": "40cba8f7c44ac6b3", "field": "text", "en": "They say an army travels on its stomach, and that's the truth.  For any offensive to succeed, your troops have to be well-fed and well supplied.", "hash": "40cba8f7c44ac6b3", "src": "vmangos@13b49dc"}

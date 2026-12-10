@@ -376,7 +376,7 @@ _WORDS = re.compile(r"\$[A-Za-z]|[A-Za-z']+|[^\sA-Za-z']")
 _PLAYER_TOKENS = {"$C": 0, "$c": 0, "$R": 1, "$r": 1}  # → which of the recording player's (class, race)
 # the words a recording player's class or race can be: only these are put back for a `$C` / `$R`
 _CLASS = ("warrior", "paladin", "hunter", "rogue", "priest", "shaman", "mage", "warlock", "druid")
-_RACE = ("human", "orc", "dwarf", "night elf", "undead", "tauren", "gnome", "troll")
+_RACE = ("human", "orc", "dwarf", "night elf", "undead", "tauren", "gnome", "troll", "skyborne")
 _CLASS_RACE = frozenset(_CLASS + _RACE)
 
 
@@ -410,6 +410,12 @@ def held_by_newer_cache(existing: Iterable[dict[str, Any]], build: str) -> set[A
     }
 
 
+def _printed_race(race: str) -> str:
+    """The word the client prints for `$R`: a race it names longer ("high order skyborne") prints the race
+    word its name ends with ("skyborne"); every other race prints its name."""
+    return next((r for r in _RACE if race.endswith(" " + r)), race) if race not in _RACE else race
+
+
 def _restore_literals(recorded: str, stand_in: str, player: tuple[str, str] | None) -> str:
     """The collector writes the recording player's class and race as `$C` / `$R` wherever the words occur,
     so "a wise druid", recorded by a druid, comes back as "a wise $C". Where the stand-in has that player's
@@ -420,7 +426,7 @@ def _restore_literals(recorded: str, stand_in: str, player: tuple[str, str] | No
 
     if player is None:
         return recorded
-    own = tuple(w.lower() for w in player)
+    own = (player[0].lower(), _printed_race(player[1].lower()))
     ours, theirs = list(_WORDS.finditer(recorded)), list(_WORDS.finditer(stand_in))
     ow, tw = [m.group() for m in ours], [m.group() for m in theirs]
     out, last = [], 0
@@ -469,6 +475,31 @@ def names_a_shipped_line(en: str, keys: set[str]) -> bool:
     return False
 
 
+_NAME_TOKEN = re.compile(r"(\$[nN])")
+_LINE_BREAK = re.compile(r"\s*\$[bB]\s*")
+# a character name: a capital first, letters after (accented ones too), at most one apostrophe
+_PLAYER_NAME = r"[^\W\d_a-z][^\W\d_]*'?[^\W\d_]*"
+
+
+def _spacing(text: str) -> str:
+    return re.sub(r"\s+", " ", _LINE_BREAK.sub("$B", text)).strip()
+
+
+def fills_name_slot(template: str, en: str) -> bool:
+    """Whether `en` is `template` with one player's name where a glued `$N` goes. The Collector writes `$N`
+    back for the sender's name as a whole word, so only a slot glued to more letters (quest 257's "$nama")
+    comes back holding a name; such a line is the template, never new English. A whole word in that place
+    is no sender's name: the game may have written a fixed word there, so it stays a change."""
+    parts = _NAME_TOKEN.split(_spacing(template))
+    slots = [i for i, p in enumerate(parts) if _NAME_TOKEN.fullmatch(p)]
+    glued = any((i > 0 and parts[i - 1][-1:].isalpha())
+                or (i + 1 < len(parts) and parts[i + 1][:1].isalpha()) for i in slots)
+    if not glued:
+        return False
+    pattern = "".join(_PLAYER_NAME if _NAME_TOKEN.fullmatch(p) else re.escape(p) for p in parts)
+    return re.fullmatch(pattern, _spacing(en)) is not None
+
+
 def _merge_entry(
     type_: str,
     en: Any,
@@ -502,6 +533,10 @@ def _merge_entry(
         # it, so it would cost the drafts their codes and ship that player's numbers as the English
         c["differs"] += 1
         notes["differs"].append(f"  {type_} {en.id_} {en.field} (kept the template from {cur['src']})")
+    elif fills_name_slot(cur["en"], en.en):
+        if not set(en.npcs) <= set(cur.get("npcs", [])):
+            cur["npcs"] = sorted(set(cur.get("npcs", [])) | set(en.npcs))
+        c["unchanged"] += 1
     elif source_name(cur) == "collector" or not _same_client(cur["src"], en.build):
         text = _restore_literals(en.en, cur["en"], en.player)
         # an earlier dump's line may hold a literal word put back from a stand-in: kept as it is

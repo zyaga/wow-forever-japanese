@@ -200,7 +200,6 @@ WFJ.Data.add("gloss", {
   [151197] = "安い\tやすい\tcheaply",
   [151198] = "安物\tやすもの\tcheap",
   [151199] = "完成する\tかんせいする\tfinishing (complete)",
-  [151200] = "実る\tみのる\thang (are bearing)",
   [151201] = "実る\tみのる\thave borne fruit",
   [151202] = "実現\tじつげん\tfruition",
   [151203] = "対応する\tたいおうする\tmatching",

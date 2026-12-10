@@ -26,6 +26,7 @@ WFJ.Data.add("english", {
   ["gossip:d05a516c75398c9f"] = { text = "controls=5 it=4 lies=3 south=1" },
   ["gossip:d05af143b9fc931d"] = { text = "abhors=31 and=25 bothering=3 brains=22 chatty=29 congregate=16 eyed=6 fools=7 full=33 gone=40 hair=32 head=27 heads=19 if=9 inn=13 me=2 my=38 now=37 oh=24 only=36 other=5 recruit=4 recruits=4 shave=18 shaved=18 side=11 sight=39 smooth=21 talk=8 that=26 there=15 town=10 try=14 why=1" },
   ["gossip:d0636a87a67230fa"] = { text = "require=3 salutations=1 training=2" },
+  ["gossip:d06622156e9e6a24"] = { text = "and=13 blessing=21 cat=3 cunning=11 deem=24 embody=15 excellent=1 ferocity=14 my=7 nature=5 needed=10 now=18 shape=8 shown=17 stealth=12 take=9 true=4 understand=6 worthy=22 you=2 young=25" },
   ["gossip:d06e06d73c573bae"] = { text = "compartment=3 hold=4 must=5 statuette=2 this=1" },
   ["gossip:d06ec4b1b786bf60"] = { text = "about=6 always=1 and=5 coming=9 he=8 thanks=4 welcome=2 worry=7" },
   ["gossip:d07d6bc7930a71a9"] = { text = "hunter=4 luck=1 young=3" },

@@ -33,6 +33,7 @@ WFJ.Data.add("english", {
   ["gossip:ee8b1f50f72bfe2e"] = { text = "and=14 body=6 come=7 corrupt=4 day=2 dirty=12 fatter=3 he=1 i=26 mean=18 smell=9 stink=8 wash=15 where=24" },
   ["gossip:ee92bcd9b5eb1abd"] = { text = "armor=20 child=3 find=7 forging=21 go=4 hall=16 he=12 i=8 learned=2 much=10 named=5 near=17 smith=6 spends=22 teach=9 their=18 understand=23 weapons=19 well=1" },
   ["gossip:ee981e0941ae1a5c"] = { text = "between=12 concoct=9 cottage=14 hermit=2 hills=13 known=11 local=5 occasion=3 potions=8 that=1 townsfolk=6" },
+  ["gossip:eea1c14a61b28b78"] = { text = "here=2 leave=1 rot=3" },
   ["gossip:eea1e375551055b5"] = { text = "beacon=3 corrupted=6 find=8 it=9 items=7 keep=10 need=5 we=4 you=2" },
   ["gossip:eea9435210a288bc"] = { text = "class=1 trainer=2" },
   ["gossip:eeb1d09f8a19dc1b"] = { text = "halls=3 heard=4 laughter=1 once=2" },

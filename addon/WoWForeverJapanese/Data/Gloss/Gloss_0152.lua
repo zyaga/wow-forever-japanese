@@ -56,6 +56,7 @@ WFJ.Data.add("gloss", {
   [152053] = "ならない\tならない\tmust not",
   [152054] = "なる\tなる\tdon't have it in me (can't become)",
   [152055] = "なる\tなる\tmay it (become)",
+  [152056] = "なる\tなる\tto be",
   [152057] = "なる\tなる\twill become (of)",
   [152058] = "なんて\tなんて\tnothing (such)",
   [152059] = "なんてこと\tなんてこと\toh no",

@@ -21,6 +21,7 @@ WFJ.Data.add("english", {
   ["gossip:8466e0cb96c89741"] = { text = "open=2 this=1" },
   ["gossip:846c913423739963"] = { text = "captives=2 summon=3 undead=1" },
   ["gossip:8474c47c689bcca5"] = { text = "city=10 feed=4 fetch=6 find=12 good=5 pet=2 play=7 ring=11 teach=8 us=1 want=3" },
+  ["gossip:8476969c15574c3d"] = { text = "anyhow=12 coin=14 face=9 friendly=8 good=11 heya=1 look=16 mess=6 pal=2 say=18 see=10 some=13 swampy=4 this=3 use=15" },
   ["gossip:847c1c5beaf9fd2f"] = { text = "bah=1 got=4 old=2 range=3 reduced=8 rubble=7 time=5 you=6" },
   ["gossip:84876ebd8bd82c81"] = { text = "ah=1 appreciate=6 came=5 time=4" },
   ["gossip:8494f610c7784fac"] = { text = "i=1 know=3 who=2 zealot=4" },

@@ -5,6 +5,7 @@ WFJ.Data.add("english", {
   ["gossip:b70afd9a6313a8a3"] = { text = "entrance=11 just=15 keep=2 new=3 northeast=16 sound=1 store=9 throw=13 treasures=4" },
   ["gossip:b712e1d5a39343b1"] = { text = "another=1 doubt=7 great=6 hmm=2 own=5 perhaps=13 proper=10 skill=4 so=8 techniques=11 train=12 your=3" },
   ["gossip:b717696f7f720a73"] = { text = "asked=3 here=4 seek=2 what=5 you=1" },
+  ["gossip:b7260cd7fb9c53c0"] = { text = "branch=2 learn=4 what=3" },
   ["gossip:b7269c59899c8231"] = { text = "cower=4 death=2 destruction=3 flame=1 help=9 mortals=5 no=7" },
   ["gossip:b728680ebbf8343e"] = { text = "i=2 if=1 mortal=9 sacrifice=7 upon=3" },
   ["gossip:b72c70b6a9ed261c"] = { text = "and=3 black=1 bridge=21 colors=7 dark=4 don't=15 fashion=8 friend=14 grey=2 help=17 him=18 inside=24 prescribed=6 purple=5 see=12 side=22 southwest=20 stray=10 street=9 town=19" },

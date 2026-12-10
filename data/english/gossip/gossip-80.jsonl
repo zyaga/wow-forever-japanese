@@ -9,6 +9,7 @@
 {"id": "8026003f044a17ba", "field": "text", "en": "How are your travels, $n? $g Sumi and Tumi missed you, you should say hi after your lesson : I have heard tales of your adventures, sounds like you have been busy;. Now let's see what you've learned while you were away.", "hash": "8026003f044a17ba", "src": "vmangos@13b49dc"}
 {"id": "802760c26da61e3e", "field": "text", "en": "The Blackwood tribe must not be permitted to interfere with the progress of nature.", "hash": "802760c26da61e3e", "src": "vmangos@13b49dc"}
 {"id": "80302cbd64c6d426", "field": "text", "en": "We can only stay a few moments before returning to the tower. If you wish to speak to us more you may find us there.", "hash": "80302cbd64c6d426", "src": "vmangos@13b49dc"}
+{"id": "8037136dc211893e", "field": "text", "en": "How can I prove myself to the Barkskin furbolg?", "hash": "8037136dc211893e", "src": "collector@1.60.1.71139", "npcs": [256978]}
 {"id": "803e8d9164e10bb7", "field": "text", "en": "Another Survivalist, hmm. I doubt your skill is as great as my own so perhaps I can train you in a few proper techniques.", "hash": "803e8d9164e10bb7", "src": "vmangos@13b49dc"}
 {"id": "803ea69cdd41e5bc", "field": "text", "en": "Who controls the Coldtooth Mine?", "hash": "803ea69cdd41e5bc", "src": "vmangos@13b49dc"}
 {"id": "803fb01e6b61a1d0", "field": "text", "en": "Tell me more about the Eastern Crystal Pylon.", "hash": "803fb01e6b61a1d0", "src": "vmangos@13b49dc"}

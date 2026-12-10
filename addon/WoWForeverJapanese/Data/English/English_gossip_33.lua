@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:33045672fe10e08c"] = { text = "across=5 adventure=12 bridge=4 but=7 found=20 here=19 if=15 lad=16 mark=18 peaceful=8 place=9 town=1 yonder=6" },
   ["gossip:330ecf4282b48e8e"] = { text = "mercy=3 private=1 show=4 some=2" },
+  ["gossip:3311668232adb92b"] = { text = "agree=25 aid=32 army=29 battle=58 believed=16 belong=50 better=21 bold=40 bulk=7 but=26 campaign=41 cavalry=34 command=43 concerns=9 control=56 efforts=17 fell=4 front=19 home=18 just=55 know=53 land=13 lands=2 lost=14 military=6 mounted=42 moved=10 once=48 orcish=3 other=8 our=27 rest=30 retake=38 someday=45 spent=20 these=1 they=11 this=54 under=44 us=49 war=64 we=24 when=5 will=51 without=33 women=35" },
   ["gossip:331a7eaa7e6ad94c"] = { text = "afford=17 blue=4 brings=6 eyes=3 listen=20 obvious=9 outfit=2 plenty=12 really=5 share=16 skill=11 think=7 this=1 trade=13 tricks=14" },
   ["gossip:331c7cae59072031"] = { text = "agents=4 all=14 control=10 eyes=17 flow=9 holdings=13 information=1 movements=11 our=2 scouts=3 their=12 underneath=18 watchful=16 we=6 with=5" },
   ["gossip:331cf5ab88ddac49"] = { text = "anymore=10 anyway=9 call=5 fighting=4 hearts=7 maggots=2 need=12 pathetic=6 stop=1 that=3" },
@@ -56,6 +57,7 @@ WFJ.Data.add("english", {
   ["gossip:33e00c0137106293"] = { text = "about=2 ask=3 squawk=4 treasure=1" },
   ["gossip:33e474963d8855eb"] = { text = "i=1" },
   ["gossip:33e838cdd76b1007"] = { text = "assaulted=2 stables=1" },
+  ["gossip:33e98ad1ec10c4bb"] = { text = "now=1" },
   ["gossip:33eaa945ca6552f6"] = { text = "broken=2 intruders=3 stop=4 they=1" },
   ["gossip:33f4dda6e26c3596"] = { text = "fear=2 smell=3 your=1" },
   ["gossip:33f6fe4b8130c3c9"] = { text = "made=4 ok=1 orb=3 this=2" },

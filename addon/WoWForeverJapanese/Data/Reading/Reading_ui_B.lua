@@ -86,6 +86,7 @@ WFJ.Data.add("reading", {
   ["ui:BATTLE_PETS_TOTAL_PETS_TOOLTIP"] = { text = "所有している=しょゆうしている=77986 ペット=ペット=34894 総数=そうすう=110373" },
   ["ui:BATTLE_PETS_UNWRAP_TOOLTIP"] = { text = "開封して=かいふうして=133413 新しい=あたらしい=86631 ペット=ペット=34892 受け取ります=うけとります=55895" },
   ["ui:BATTLE_PET_FAVORITE"] = { text = "お気に入り=おきにいり=5741 設定=せってい=121865" },
+  ["ui:BATTLE_PET_NEW_PET"] = { text = "ペット図鑑=ペットずかん=171411 追加されました=ついかされました=128429" },
   ["ui:BATTLE_PET_NOT_TRADABLE"] = { text = "この=この=8884 ペット=ペット=34892 取引できません=とりひきできません=55437" },
   ["ui:BATTLE_PET_SUMMON"] = { text = "呼び出す=よびだす=58311" },
   ["ui:BATTLE_PET_UNFAVORITE"] = { text = "お気に入り=おきにいり=5741 解除=かいじょ=120470" },

@@ -48,6 +48,7 @@ WFJ.Data.add("english", {
   ["gossip:a4afa885ddfb6779"] = { text = "enemies=3 gladly=7 made=6 our=2 own=4 share=9 waters=8 you=1" },
   ["gossip:a4b2b07cded87133"] = { text = "go=1 near=3 seek=5 stables=2" },
   ["gossip:a4b96a71bec35493"] = { text = "cat=3 corrupted=1 pours=4 water=2" },
+  ["gossip:a4b9759e6b80ccb1"] = { text = "ain't=23 beautiful=18 bond=13 completed=7 creatures=19 handling=11 happy=9 heart=21 learn=14 masterful=15 one=22 rider=12 riding=20 spirits=1 these=17 training=6 with=3 ya=2" },
   ["gossip:a4c32965a4d1f8e3"] = { text = "laughs=4 pests=1 run=2 watches=3" },
   ["gossip:a4cc040b853164ba"] = { text = "cleaner=4 desert=6 here=10 lot=3 ma'am=15 poo=8 see=7 we=1" },
   ["gossip:a4de044414909735"] = { text = "armies=4 city=7 cursed=6 inhabitants=10 its=9 justice=11 lead=5 once=1 present=14 whole=2 you=12" },

@@ -13,6 +13,7 @@ Usage: python -m wfj.dev.family_rows <client folder> <ui_keys.txt> <family_rows.
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -65,6 +66,26 @@ def uncovered(folder: Path, keys: list[str]) -> dict[str, str]:
         seen.add((family, text))
         out[k] = text
     return out
+
+
+def curated_but_shipped(rows: dict[str, tuple[str, str, str]], data: Path) -> list[str]:
+    """The rows left out as `curated` whose English the addon already ships in Japanese under another key.
+    Such a row is a word the family's curation swept up with its names (a recipe group "Daggers" beside the
+    item type "Daggers"), so it is listed in ui_keys.txt or named with its own reason."""
+    english: dict[str, str] = {}
+    for path in sorted((data / "english" / "ui").glob("*.jsonl")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                row = json.loads(line)
+                english[row["id"]] = row["hash"]
+    shipped: set[str] = set()
+    for path in sorted((data / "ui").glob("*.jsonl")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                row = json.loads(line)
+                if row.get("ja") and row["id"] in english:
+                    shipped.add(english[row["id"]])
+    return [k for k, (reason, h, _) in rows.items() if reason == "curated" and h in shipped]
 
 
 def read(path: Path) -> tuple[str | None, dict[str, tuple[str, str, str]]]:

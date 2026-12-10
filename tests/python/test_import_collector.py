@@ -6,6 +6,7 @@ from pathlib import Path
 from test_collector_dump import dump, entry, gossip
 
 from wfj.cmd.import_ import run
+from wfj.cmd.import_english import fills_name_slot
 from wfj.core.hashing import key
 from wfj.core.model import english_line, validate_line
 from wfj.core.normalize import normalize_v1
@@ -135,6 +136,19 @@ def test_restore_literals_puts_back_only_the_recording_player_own_word():
     # the class slot is never filled with the race word, and with no recorded player nothing is put back
     assert _restore_literals("Hail, $C.", "Hail, human.", mage) == "Hail, $C."
     assert _restore_literals("A wise $C sent you.", "A wise druid sent you.", None) == "A wise $C sent you."
+
+
+def test_restore_literals_knows_the_word_a_skyborne_player_prints():
+    from wfj.cmd.import_english import _restore_literals
+
+    # the client names the race "High Order Skyborne" and prints "Skyborne" for `$R`
+    skyborne = ("Mage", "High Order Skyborne")
+    line = "his work in the $R Isles for centuries."
+    assert _restore_literals(line, "his work in the Skyborne Isles for centuries.", skyborne) == (
+        "his work in the Skyborne Isles for centuries."
+    )
+    # another race's word there means the line follows the reader's race
+    assert _restore_literals("Welcome, $R.", "Welcome, human.", skyborne) == "Welcome, $R."
 
 
 def test_an_older_client_item_or_spell_template_is_kept(tmp_path: Path, monkeypatch, capsys):
@@ -379,3 +393,30 @@ def test_a_later_dump_fills_what_an_earlier_one_did_not_know_and_another_npc_is_
     assert run(["english", "collector", _write(tmp_path, dump(entry("questnpc", 9, "description", "600:2:0")))]) == 0
     assert [(r["quest"], r["field"], r["creature"], r.get("sex")) for r in _quest_npcs(data)] == [
         (9, "description", 500, "female"), (9, "description", 600, "male")]
+
+
+def test_a_name_glued_to_the_name_slot_keeps_the_template(tmp_path: Path, monkeypatch, capsys):
+    """Quest 257's turn-in glues the player's name to "ama" ("$nama"). The Collector writes `$N` back only for
+    a whole word, so each send carries its sender's name; the intake keeps the template and counts it
+    unchanged, whatever the name and the spacing around a line break."""
+    data = _data_dir(tmp_path, monkeypatch)
+    english = Store(data, english=True)
+    template = "What? Success?$b$bTake it from me, $nama, you don't let it get to your head. Extinct. $B$BWell."
+    english.save("quest", [english_line(257, "completion", template, key(normalize_v1(template)), "vmangos@1")])
+    sent = "What? Success?$B$BTake it from me, Elmargieama, you don't let it get to your head. Extinct.$B$BWell."
+    other = "What? Success?$B$BTake it from me, Raama, you don't let it get to your head. Extinct.$B$BWell."
+    assert run(["english", "collector", _write(tmp_path, dump(entry("quest", 257, "completion", sent)))]) == 0
+    assert run(["english", "collector", _write(tmp_path, dump(entry("quest", 257, "completion", other)), "b.lua")]) == 0
+    (line,) = english.load("quest")
+    assert line["en"] == template and line["src"] == "vmangos@1"
+
+
+def test_fills_name_slot_only_for_a_glued_slot_and_the_same_words():
+    assert fills_name_slot("Take it from me, $nama, go.", "Take it from me, Elmargieama, go.")
+    assert fills_name_slot("Hail, $Nson.", "Hail, Thrallson.")
+    assert fills_name_slot("Take it from me, $nama, go.", "Take it from me, Élmarama, go.")
+    assert not fills_name_slot("Take it from me, $nama, go.", "Take it from me, Elmargieama, stay.")
+    # a whole word where a free-standing $N stood is the game's own change, never a sender's name
+    assert not fills_name_slot("Hello, $N. Go.", "Hello, Champion. Go.")
+    assert not fills_name_slot("Hello, friend. Go.", "Hello, friend. Go.")
+    assert not fills_name_slot("", "")

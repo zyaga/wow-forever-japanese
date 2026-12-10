@@ -820,7 +820,7 @@ describe("UI/VoicePanelText: pages and their words", function()
     local words = {}
     for _, sp in ipairs(T.pageSpans(item, segs[2], pages[2])) do words[#words + 1] = sp.word end
     assert.are.same({ "今日", "何か", "お手伝い", "できる", "こと", "あります" }, words)
-    assert.are.equal(1, #WFJ.Readings.lookup("gossip", "k", pages[2])) -- on its own: one word
+    assert.are.equal(6, #WFJ.Readings.lookup("gossip", "k", pages[2])) -- on its own too: a later start finds all six
   end)
 
   it("a short sentence joined across a paragraph break keeps its words in the right place", function()

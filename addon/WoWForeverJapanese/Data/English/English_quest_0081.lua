@@ -87,4 +87,7 @@ WFJ.Data.add("english", {
   ["quest:81947"] = { progress = "add=3 brought=5 collection=2 our=1 something=4", completion = "benefit=7 bring=12 discover=10 efforts=2 expands=5 knowledge=4 library=6 magical=8 me=11 our=3 works=9 your=1" },
   ["quest:81949"] = { progress = "add=3 brought=5 collection=2 our=1 something=4", completion = "benefit=9 bring=17 discover=13 efforts=3 expands=7 knowledge=6 library=8 magical=10 me=15 more=12 our=5 please=14 thank=1 works=11 your=2" },
   ["quest:81952"] = { progress = "add=3 brought=5 collection=2 our=1 something=4", completion = "benefit=9 bring=17 discover=13 efforts=3 knowledge=6 library=8 magical=10 me=15 more=12 our=5 please=14 thank=1 works=11 you=2" },
+  ["quest:81953"] = { progress = "add=3 brought=5 collection=2 our=1 something=4", completion = "benefit=9 bring=17 discover=13 efforts=3 expands=7 knowledge=6 library=8 magical=10 me=15 more=12 our=5 please=14 thank=1 works=11 your=2" },
+  ["quest:81954"] = { progress = "add=3 brought=5 collection=2 our=1 something=4", completion = "benefit=9 bring=17 discover=13 efforts=3 expands=7 knowledge=6 library=8 magical=10 me=15 more=12 our=5 please=14 thank=1 works=11 your=2" },
+  ["quest:81956"] = { progress = "add=3 brought=5 collection=2 our=1 something=4", completion = "benefit=9 bring=17 discover=13 efforts=3 expands=7 knowledge=6 library=8 magical=10 me=15 more=12 our=5 please=14 thank=1 works=11 your=2" },
 })

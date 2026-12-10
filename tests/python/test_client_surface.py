@@ -1022,3 +1022,73 @@ def test_the_saved_walk_and_readings_are_read_back():
     )
     assert cs.read_saved_variables(sv) == {"global|QuestFrame": "yes", "value|global|QuestFrame": "frame"}
     assert cs.read_walk('WFJScanDB = {\n\t["probe"] = {\n\t\t["answers"] = {\n\t\t},\n\t},\n}\n') == ({}, {})
+
+
+def test_an_english_row_names_the_unlisted_client_string_it_is():
+    strings = {"TRANSMOGRIFIED_HEADER": "Transmogrified to:", "LISTED": "Transmogrified to:",
+               "LEVEL_ROW": "Requires Level %d", "LOOSE": "%s:", "TWO_LINES": "Line one\\nLine two"}
+    decided = {"LISTED"}
+    assert cs.unlisted_client_strings("Transmogrified to:", strings, decided) == ["TRANSMOGRIFIED_HEADER"]
+    assert cs.unlisted_client_strings("Requires Level 41", strings, decided) == ["LEVEL_ROW"]
+    assert cs.unlisted_client_strings("Requires Level #", strings, decided) == ["LEVEL_ROW"]
+    assert cs.unlisted_client_strings("Line one\nLine two", strings, decided) == ["TWO_LINES"]
+    assert cs.unlisted_client_strings("Anything:", strings, decided) == []  # a %s names no row
+
+
+def test_the_hint_reads_the_strings_file_and_the_lists(tmp_path):
+    csv_file = tmp_path / "GlobalStrings.csv"
+    csv_file.write_text("TRANSMOGRIFIED_HEADER,Transmogrified to:\nLISTED,Close\nGONE,Old\n", encoding="utf-8")
+    (tmp_path / "ui_keys.txt").write_text("LISTED\n", encoding="utf-8")
+    (tmp_path / "ui_exclusions.txt").write_text("GONE  # a reason\n", encoding="utf-8")
+    hint = cs.client_string_hint(csv_file, tmp_path)
+    assert "TRANSMOGRIFIED_HEADER" in hint("Transmogrified to:")
+    assert hint("Close") == "" and hint("Old") == ""
+    assert cs.client_string_hint(tmp_path / "missing.csv", tmp_path)("Transmogrified to:") == ""
+
+
+def test_a_frame_another_addon_made_is_that_addons(tmp_path: Path):
+    lua = cs.TEXT_LUA.replace("%%", "%")
+    fn = lua[lua.index("function WFJScanOthersFrame(frame)"): lua.index("local function readScreen()")]
+    out = _run_lua(tmp_path, '''
+local owners = {}
+-- the client's issecurevariable: a key of a frame → secure, and the addon whose code wrote it
+function issecurevariable(t, key)
+  local by = owners[t] and owners[t][key]
+  if by then return false, by end
+  return true, nil
+end
+-- a frame's methods live behind its metatable, as the client's do; its own keys are fields
+local function frame(fields, by, parent, name)
+  local f = setmetatable({}, { __index = { GetParent = function() return parent end,
+    GetName = function() return name end } })
+  owners[f] = {}
+  for k, v in pairs(fields) do f[k] = v; owners[f][k] = by end
+  return f
+end
+UIParent = frame({ layoutIndex = 1 }, nil, nil, "UIParent")
+local window = frame({ layoutIndex = 1, numTabs = 2 }, nil, UIParent, "CharacterFrame") -- the client's own window
+window.tabsMoverHandle = true; owners[window].tabsMoverHandle = "TabsMover" -- another addon added one field
+local grip = frame({ tabsMoverOwn = true, target = window, Place = true }, "TabsMover", window)
+local bar = frame({}, "TabsMover", UIParent)
+local button = frame({ Left = true, Middle = true }, "TabsMover", bar)
+local text = frame({}, "TabsMover", button) -- a frame with no fields of its own
+local ours = frame({ wfj = true }, "WoWForeverJapanese", window)
+local mixed = frame({ a = true }, "TabsMover", window); mixed.b = true; owners[mixed].b = "Baganator"
+-- a button another addon made from a client template, whose fields the client wrote, on a bare frame of its own
+local holder = frame({}, nil, UIParent)
+local reset = frame({ Left = true, Middle = true, Text = true }, nil, holder)
+local resetText = frame({}, nil, reset)
+-- an unnamed client row in a named window, and an unnamed client frame with its mixin's fields on UIParent
+local row = frame({ Content = true, elementData = true }, nil, window)
+local rowText = frame({}, nil, row)
+local toast = frame({ OnLoad = true, layoutIndex = 2 }, nil, UIParent)
+local toastText = frame({}, nil, toast)
+''' + fn + '''
+for _, f in ipairs({ grip, window, button, text, ours, mixed, UIParent, resetText, rowText, toastText }) do
+  io.write(tostring((WFJScanOthersFrame(f))), "\\n")
+end
+local _, path = WFJScanOthersFrame(resetText)
+io.write(path:gsub(" ", "_"), "\\n")
+''')
+    assert out == ["TabsMover", "nil", "TabsMover", "TabsMover", "nil", "nil", "nil", "no", "window", "nil", "nil",
+                   "-_0/0/0_<_-_3/3/0_<_-_0/0/0"]

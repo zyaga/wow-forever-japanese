@@ -9,6 +9,7 @@ WFJ.Data.add("english", {
   ["gossip:ec0adc78b51f9f42"] = { text = "get=7 guess=12 here=1 looking=3 ready=8 something=10 teach=11 training=2" },
   ["gossip:ec0c47d8f2393da2"] = { text = "here=1" },
   ["gossip:ec15cd69e926bad5"] = { text = "but=2 careful=10 deceit=17 die=19 he=11 how=3 i=8 know=12 lie=14 no=4 possible=6 so=9" },
+  ["gossip:ec16534a3bea8ea3"] = { text = "depravity=4 falling=7 looting=6 lost=3 mindless=5 they=1 way=2" },
   ["gossip:ec2e6a3763077e1e"] = { text = "controls=1 who=2" },
   ["gossip:ec2fca36c82aa905"] = { text = "home=1 lost=2" },
   ["gossip:ec363f0f323d4961"] = { text = "come=9 goods=2 greetings=1 looking=4 retired=6 right=10 semi=5 supplies=3" },

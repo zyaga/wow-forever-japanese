@@ -28,6 +28,7 @@ from typing import Any
 
 from wfj.cmd import voice_make
 from wfj.core import mp3_frames, voice, voice_timing
+from wfj.io import modal_go
 from wfj.io.jsonl_store import dumps, read_jsonl
 from wfj.io.qwen import line_key
 from wfj.paths import data_root
@@ -185,6 +186,9 @@ def model_align(work: Path, log: Callable[[str], None] = print, *, modal: bool =
 
     def run_models(jobs: Sequence[Job]) -> tuple[dict[str, dict[int, float]],
                                                   dict[str, list[voice_timing.Word]]]:
+        refused = modal_go.refusal("voice time", len(jobs)) if modal else None
+        if refused:
+            raise ValueError(refused)
         for python in () if modal else (reazon, qwen):
             if not python.is_file():
                 raise ValueError(f"{python}: no aligner interpreter (docs/operations/voice.md, 'Timing')")
@@ -198,7 +202,10 @@ def model_align(work: Path, log: Callable[[str], None] = print, *, modal: bool =
             cmd = [str(main / MODAL_PYTHON), str(script), str(listed), str(work)]
             log(f"voice time: align_modal.py over {len(jobs)} line(s)")
             # a run that stopped or left lines untimed still hands back what it answered
-            subprocess.run([*cmd, *(["--max-dollars", str(max_dollars)] if max_dollars else [])], check=False)
+            cap = ["--max-dollars", str(max_dollars)] if max_dollars else []
+            done = subprocess.run([*cmd, *cap], check=False)
+            if done.returncode == 3:
+                raise ValueError("align_modal.py refused the run: no go for Modal")
             return read_answers(work, jobs)
         for python, script, out in ((reazon, "align_reazon.py", "reazon.jsonl"),
                                     (qwen, "align_qwen.py", "qwen.jsonl")):

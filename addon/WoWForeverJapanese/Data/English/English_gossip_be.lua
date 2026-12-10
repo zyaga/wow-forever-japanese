@@ -25,6 +25,7 @@ WFJ.Data.add("english", {
   ["gossip:be75ed09b7b88b08"] = { text = "already=19 always=7 burning=21 come=39 desire=23 destruction=37 earth=32 easily=38 eyes=18 fire=13 hand=41 hmmm=1 know=43 me=3 mean=16 more=27 next=12 part=14 patience=31 power=25 ready=15 remember=35 see=6 sent=5 so=10 tasted=26 taught=33 trusted=8 what=34 when=40 you=2 your=17" },
   ["gossip:be78092f11a43928"] = { text = "gnome=3 greetings=1 mage=4 trainer=5" },
   ["gossip:be7cd833904df3eb"] = { text = "listen=9 quick=8 something=4 useful=5 want=7 worthless=3 you=2" },
+  ["gossip:be8bd9f21c22d0ad"] = { text = "assist=6 expertise=17 goods=20 greetings=1 i=15 myself=5 offer=21 other=19 plans=13 procure=4 proven=10 provide=14 require=18 she=8 should=7 supplies=3 those=11 tradeskill=12 traveler=2 worthy=9" },
   ["gossip:be916e2d0a7798ce"] = { text = "amazing=4 envy=2 really=1 work=5 you=3" },
   ["gossip:be98493744061bd6"] = { text = "alive=1 enemy=3 form=7 immediately=5 lads=2 ranks=6 sighted=4" },
   ["gossip:bea36a2118f99cbb"] = { text = "clipped=4 fix=13 hmmmm=1 it's=11 me=10 one=2 right=12 shoulder=3 sights=6 slightly=7" },
