@@ -513,6 +513,41 @@ Names: 18 new name words spelled. Voice: speakers matched to the newest Spoken, 
 files the round changed or added were remade in the same change, 34 of them for lines whose speaker DonData's newest
 quest files name (8 new speakers profiled, one of them with a known race and so a voice), and nothing is owed.
 
+
+### 1.60.1.71139 → 1.60.1.71346, with thirty-eight players' sends (2026-12-09)
+
+The sends showed two builds since 71139: 1.60.1.71309 and 1.60.1.71346. They were imported first, while the scan
+ran: issues #255 to #258, #260 to #289, #291 to #293 and #295, none rejected. Then the tables, first from the archive
+alone (the hotfix cache on disk was 71139's and is refused), with `forever_QUEST_BUILD` set to 71139, and again with
+the hotfix cache the scan's exit wrote.
+
+Quest cache: 5,578 records, the WFJScan sweep without the slow recheck; read with 71139's layout and pinned again for
+71346 (eight records carry 96 after their string lengths). 35 quest ids it holds that 71139's cache did not (5063,
+5067, 5068, 5524, 7907, 7927 to 7929, 7939, 7941 to 7943, 8115, 8122, 8223, 8484, 8999 to 9002, 9004 to 9006, 82016,
+82081, 82093, 82094, 93314, 95751, 96916, 96917, 100360 to 100363), and 171 that 71139's held and this scan did not
+answer (the slow recheck was skipped); their English stays at the build that last answered them. The creature cache:
+26 records (no creature pass), all read with 71139's layout, pinned again for 71346; for the 20 creatures VMaNGOS also
+has, 19 first displays agree. Client tables: the wago.tools cross-check finds no value that differs; the rows wago has
+and ours lacks are the encrypted sections again (ItemSparse 26, Spell and SpellName 356, ItemEffect 24, QuestV2 12,
+GlobalStrings 1, SpellItemEnchantment 1); QuestV2's highest id 100,363 with the hotfixes (99,670 in wago). The UI
+extract: 8 files differ from 71139 (Edit Mode's raid size options, a nil guard on the navigation distance text,
+generated API docs); none is a window the addon hooks. One new interface string, `SPELL_FAILED_CUSTOM_ERROR_6017`.
+Served text: no new column. Client-table rows: 89 NPC lines only 71139's hotfix cache carried are gone from the
+family list (their English stays).
+
+The import order of 70888: no line fell back to Classic Era's English. The maintainer's Collector file held nothing
+newer than 71139 (214 entries). Against main, English added: 200 NPC lines, 555 quest texts (327 from the sends, 214
+from pfQuest for quests this build serves, 14 from VMaNGOS), 4 objectives, 15 item and 42 spell tooltips, 1 interface
+line and 173 creature names; changed: 15 quest texts, 14 item and 39 spell tooltips (the Tier 1 set bonuses reworked,
+stat lines worded "Increases Spirit by $s1."). 1,614 quest NPC records were added.
+
+Stale: quest 153's hand-written turn-in kept (the English is back to `$R`); 43 machine lines redrafted. Two
+hand-written item lines whose English changed without going stale were rejected and drafted again (13392, 12967), found
+by `wfj.dev.hand_written_changed`, added in this round. Quest 257's turn-in held a player's name ("Elmargieama"): the
+template glues the name to "ama" (`$nama`), so the Collector left it in; its English is back to the template and the
+intake now keeps a template a send only fills (`fills_name_slot`). New Japanese: 572 lines and 18 tooltip sentences'
+words; 15 lines stay as the game writes them (4 gossip lines in in-game languages, 11 image-only book pages). Names:
+12 words spelled; kana: 23 lines written. Voice: 664 files owed, made last on the maintainer's yes.
 ### 1.60.1.70959 → 1.60.1.71037, with five players' sends (2026-11-22)
 
 Read from the caches the client saved at its exit on 2026-11-22, after the WFJScan sweep and its slow recheck. The
