@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Japanese
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-09 at commit `49afa1050`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-09 at commit `6933501da`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -373,7 +373,7 @@ Lines are non-empty values; a server cache counts the records this install holds
 | gossip | 12,094 | 12,094 | 100.0% | 0 | 118,712 | 100.0% |
 | ui | 15,429 | 15,428 | 100.0% | 0 | 47,990 | 100.0% |
 | book | 1,167 | 1,167 | 100.0% | 0 | 39,629 | 100.0% |
-| item | 11,146 | 11,146 | 100.0% | 33 | 60,965 | 100.0% |
+| item | 11,146 | 11,146 | 100.0% | 33 | 60,964 | 100.0% |
 | spell | 26,135 | 26,135 | 100.0% | 1 | 169,323 | 100.0% |
 
 Item and spell text shows its word cards on a frozen tooltip. Objective and area text
