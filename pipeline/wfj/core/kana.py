@@ -15,6 +15,8 @@ from typing import Any
 from wfj.core import names, voice
 
 _LEFTOVER = re.compile(r"[㐀-䶿一-鿿々〆A-Za-z0-9０-９]")
+_WORLD_STATE = re.compile(r"\$\d+w")  # a count the server fills in ("$2113w日"), as in voice
+_SERVER_COUNT = "\ue000"  # a private-use character: never in shipped Japanese, never markup to speech_text
 
 # Counters with the reading a number takes before them. "h" counters soften after 3 (b) and harden after
 # 1 / 6 / 8 / 10 / 100 (p, with a small tsu); "k" and "s" counters take a small tsu after 1 / 8 / 10 / 100
@@ -312,8 +314,9 @@ def replace_names(text: str, lookup: Callable[[str], str | None]) -> tuple[str, 
 def spell_numbers(text: str) -> str:
     text = _HOW_MANY.sub(lambda m: how_many(m.group(1)), text)
     text = _FRACTION.sub(lambda m: read_number(m.group(1)) + "ぶんの", text)  # 3分の1 さんぶんのいち
-    # the words speech_text puts in: the player, and a count only the server knows
-    text = text.replace(voice.PLAYER_WORD, "ぼうけんしゃ").replace("数", "すう")
+    # the player word speech_text puts in, and the count only the server knows (marked by build); any other
+    # 数 is a kanji the readings missed and stays, so the line is refused rather than read as すう
+    text = text.replace(voice.PLAYER_WORD, "ぼうけんしゃ").replace(_SERVER_COUNT, "すう")
 
     def one(m: re.Match[str]) -> str:
         num, space, counter, after = m.group(1), m.group(2), m.group(3), m.group(4)
@@ -338,7 +341,8 @@ def build(
     if text is None:
         return None, ["the reading record does not fit the line"]
     try:
-        text = voice.speech_text(text, key, values)
+        # speech_text writes the server's count as 数, which a missed reading of 数 would look the same as
+        text = voice.speech_text(_WORLD_STATE.sub(_SERVER_COUNT, text), key, values)
     except voice.VoiceError as e:
         return None, [str(e)]
     # names first: a name can hold digits ("NG-5"), and its Japanese reading has none left to spell

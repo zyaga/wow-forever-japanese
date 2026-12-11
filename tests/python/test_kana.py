@@ -102,3 +102,13 @@ def test_a_name_keeps_its_katakana_and_commas_become_pauses():
         "Master Mechanic CastpipeとArcanology, Alchemy。", "g-0000000000000003", [], [], lookup
     )
     assert problems == [] and text == "マスターせいびしキャストパイプとひじゅつがく、れんきんじゅつ。"
+
+
+def test_only_the_servers_count_is_read_as_suu():
+    # a server count ("$2113w") is spoken as すう; a 数 the readings did not cover is a kanji left, not すう
+    text, problems = kana.build("あと$2113w日だ。", "q-1", [], [["日", "にち"], ["だ", "だ"]], {}.get)
+    assert problems == [] and text == "あとすうにちだ。"
+    text, problems = kana.build("数々の宝。", "g-0000000000000001", [], [["宝", "たから"]], {}.get)
+    assert text is None and any("数" in p for p in problems)
+    text, problems = kana.build("数えろ。", "g-0000000000000001", [], [], {}.get)
+    assert text is None and any("数" in p for p in problems)
