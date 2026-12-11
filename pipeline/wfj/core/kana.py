@@ -16,7 +16,7 @@ from wfj.core import names, voice
 
 _LEFTOVER = re.compile(r"[㐀-䶿一-鿿々〆A-Za-z0-9０-９]")
 _WORLD_STATE = re.compile(r"\$\d+w")  # a count the server fills in ("$2113w日"), as in voice
-_SERVER_COUNT = ""  # a private-use character: never in shipped Japanese, never markup to speech_text
+_SERVER_COUNT = "\ue000"  # a private-use character: never in shipped Japanese, never markup to speech_text
 
 # Counters with the reading a number takes before them. "h" counters soften after 3 (b) and harden after
 # 1 / 6 / 8 / 10 / 100 (p, with a small tsu); "k" and "s" counters take a small tsu after 1 / 8 / 10 / 100
