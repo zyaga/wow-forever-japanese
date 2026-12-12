@@ -1549,8 +1549,9 @@ def test_a_listed_error_of_the_games_own_is_set_aside_only_with_a_stack_clear_of
 
 
 def test_a_plain_run_does_not_wait_for_the_windows_the_player_opens_and_the_last_hand_read_stands_for_them():
-    """`/wfjtest` ends by itself. The guild and character windows are read by `/wfjtest hand`; what that read
-    stands for a plain run while the build is the same, and a build with no such read owes one."""
+    """`/wfjtest` ends by itself. The guild and character windows are read by `/wfjtest hand`, which is optional:
+    what that read saw stands for a plain run while the build is the same, and with no such read the two windows
+    are left unread and the run does not fail for it."""
     lua = client_surface.TEXT_LUA
     assert 'if how ~= "hand" then' in lua and "db.test.hand = false" in lua
     assert lua.index('if how ~= "hand" then') < lua.index("WFJScanGuildRead(function()")
@@ -1562,8 +1563,8 @@ def test_a_plain_run_does_not_wait_for_the_windows_the_player_opens_and_the_last
                 '  ["live"] = { ["(nothing open)"] = { ["english"] = { }, ["boxes"] = { }, ["japanese"] = 0 } },\n'
                 "  " + hand + "\n} }\n")
 
-    owed = client_surface.read_window_test(saved(""))[1]
-    assert owed == {("guild", client_surface.HAND_OWED), ("character", client_surface.HAND_OWED)}
+    info, unread = client_surface.read_window_test(saved(""))
+    assert unread == set() and info["hand"] == "not read in this run (optional: /wfjtest hand reads them)"
     def record(build: str) -> str:
         return ('["hand"] = { ["build"] = "' + build + '", ["at"] = "c", ["guild"] = { ["english"] = '
                 '{ ["A"] = "Veteran" }, ["boxes"] = { }, ["japanese"] = 3 }, ["character"] = { ["english"] = { }, '
@@ -1572,9 +1573,9 @@ def test_a_plain_run_does_not_wait_for_the_windows_the_player_opens_and_the_last
     info, found = client_surface.read_window_test(saved(record("71037")))
     assert found == {("guild", "Veteran")} and info["hand"] == "read by hand on c"
     # a hand read of another build is no read of this one, and neither is one made with other addon code
-    assert client_surface.read_window_test(saved(record("70959")))[1] == owed
+    assert client_surface.read_window_test(saved(record("70959")))[1] == unread
     other_code = record("71037").replace('["at"] = "c"', '["at"] = "c", ["code"] = "abc"')
-    assert client_surface.read_window_test(saved(other_code))[1] == owed
+    assert client_surface.read_window_test(saved(other_code))[1] == unread
     # the hand read keeps only its own windows: a window the hand run did not open is not owed by a plain run
     assert 'if window == "guild" or window == "character" or window == "guild pages" then' in lua
     # a hand run says nothing about a kept read (a Lua true is no text of the run)
