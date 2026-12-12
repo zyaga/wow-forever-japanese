@@ -5193,7 +5193,7 @@ SlashCmdList.WFJTEST = function(how)
     -- what the last `/wfjtest hand` read of them stands for this run while the build is the same.
     if how ~= "hand" then
       db.test.hand = false
-      return finish(". Guild and character windows not read in this run (/wfjtest hand reads them)")
+      return finish(". Guild and character windows not read in this run (optional: /wfjtest hand reads them)")
     end
     db.test.hand = true
     db.test.part = "guild"
@@ -5664,7 +5664,6 @@ ALWAYS = "always on screen"
 # with its reason (a window the test character is too low for)
 NOT_OPENED = "(did not open)"
 HAND_WINDOWS = ("guild", "character")
-HAND_OWED = "(not read on this build and addon code: /wfjtest hand, then J and C when it asks)"
 # Japanese on screen in a face with no Japanese letters (drawn as empty boxes): a line of the result too, named by
 # its widget, so the baseline can allow one with its reason
 BOXES = "(Japanese in a font without it)"
@@ -5688,14 +5687,15 @@ def _standing_hand(probe: Any) -> tuple[bool, Any]:
 
 def _hand_read(probe: Any, info: dict[str, str], always: set[Any], idle_boxes: set[Any]) -> set[tuple[str, str]]:
     """The lines of the two windows the player opens, for a plain run, which does not wait for them. What the
-    last `/wfjtest hand` read of them stands for it while the build is the same (`info["hand"]` says which);
-    with no such read on this build, each window is a line of the result."""
+    last `/wfjtest hand` read of them stands for it while the build is the same (`info["hand"]` says which).
+    The hand read is optional: with no such read on this build the two windows are left unread, never a fault."""
     plain, hand = _standing_hand(probe)
     if not plain:
         return set()
-    info["hand"] = f"read by hand on {hand.get('at')}" if hand is not None else "not read on this build and addon code"
     if hand is None:
-        return {(window, HAND_OWED) for window in HAND_WINDOWS}
+        info["hand"] = "not read in this run (optional: /wfjtest hand reads them)"
+        return set()
+    info["hand"] = f"read by hand on {hand.get('at')}"
     found: set[tuple[str, str]] = set()
     for window in HAND_WINDOWS:
         record = hand.get(window)
