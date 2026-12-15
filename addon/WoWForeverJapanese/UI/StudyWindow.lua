@@ -605,6 +605,20 @@ function StudyWindow.flightStarted()
   StudyWindow.open()
 end
 
+-- A loss of control is a flight only when the client says the player is on a taxi, and on Forever it says so about
+-- half a second after PLAYER_CONTROL_LOST, not at it [verified in game, 1.60.1.71427: UnitOnTaxi false at the event,
+-- true 0.5 s later]. So it asks again a few times; a stun or a fear never turns into a taxi and opens nothing.
+local TAXI_WAIT, TAXI_TRIES = 0.5, 6
+function StudyWindow.controlLost(try)
+  try = try or 0
+  if Compat.call("UnitOnTaxi", "player") then return StudyWindow.flightStarted() end
+  if try >= TAXI_TRIES then return end
+  Compat.call("C_Timer.After", TAXI_WAIT, function()
+    local guard = WFJ.step or function(_, fn) return pcall(fn) end
+    guard("studyflight", function() StudyWindow.controlLost(try + 1) end)
+  end)
+end
+
 function StudyWindow.collapse()
   cardOpen, pendingAttach = false, false
   detach()

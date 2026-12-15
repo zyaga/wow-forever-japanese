@@ -394,6 +394,28 @@ describe("the study window", function()
     assert.is_false(card():IsShown()) -- the one word was graded: nothing waits
   end)
 
+  it("a loss of control opens the card once the client says the player is on a taxi, a moment later", function()
+    save("生き物")
+    local onTaxi = false
+    _G.UnitOnTaxi = function(unit) return unit == "player" and onTaxi end
+    SW.controlLost() -- the client says no taxi at the event itself
+    assert.is_nil(card())
+    onTaxi = true
+    runTimers()
+    assert.is_true(card():IsShown())
+    _G.UnitOnTaxi = nil
+  end)
+
+  it("a loss of control that never becomes a taxi (a stun, a fear) opens nothing and stops asking", function()
+    save("生き物")
+    _G.UnitOnTaxi = function() return false end
+    SW.controlLost()
+    for _ = 1, 10 do runTimers() end
+    assert.is_nil(card())
+    assert.are.same({}, timers) -- gave up after its last try
+    _G.UnitOnTaxi = nil
+  end)
+
   it("a flight opens the card at the saved spot, or the right edge", function()
     save("生き物")
     db.study = { point = { "BOTTOM", "BOTTOM", 10, 20 } } -- a spot the player dragged it to earlier
