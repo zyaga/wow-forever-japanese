@@ -570,7 +570,10 @@ describe("the word data folder", function()
   local function boot(settings)
     Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
     Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()
-    _G.WFJ_DB = { schema = 1, settings = settings or {} }
+    -- a copy: a test that changes a setting writes into the saved table, and OFF is shared by the tests after it
+    local copy = {}
+    for k, v in pairs(settings or {}) do copy[k] = v end
+    _G.WFJ_DB = { schema = 1, settings = copy }
     local ns = Loader.load("WoWForeverJapanese")
     Stub.fireAll("ADDON_LOADED", "WoWForeverJapanese")
     return ns
@@ -603,18 +606,21 @@ describe("the word data folder", function()
   end)
 
   it("logs nothing on a good load and builds no frequency list before the first read", function()
-    -- where the list was first built, for a failure to name
-    local builtFrom
-    debug.sethook(function()
-      if builtFrom then return end
-      local info = debug.getinfo(2, "Sn")
-      if info and info.name == "build" and info.source:find("WordFrequency.lua", 1, true) then
-        builtFrom = debug.traceback("frequency list built from", 2)
+    Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
+    Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()
+    _G.WFJ_DB = { schema = 1, settings = {} }
+    local ns = Loader.load("WoWForeverJapanese")
+    -- the first read of the list during the login, for a failure to name
+    local readFrom, original = nil, {}
+    for _, name in ipairs({ "count", "rank", "at", "usesAt", "forms", "read" }) do
+      local fn = ns.WordFrequency[name]
+      original[name] = fn
+      ns.WordFrequency[name] = function(...)
+        readFrom = readFrom or debug.traceback("frequency list read (" .. name .. ") from", 2)
+        return fn(...)
       end
-    end, "c")
-    local ok, ns = pcall(boot)
-    debug.sethook()
-    assert(ok, ns)
+    end
+    Stub.fireAll("ADDON_LOADED", "WoWForeverJapanese")
     for _, e in ipairs(WFJ_Log.entries) do assert.are_not.equal("worddata", e.kind, e.msg) end
     -- the list is built on first use, not at login
     local function upvalue(fn, wanted)
@@ -624,9 +630,9 @@ describe("the word data folder", function()
         if name == wanted then return value end
       end
     end
-    local lists = upvalue(upvalue(ns.WordFrequency.count, "build"), "lists")
+    local lists = upvalue(upvalue(original.count, "build"), "lists")
     assert.is_table(lists)
-    assert.is_nil(next(lists), builtFrom)
+    assert.is_nil(next(lists), readFrom)
     assert.is_true(ns.WordFrequency.count("ja") > 0)
     assert.is_not_nil(next(lists))
   end)
