@@ -408,11 +408,13 @@ describe("UI/IntroWindow, the window", function()
     f.cards.play.scripts.OnClick(f.cards.play)
     f.confirm.scripts.OnClick(f.confirm)
     assert.are.same({ "ja", false, false }, settings())
+    assert.is_false(WFJ.Settings.get("study.flight")) -- no study card on a flight either
     for _, page in ipairs(IW.pages()) do assert.are_not.equal("cards", page.id) end
     f.back.scripts.OnClick(f.back)
     f.cards.ja.scripts.OnClick(f.cards.ja)
     f.confirm.scripts.OnClick(f.confirm)
     assert.are.same({ "ja", true, true }, settings())
+    assert.is_true(WFJ.Settings.get("study.flight"))
     assertBoth(f, false)
   end)
 
