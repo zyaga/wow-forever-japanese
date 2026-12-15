@@ -495,12 +495,14 @@ end
 function A.marksStatus(page, x, y, width)
   local counts = W.label(page, "", "", x, y, width)
   local score = W.label(page, "", "", x, y - 22, width)
+  -- filled only while the page is on screen: the counts build the word frequency list, which the settings
+  -- built at login must not do for a page nobody opened
   local function fill()
+    if not page:IsVisible() then return end
     local K = WFJ.KnownWordsWindow
     W.setPair(counts, K.countsText(K.studied()))
     W.setPair(score, K.scoreText(K.studied()))
   end
-  fill()
   Options.refreshers[#Options.refreshers + 1] = fill
   Options.marksStatus = counts
   return 66
