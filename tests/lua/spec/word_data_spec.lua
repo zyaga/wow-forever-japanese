@@ -86,10 +86,10 @@ describe("Core/WordData", function()
     assert.are.equal(1, env.loadedCalls)
   end)
 
-  it("waits for the end of combat before a load after login", function()
+  it("waits for the end of combat before a load a window asked for", function()
     local WFJ, env = setup({ settings = {}, combat = true })
-    assert.is_false(WFJ.WordData.ensure())
-    assert.is_false(WFJ.WordData.ensure()) -- asked again in the same fight: still one wait
+    assert.is_false(WFJ.WordData.ask())
+    assert.is_false(WFJ.WordData.ask()) -- asked again in the same fight: still one wait
     assert.are.equal(0, env.loads)
     assert.is_false(WFJ.WordData.loaded())
     env.combat = false
@@ -97,6 +97,21 @@ describe("Core/WordData", function()
     assert.are.equal(1, env.loads)
     assert.is_true(WFJ.WordData.loaded())
     WFJ.WordData.combatEnded() -- a later fight's end loads nothing again
+    assert.are.equal(1, env.loads)
+  end)
+
+  it("loads nothing after a fight in which a word feature was turned on and off again", function()
+    local WFJ, env = setup({ settings = {}, combat = true })
+    env.settings["chat.cards"] = true
+    WFJ.WordData.settingChanged()
+    env.settings["chat.cards"] = false
+    env.combat = false
+    WFJ.WordData.combatEnded()
+    assert.are.equal(0, env.loads)
+    assert.is_false(WFJ.WordData.loaded())
+    -- turned on again later: it loads then
+    env.settings["chat.cards"] = true
+    WFJ.WordData.settingChanged()
     assert.are.equal(1, env.loads)
   end)
 

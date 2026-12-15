@@ -40,7 +40,9 @@ WFJ_WordData = { add = function(type_, rows) WFJ.WordData.add(type_, rows) end }
 local function addOnCall(fn, ...)
   local f = type(C_AddOns) == "table" and C_AddOns[fn] or _G[fn]
   if type(f) ~= "function" then return nil end
-  return f(...)
+  local ok, a, b = pcall(f, ...) -- an addon name the client does not know may raise; it reads as no answer
+  if not ok then return nil end
+  return a, b
 end
 
 -- Global entry point for the voice pack (ADR-061): its Register.lua runs in its own addon's chunk and cannot see this
@@ -389,15 +391,21 @@ function WFJ.OnLoad()
       isLoaded = function(name) return addOnCall("IsAddOnLoaded", name) == true end,
       load = function(name) return addOnCall("LoadAddOn", name) end,
       log = function(message) WFJ.Diag.log("worddata", message) end,
+      -- each guarded alone: a word status listener that raises must not keep the screen from redrawing
       loaded = function()
-        WFJ.WordFrequency.reset()
-        WFJ.WordStatus.refresh()
+        pcall(WFJ.WordFrequency.reset)
+        pcall(WFJ.WordStatus.refresh)
         WFJ.State.fire("wordData")
       end,
     })
     WFJ.WordData.atLogin()
     for _, event in ipairs({ "readings", "chat", "wordMarks" }) do WFJ.State.on(event, WFJ.WordData.settingChanged) end
-    WFJ.State.on("wordsWanted", function() WFJ.WordData.ensure() end) -- a word window opened
+    -- a word window opened, or a voiced line is shown: the voice panel's word marks use the data only while a word
+    -- feature is on, so a voiced line alone never loads it
+    WFJ.State.on("wordsWanted", function(from)
+      if from == "voice" and not WFJ.WordData.wanted() then return end
+      WFJ.WordData.ask()
+    end)
   end)
   -- a word's key needs the word data's rows (its frequency row, its meaning): nothing is worked out before they load
   local function followWords()
@@ -445,12 +453,7 @@ function WFJ.OnLoad()
       return WFJ_DB.voiceHeard
     end,
     -- a pack's Version, for the notices and the bug report (C_AddOns on newer clients, the global on older ones)
-    meta = function(folder, field)
-      local get = (type(C_AddOns) == "table" and C_AddOns.GetAddOnMetadata) or _G.GetAddOnMetadata
-      if type(get) ~= "function" then return nil end
-      local ok, v = pcall(get, folder, field)
-      return ok and v or nil
-    end,
+    meta = function(folder, field) return addOnCall("GetAddOnMetadata", folder, field) end,
   }) end)
   step("voicequeue", function() WFJ.VoiceQueue.init(WFJ_DB) end)
   step("voiceplayer", function() WFJ.VoicePlayer.init(WFJ_DB) end)
@@ -532,7 +535,7 @@ function WFJ.OnLoad()
   step("tooltipdata", WFJ.TooltipData.init) -- tooltip-data kinds with no module of their own
   step("loadondemand", function()
     WFJ.LoadOnDemand.init(function(name)
-      return type(C_AddOns) == "table" and type(C_AddOns.IsAddOnLoaded) == "function" and C_AddOns.IsAddOnLoaded(name)
+      return type(C_AddOns) == "table" and addOnCall("IsAddOnLoaded", name)
     end)
   end)
   -- Surfaces: declare their client names and post-hook the client's writers (ADR-009); each feeds the API English

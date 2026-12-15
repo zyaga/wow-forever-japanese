@@ -602,6 +602,24 @@ describe("the word data folder", function()
     assert.is_true(ns.WordFrequency.count("ja") > 0)
   end)
 
+  it("logs nothing on a good load and builds no frequency list before the first read", function()
+    local ns = boot()
+    for _, e in ipairs(WFJ_Log.entries) do assert.are_not.equal("worddata", e.kind, e.msg) end
+    -- the list is built on first use, not at login
+    local function upvalue(fn, wanted)
+      for i = 1, 30 do
+        local name, value = debug.getupvalue(fn, i)
+        if name == nil then return nil end
+        if name == wanted then return value end
+      end
+    end
+    local lists = upvalue(upvalue(ns.WordFrequency.count, "build"), "lists")
+    assert.is_table(lists)
+    assert.is_nil(next(lists))
+    assert.is_true(ns.WordFrequency.count("ja") > 0)
+    assert.is_not_nil(next(lists))
+  end)
+
   it("stays unloaded with every word feature off, the phrase book still working", function()
     local ns = boot(OFF)
     assert.are.equal(0, Stub.wordLoads)
@@ -626,9 +644,21 @@ describe("the word data folder", function()
     end)
   end
 
-  it("loads the first time a voiced line is shown, for its spoken-word marks", function()
+  -- the voice panel's marks then light the recording's parts
+  it("leaves it unloaded for a voiced line with every word feature off", function()
     local ns = boot(OFF)
     ns.VoicePanelText.pageSpans({ kind = "quest", id = 1, ja = "テスト" }, nil, "テスト")
+    assert.are.equal(0, Stub.wordLoads)
+    assert.is_false(ns.WordData.loaded())
+  end)
+
+  it("loads a word window's ask put off by a fight once the fight is over", function()
+    local ns = boot(OFF)
+    Stub.combat = true
+    ns.State.fire("wordsWanted")
+    assert.are.equal(0, Stub.wordLoads)
+    Stub.combat = false
+    Stub.fireAll("PLAYER_REGEN_ENABLED")
     assert.are.equal(1, Stub.wordLoads)
   end)
 

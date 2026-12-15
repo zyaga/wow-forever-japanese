@@ -14,6 +14,7 @@ REPO_ROOT := $(if $(GIT_COMMON),$(abspath $(dir $(GIT_COMMON))),$(CURDIR))
 VENV_PY  := $(REPO_ROOT)/.venv/bin/python
 PY       ?= $(if $(wildcard $(VENV_PY)),$(VENV_PY),python3)
 ADDON    := addon/WoWForeverJapanese
+WORDS_ADDON := addon/WoWForeverJapanese_Words
 
 .PHONY: anki-package anki-cards tooltip-words scan-names-copy creature-copy voice-time voice-reencode voice-displays names hearthstone pronunciation english-cards voice-qwen-setup voice-modal-setup voice-cast voice-speed voice-spoken-fetch voice-dondata-fetch voice-owed voice-match voice-sets-page voice-sets-apply voice-sets voice-sets-clips voice-sets-catalogue voice-levels voice-sync voice voice-run voice-status voice-stop voice-speakers voice-generate voice-pack voice-release letter-pages coverage-py coverage-lua lint-public report-intake report-apply collector-intake coverage forever-table-counts ui-inventory tooltip-line-kinds served-columns level1-spells import-draft wago-fetch tables-extract wdb-copy wdb-preflight client-preflight import-shared-english import-client import-tables import-served rebuild-check help test test-py test-lua lint lint-py lint-lua lint-core-gate lint-no-english-in-addon lint-no-private-paths luac vectors toc-check import import-english import-collector check stats generate data validate package release forever-addons forever-titles
 
@@ -69,8 +70,8 @@ coverage-lua-report: ## the report half: fails below COV_LUA_MIN percent
 	echo "coverage-lua: $$total% (floor $(COV_LUA_MIN)%)"; \
 	awk -v t="$$total" -v m="$(COV_LUA_MIN)" 'BEGIN { exit (t + 0 < m + 0) }'
 
-luac: ## every addon Lua file parses (works under LuaJIT and PUC Lua 5.1 alike)
-	@for f in $$(find $(ADDON) -name '*.lua'); do $(LUA) -e "assert(loadfile('$$f'))" || exit 1; done; echo "luac: ok"
+luac: ## every addon Lua file parses (works under LuaJIT and PUC Lua 5.1 alike), the word data folder's too
+	@for f in $$(find $(ADDON) $(WORDS_ADDON) -name '*.lua'); do $(LUA) -e "assert(loadfile('$$f'))" || exit 1; done; echo "luac: ok"
 
 lint: lint-py lint-lua lint-core-gate lint-no-english-in-addon lint-public ## ruff + luacheck + Core/ frame-access gate + no English data in the addon + public-check
 
@@ -78,14 +79,14 @@ lint-py:
 	cd pipeline && $(PY) -m ruff check . ../tests/python ../anki-addon
 
 lint-lua:
-	eval "$$($(LUAROCKS) --lua-version=5.1 path)"; $(LUACHECK) $(ADDON) tests/lua --no-color
+	eval "$$($(LUAROCKS) --lua-version=5.1 path)"; $(LUACHECK) $(ADDON) $(WORDS_ADDON) tests/lua --no-color
 
 lint-core-gate: ## Core/ never touches a frame (docs/architecture/principles.md)
 	@test -d $(ADDON)/Core || { echo "lint-core-gate: $(ADDON)/Core missing"; exit 1; }
 	@if grep -rEn 'CreateFrame\(|_G\[|GameTooltip|QuestInfo|QuestLog|GossipFrame' $(ADDON)/Core/ ; then echo "lint-core-gate: frame access under Core/ (see docs/architecture/addon-modules.md)"; exit 1; else echo "lint-core-gate: ok"; fi
 
 lint-no-english-in-addon: ## ADR-002: nothing under addon/ may reference data/english
-	@if grep -rEn 'data/english' $(ADDON)/ ; then echo "lint-no-english-in-addon: addon references data/english"; exit 1; else echo "lint-no-english-in-addon: ok"; fi
+	@if grep -rEn 'data/english' $(ADDON)/ $(WORDS_ADDON)/ ; then echo "lint-no-english-in-addon: addon references data/english"; exit 1; else echo "lint-no-english-in-addon: ok"; fi
 
 vectors: ## regenerate vectors/{hash,align,report,name}_vectors.{jsonl,lua} (the Python ↔ Lua contracts)
 	cd pipeline && $(PY) -m wfj.dev.gen_vectors ../vectors
@@ -99,8 +100,9 @@ lint-no-private-paths: ## no tracked file is a symlink or sits under a path the 
 lint-public: ## no path on the author's machine, nothing the private rules name; comments explain, never record history; links resolve
 	cd pipeline && $(PY) -m wfj public-check all
 
-toc-check: ## TOC ## Interface matches pipeline/clients.toml
+toc-check: ## both TOCs' ## Interface match pipeline/clients.toml (a stale word data TOC makes the client refuse it)
 	cd pipeline && $(PY) -m wfj toc-check ../$(ADDON)/WoWForeverJapanese.toc clients.toml
+	cd pipeline && $(PY) -m wfj toc-check ../$(WORDS_ADDON)/WoWForeverJapanese_Words.toc clients.toml
 
 # Inputs for the import (see docs/operations/local-setup.md). Override on the command line.
 # Inputs live under <repo>/predecessors/ (gitignored); paths are absolute so the `cd pipeline` in the recipes is harmless.
@@ -677,15 +679,15 @@ data: import check generate ## import → check → generate. Rebuilds imported 
 # otherwise the tree is what HEAD has again after a pass, and any difference is printed and fails the target.
 rebuild-check: ## empty data/english (collector lines kept), run `make data` from the pinned inputs of every client, fail on any difference from HEAD (needs a clean data/ + addon)
 	@$(ONE_CLIENT_GUARD) && $(QUEST_PIN_GUARD)
-	@test -z "$$(git status --porcelain -- data $(ADDON) pipeline Makefile)" || { echo "rebuild-check: data/, $(ADDON), pipeline/ or the Makefile has uncommitted changes; commit or restore them first"; git status --short -- data $(ADDON) pipeline Makefile | head; exit 1; }
+	@test -z "$$(git status --porcelain -- data $(ADDON) $(WORDS_ADDON) pipeline Makefile)" || { echo "rebuild-check: data/, $(ADDON), pipeline/ or the Makefile has uncommitted changes; commit or restore them first"; git status --short -- data $(ADDON) $(WORDS_ADDON) pipeline Makefile | head; exit 1; }
 	@$(MAKE) -s wdb-preflight
 	@for f in "$(PRED_QUEST)" "$(PRED_TOOLTIP)" "$(QJP)" "$(CJQ)" "$(PFQUEST)" "$(VMANGOS_DB)" "$(FOREVER_VO)" "$(UI_KEYS)"; do test -e "$$f" || { echo "rebuild-check: shared input missing: $$f; nothing deleted"; exit 1; }; done
 	@# the collector's lines (English a client recorded in game) are no pinned input's: kept, ADR-053
 	cd pipeline && $(PY) -m wfj.dev.reset_english ../data/english
 	@# one job, stop at the first error: `data` is import → check → generate over the files just deleted
-	@$(MAKE) -s -j1 -S data || { echo "rebuild-check: the rebuild failed part-way; restore the tree with: git checkout -- data $(ADDON) && git clean -fd -- data $(ADDON)"; exit 1; }
-	@if [ -n "$$(git status --porcelain -- data $(ADDON))" ]; then git status --short -- data $(ADDON) | head -40; git diff --stat -- data $(ADDON) | tail -1; echo "rebuild-check: the rebuild differs from HEAD"; exit 1; fi
-	@echo "rebuild-check: data/ and $(ADDON) rebuilt byte for byte"
+	@$(MAKE) -s -j1 -S data || { echo "rebuild-check: the rebuild failed part-way; restore the tree with: git checkout -- data $(ADDON) $(WORDS_ADDON) && git clean -fd -- data $(ADDON) $(WORDS_ADDON)"; exit 1; }
+	@if [ -n "$$(git status --porcelain -- data $(ADDON) $(WORDS_ADDON))" ]; then git status --short -- data $(ADDON) $(WORDS_ADDON) | head -40; git diff --stat -- data $(ADDON) $(WORDS_ADDON) | tail -1; echo "rebuild-check: the rebuild differs from HEAD"; exit 1; fi
+	@echo "rebuild-check: data/, $(ADDON) and $(WORDS_ADDON) rebuilt byte for byte"
 
 # VALIDATE_FLAGS="--base origin/main" adds the human-never-overwritten check against that ref (CI does on PRs).
 validate: ## the CI gate: schema, provenance rule, key collisions, referential integrity, regenerate-and-diff, then luac

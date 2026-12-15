@@ -10,7 +10,7 @@ an old setting stops working). A release moves those lines under its version num
 ## Unreleased
 
 ### Changed
-- The word data behind word cards, word status marks and chat word cards (readings, meanings and word lists) now ships in a second folder, `WoWForeverJapanese_Words`, in the same download, and loads only while one of those three is on. They are all on by default, so nothing changes unless you turn them off. Turn all three off and `/reload` to free about 118 MB of memory; the settings page says so under Word cards. The word frequency list also uses far less memory for everyone. Installing by hand, copy both folders into `AddOns`.
+- The word data behind word cards, word status marks and chat word cards (readings, meanings and the word frequency lists) now ships in a second folder, `WoWForeverJapanese_Words`, in the same download, and loads only while one of those three is on or when you open a word window (the word list, study, known words or chat words). They are all on by default, so nothing changes unless you turn them off. Turn all three off and `/reload` to free about 118 MB of memory; the settings page says so under Word cards. The word frequency list also uses far less memory for everyone. Installing by hand, copy both folders into `AddOns`.
 
 ## 0.17.0 - 2026-12-10
 

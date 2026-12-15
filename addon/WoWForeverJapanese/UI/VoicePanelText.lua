@@ -160,10 +160,13 @@ function Text.paginate(ja, budget)
 end
 
 -- The words of a page made of `segs` (from Text.paginate), located in the whole line and moved to the page.
+-- Forgets the line's words, read again on the next page (the word data arrived after they were read).
+function Text.forget() lineSpansFor, lineSpans = nil, nil end
+
 function Text.pageSpans(item, segs, page)
   if lineSpansFor ~= item then
     lineSpansFor = item
-    WFJ.State.fire("wordsWanted") -- the panel's word cards and marks read the word data (ADR-119)
+    WFJ.State.fire("wordsWanted", "voice") -- the panel's word cards and marks read the word data (ADR-119)
     lineSpans = item and type(item.ja) == "string" and WFJ.Readings.lookup(item.kind, item.id, item.ja) or nil
   end
   if not segs or not segs[1] or not lineSpans then return WFJ.Readings.lookup(item.kind, item.id, page) end

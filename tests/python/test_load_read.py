@@ -33,9 +33,9 @@ def test_not_loaded_while_a_word_feature_is_on_is_a_problem():
     assert "did not load" in problem
 
 
-def test_loaded_with_every_word_feature_off_is_a_problem():
-    (problem,) = client_surface.load_problems(load(1, 0))
-    assert "every word feature is off" in problem
+def test_loaded_with_every_word_feature_off_is_fine():
+    # a word window the run opened (the marks and chat panels open the known words and chat words windows) asks
+    assert client_surface.load_problems(load(1, 0)) == []
 
 
 def test_a_run_from_before_the_word_data_folder_says_nothing():

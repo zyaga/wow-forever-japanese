@@ -33,7 +33,8 @@ def test_real_toc_fields_and_load_order(root):
         "Core/Words.lua",  # the saved word list
         "Core/AnkiExport.lua",  # the list ready-made for the Anki add-on
         # word status: how often a word is used, its status, the score, the mark plan, the import
-        "Core/WordFrequency.lua", "Core/WordStatus.lua", "Core/WordScore.lua", "Core/WordMarks.lua",
+        "Core/WordData.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua", "Core/WordScore.lua",
+        "Core/WordMarks.lua",
         "Core/WordImport.lua",
         "Core/ChatWords.lua", "Core/ChatPhrases.lua",  # the words and phrases of the chat tools
         "Core/Fsrs.lua", "Core/Study.lua",  # studying it: the memory model, then the queue
@@ -147,6 +148,16 @@ def test_interface_mismatch_fails(root, tmp_path: Path):
     problems = toc_check.check(root / TOC, bad)
     assert any("Interface" in p for p in problems)
     assert toc_check.run([str(root / TOC), str(bad)]) == 1
+
+
+def test_the_word_data_toc_passes_and_follows_the_client(root, tmp_path: Path):
+    """The word data folder (ADR-119) saves nothing, so it needs no SavedVariables, but its Interface is checked like
+    the addon's: a stale one makes the client refuse it as out of date."""
+    words = root / "addon/WoWForeverJapanese_Words/WoWForeverJapanese_Words.toc"
+    assert toc_check.check(words, root / CLIENTS) == []
+    bad = tmp_path / "clients.toml"
+    bad.write_text('[forever]\ninterface = 99999\ntested = "x"\n', encoding="utf-8")
+    assert any("Interface" in p for p in toc_check.check(words, bad))
 
 
 def test_missing_required_field_fails(root, tmp_path: Path):

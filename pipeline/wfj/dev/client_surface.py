@@ -5985,14 +5985,13 @@ def read_load(text: str) -> dict[str, float] | None:
 
 
 def load_problems(record: dict[str, float] | None) -> list[str]:
-    """The word data folder loads when a word feature is on and stays out when all are off (ADR-119)."""
+    """The word data folder is loaded when a word feature is on (ADR-119)."""
     if not record or "words" not in record or "wanted" not in record:
         return []
+    # loaded with every word feature off is fine: a word window the run opened asks for it
     if record["wanted"] and not record["words"]:
         return ["load: a word feature is on but the word data folder (WoWForeverJapanese_Words) did not load; "
                 "see the problem log's worddata lines"]
-    if record["words"] and not record["wanted"]:
-        return ["load: every word feature is off but the word data folder (WoWForeverJapanese_Words) loaded"]
     return []
 
 

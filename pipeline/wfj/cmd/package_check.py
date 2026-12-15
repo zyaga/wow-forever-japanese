@@ -80,6 +80,9 @@ def check(zip_path: Path, version: str, allowed: set[str]) -> list[str]:
             else None
         meta = _toc(zf, ADDON, present, problems, version)
     if words is not None:
+        if meta is not None and words.get("Interface") != meta.get("Interface"):
+            problems.append(f"{WORDS}: ## Interface is '{words.get('Interface', '')}', the addon's is "
+                            f"'{meta.get('Interface', '')}': the client refuses a folder built for another version")
         if words.get("LoadOnDemand") != "1":
             problems.append(f"{WORDS}: ## LoadOnDemand must be 1: the addon loads it only when a word feature is on")
         deps = {k: v for k, v in words.items() if k.lower().startswith(DEPENDENCY_FIELDS)}

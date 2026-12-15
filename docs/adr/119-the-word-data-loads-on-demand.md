@@ -32,8 +32,9 @@ The word data is read only by the word cards (both directions), the chat word ca
 3. **When it loads.** `Core/WordData.lua` calls `C_AddOns.LoadAddOn` once:
    - at login, inside the loading screen, when any of `readings.enabled`, `chat.cards` or `marks.enabled` is on. All three are on by default, so a default player loads it at login as before;
    - when one of those settings is turned on later;
-   - when a word window opens (the State event `wordsWanted`).
-   After login, a load asked for in combat waits until `PLAYER_REGEN_ENABLED`.
+   - when a word window opens (the State event `wordsWanted`);
+   - when a voiced line is shown in the voice panel, only while one of those settings is on: the panel marks the spoken word whole from the word data, and with every word feature off it marks the recording's parts instead, as it does for a word with no card.
+   After login, a load asked for in combat waits until `PLAYER_REGEN_ENABLED`. When the fight ends it loads only if a word feature is still on or a word window asked; a setting turned on and off again in the same fight loads nothing. Each late load is one call that runs the folder's files in one frame, outside combat.
 4. **After a late load** the frequency lists are thrown away and rebuilt on next use (`WordFrequency.reset`), the status counts are worked out again (`WordStatus.refresh`), and the State event `wordData` redraws the open text (`Render.refresh`) and syncs the word statuses with the word list.
 5. **A folder that is not there.** A missing folder, one whose version differs from the main addon's, or one the client refuses to load is logged once in the problem log (kind `worddata`) and leaves the word rows empty. Every reader already takes an empty row as "no card", so the word features show nothing and nothing raises.
 6. **No table per word in the frequency list.** `Core/WordFrequency` keeps, per language, the sorted key list, the rank of each key, and one number list per kind of text indexed by rank. The dictionary-form and reading indexes are built on first use. `Frequency.usesAt(lang, rank, kind)` reads one count without making a table, and `Core/WordScore` reads by rank.

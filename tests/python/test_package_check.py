@@ -229,3 +229,17 @@ def test_the_word_data_folder_carries_the_release_version(tmp_path):
 def test_the_word_data_folder_loads_on_demand_after_the_addon_only(tmp_path, fields):
     assert words_check(tmp_path, fields=fields) != []
 
+
+def test_the_word_data_folder_is_built_for_the_same_client(tmp_path):
+    zip_path = words_zip(tmp_path / "w.zip")
+    with zipfile.ZipFile(zip_path) as zf:
+        entries = {n: zf.read(n) for n in zf.namelist()}
+    toc = "WoWForeverJapanese_Words/WoWForeverJapanese_Words.toc"
+    entries[toc] = entries[toc].replace(b"## Interface: 16001", b"## Interface: 16000")
+    stale = tmp_path / "stale.zip"
+    with zipfile.ZipFile(stale, "w") as zf:
+        for n, body in entries.items():
+            zf.writestr(n, body)
+    problems = package_check.check(stale, "1.2.3", package_check.allowed_files(WORDS_TRACKED))
+    assert any("## Interface is '16000'" in p for p in problems)
+

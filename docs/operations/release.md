@@ -117,7 +117,7 @@ Every addon release posts itself to the project's Discord server, from the run t
 
 ## Forever patch day
 
-A new Forever client build: a pull request that updates `pipeline/clients.toml` and the TOC's `## Interface` → re-import the English from the new client ([Local setup](local-setup.md)) → `make data` → review `wfj check --report` (new stale or rejected lines) → `make letter-pages` (which book pages are letters) → `make coverage` (also rewrites the counts in the README and the CurseForge description) → the pull request, with its changelog line → a release run.
+A new Forever client build: a pull request that updates `pipeline/clients.toml` and the `## Interface` of both TOCs (the addon's and the word data folder's; `make toc-check` checks both) → re-import the English from the new client ([Local setup](local-setup.md)) → `make data` → review `wfj check --report` (new stale or rejected lines) → `make letter-pages` (which book pages are letters) → `make coverage` (also rewrites the counts in the README and the CurseForge description) → the pull request, with its changelog line → a release run.
 
 ## Verify
 

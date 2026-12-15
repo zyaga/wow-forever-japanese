@@ -29,6 +29,7 @@ WordData.TYPES = TYPES
 -- log(message), loaded(): the rows are in (the caches over them are worked out again)
 local deps = {}
 local state = "idle" -- idle | waiting (for the end of a fight) | loaded | failed
+local asked = false -- a word window or a voiced line asked for it
 
 function WordData.init(d)
   deps, state = d or {}, "idle"
@@ -93,8 +94,17 @@ function WordData.settingChanged()
   if WordData.wanted() then WordData.ensure() end
 end
 
+-- A word window or a voiced line asks: loaded now, or once the fight is over. Its ask outlives a setting turned
+-- off in the meantime.
+function WordData.ask()
+  asked = true
+  return WordData.ensure()
+end
+
+-- A load put off by a fight runs only if something still wants it: a setting turned on and off again in the same
+-- fight loads nothing.
 function WordData.combatEnded()
   if state ~= "waiting" then return end
   state = "idle"
-  load()
+  if asked or WordData.wanted() then load() end
 end

@@ -57,7 +57,7 @@ or Japanese)
 3. Unzip the download into that `AddOns` folder.
 4. Check the folder names: `AddOns` must hold two folders called exactly `WoWForeverJapanese` and
    `WoWForeverJapanese_Words` (not folders inside another folder). The second holds the word card data; the addon
-   loads it only while a word feature is on.
+   loads it only while a word feature is on or a word window is opened.
 
 ### Turn it on in the game
 

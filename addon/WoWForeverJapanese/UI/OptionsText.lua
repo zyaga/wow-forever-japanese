@@ -71,10 +71,10 @@ Text.T = {
   ["section.cards"] = { en = "Word cards", ja = "単語カード" },
   -- the word data loads only while a word feature is on (ADR-119); memory comes back only with a reload
   ["cards.memory"] = {
-    en = "Word cards, word status marks and chat word cards share one word list. It loads while any of them is "
-      .. "on; turn all three off and /reload to free its memory.",
-    ja = "単語カード、単語の習得状況の印、チャットの単語カードは同じ単語データを使います。どれかがオンの間は読み込まれ、"
-      .. "三つともオフにして/reloadするとそのメモリが空きます。" },
+    en = "Word cards, word status marks and chat word cards share the same word data. It loads while any of them "
+      .. "is on, or when you open a word window; turn all three off and /reload to free its memory.",
+    ja = "単語カード、単語の習得状況の印、チャットの単語カードは同じ単語データを使います。どれかがオンの間、または単語の"
+      .. "ウィンドウを開いたときに読み込まれ、三つともオフにして/reloadするとそのメモリが空きます。" },
   ["button.defaults"] = { en = "Defaults", ja = "初期設定に戻す" },
   ["defaults.confirm"] = { en = "Click again to reset this page", ja = "もう一度クリックでこのページを初期化" },
   ["about.intro"] = { en = "Show the welcome window again", ja = "ようこそ画面をもう一度表示" },
@@ -127,6 +127,9 @@ Text.T = {
   ["marks.changed"] = { en = "%s → %s (%s known)", ja = "%s → %s（既知 %s語）" },
   ["marks.refused"] = { en = "These statuses were saved by a newer version of the addon and cannot be changed here.",
     ja = "この習得状況は新しいバージョンのアドオンで保存されたため、ここでは変更できません。" },
+  ["marks.waiting"] = {
+    en = "The word data is not loaded yet (it waits for the end of a fight). Try again in a moment.",
+    ja = "単語データがまだ読み込まれていません（戦闘が終わるまで待ちます）。少ししてからもう一度お試しください。" },
   ["marks.scoreTag"] = { en = "Known %s%%", ja = "理解度 %s%%" },
   ["marks.status"] = { en = "Known: %s   Learning: %s   Ignored: %s   (of %s words in the game)",
     ja = "既知：%s   学習中：%s   無視：%s   （ゲームの単語 %s語のうち）" },
