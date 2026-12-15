@@ -618,6 +618,20 @@ describe("the word data folder", function()
     assert.is_true(ns.WordFrequency.count("ja") > 0)
   end)
 
+  for _, window in ipairs({ "WordsWindow", "StudyWindow", "KnownWordsWindow", "ChatWordsWindow" }) do
+    it("loads when the " .. window .. " opens with every word feature off", function()
+      local ns = boot(OFF)
+      ns[window].open()
+      assert.are.equal(1, Stub.wordLoads)
+    end)
+  end
+
+  it("loads the first time a voiced line is shown, for its spoken-word marks", function()
+    local ns = boot(OFF)
+    ns.VoicePanelText.pageSpans({ kind = "quest", id = 1, ja = "テスト" }, nil, "テスト")
+    assert.are.equal(1, Stub.wordLoads)
+  end)
+
   it("loads when a word feature is turned on, after a fight when it is turned on in one", function()
     local ns = boot(OFF)
     Stub.combat = true

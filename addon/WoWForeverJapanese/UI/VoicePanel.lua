@@ -126,7 +126,11 @@ local function timedWords(item, marks)
   timed = Text.timedParts(item.ja, shipped.ja, marks, function(piece)
     return (WFJ.Placeholders.expand(piece, player))
   end)
-  if timed then cards = WFJ.Readings.lookup(item.kind, item.id, item.ja) or {} end
+  if timed then
+    -- the spoken words are marked whole from the word data: a voiced line asks for it (ADR-119)
+    WFJ.State.fire("wordsWanted")
+    cards = WFJ.Readings.lookup(item.kind, item.id, item.ja) or {}
+  end
   return timed
 end
 
