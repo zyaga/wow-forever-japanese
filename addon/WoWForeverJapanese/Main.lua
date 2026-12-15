@@ -671,7 +671,9 @@ local function onEvent(self, event, name, ...)
   elseif event == "PLAYER_CONTROL_LOST" then
     -- the client's own test for a flight, which keeps its windows open on one (blizzard_game/shared/
     -- eventimplementation.lua:168-174); a stun or a fear is a loss of control too, and opens nothing
-    if WFJ.Compat.call("UnitOnTaxi", "player") then step("studyflight", WFJ.StudyWindow.flightStarted) end
+    step("studyflight", function()
+      if WFJ.Compat.call("UnitOnTaxi", "player") then WFJ.StudyWindow.flightStarted() end
+    end)
   elseif event == "PLAYER_LOGOUT" then
     WFJ.VoicePlayer.stop() -- the dialog channel is saved with the logout: put it back first
     WFJ.VoiceErrors.restore() -- and the error speech

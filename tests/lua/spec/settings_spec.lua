@@ -41,7 +41,9 @@ local DEFAULTS = { enabled = true, modifier = "alt",
   ["marks.enabled"] = true, ["marks.learning"] = true,
   ["marks.underline"] = true, ["marks.highlight"] = "common", ["marks.score"] = true, ["marks.quest"] = true,
   ["marks.book"] = true, ["marks.voicepanel"] = true, ["marks.tooltip"] = true, ["marks.chat"] = false,
-  ["study.tab"] = true, ["study.flight"] = true, ["study.newPerDay"] = "20", ["study.combatHide"] = true, ["study.sound"] = true, -- studying it
+  -- studying it
+  ["study.tab"] = true, ["study.flight"] = true, ["study.newPerDay"] = "20", ["study.combatHide"] = true,
+  ["study.sound"] = true,
   -- the chat tools
   ["chat.cards"] = true, ["chat.copy"] = true, ["chat.phraseButton"] = true, ["chat.phrases"] = true }
 

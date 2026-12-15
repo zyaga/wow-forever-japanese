@@ -196,6 +196,26 @@ describe("Main guards every surface init", function()
     assert.are.same({ "GameMenu", "Gossip", "ItemText", "Trainer", "MicroMenu" }, ran)
   end)
 
+  it("a loss of control opens the study card only on a flight, and a failure there is recorded, not raised",
+    function()
+      load()
+      local flights, combat = 0, {}
+      WFJ.StudyWindow.flightStarted = function() flights = flights + 1 end
+      WFJ.StudyWindow.setCombat = function(flag) combat[#combat + 1] = flag end
+      _G.UnitOnTaxi = function() return false end -- a stun or a fear
+      Stub.fireAll("PLAYER_CONTROL_LOST")
+      assert.are.equal(0, flights)
+      _G.UnitOnTaxi = function(unit) return unit == "player" end
+      Stub.fireAll("PLAYER_CONTROL_LOST")
+      assert.are.equal(1, flights)
+      WFJ.StudyWindow.flightStarted = function() error("no card", 0) end
+      Stub.fireAll("PLAYER_CONTROL_LOST")
+      assert.are.same({ "studyflight" }, names(WFJ.initErrors))
+      Stub.fireAll("PLAYER_REGEN_ENABLED") -- the event frame still answers
+      assert.are.same({ false }, combat)
+      _G.UnitOnTaxi = nil
+    end)
+
   -- The guard turned a loud abort into a recorded failure. For the two steps that ARE the SavedVariables
   -- globals that is dangerous, not safe: assigning the guard's nil would hand the client an empty global to
   -- write at logout and wipe the player's settings and their collected English. A failed load must keep what
