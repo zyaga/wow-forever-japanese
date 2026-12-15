@@ -9,6 +9,9 @@ an old setting stops working). A release moves those lines under its version num
 
 ## Unreleased
 
+### Added
+- Taking a flight path opens the study card when words are due, so the flight becomes study time. A card already open stays as it is, and the card opens where you last put it. Turn it off with **Open the study card when a flight starts** on the Words settings page.
+
 ## 0.17.0 - 2026-12-10
 
 ### Added

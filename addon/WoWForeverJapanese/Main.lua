@@ -635,6 +635,7 @@ local function onEvent(self, event, name, ...)
       self:RegisterEvent("PLAYER_ENTERING_WORLD")
       self:RegisterEvent("PLAYER_REGEN_DISABLED")
       self:RegisterEvent("PLAYER_REGEN_ENABLED")
+      self:RegisterEvent("PLAYER_CONTROL_LOST")
       self:RegisterEvent("UPDATE_BINDINGS")
       self:RegisterEvent("BINDINGS_LOADED")
       self:RegisterEvent("PLAYER_LOGOUT")
@@ -667,6 +668,10 @@ local function onEvent(self, event, name, ...)
     WFJ.StudyWindow.setCombat(false)
     -- a change of the lent freeze key that waited for combat to end; last and guarded
     step("freezekey", WFJ.TooltipFreeze.flushKey)
+  elseif event == "PLAYER_CONTROL_LOST" then
+    -- the client's own test for a flight, which keeps its windows open on one (blizzard_game/shared/
+    -- eventimplementation.lua:168-174); a stun or a fear is a loss of control too, and opens nothing
+    if WFJ.Compat.call("UnitOnTaxi", "player") then step("studyflight", WFJ.StudyWindow.flightStarted) end
   elseif event == "PLAYER_LOGOUT" then
     WFJ.VoicePlayer.stop() -- the dialog channel is saved with the logout: put it back first
     WFJ.VoiceErrors.restore() -- and the error speech

@@ -2,7 +2,7 @@
 -- flight-master window of the load-on-demand Blizzard_FlightMap (blizzard_flightmap.toc:4). Entry point:
 -- TAXIMAP_OPENED → GameEvent.HandleTaxiMapOpened shows the classic TaxiFrame when the server names
 -- Enum.UIMapSystem.Taxi and calls ShowFlightMapFrame() otherwise (blizzard_game/mainline/eventimplementation.lua:
--- 726–732), which loads the addon and shows FlightMapFrame (blizzard_flightmap_bootstrap.lua:3–11). Which of the two
+-- 735–741), which loads the addon and shows FlightMapFrame (blizzard_flightmap_bootstrap.lua:3–11). Which of the two
 -- a Forever flight master opens is the server's choice and an in-game check; UI/Taxi.lua serves the other one.
 -- Set up through WFJ.LoadOnDemand.when (either load order).
 -- - Title: FlightMapMixin:UpdateTitleAndPortraitIcon → self.BorderFrame:SetTitle(titleText)
