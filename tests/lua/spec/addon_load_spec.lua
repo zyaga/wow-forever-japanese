@@ -690,6 +690,18 @@ describe("the word data folder", function()
     assert.is_true(ns.WordData.loaded())
   end)
 
+  it("turns the folder back on and loads it when it was unticked in the addon list", function()
+    Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
+    Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()
+    Stub.wordsDisabled = true
+    _G.WFJ_DB = { schema = 1, settings = {} }
+    local ns = Loader.load("WoWForeverJapanese")
+    Stub.fireAll("ADDON_LOADED", "WoWForeverJapanese")
+    assert.is_false(Stub.wordsDisabled)
+    assert.is_true(ns.WordData.loaded())
+    assert.is_true(ns.Data.count("reading") > 0)
+  end)
+
   it("shows no word data, raises nothing and logs once with the folder missing", function()
     Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
     Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()

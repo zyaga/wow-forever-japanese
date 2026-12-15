@@ -9,8 +9,10 @@
 --   WordData.loaded()         → true once the rows are in WFJ.Data
 --   WordData.add(type, rows)  → the folder's files hand their rows in through this (only the word data's types)
 -- A client addon cannot be unloaded: turning every feature off frees the memory at the next /reload.
--- A missing folder, one from another version or one the client will not load leaves the rows empty, which every
--- reader already takes as "no card"; the reason is logged once. Pure: the client calls come in through init.
+-- The folder is turned back on before each load, so unticking it in the addon list never costs the cards, and one
+-- from another version still loads (its rows are keyed by the text's hash, so an older one only has fewer words).
+-- Only a folder that is not there leaves the rows empty, which every reader takes as "no card"; it is logged once.
+-- Pure: the client calls come in through init.
 local _, WFJ = ...
 local WordData = {}
 WFJ.WordData = WordData
@@ -25,8 +27,8 @@ local TYPES = { reading = true, gloss = true, english = true, pron = true, commo
   chaten = true, freqJa = true, freqEn = true, grammar = true }
 WordData.TYPES = TYPES
 
--- setting(id), inCombat(), exists(addon), version(addon), isLoaded(addon), load(addon) → loaded, reason,
--- log(message), loaded(): the rows are in (the caches over them are worked out again)
+-- setting(id), inCombat(), exists(addon), version(addon), isLoaded(addon), enable(addon), load(addon) → loaded,
+-- reason, log(message), loaded(atLogin): the rows are in (the caches over them are worked out again)
 local deps = {}
 local state = "idle" -- idle | waiting (for the end of a fight) | loaded | failed
 local asked = false -- a word window or a voiced line asked for it
@@ -68,8 +70,9 @@ local function load(atLogin)
   if not deps.exists(WordData.ADDON) then return fail(WordData.ADDON .. " is missing") end
   local mine, theirs = deps.version(MAIN), deps.version(WordData.ADDON)
   if mine ~= theirs then
-    return fail(("%s is %s, the addon is %s"):format(WordData.ADDON, tostring(theirs), tostring(mine)))
+    deps.log(("%s is %s, the addon is %s: loaded anyway"):format(WordData.ADDON, tostring(theirs), tostring(mine)))
   end
+  deps.enable(WordData.ADDON) -- unticked in the addon list: the client refuses to load it until it is turned on
   local ok, reason = deps.load(WordData.ADDON)
   if not ok then return fail(("%s did not load: %s"):format(WordData.ADDON, tostring(reason))) end
   return done(atLogin)

@@ -443,7 +443,9 @@ function Stub.install(tocPath)
   _G.C_AddOns.IsAddOnLoaded = function(name) return Stub.loadedAddons[name] == true end
   -- The word data folder (ADR-119), there unless Stub.wordsMissing; LoadAddOn runs its TOC the way the client does,
   -- once, and counts the loads (Stub.wordLoads). Stub.wordsRefused = a reason makes the client refuse it.
-  Stub.wordsMissing, Stub.wordsRefused, Stub.wordLoads = false, nil, 0
+  -- Stub.wordsDisabled: unticked in the addon list, refused until EnableAddOn turns it back on
+  Stub.wordsMissing, Stub.wordsRefused, Stub.wordLoads, Stub.wordsDisabled = false, nil, 0, false
+  _G.C_AddOns.EnableAddOn = function(name) if name == "WoWForeverJapanese_Words" then Stub.wordsDisabled = false end end
   local WORDS = "WoWForeverJapanese_Words"
   _G.C_AddOns.DoesAddOnExist = function(name)
     return name == "WoWForeverJapanese" or (name == WORDS and not Stub.wordsMissing)
@@ -451,6 +453,7 @@ function Stub.install(tocPath)
   _G.C_AddOns.LoadAddOn = function(name)
     if name ~= WORDS or Stub.wordsMissing then return false, "MISSING" end
     if Stub.wordsRefused then return false, Stub.wordsRefused end
+    if Stub.wordsDisabled then return false, "DISABLED" end
     if Stub.loadedAddons[name] then return true end
     Stub.wordLoads = Stub.wordLoads + 1
     Stub.wordLoadTrace = debug.traceback("word data loaded from", 2) -- a test that sees an unexpected load says why

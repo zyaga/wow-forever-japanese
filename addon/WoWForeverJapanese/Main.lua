@@ -389,6 +389,9 @@ function WFJ.OnLoad()
       end,
       version = function(name) return addOnCall("GetAddOnMetadata", name, "Version") end,
       isLoaded = function(name) return addOnCall("IsAddOnLoaded", name) == true end,
+      -- the client enables an addon the same way before loading it on demand [verified: forever-ui-1.60.1.71346
+      -- blizzard_sharedxmlbase/addonutil.lua:28–31; addonsdocumentation.lua:62–70]
+      enable = function(name) addOnCall("EnableAddOn", name) end,
       load = function(name) return addOnCall("LoadAddOn", name) end,
       log = function(message) WFJ.Diag.log("worddata", message) end,
       -- each guarded alone: a word status listener that raises must not keep the screen from redrawing. At login

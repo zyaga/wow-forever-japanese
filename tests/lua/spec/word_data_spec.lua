@@ -15,6 +15,7 @@ local function setup(opts)
     exists = opts.exists ~= false,
     versions = opts.versions or { WoWForeverJapanese = "v1.0.0", [WORDS] = "v1.0.0" },
     loadResult = opts.loadResult or { true },
+    disabled = opts.disabled or false, enables = 0,
     loads = 0, logs = {}, loadedCalls = 0, isLoaded = false,
   }
   WFJ.WordData.init({
@@ -26,8 +27,13 @@ local function setup(opts)
     load = function(name)
       assert.are.equal(WORDS, name)
       env.loads = env.loads + 1
+      if env.disabled then return false, "DISABLED" end
       if env.loadResult[1] then env.isLoaded = true end
       return unpack(env.loadResult)
+    end,
+    enable = function(name)
+      assert.are.equal(WORDS, name)
+      env.enables, env.disabled = env.enables + 1, false
     end,
     log = function(msg) env.logs[#env.logs + 1] = msg end,
     loaded = function(atLogin) env.loadedCalls, env.atLogin = env.loadedCalls + 1, atLogin end,
@@ -140,22 +146,31 @@ describe("Core/WordData", function()
     assert.are.equal(0, env.loadedCalls)
   end)
 
-  it("never loads a folder from another version, and logs once", function()
+  it("loads a folder from another version anyway, and notes it in the log once", function()
     local WFJ, env = setup({ versions = { WoWForeverJapanese = "v1.1.0", [WORDS] = "v1.0.0" } })
-    assert.is_false(WFJ.WordData.atLogin())
-    assert.is_false(WFJ.WordData.ensure())
-    assert.are.equal(0, env.loads)
+    assert.is_true(WFJ.WordData.atLogin())
+    assert.is_true(WFJ.WordData.ensure())
+    assert.are.equal(1, env.loads)
+    assert.is_true(WFJ.WordData.loaded())
     assert.are.equal(1, #env.logs)
     assert.truthy(env.logs[1]:find("v1.0.0", 1, true))
   end)
 
-  it("logs the client's reason once when the folder will not load (turned off in the addon list)", function()
-    local WFJ, env = setup({ loadResult = { false, "DISABLED" } })
+  it("turns the folder back on when it was unticked in the addon list, then loads it", function()
+    local WFJ, env = setup({ disabled = true })
+    assert.is_true(WFJ.WordData.atLogin())
+    assert.are.equal(1, env.enables)
+    assert.is_true(WFJ.WordData.loaded())
+    assert.are.equal(0, #env.logs)
+  end)
+
+  it("logs the client's reason once when the folder will not load", function()
+    local WFJ, env = setup({ loadResult = { false, "CORRUPT" } })
     assert.is_false(WFJ.WordData.atLogin())
     assert.is_false(WFJ.WordData.ensure())
     assert.are.equal(1, env.loads)
     assert.are.equal(1, #env.logs)
-    assert.truthy(env.logs[1]:find("DISABLED", 1, true))
+    assert.truthy(env.logs[1]:find("CORRUPT", 1, true))
     assert.is_false(WFJ.WordData.loaded())
   end)
 
