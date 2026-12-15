@@ -15,7 +15,7 @@ local IDS = { "enabled", "direction", "names.japanese",
   "marks.enabled", "marks.underline", "marks.learning", "marks.highlight", "marks.score", "marks.quest",
   "marks.book", "marks.voicepanel",
   "marks.tooltip", "marks.chat",
-  "study.tab", "study.newPerDay", "study.combatHide", "study.sound",
+  "study.tab", "study.flight", "study.newPerDay", "study.combatHide", "study.sound",
   "chat.cards", "chat.copy", "chat.phraseButton", "chat.phrases" }
 local DEFAULTS = { enabled = true, modifier = "alt",
   ["names.japanese"] = false, -- English until the player picks
@@ -41,7 +41,9 @@ local DEFAULTS = { enabled = true, modifier = "alt",
   ["marks.enabled"] = true, ["marks.learning"] = true,
   ["marks.underline"] = true, ["marks.highlight"] = "common", ["marks.score"] = true, ["marks.quest"] = true,
   ["marks.book"] = true, ["marks.voicepanel"] = true, ["marks.tooltip"] = true, ["marks.chat"] = false,
-  ["study.tab"] = true, ["study.newPerDay"] = "20", ["study.combatHide"] = true, ["study.sound"] = true, -- studying it
+  -- studying it
+  ["study.tab"] = true, ["study.flight"] = true, ["study.newPerDay"] = "20", ["study.combatHide"] = true,
+  ["study.sound"] = true,
   -- the chat tools
   ["chat.cards"] = true, ["chat.copy"] = true, ["chat.phraseButton"] = true, ["chat.phrases"] = true }
 

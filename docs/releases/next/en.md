@@ -2,3 +2,4 @@
 - **Nothing changes by default.** All three are on unless you turned them off, so the cards, marks and word windows work as before.
 - **A lighter word frequency list for everyone.** The list behind word ranks, the known words window and the comprehension score keeps no small table per word any more, so it takes far less memory than its 30 MB before.
 - **Two folders in the download.** The word data ships as `WoWForeverJapanese_Words` beside the addon. The CurseForge app installs both; if you install by hand, copy both folders into `AddOns`.
+- **Study on the flight.** Taking a flight path now opens the study card when words are due, so the trip becomes study time. A card already open stays as it is. Turn it off with **Open the study card when a flight starts** on the Words settings page.

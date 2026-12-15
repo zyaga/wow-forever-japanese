@@ -352,6 +352,81 @@ describe("the study window", function()
       assert.is_true(f:IsShown())
     end)
 
+  it("a flight opens the card when words wait, collapsed, closed or never opened", function()
+    save("生き物")
+    assert.is_nil(card())
+    SW.flightStarted()
+    local f = card()
+    assert.is_true(f:IsShown())
+    SW.collapse()
+    SW.flightStarted()
+    assert.is_true(f:IsShown())
+    SW.close()
+    assert.is_false(f:IsShown())
+    SW.flightStarted()
+    assert.is_true(f:IsShown()) -- closed for the session does not keep a flight from opening it
+  end)
+
+  it("a flight leaves an open card and the answer it shows as they are", function()
+    save("生き物")
+    save("数")
+    SW.open()
+    local f = card()
+    local word = f.word.text
+    SW.showAnswer()
+    SW.flightStarted()
+    assert.are.equal(word, f.word.text)
+    assert.is_true(f.good:IsShown()) -- still on the back
+  end)
+
+  it("a flight opens nothing with the setting off or nothing waiting", function()
+    SW.flightStarted()
+    assert.is_nil(card()) -- an empty list: no card is even built
+    save("生き物")
+    S.set("study.flight", false)
+    SW.flightStarted()
+    assert.is_nil(card())
+    S.set("study.flight", true)
+    SW.open()
+    SW.showAnswer(); SW.grade(WFJ.Study.GOOD)
+    SW.collapse()
+    SW.flightStarted()
+    assert.is_false(card():IsShown()) -- the one word was graded: nothing waits
+  end)
+
+  it("a loss of control opens the card once the client says the player is on a taxi, a moment later", function()
+    save("生き物")
+    local onTaxi = false
+    _G.UnitOnTaxi = function(unit) return unit == "player" and onTaxi end
+    SW.controlLost() -- the client says no taxi at the event itself
+    assert.is_nil(card())
+    onTaxi = true
+    runTimers()
+    assert.is_true(card():IsShown())
+    _G.UnitOnTaxi = nil
+  end)
+
+  it("a loss of control that never becomes a taxi (a stun, a fear) opens nothing and stops asking", function()
+    save("生き物")
+    _G.UnitOnTaxi = function() return false end
+    SW.controlLost()
+    for _ = 1, 10 do runTimers() end
+    assert.is_nil(card())
+    assert.are.same({}, timers) -- gave up after its last try
+    _G.UnitOnTaxi = nil
+  end)
+
+  it("a flight opens the card at the saved spot, or the right edge", function()
+    save("生き物")
+    db.study = { point = { "BOTTOM", "BOTTOM", 10, 20 } } -- a spot the player dragged it to earlier
+    SW.flightStarted()
+    assert.are.equal("BOTTOM", card().point[1])
+    SW.resetPosition(function() end)
+    SW.close()
+    SW.flightStarted()
+    assert.are.equal("RIGHT", card().point[1])
+  end)
+
   it("the card and the tab share the spot they were dragged to; /wfj study reset puts them back", function()
     save("生き物")
     SW.open()
