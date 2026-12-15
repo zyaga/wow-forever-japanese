@@ -1,7 +1,7 @@
 -- luacov settings for `make coverage-lua`: count the addon's own code, not the generated data or the tests.
 return {
   include = { "addon/WoWForeverJapanese/Core/", "addon/WoWForeverJapanese/UI/", "addon/WoWForeverJapanese/Main" },
-  exclude = { "addon/WoWForeverJapanese/Data/", "tests/" },
+  exclude = { "addon/WoWForeverJapanese/Data/", "addon/WoWForeverJapanese_Words/Data/", "tests/" },
   -- the parallel runner gives each test process a file of its own, then adds them up into the default
   statsfile = os.getenv("LUACOV_STATS") or "luacov.stats.out",
   reportfile = "luacov.report.out",

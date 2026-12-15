@@ -3,6 +3,12 @@ local H = {}
 local ROOT = (debug.getinfo(1, "S").source:match("^@(.*)/tests/lua/spec/helpers%.lua$")) or "."
 H.ROOT = ROOT
 H.ADDON_DIR = ROOT .. "/addon/WoWForeverJapanese"
+-- the word data folder the addon loads on demand (ADR-119): its files are read from here
+H.WORDS_ADDON = "WoWForeverJapanese_Words"
+H.WORDS_DIR = ROOT .. "/addon/" .. H.WORDS_ADDON
+function H.dirOf(addonName)
+  return addonName == H.WORDS_ADDON and H.WORDS_DIR or H.ADDON_DIR
+end
 
 -- Under `make coverage-lua` the generated data is loaded with the coverage hook off: it is not code under
 -- test, and luacov's hook runs on every line of its tables even while luacov is paused (pausing only stops
@@ -70,7 +76,7 @@ H.ADDON_ENV = ADDON_ENV
 local chunks = {}
 
 function H.loadChunk(relpath, addonName, ns)
-  local path = H.ADDON_DIR .. "/" .. relpath
+  local path = H.dirOf(addonName) .. "/" .. relpath
   local chunk = chunks[path]
   if not chunk then
     local err

@@ -12,21 +12,48 @@ from wfj.emit import schema
 from wfj.io.jsonl_store import Store
 
 ADDON = "addon/WoWForeverJapanese"
+WORDS = "addon/WoWForeverJapanese_Words"
 
 
 def _addon_copy(root: Path, tmp_path: Path) -> Path:
+    """Both folders side by side, as in the repo: the word data folder is found beside the addon's."""
     dst = tmp_path / "WoWForeverJapanese"
     shutil.copytree(root / ADDON, dst, ignore=shutil.ignore_patterns("Fonts"))
+    shutil.copytree(root / WORDS, tmp_path / "WoWForeverJapanese_Words")
     return dst
 
 
 def test_plan_on_the_committed_store_matches_disk(root, planned):
     assert "Data/Meta.lua" in planned and "Data/Vectors.lua" in planned
     for rel, text in planned.items():
-        assert (root / ADDON / rel).read_text(encoding="utf-8") == text, rel
+        assert generate.path_of(root / ADDON, rel).read_text(encoding="utf-8") == text, rel
     assert generate.generated_on_disk(root / ADDON) == set(planned)
-    toc = (root / ADDON / generate.TOC_NAME).read_text(encoding="utf-8")
-    assert generate.toc_with_block(toc, generate.toc_files(planned)) == toc
+    for toc_path, files in generate.tocs(root / ADDON, planned):
+        toc = toc_path.read_text(encoding="utf-8")
+        assert generate.toc_with_block(toc, files) == toc, toc_path.name
+
+
+def test_the_word_data_ships_in_its_own_folder_and_toc(root, planned):
+    """The word data loads on demand from WoWForeverJapanese_Words (ADR-119); the addon's TOC lists none of it, and
+    the hand-written chat list (the phrase book reads it with every word feature off) stays with the addon."""
+    main, words = generate.main_toc_files(planned), generate.words_toc_files(planned)
+    assert sorted(main + words) == sorted(generate.toc_files(planned))
+    assert any(f.startswith("Data/Reading/") for f in words) and any(f.startswith("Data/Freq/") for f in words)
+    assert not any(f.startswith(("Data/Reading/", "Data/Gloss/", "Data/English/", "Data/Freq/")) for f in main)
+    assert schema.CHAT_LIST in main and schema.CHAT_LIST not in words
+    assert generate.path_of(root / ADDON, "Data/Reading/x.lua") == root / WORDS / "Data/Reading/x.lua"
+    assert generate.path_of(root / ADDON, schema.CHAT_LIST) == root / ADDON / schema.CHAT_LIST
+
+
+def test_a_word_data_file_left_in_the_addon_folder_is_moved(root, tmp_path, planned):
+    addon = _addon_copy(root, tmp_path)
+    rel = next(f for f in generate.words_toc_files(planned) if f.startswith("Data/Reading/"))
+    left = addon / rel
+    left.parent.mkdir(parents=True, exist_ok=True)
+    left.write_text(planned[rel], encoding="utf-8")
+    result = generate.apply(planned, addon)
+    assert result["deleted"] == [rel] and not left.exists()
+    assert (tmp_path / "WoWForeverJapanese_Words" / rel).read_text(encoding="utf-8") == planned[rel]
 
 
 def test_apply_twice_is_a_no_op_and_reaps_stale_shards(root, tmp_path, planned):
@@ -39,7 +66,7 @@ def test_apply_twice_is_a_no_op_and_reaps_stale_shards(root, tmp_path, planned):
     assert first["deleted"] == ["Data/Quest/Quest_9999.lua"] and not stray.exists() and keep.exists()
     second = generate.apply(planned, addon)
     assert (
-        second["written"] == [] and second["deleted"] == [] and len(second["unchanged"]) == len(planned) + 1
+        second["written"] == [] and second["deleted"] == [] and len(second["unchanged"]) == len(planned) + 2
     )
 
 

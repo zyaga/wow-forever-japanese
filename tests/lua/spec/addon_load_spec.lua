@@ -12,7 +12,8 @@ local TAIL = {
   "Core/Placeholders.lua", "Core/Translator.lua", "Core/UIStringKeys.lua",
   "Core/UIStrings.lua", "Core/Objectives.lua", "Core/SurfaceState.lua",
   "Core/Collector.lua", "Core/CollectorSend.lua", "Core/CollectorRemind.lua", "Core/Intro.lua",
-  "Core/Words.lua", "Core/AnkiExport.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua", "Core/WordScore.lua",
+  "Core/Words.lua", "Core/AnkiExport.lua", "Core/WordData.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua",
+  "Core/WordScore.lua",
   "Core/WordMarks.lua",
   "Core/WordImport.lua", "Core/ChatWords.lua", "Core/ChatPhrases.lua", "Core/Fsrs.lua", "Core/Study.lua",
   "Core/RecentLines.lua", "Core/Reports.lua", "Core/ReportText.lua", "Core/Diag.lua", -- the fix reports, the log
@@ -560,5 +561,93 @@ describe("addon loads in TOC order and answers /wfj version", function()
       assert.is_nil(src:find("InterfaceOptions_AddCategory", 1, true), rel)
       assert.is_nil(src:find("InterfaceOptionsFrame", 1, true), rel)
     end
+  end)
+end)
+
+-- The word data ships in a second folder the client loads on demand (ADR-119).
+describe("the word data folder", function()
+  local OFF = { ["readings.enabled"] = false, ["chat.cards"] = false, ["marks.enabled"] = false }
+  local function boot(settings)
+    Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
+    Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()
+    _G.WFJ_DB = { schema = 1, settings = settings or {} }
+    local ns = Loader.load("WoWForeverJapanese")
+    Stub.fireAll("ADDON_LOADED", "WoWForeverJapanese")
+    return ns
+  end
+
+  it("lists every word data file in its own TOC and none in the addon's", function()
+    local main = Loader.tocFiles(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
+    for _, f in ipairs(main) do
+      local word = f:find("^Data/Reading/") or f:find("^Data/Gloss/") or f:find("^Data/English/")
+        or f:find("^Data/Freq/") or (f:find("^Data/Chat/") and f ~= "Data/Chat/Chat_list.lua")
+      assert.is_falsy(word, f)
+    end
+    local words = Loader.tocFiles(H.WORDS_DIR .. "/" .. H.WORDS_ADDON .. ".toc")
+    assert.are.equal("Words.lua", words[1])
+    assert.is_true(#words > 1000)
+    local toc = H.readFile("addon/WoWForeverJapanese_Words/WoWForeverJapanese_Words.toc")
+    assert.is_truthy(toc:find("\n## LoadOnDemand: 1\n", 1, true))
+    assert.is_truthy(toc:find("\n## Dependencies: WoWForeverJapanese\n", 1, true))
+    local interface = H.readFile("addon/WoWForeverJapanese/WoWForeverJapanese.toc"):match("## Interface: ([^\n]+)")
+    assert.are.equal(interface, toc:match("## Interface: ([^\n]+)"))
+  end)
+
+  it("loads at login with the word features on, as shipped", function()
+    local ns = boot()
+    assert.are.equal(1, Stub.wordLoads)
+    assert.is_true(ns.WordData.loaded())
+    assert.is_true(ns.Data.count("reading") > 0)
+    assert.is_true(ns.Data.count("gloss") > 0)
+    assert.is_true(ns.WordFrequency.count("ja") > 0)
+  end)
+
+  it("stays unloaded with every word feature off, the phrase book still working", function()
+    local ns = boot(OFF)
+    assert.are.equal(0, Stub.wordLoads)
+    assert.are.equal(0, ns.Data.count("reading"))
+    assert.is_true(ns.Data.count("phrase") > 0) -- the hand-written chat list ships with the addon
+    assert.are.equal(0, #(ns.initErrors or {}))
+  end)
+
+  it("loads when a word window opens, and works the frequency list out again", function()
+    local ns = boot(OFF)
+    assert.are.equal(0, ns.WordFrequency.count("ja")) -- read before the data was there
+    ns.State.fire("wordsWanted")
+    assert.are.equal(1, Stub.wordLoads)
+    assert.is_true(ns.WordFrequency.count("ja") > 0)
+  end)
+
+  it("loads when a word feature is turned on, after a fight when it is turned on in one", function()
+    local ns = boot(OFF)
+    Stub.combat = true
+    ns.Settings.set("chat.cards", true)
+    assert.are.equal(0, Stub.wordLoads)
+    Stub.combat = false
+    Stub.fireAll("PLAYER_REGEN_ENABLED")
+    assert.are.equal(1, Stub.wordLoads)
+    assert.is_true(ns.WordData.loaded())
+  end)
+
+  it("shows no word data, raises nothing and logs once with the folder missing", function()
+    Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
+    Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()
+    Stub.wordsMissing = true
+    _G.WFJ_DB = { schema = 1, settings = {} }
+    local ns = Loader.load("WoWForeverJapanese")
+    Stub.fireAll("ADDON_LOADED", "WoWForeverJapanese")
+    assert.is_false(ns.WordData.loaded())
+    assert.are.equal(0, ns.Data.count("reading"))
+    assert.are.equal(0, #(ns.initErrors or {}))
+    local logged = 0
+    for _, e in ipairs(WFJ_Log.entries) do if e.kind == "worddata" then logged = logged + 1 end end
+    assert.are.equal(1, logged)
+  end)
+
+  it("keeps the last Anki export when the word data never loaded", function()
+    boot(OFF)
+    _G.WFJ_Anki = { kept = true }
+    Stub.fireAll("PLAYER_LOGOUT")
+    assert.is_true(WFJ_Anki.kept)
   end)
 end)

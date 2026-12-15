@@ -155,6 +155,7 @@ local function build()
 end
 
 function Window.open()
+  WFJ.State.fire("wordsWanted") -- the window shows the word data: loaded now, or once a fight is over
   if not frame then build() end
   picked = nil
   frame.note:SetText("")

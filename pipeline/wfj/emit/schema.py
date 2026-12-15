@@ -141,6 +141,18 @@ def freq_relpath(language: str, shard: int) -> str:
     return f"Data/Freq/Freq_{language}_{shard:02d}.lua"
 
 
+# The word data ships in a second folder the client loads on demand (ADR-119): the rows only the word cards, the chat
+# word cards, the word marks and the word windows read. The hand-written chat list stays with the addon: the phrase
+# book reads it with every word feature off.
+WORDS_ADDON = "WoWForeverJapanese_Words"
+WORD_DIRS = ("Data/Reading/", "Data/Gloss/", "Data/English/", "Data/Freq/", "Data/Chat/")
+
+
+def is_word_file(rel: str) -> bool:
+    """True for a generated file that ships in the word data folder, not the addon's own."""
+    return rel.startswith(WORD_DIRS) and rel != CHAT_LIST
+
+
 def gloss_relpath(shard: int) -> str:
     """`Data/Gloss/Gloss_0000.lua`: meanings 1000 × shard + 1 … 1000 × shard + 1000."""
     return f"Data/Gloss/Gloss_{shard:04d}.lua"

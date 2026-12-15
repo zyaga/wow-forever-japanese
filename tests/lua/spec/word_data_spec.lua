@@ -1,0 +1,144 @@
+-- Core/WordData: when the word data folder (WoWForeverJapanese_Words, load on demand) is loaded. Pure: the client
+-- calls come in through init, so every case runs with no WoW globals.
+local H = require("tests.lua.spec.helpers")
+
+local WORDS = "WoWForeverJapanese_Words"
+
+local function setup(opts)
+  opts = opts or {}
+  local WFJ = {}
+  H.loadPure("Core/Data.lua", "WoWForeverJapanese", WFJ)
+  H.loadPure("Core/WordData.lua", "WoWForeverJapanese", WFJ)
+  local env = {
+    settings = opts.settings or { ["readings.enabled"] = true, ["chat.cards"] = true, ["marks.enabled"] = true },
+    combat = opts.combat or false,
+    exists = opts.exists ~= false,
+    versions = opts.versions or { WoWForeverJapanese = "v1.0.0", [WORDS] = "v1.0.0" },
+    loadResult = opts.loadResult or { true },
+    loads = 0, logs = {}, loadedCalls = 0, isLoaded = false,
+  }
+  WFJ.WordData.init({
+    setting = function(id) return env.settings[id] end,
+    inCombat = function() return env.combat end,
+    exists = function(name) return name == WORDS and env.exists end,
+    version = function(name) return env.versions[name] end,
+    isLoaded = function(name) return name == WORDS and env.isLoaded end,
+    load = function(name)
+      assert.are.equal(WORDS, name)
+      env.loads = env.loads + 1
+      if env.loadResult[1] then env.isLoaded = true end
+      return unpack(env.loadResult)
+    end,
+    log = function(msg) env.logs[#env.logs + 1] = msg end,
+    loaded = function() env.loadedCalls = env.loadedCalls + 1 end,
+  })
+  return WFJ, env
+end
+
+describe("Core/WordData", function()
+  it("loads the word data at login while any word feature is on", function()
+    for _, id in ipairs({ "readings.enabled", "chat.cards", "marks.enabled" }) do
+      local WFJ, env = setup({ settings = { [id] = true } })
+      assert.is_true(WFJ.WordData.atLogin())
+      assert.are.equal(1, env.loads)
+      assert.is_true(WFJ.WordData.loaded())
+      assert.are.equal(1, env.loadedCalls)
+    end
+  end)
+
+  it("loads at login even in combat: the loading screen is up, nothing stutters", function()
+    local WFJ, env = setup({ combat = true })
+    assert.is_true(WFJ.WordData.atLogin())
+    assert.are.equal(1, env.loads)
+  end)
+
+  it("leaves the word data unloaded at login while every word feature is off", function()
+    local WFJ, env = setup({ settings = {} })
+    assert.is_false(WFJ.WordData.atLogin())
+    assert.are.equal(0, env.loads)
+    assert.is_false(WFJ.WordData.loaded())
+  end)
+
+  it("loads it when a word feature is turned on later", function()
+    local WFJ, env = setup({ settings = {} })
+    WFJ.WordData.atLogin()
+    WFJ.WordData.settingChanged()
+    assert.are.equal(0, env.loads) -- still all off
+    env.settings["chat.cards"] = true
+    WFJ.WordData.settingChanged()
+    assert.are.equal(1, env.loads)
+    assert.is_true(WFJ.WordData.loaded())
+  end)
+
+  it("loads it when a word window opens, and only once", function()
+    local WFJ, env = setup({ settings = {} })
+    assert.is_true(WFJ.WordData.ensure())
+    assert.is_true(WFJ.WordData.ensure())
+    assert.are.equal(1, env.loads)
+    assert.are.equal(1, env.loadedCalls)
+  end)
+
+  it("takes the client's word that it is already loaded", function()
+    local WFJ, env = setup()
+    env.isLoaded = true
+    assert.is_true(WFJ.WordData.ensure())
+    assert.are.equal(0, env.loads)
+    assert.are.equal(1, env.loadedCalls)
+  end)
+
+  it("waits for the end of combat before a load after login", function()
+    local WFJ, env = setup({ settings = {}, combat = true })
+    assert.is_false(WFJ.WordData.ensure())
+    assert.is_false(WFJ.WordData.ensure()) -- asked again in the same fight: still one wait
+    assert.are.equal(0, env.loads)
+    assert.is_false(WFJ.WordData.loaded())
+    env.combat = false
+    WFJ.WordData.combatEnded()
+    assert.are.equal(1, env.loads)
+    assert.is_true(WFJ.WordData.loaded())
+    WFJ.WordData.combatEnded() -- a later fight's end loads nothing again
+    assert.are.equal(1, env.loads)
+  end)
+
+  it("a combat end with nothing waiting loads nothing", function()
+    local WFJ, env = setup({ settings = {} })
+    WFJ.WordData.combatEnded()
+    assert.are.equal(0, env.loads)
+  end)
+
+  it("shows no word data, raises nothing and logs once when the folder is missing", function()
+    local WFJ, env = setup({ exists = false })
+    assert.is_false(WFJ.WordData.atLogin())
+    assert.is_false(WFJ.WordData.ensure())
+    assert.are.equal(0, env.loads)
+    assert.are.equal(1, #env.logs)
+    assert.truthy(env.logs[1]:find("missing", 1, true))
+    assert.are.equal(0, env.loadedCalls)
+  end)
+
+  it("never loads a folder from another version, and logs once", function()
+    local WFJ, env = setup({ versions = { WoWForeverJapanese = "v1.1.0", [WORDS] = "v1.0.0" } })
+    assert.is_false(WFJ.WordData.atLogin())
+    assert.is_false(WFJ.WordData.ensure())
+    assert.are.equal(0, env.loads)
+    assert.are.equal(1, #env.logs)
+    assert.truthy(env.logs[1]:find("v1.0.0", 1, true))
+  end)
+
+  it("logs the client's reason once when the folder will not load (turned off in the addon list)", function()
+    local WFJ, env = setup({ loadResult = { false, "DISABLED" } })
+    assert.is_false(WFJ.WordData.atLogin())
+    assert.is_false(WFJ.WordData.ensure())
+    assert.are.equal(1, env.loads)
+    assert.are.equal(1, #env.logs)
+    assert.truthy(env.logs[1]:find("DISABLED", 1, true))
+    assert.is_false(WFJ.WordData.loaded())
+  end)
+
+  it("takes only the word data's rows from the folder", function()
+    local WFJ = setup()
+    WFJ.WordData.add("reading", { ["quest:1"] = { title = "x=x" } })
+    assert.is_table(WFJ.Data.reading["quest:1"])
+    assert.has_error(function() WFJ.WordData.add("quest", { [1] = {} }) end)
+  end)
+end)

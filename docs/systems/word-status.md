@@ -178,7 +178,11 @@ WFJ_Known = {
 - **`Data/Freq/Freq_en_NN.lua`** (2 files, `WFJ.Data.freqEn`): every English word of the shipped English word card rows and of the common word list, `["word"] = "q,g,b,u,i,s"`: how many lines of each kind list it.
 - **`Data/Freq/Freq_grammar.lua`** (`WFJ.Data.grammar`, `[key] = "1"`): the grammar list, from `pipeline/grammar_words.txt`.
 
-A word's file is the CRC-32 of its key modulo the file count. The files hold counts, never ranks: `Core/WordFrequency` sorts each list once (most used first, equal totals by key), so a new word changes one file. The frequency files total about 2.1 MB; a test fails above 3 MB.
+A word's file is the CRC-32 of its key modulo the file count. The files hold counts, never ranks: `Core/WordFrequency` sorts each list on first use (most used first, equal totals by key), so a new word changes one file. The frequency files total about 2.1 MB; a test fails above 3 MB.
+
+**In memory** `Core/WordFrequency` holds no table per word ([ADR-119](../adr/119-the-word-data-loads-on-demand.md)). Per language it keeps the sorted keys, each key's rank, and one number list per kind of text indexed by rank. `Frequency.usesAt(lang, rank, kind)` reads one count without making a table, and `Core/WordScore` reads that way; `Frequency.uses` builds a fresh `{ n, … }` per call. The Japanese dictionary-form and reading indexes (`forms`, `read`) are built on their first call. Before this the built lists held about 30 MB from 2.2 MB of rows, because tens of thousands of small tables cost far more than their numbers.
+
+**Where it loads.** The frequency files ship in the word data folder, `WoWForeverJapanese_Words`, which loads at login while `marks.enabled`, `readings.enabled` or `chat.cards` is on, or when a word window (the known words window among them) opens ([Readings → When the word data loads](readings.md#when-the-word-data-loads)). Until it loads the lists are empty: no mark, no score and no words to learn next. When it arrives, `Frequency.reset` throws the empty lists away, `WordStatus.refresh` works out the counts and the words to learn next again, and the State event `wordData` syncs the statuses with the word list and redraws the open text.
 
 **The grammar list** (`pipeline/grammar_words.txt`, 94 words, `word<TAB>reading` a line, `#` starts a comment) holds sentence endings, particles and set grammar patterns the readings list as words (だろう, について, ことができる, から, が). They start as Ignored, so they take no mark and are left out of the score until the player gives one a status. Content words never belong there: an adverb, a pronoun or a conjunction is vocabulary. `generate` (and so `validate`) refuses a line that is not `word<TAB>reading`, a word that is not a word of the Japanese frequency list, and a word listed twice.
 
@@ -192,8 +196,8 @@ The window test's `marks` part runs after `chat` and before `bagclick` ([Testing
 It clicks nothing and imports nothing. A run with no marked text on screen is not a fault. Another addon cannot ask the addon's plan, so the test cannot check which word takes which mark; the Lua specs hold that.
 
 ## Key files
-- `addon/WoWForeverJapanese/Core/WordFrequency.lua`: `count`, `rank`, `at`, `uses`, `grammar`, `forms`, `read`; `KINDS` (pure)
-- `addon/WoWForeverJapanese/Core/WordStatus.lua`: `load`, `keyOf`, `englishKey`, `get`, `own`, `entries`, `set`, `step`, `ignore`, `learnNext`, `counts`, `sync`, `batch`, `version`, `readonly`, `noteImport`, `lastImport`; `LEARN_NEXT`, `KNOWN_AT` (pure)
+- `addon/WoWForeverJapanese/Core/WordFrequency.lua`: `count`, `rank`, `at`, `uses`, `usesAt`, `reset`, `grammar`, `forms`, `read`; `KINDS` (pure)
+- `addon/WoWForeverJapanese/Core/WordStatus.lua`: `load`, `keyOf`, `englishKey`, `get`, `own`, `entries`, `set`, `step`, `ignore`, `learnNext`, `counts`, `sync`, `batch`, `version`, `readonly`, `noteImport`, `lastImport`, `refresh`; `LEARN_NEXT`, `KNOWN_AT` (pure)
 - `addon/WoWForeverJapanese/Core/WordScore.lua`: `line`, `text`, `game`, `percent` (pure)
 - `addon/WoWForeverJapanese/Core/WordMarks.lua`: `sentences`, `plan` (pure; `WFJ.WordMarksPlan`)
 - `addon/WoWForeverJapanese/Core/WordImport.lua`: `match`, `apply`, `export` (pure)
@@ -232,4 +236,4 @@ It clicks nothing and imports nothing. A run with no marked text on screen is no
 - **A chat line that fades out or scrolls away**: its overlay is taken down at the next look.
 
 ## Related
-- [Readings](readings.md) · [Word list](word-list.md) · [Study](study.md) · [Chat tools](chat-tools.md) · [Settings](settings.md) · [Pipeline](pipeline.md) · [ADR-111](../adr/111-word-status-marks-frequency-and-score.md) · [ADR-081](../adr/081-english-first-and-english-word-cards.md) · [Architecture → Addon modules](../architecture/addon-modules.md) · [Data model](../architecture/data-model.md) · [Glossary](../glossary.md)
+- [Readings](readings.md) · [Word list](word-list.md) · [Study](study.md) · [Chat tools](chat-tools.md) · [Settings](settings.md) · [Pipeline](pipeline.md) · [ADR-111](../adr/111-word-status-marks-frequency-and-score.md) · [ADR-081](../adr/081-english-first-and-english-word-cards.md) · [ADR-119](../adr/119-the-word-data-loads-on-demand.md) · [Architecture → Addon modules](../architecture/addon-modules.md) · [Data model](../architecture/data-model.md) · [Glossary](../glossary.md)

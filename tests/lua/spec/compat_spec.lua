@@ -107,6 +107,12 @@ describe("Compat: resolver over an injected env", function()
     world.GetAddOnMemoryUsage = function(name) return name == "WoWForeverJapanese" and 512 or 0 end
     assert.are.equal(512, WFJ.Compat.memoryKB())
     assert.is_true(updated)
+    -- the word data folder, once loaded, is counted with the addon; asked by name, one folder alone
+    world.GetAddOnMemoryUsage = function(name)
+      return ({ WoWForeverJapanese = 512, WoWForeverJapanese_Words = 256 })[name] or 0
+    end
+    assert.are.equal(768, WFJ.Compat.memoryKB())
+    assert.are.equal(256, WFJ.Compat.memoryKB("WoWForeverJapanese_Words"))
     world.GetAddOnMemoryUsage = function() error("boom") end
     assert.is_nil(WFJ.Compat.memoryKB())
   end)

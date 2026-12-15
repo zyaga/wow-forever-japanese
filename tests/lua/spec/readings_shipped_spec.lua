@@ -36,11 +36,15 @@ describe("the shipped sample through the crash guard", function()
       "Core/Readings.lua", "Core/State.lua", "UI/Font.lua", "UI/Readings.lua" })
     local rows = 0
     for _, f in ipairs(Loader.tocFiles(H.ADDON_DIR .. "/WoWForeverJapanese.toc")) do
-      local wanted = f:find("^Data/Reading/") or f:find("^Data/Quest/") or f:find("^Data/Gossip/")
+      local wanted = f:find("^Data/Quest/") or f:find("^Data/Gossip/")
         or f:find("^Data/UI/") or f == "Data/Meta.lua" -- UI rows
         or f:find("^Data/Book/") -- book pages, keyed by their English hash
         or f:find("^Data/Item/") or f:find("^Data/Spell/") -- tooltip text, shown with its words on a frozen copy
       if wanted then H.loadChunk(f, nil, ns) end
+    end
+    -- the readings ship in the word data folder (ADR-119)
+    for _, f in ipairs(Loader.tocFiles(H.WORDS_DIR .. "/" .. H.WORDS_ADDON .. ".toc")) do
+      if f:find("^Data/Reading/") then H.loadChunk(f, H.WORDS_ADDON, ns) end
     end
     local fs = spanFontString("")
     for key, fields in pairs(ns.Data.reading) do

@@ -58,7 +58,7 @@ One batch goes from untranslated English to imported, checked, generated `machin
 6. **Import the readings**, when the batch wrote `words` ([Readings for a batch](#readings-for-a-batch)), then `make generate` and `make validate` again.
 7. **Coverage.** `make coverage` rewrites [Coverage](coverage.md); a test fails while the committed file is out of date.
 8. **Voice.** The import made no audio. The voice is the round's last step, after every batch, readings and names: count the lines, characters and cost, wait for the maintainer's yes, then `make voice-generate VOICE_GO=1` ([Voice for a batch](#voice-for-a-batch)); commit the audio record and the pin with the round.
-9. **Look in the game.** Copy the addon into the Forever client's `Interface/AddOns/WoWForeverJapanese/` and read the lines ([Testing strategy](../testing/strategy.md)).
+9. **Look in the game.** Copy the addon into the Forever client's `Interface/AddOns/WoWForeverJapanese/`, and its word data folder into `Interface/AddOns/WoWForeverJapanese_Words/`, and read the lines ([Testing strategy](../testing/strategy.md)).
 9. **The pull request** states, under its Data table:
    - lines added / changed / removed by provenance class (`human` / `correction` / `machine`), and that no hand-written line was overwritten by machine output;
    - that the generated Lua was regenerated in the same PR, never hand-patched;

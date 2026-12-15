@@ -2863,16 +2863,27 @@ local function WFJScanPlatesRead()
 end
 
 -- The load read: what the addon costs. Into `probe.load`: its own Lua memory in KB (the client's per-addon count) and,
--- from its problem log, how long its files took to load and its setup after them, in milliseconds.
+-- from its problem log, how long its files took to load and its setup after them, in milliseconds. The word data
+-- folder (ADR-119) is read too: `words` 1 when it is loaded, `wanted` 1 when one of the word features that need it
+-- is on in the addon's saved settings (unset is on), and its memory in `wordsKb`.
 local function WFJScanLoadRead()
   local db = probeDb()
   local record = {}
   db.load = record
   local update = (C_AddOns and C_AddOns.UpdateAddOnMemoryUsage) or UpdateAddOnMemoryUsage
   local get = (C_AddOns and C_AddOns.GetAddOnMemoryUsage) or GetAddOnMemoryUsage
+  local loaded = (C_AddOns and C_AddOns.IsAddOnLoaded) or IsAddOnLoaded
+  local words = "WoWForeverJapanese_Words"
   if update and get then
     update()
     record.kb = get("WoWForeverJapanese")
+    record.wordsKb = get(words)
+  end
+  if loaded then record.words = loaded(words) and 1 or 0 end
+  local settings = type(WFJ_DB) == "table" and type(WFJ_DB.settings) == "table" and WFJ_DB.settings or {}
+  record.wanted = 0
+  for _, id in ipairs({ "readings.enabled", "chat.cards", "marks.enabled" }) do
+    if settings[id] ~= false then record.wanted = 1 end
   end
   local timed = type(WFJ_Log) == "table" and WFJ_Log.load
   if type(timed) == "table" then record.files, record.setup = timed.files, timed.setup end
@@ -5961,7 +5972,8 @@ def read_plates(text: str) -> dict[str, Any] | None:
 def read_load(text: str) -> dict[str, float] | None:
     """The window test's load read out of a saved-variables file, or None when the run had none: the addon's own
     memory in KB (`kb`) and how long its files took to load and its setup after them, in ms (`files`, `setup`),
-    each left out when the client or the addon gave none."""
+    each left out when the client or the addon gave none; and the word data folder's: `words` 1 when it is loaded,
+    `wanted` 1 when a word feature that needs it is on, its memory in KB (`wordsKb`)."""
     from wfj.io import lua_reader
 
     db = lua_reader.parse_assignments(text).get("WFJScanDB")
@@ -5970,6 +5982,18 @@ def read_load(text: str) -> dict[str, float] | None:
     if record is None:
         return None
     return {k: float(v) for k, v in record.named().items() if isinstance(v, (int, float))}
+
+
+def load_problems(record: dict[str, float] | None) -> list[str]:
+    """The word data folder loads when a word feature is on and stays out when all are off (ADR-119)."""
+    if not record or "words" not in record or "wanted" not in record:
+        return []
+    if record["wanted"] and not record["words"]:
+        return ["load: a word feature is on but the word data folder (WoWForeverJapanese_Words) did not load; "
+                "see the problem log's worddata lines"]
+    if record["words"] and not record["wanted"]:
+        return ["load: every word feature is off but the word data folder (WoWForeverJapanese_Words) loaded"]
+    return []
 
 
 def read_bagclick(text: str) -> dict[str, Any] | None:
@@ -7153,9 +7177,13 @@ def _own_reads(saved: str, section: str | None = None, ui: Path | None = None) -
               + ", ".join(f"{k} {v.get(k)}" for k in PLATE_WANT))
     load = read_load(saved) if part("load") else None
     if load:
-        said = [f"{load['kb'] / 1024:.0f} MB of Lua memory"] if "kb" in load else []
+        total = load.get("kb", 0) + load.get("wordsKb", 0)
+        said = [f"{total / 1024:.0f} MB of Lua memory"] if "kb" in load else []
         said += [f"files loaded in {load['files']:.0f} ms"] if "files" in load else []
         said += [f"setup {load['setup']:.0f} ms"] if "setup" in load else []
+        if "words" in load:
+            said += [f"word data {'loaded' if load['words'] else 'not loaded'}"
+                     + (f" ({load['wordsKb'] / 1024:.0f} MB of the total)" if load.get("wordsKb") else "")]
         print("addon load: " + ", ".join(said))
     out = included_problems(saved) + tooltip_problems(tooltips) if part("tooltips") else []
     out += no_voice_problems(no_voice) if part("novoice") else []
@@ -7165,6 +7193,7 @@ def _own_reads(saved: str, section: str | None = None, ui: Path | None = None) -
     out += freeze_problems(freeze) if part("freeze") else []
     out += plates_problems(plates) if part("plates") else []
     out += bagclick_problems(bagclick) if part("bagclick") else []
+    out += load_problems(load) if part("load") else []
     return out + _taint_reads(saved, part, ui, section)
 
 

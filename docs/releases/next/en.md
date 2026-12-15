@@ -1,0 +1,4 @@
+- **Less memory when you don't use word cards.** The data behind word cards, word status marks and chat word cards now loads only while one of them is on. Turn all three off and `/reload` to free about 118 MB.
+- **Nothing changes by default.** All three are on unless you turned them off, so the cards, marks and word windows work as before.
+- **A lighter word frequency list for everyone.** The list behind word ranks, the known words window and the comprehension score keeps no small table per word any more, so it takes far less memory than its 30 MB before.
+- **Two folders in the download.** The word data ships as `WoWForeverJapanese_Words` beside the addon. The CurseForge app installs both; if you install by hand, copy both folders into `AddOns`.

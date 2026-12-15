@@ -46,6 +46,10 @@ end
 
 function Status.version() return version end
 
+-- The word data loaded after something read it empty: the counts and the words to learn next are worked out again,
+-- and everything drawn from them is told.
+function Status.refresh() changed() end
+
 -- Runs `fn` and announces every change it made once, at the end (an import sets thousands of words).
 function Status.batch(fn)
   quiet, pending = true, false

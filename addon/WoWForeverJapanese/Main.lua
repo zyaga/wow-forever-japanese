@@ -32,6 +32,17 @@ function WFJ_OnAddonCompartmentLeave()
   WFJ.MinimapButton.hideTooltip()
 end
 
+-- Global entry point for the word data folder (WoWForeverJapanese_Words, ADR-119): its files run in that addon's
+-- chunk and hand their rows in through this. Only the word data's types are taken.
+WFJ_WordData = { add = function(type_, rows) WFJ.WordData.add(type_, rows) end }
+
+-- A client addon call by name, through C_AddOns where the client has it. → the call's values, or nil
+local function addOnCall(fn, ...)
+  local f = type(C_AddOns) == "table" and C_AddOns[fn] or _G[fn]
+  if type(f) ~= "function" then return nil end
+  return f(...)
+end
+
 -- Global entry point for the voice pack (ADR-061): its Register.lua runs in its own addon's chunk and cannot see this
 -- namespace. The pack loads after this addon (it lists it as a dependency), so the settings pages may already be
 -- built: its page is added then.
@@ -360,14 +371,43 @@ function WFJ.OnLoad()
   -- what the player knows of each word: the same guard. A saved word and a studied card move a status up, now and
   -- whenever the list or a card changes.
   WFJ_Known = step("wordstatus", function() return WFJ.WordStatus.load(WFJ_Known) end) or WFJ_Known
-  -- the words are put in order once, here, rather than under the first quest window the player opens
-  step("wordfrequency", function() return WFJ.WordFrequency.count(WFJ.State.direction == "en" and "en" or "ja") end)
+  -- The word data (a second folder the client loads on demand, ADR-119): inside the loading screen while a word
+  -- feature is on; otherwise when one is turned on or a word window opens. Its arrival works out again what was read
+  -- before it (the frequency list, the status counts) and redraws what is on screen.
+  step("worddata", function()
+    WFJ.WordData.init({
+      setting = WFJ.Settings.get,
+      inCombat = function() return InCombatLockdown() end,
+      -- [verified: forever-ui-1.60.1.71346 blizzard_apidocumentationgenerated/addonsdocumentation.lua:32, 322, 347;
+      -- the add-on compartment loads a third-party addon on demand this way, blizzard_minimap/mainline/
+      -- addoncompartment.lua:114–115]
+      exists = function(name)
+        local exists = addOnCall("DoesAddOnExist", name)
+        return exists == nil or exists == true
+      end,
+      version = function(name) return addOnCall("GetAddOnMetadata", name, "Version") end,
+      isLoaded = function(name) return addOnCall("IsAddOnLoaded", name) == true end,
+      load = function(name) return addOnCall("LoadAddOn", name) end,
+      log = function(message) WFJ.Diag.log("worddata", message) end,
+      loaded = function()
+        WFJ.WordFrequency.reset()
+        WFJ.WordStatus.refresh()
+        WFJ.State.fire("wordData")
+      end,
+    })
+    WFJ.WordData.atLogin()
+    for _, event in ipairs({ "readings", "chat", "wordMarks" }) do WFJ.State.on(event, WFJ.WordData.settingChanged) end
+    WFJ.State.on("wordsWanted", function() WFJ.WordData.ensure() end) -- a word window opened
+  end)
+  -- a word's key needs the word data's rows (its frequency row, its meaning): nothing is worked out before they load
   local function followWords()
+    if not WFJ.WordData.loaded() then return end
     step("wordstatus.sync", function() WFJ.WordStatus.sync(WFJ.Words.entries(), WFJ.Study.card) end)
   end
   followWords()
   WFJ.State.on("words", followWords)
   WFJ.State.on("studied", followWords)
+  WFJ.State.on("wordData", followWords)
   -- the client's own encoder [verified: forever-ui Blizzard_APIDocumentationGenerated/EncodingUtilDocumentation.lua
   -- (Environment "All"; CompressionMethod.Zlib, Base64Variant.StandardUrlSafe), used the same way by
   -- Blizzard_CooldownViewer/CooldownViewerSettingsDataStoreSerialization.lua:277–281]. A client without it leaves
@@ -665,6 +705,7 @@ local function onEvent(self, event, name, ...)
     WFJ.ChatUnlisted.flush() -- chat lines that waited for combat to end
     WFJ.Options.setCombat(false)
     WFJ.StudyWindow.setCombat(false)
+    step("worddata.combat", WFJ.WordData.combatEnded) -- a load asked for in combat
     -- a change of the lent freeze key that waited for combat to end; last and guarded
     step("freezekey", WFJ.TooltipFreeze.flushKey)
   elseif event == "PLAYER_LOGOUT" then
@@ -677,14 +718,15 @@ local function onEvent(self, event, name, ...)
       if rows ~= "" then WFJ.Diag.log("perf", "session totals", { rows = rows }) end
     end)
     -- the word list ready-made for the Anki add-on, saved with this logout; last and guarded, so a fault in it
-    -- costs none of the tables above
-    step("ankiexport", function()
+    -- costs none of the tables above. Without the word data its furigana would be missing: the last export stays,
+    -- and nothing can have changed the word list in a session that never loaded it.
+    if WFJ.WordData.loaded() then step("ankiexport", function()
       local W, SV = WFJ.Words, WFJ.StudyVoice
       WFJ_Anki = WFJ.AnkiExport.save(WFJ_Anki, W.entries(), time(), {
         furigana = W.furigana, sentenceFurigana = W.sentenceFurigana, bold = W.bold,
         isQuest = W.isQuestKind, audio = function(e) return (SV.find(e)) end, voice = WFJ.Voice.hasPack(),
       }, function(err) WFJ.Diag.initFailed("ankiexport", err) end)
-    end)
+    end) end
   elseif event == "MODIFIER_STATE_CHANGED" then
     WFJ.Modifier.refresh()
   elseif event == "PLAYER_ENTERING_WORLD" then

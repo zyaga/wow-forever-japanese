@@ -588,6 +588,7 @@ end
 
 -- Opens the card on the next word (or the done state), whatever the tab setting says and whether it was closed.
 function StudyWindow.open()
+  WFJ.State.fire("wordsWanted") -- the window shows the word data: loaded now, or once a fight is over
   closed, cardOpen = false, true
   if not card then buildCard() end
   local r = scan()

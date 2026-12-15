@@ -489,7 +489,7 @@ def rule_regenerate(
         except ValueError as exc:
             return [f"regenerate: {exc}"]
     for rel, text in sorted(planned.items()):
-        path = addon_dir / rel
+        path = generate.path_of(addon_dir, rel)
         if path.is_dir():
             problems.append(f"regenerate: {rel} is a directory; remove it")
         elif not path.is_file():
@@ -498,15 +498,20 @@ def rule_regenerate(
             problems.append(
                 f"regenerate: {rel} differs from a regeneration; run `make generate`, never hand-edit"
             )
-    for rel in sorted(generate.generated_on_disk(addon_dir) - set(planned)):
-        problems.append(f"regenerate: {rel} is not produced by generate; delete it")
-    toc_path = addon_dir / generate.TOC_NAME
-    toc = toc_path.read_bytes().decode("utf-8")
-    try:
-        if generate.toc_with_block(toc, generate.toc_files(planned)) != toc:
-            problems.append(f"regenerate: {generate.TOC_NAME} generated block differs; run `make generate`")
-    except ValueError as exc:
-        problems.append(f"regenerate: {exc}")
+    wanted = {generate.path_of(addon_dir, rel) for rel in planned}
+    for path in sorted(generate.generated_paths(addon_dir) - wanted):
+        problems.append(f"regenerate: {generate.shown(addon_dir, path)} is not produced by generate; delete it")
+    for toc_path, files in generate.tocs(addon_dir, planned):
+        name = generate.shown(addon_dir, toc_path)
+        if not toc_path.is_file():
+            problems.append(f"regenerate: {name} is missing")
+            continue
+        toc = toc_path.read_bytes().decode("utf-8")
+        try:
+            if generate.toc_with_block(toc, files) != toc:
+                problems.append(f"regenerate: {name} generated block differs; run `make generate`")
+        except ValueError as exc:
+            problems.append(f"regenerate: {name}: {exc}")
     return problems
 
 

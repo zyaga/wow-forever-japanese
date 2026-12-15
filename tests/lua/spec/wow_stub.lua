@@ -440,6 +440,22 @@ function Stub.install(tocPath)
   -- load-on-demand addons (Stub.loadedAddons[name] = true) and the tab / scroll-box helpers
   Stub.loadedAddons = {}
   _G.C_AddOns.IsAddOnLoaded = function(name) return Stub.loadedAddons[name] == true end
+  -- The word data folder (ADR-119), there unless Stub.wordsMissing; LoadAddOn runs its TOC the way the client does,
+  -- once, and counts the loads (Stub.wordLoads). Stub.wordsRefused = a reason makes the client refuse it.
+  Stub.wordsMissing, Stub.wordsRefused, Stub.wordLoads = false, nil, 0
+  local WORDS = "WoWForeverJapanese_Words"
+  _G.C_AddOns.DoesAddOnExist = function(name)
+    return name == "WoWForeverJapanese" or (name == WORDS and not Stub.wordsMissing)
+  end
+  _G.C_AddOns.LoadAddOn = function(name)
+    if name ~= WORDS or Stub.wordsMissing then return false, "MISSING" end
+    if Stub.wordsRefused then return false, Stub.wordsRefused end
+    if Stub.loadedAddons[name] then return true end
+    Stub.wordLoads = Stub.wordLoads + 1
+    require("tests.lua.spec.loader").load(WORDS)
+    Stub.loadedAddons[name] = true
+    return true
+  end
   Stub.installPanelTemplates()
   Stub.installScrollUtil()
   return meta

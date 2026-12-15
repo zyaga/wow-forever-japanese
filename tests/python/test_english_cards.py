@@ -99,7 +99,7 @@ def test_a_bracketed_hint_is_never_a_function_words_meaning_and_inner_brackets_a
 def _rows(root):
     import re
 
-    for path in sorted((root / "addon" / "WoWForeverJapanese" / "Data" / "English").glob("English_*.lua")):
+    for path in sorted((root / "addon" / "WoWForeverJapanese_Words" / "Data" / "English").glob("English_*.lua")):
         if path.name in ("English_Pron.lua", "English_Common.lua"):  # the two word tables, not line rows
             continue
         for packed in re.findall(r' = "([^"]*)"', path.read_text(encoding="utf-8")):

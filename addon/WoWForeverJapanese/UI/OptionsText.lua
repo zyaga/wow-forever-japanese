@@ -69,6 +69,12 @@ Text.T = {
     ja = "日本語の勉強、英語の勉強、ただ遊ぶ。使い方はいつでも選び直せます。" },
   ["section.keys"] = { en = "Keys", ja = "キー" },
   ["section.cards"] = { en = "Word cards", ja = "単語カード" },
+  -- the word data loads only while a word feature is on (ADR-119); memory comes back only with a reload
+  ["cards.memory"] = {
+    en = "Word cards, word status marks and chat word cards share one word list. It loads while any of them is "
+      .. "on; turn all three off and /reload to free its memory.",
+    ja = "単語カード、単語の習得状況の印、チャットの単語カードは同じ単語データを使います。どれかがオンの間は読み込まれ、"
+      .. "三つともオフにして/reloadするとそのメモリが空きます。" },
   ["button.defaults"] = { en = "Defaults", ja = "初期設定に戻す" },
   ["defaults.confirm"] = { en = "Click again to reset this page", ja = "もう一度クリックでこのページを初期化" },
   ["about.intro"] = { en = "Show the welcome window again", ja = "ようこそ画面をもう一度表示" },

@@ -178,6 +178,7 @@ WFJ.State.on("language", retitleIfShown)
 WFJ.State.on("enabled", retitleIfShown)
 
 function WordsWindow.open()
+  WFJ.State.fire("wordsWanted") -- the window shows the word data: loaded now, or once a fight is over
   local f = WordsWindow.frame or build()
   WordsWindow.retitle()
   armedAt = nil
