@@ -1,10 +1,11 @@
 """wfj package-check <zip> --version X.Y.Z: the release zip holds exactly the shipped files.
 
 The zip holds two folders. `WoWForeverJapanese/` is the git-tracked files under addon/WoWForeverJapanese/
-plus LICENSE and ATTRIBUTION.md; its TOC carries the release's version and a CurseForge project id, and never a
-dependency. `WoWForeverJapanese_Words/` is the word data the addon loads on demand (ADR-119), the git-tracked
-files under addon/WoWForeverJapanese_Words/; its TOC carries the same version, `LoadOnDemand: 1` and one
-dependency, the addon itself. A release runs this before anything is published (docs/operations/release.md).
+plus LICENSE and ATTRIBUTION.md; its TOC carries the release's version and a CurseForge project id, and
+never a dependency. `WoWForeverJapanese_Words/` is the word data the addon loads on demand (ADR-119), the
+git-tracked files under addon/WoWForeverJapanese_Words/; its TOC carries the same version, `LoadOnDemand: 1`
+and one dependency, the addon itself. A release runs this before anything is published
+(docs/operations/release.md).
 """
 
 from __future__ import annotations
@@ -45,8 +46,8 @@ def allowed_files(tracked: Iterable[str]) -> set[str]:
 
 
 def _toc(zf: zipfile.ZipFile, folder: str, present: set[str], problems: list[str], version: str):
-    """The folder's TOC fields, after checking that every file it lists is in the zip and its version. → fields,
-    or None when the zip has no such TOC."""
+    """The folder's TOC fields, after checking that every file it lists is in the zip and its version.
+    → fields, or None when the zip has no such TOC."""
     toc_name = f"{folder}/{folder}.toc"
     if toc_name not in present:
         problems.append(f"missing from the zip: {toc_name}")
@@ -76,18 +77,21 @@ def check(zip_path: Path, version: str, allowed: set[str]) -> list[str]:
             problems.append(f"not a shipped file: {name}")
         for name in sorted(allowed - present):
             problems.append(f"missing from the zip: {name}")
-        words = _toc(zf, WORDS, present, problems, version) if any(n.startswith(f"{WORDS}/") for n in allowed) \
-            else None
+        ships_words = any(n.startswith(f"{WORDS}/") for n in allowed)
+        words = _toc(zf, WORDS, present, problems, version) if ships_words else None
         meta = _toc(zf, ADDON, present, problems, version)
     if words is not None:
         if meta is not None and words.get("Interface") != meta.get("Interface"):
             problems.append(f"{WORDS}: ## Interface is '{words.get('Interface', '')}', the addon's is "
-                            f"'{meta.get('Interface', '')}': the client refuses a folder built for another version")
+                            f"'{meta.get('Interface', '')}': the client refuses a folder built for another "
+                            "version")
         if words.get("LoadOnDemand") != "1":
-            problems.append(f"{WORDS}: ## LoadOnDemand must be 1: the addon loads it only when a word feature is on")
+            problems.append(f"{WORDS}: ## LoadOnDemand must be 1: the addon loads it only when a word "
+                            "feature is on")
         deps = {k: v for k, v in words.items() if k.lower().startswith(DEPENDENCY_FIELDS)}
         if deps != {"Dependencies": ADDON}:
-            problems.append(f"{WORDS}: its one dependency is ## Dependencies: {ADDON}, found {deps or 'none'}")
+            problems.append(f"{WORDS}: its one dependency is ## Dependencies: {ADDON}, "
+                            f"found {deps or 'none'}")
     if meta is None:
         return problems
     project_id = meta.get("X-Curse-Project-ID", "")

@@ -129,7 +129,7 @@ local function timedWords(item, marks)
   if timed then
     -- the spoken words are marked whole from the word data: a voiced line asks for it while a word feature is on
     -- (ADR-119)
-    WFJ.State.fire("wordsWanted", "voice")
+    if WFJ.State then WFJ.State.fire("wordsWanted", "voice") end
     cards = WFJ.Readings.lookup(item.kind, item.id, item.ja) or {}
   end
   return timed

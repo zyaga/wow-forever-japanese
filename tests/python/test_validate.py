@@ -10,6 +10,7 @@ from wfj.emit import schema
 from wfj.io.jsonl_store import Store
 
 ADDON = "addon/WoWForeverJapanese"
+WORDS = "addon/WoWForeverJapanese_Words"  # the word data folder, beside the addon (ADR-119)
 PROV = provenance(
     "human", "cqjt@3446c82", "2026-09-13", translator="T", origins=["cqjt@3446c82#1"]
 )
@@ -52,6 +53,7 @@ def test_the_gate_hands_back_what_every_rule_found_in_rule_order(root, tmp_path,
 def test_hand_edit_of_a_shard_or_the_toc_block_fails(root, tmp_path, planned):
     addon = tmp_path / "WoWForeverJapanese"
     shutil.copytree(root / ADDON, addon, ignore=shutil.ignore_patterns("Fonts"))
+    shutil.copytree(root / WORDS, addon.parent / "WoWForeverJapanese_Words")
     shard = addon / "Data/Quest/Quest_0000.lua"
     shard.write_text(
         shard.read_text(encoding="utf-8").replace(
@@ -78,6 +80,7 @@ def test_rule_regenerate_uses_a_given_plan(root, tmp_path, planned):
     plans nothing itself."""
     addon = tmp_path / "WoWForeverJapanese"
     shutil.copytree(root / ADDON, addon, ignore=shutil.ignore_patterns("Fonts"))
+    shutil.copytree(root / WORDS, addon.parent / "WoWForeverJapanese_Words")
     other = dict(planned, **{"Data/Quest/Quest_0000.lua": "-- another plan\n"})
     problems = validate.rule_regenerate(root / "data", Store(root / "data"), addon, other)
     assert problems == [
@@ -168,6 +171,7 @@ def test_a_stale_line_keeps_its_old_version_without_failing_generate(root, tmp_p
 def test_dotfiles_under_data_are_ignored(root, tmp_path, planned):
     addon = tmp_path / "WoWForeverJapanese"
     shutil.copytree(root / ADDON, addon, ignore=shutil.ignore_patterns("Fonts"))
+    shutil.copytree(root / WORDS, addon.parent / "WoWForeverJapanese_Words")
     (addon / "Data/Quest/.DS_Store").write_bytes(b"\x00")
     assert validate.rule_regenerate(root / "data", Store(root / "data"), addon, planned) == []
     assert (addon / "Data/Quest/.DS_Store").exists()
@@ -285,6 +289,7 @@ def test_bad_base_ref_is_a_problem_not_a_traceback(root):
 def test_duplicated_toc_block_is_a_problem(root, tmp_path, planned):
     addon = tmp_path / "WoWForeverJapanese"
     shutil.copytree(root / ADDON, addon, ignore=shutil.ignore_patterns("Fonts"))
+    shutil.copytree(root / WORDS, addon.parent / "WoWForeverJapanese_Words")
     toc = addon / generate.TOC_NAME
     toc.write_text(
         toc.read_text(encoding="utf-8") + f"{schema.TOC_BEGIN}\n{schema.TOC_END}\n",

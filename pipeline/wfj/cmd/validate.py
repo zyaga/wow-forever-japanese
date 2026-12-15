@@ -500,7 +500,8 @@ def rule_regenerate(
             )
     wanted = {generate.path_of(addon_dir, rel) for rel in planned}
     for path in sorted(generate.generated_paths(addon_dir) - wanted):
-        problems.append(f"regenerate: {generate.shown(addon_dir, path)} is not produced by generate; delete it")
+        shown = generate.shown(addon_dir, path)
+        problems.append(f"regenerate: {shown} is not produced by generate; delete it")
     for toc_path, files in generate.tocs(addon_dir, planned):
         name = generate.shown(addon_dir, toc_path)
         if not toc_path.is_file():

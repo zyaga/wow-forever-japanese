@@ -30,7 +30,7 @@ local function setup(opts)
       return unpack(env.loadResult)
     end,
     log = function(msg) env.logs[#env.logs + 1] = msg end,
-    loaded = function() env.loadedCalls = env.loadedCalls + 1 end,
+    loaded = function(atLogin) env.loadedCalls, env.atLogin = env.loadedCalls + 1, atLogin end,
   })
   return WFJ, env
 end
@@ -44,6 +44,15 @@ describe("Core/WordData", function()
       assert.is_true(WFJ.WordData.loaded())
       assert.are.equal(1, env.loadedCalls)
     end
+  end)
+
+  it("tells the loaded callback whether the load came at login", function()
+    local WFJ, env = setup()
+    WFJ.WordData.atLogin()
+    assert.is_true(env.atLogin)
+    local late, lateEnv = setup({ settings = {} })
+    late.WordData.ask()
+    assert.is_false(lateEnv.atLogin)
   end)
 
   it("loads at login even in combat: the loading screen is up, nothing stutters", function()

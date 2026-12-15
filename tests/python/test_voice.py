@@ -562,7 +562,8 @@ def test_the_release_zip_refuses_the_voice_pack(tmp_path):
         zf.writestr("WoWForeverJapanese/WoWForeverJapanese.toc", "## Version: v1.0.0\n## X-Curse-Project-ID: 1\n")
         zf.writestr("WoWForeverJapanese_Voice/Register.lua", "")
     problems = package_check.check(z, "1.0.0", {"WoWForeverJapanese/WoWForeverJapanese.toc"})
-    assert "top-level entry other than WoWForeverJapanese/: WoWForeverJapanese_Voice" in problems
+    assert ("top-level entry other than WoWForeverJapanese/ and WoWForeverJapanese_Words/: "
+            "WoWForeverJapanese_Voice") in problems
 
 
 def test_store_ignores_the_voice_folder(tmp_path):

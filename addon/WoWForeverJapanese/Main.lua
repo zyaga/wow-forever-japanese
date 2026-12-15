@@ -391,9 +391,11 @@ function WFJ.OnLoad()
       isLoaded = function(name) return addOnCall("IsAddOnLoaded", name) == true end,
       load = function(name) return addOnCall("LoadAddOn", name) end,
       log = function(message) WFJ.Diag.log("worddata", message) end,
-      -- each guarded alone: a word status listener that raises must not keep the screen from redrawing
-      loaded = function()
+      -- each guarded alone: a word status listener that raises must not keep the screen from redrawing. At login
+      -- nothing is on screen yet: a list read too early is thrown away, and the rest is worked out when first read.
+      loaded = function(atLogin)
         pcall(WFJ.WordFrequency.reset)
+        if atLogin then return end
         pcall(WFJ.WordStatus.refresh)
         WFJ.State.fire("wordData")
       end,

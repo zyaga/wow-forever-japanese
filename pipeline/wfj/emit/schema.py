@@ -141,9 +141,9 @@ def freq_relpath(language: str, shard: int) -> str:
     return f"Data/Freq/Freq_{language}_{shard:02d}.lua"
 
 
-# The word data ships in a second folder the client loads on demand (ADR-119): the rows only the word cards, the chat
-# word cards, the word marks and the word windows read. The hand-written chat list stays with the addon: the phrase
-# book reads it with every word feature off.
+# The word data ships in a second folder the client loads on demand (ADR-119): the rows only the word
+# cards, the chat word cards, the word marks and the word windows read. The hand-written chat list stays
+# with the addon: the phrase book reads it with every word feature off.
 WORDS_ADDON = "WoWForeverJapanese_Words"
 WORD_DIRS = ("Data/Reading/", "Data/Gloss/", "Data/English/", "Data/Freq/", "Data/Chat/")
 

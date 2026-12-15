@@ -276,7 +276,8 @@ function Stub.install(tocPath)
   Stub.installKeyAPI()
   Stub.memoryUpdates = 0 -- the expensive call is counted
   _G.UpdateAddOnMemoryUsage = function() Stub.memoryUpdates = Stub.memoryUpdates + 1 end
-  _G.GetAddOnMemoryUsage = function() return 1234.5 end
+  -- the addon's own count; the word data folder's is 0, as for a folder not loaded
+  _G.GetAddOnMemoryUsage = function(name) return name == "WoWForeverJapanese" and 1234.5 or 0 end
   _G.print = function(...)
     local parts = {}
     for i = 1, select("#", ...) do parts[#parts + 1] = tostring((select(i, ...))) end

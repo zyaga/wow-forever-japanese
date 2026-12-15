@@ -160,7 +160,7 @@ def test_rebuild_check_refuses_a_dirty_tree_before_deleting(makefile):
     """The dirty check is the first line; nothing is deleted before it and the preflight."""
     recipe = _recipe(makefile, "rebuild-check")
     assert "$(ONE_CLIENT_GUARD)" in recipe[0]
-    assert "git status --porcelain -- data $(ADDON) pipeline Makefile" in recipe[1] and "exit 1" in recipe[1]
+    assert "git status --porcelain -- data $(ADDON) $(WORDS_ADDON) pipeline Makefile" in recipe[1] and "exit 1" in recipe[1]
     delete = next(i for i, ln in enumerate(recipe) if "wfj.dev.reset_english" in ln)
     assert delete > next(i for i, ln in enumerate(recipe) if "wdb-preflight" in ln) > 0
     assert "-m wfj.dev.reset_english ../data/english" in recipe[delete]  # the collector's lines are kept

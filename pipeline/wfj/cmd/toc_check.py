@@ -38,7 +38,8 @@ def check(toc_path: Path, clients_path: Path) -> list[str]:
     """Return a list of problems (empty = ok). Warnings are printed, not returned."""
     meta, _ = parse_toc(toc_path)
     clients = tomllib.loads(clients_path.read_text(encoding="utf-8"))
-    # the word data folder (ADR-119) loads on demand: it saves nothing and has no CurseForge project of its own
+    # the word data folder (ADR-119) loads on demand: it saves nothing and has no CurseForge project of
+    # its own
     on_demand = meta.get("LoadOnDemand") == "1"
     required = tuple(k for k in REQUIRED if k != "SavedVariables") if on_demand else REQUIRED
     problems = [f"missing ## {k}" for k in required if not meta.get(k)]

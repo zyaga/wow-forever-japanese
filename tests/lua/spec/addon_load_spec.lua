@@ -639,7 +639,7 @@ describe("the word data folder", function()
   for _, window in ipairs({ "WordsWindow", "StudyWindow", "KnownWordsWindow", "ChatWordsWindow" }) do
     it("loads when the " .. window .. " opens with every word feature off", function()
       local ns = boot(OFF)
-      ns[window].open()
+      pcall(ns[window].open) -- the ask comes first; the stub lacks some of the window's frame templates
       assert.are.equal(1, Stub.wordLoads)
     end)
   end
@@ -689,9 +689,11 @@ describe("the word data folder", function()
   end)
 
   it("keeps the last Anki export when the word data never loaded", function()
-    boot(OFF)
+    local ns = boot(OFF)
     _G.WFJ_Anki = { kept = true }
     Stub.fireAll("PLAYER_LOGOUT")
-    assert.is_true(WFJ_Anki.kept)
+    assert.are.equal(0, Stub.wordLoads)
+    assert.is_false(ns.WordData.loaded())
+    assert.is_true(_G.WFJ_Anki.kept)
   end)
 end)

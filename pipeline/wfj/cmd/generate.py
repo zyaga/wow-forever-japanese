@@ -67,13 +67,14 @@ def words_dir(addon_dir: Path) -> Path:
 
 
 def path_of(addon_dir: Path, rel: str) -> Path:
-    """Where a generated file lives: the word data folder for the word data, the addon's own folder otherwise."""
+    """Where a generated file lives: the word data folder for the word data, the addon's own folder
+    otherwise."""
     return (words_dir(addon_dir) if schema.is_word_file(rel) else addon_dir) / rel
 
 
 def shown(addon_dir: Path, path: Path) -> str:
-    """A generated file's path as reported: `Data/…` in the addon's folder, `WoWForeverJapanese_Words/Data/…` in
-    the word data folder."""
+    """A generated file's path as reported: `Data/…` in the addon's folder,
+    `WoWForeverJapanese_Words/Data/…` in the word data folder."""
     if path.is_relative_to(addon_dir):
         return path.relative_to(addon_dir).as_posix()
     return path.relative_to(addon_dir.parent).as_posix()
@@ -959,11 +960,13 @@ def words_toc_files(planned: dict[str, str]) -> list[str]:
 
 
 def tocs(addon_dir: Path, planned: dict[str, str]) -> list[tuple[Path, list[str]]]:
-    """Each TOC with the files its generated block lists."""
-    return [
-        (addon_dir / TOC_NAME, main_toc_files(planned)),
-        (words_dir(addon_dir) / WORDS_TOC_NAME, words_toc_files(planned)),
-    ]
+    """Each TOC with the files its generated block lists. A plan with no word data and no word data folder
+    (a test store) has only the addon's."""
+    words_toc, words = words_dir(addon_dir) / WORDS_TOC_NAME, words_toc_files(planned)
+    out = [(addon_dir / TOC_NAME, main_toc_files(planned))]
+    if words or words_toc.exists():
+        out.append((words_toc, words))
+    return out
 
 
 def toc_with_block(toc_text: str, files: list[str]) -> str:
@@ -981,9 +984,10 @@ def toc_with_block(toc_text: str, files: list[str]) -> str:
 
 
 def generated_paths(addon_dir: Path) -> set[Path]:
-    """The files under either folder's Data/ that generate owns: `<Type>/<Type>_*.lua` and the `FIXED` files.
-    Nothing else under Data/ is ever deleted or diffed (a README or a stray note is left alone). A generated file
-    in the wrong folder (a word data file left in the addon's own) is found too, so it is deleted or reported."""
+    """The files under either folder's Data/ that generate owns: `<Type>/<Type>_*.lua` and the `FIXED`
+    files. Nothing else under Data/ is ever deleted or diffed (a README or a stray note is left alone). A
+    generated file in the wrong folder (a word data file left in the addon's own) is found too, so it is
+    deleted or reported."""
     found: set[Path] = set()
     for rel in FIXED:
         if (addon_dir / rel).is_file():
@@ -1001,7 +1005,8 @@ def generated_on_disk(addon_dir: Path) -> set[str]:
     """`generated_paths` as `Data/…` paths, each relative to its own folder."""
     folders = (addon_dir, words_dir(addon_dir))
     return {
-        next(p.relative_to(f) for f in folders if p.is_relative_to(f)).as_posix() for p in generated_paths(addon_dir)
+        next(p.relative_to(f) for f in folders if p.is_relative_to(f)).as_posix()
+        for p in generated_paths(addon_dir)
     }
 
 

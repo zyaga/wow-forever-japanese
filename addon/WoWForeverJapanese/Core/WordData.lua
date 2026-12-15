@@ -55,15 +55,16 @@ local function fail(why)
   return false
 end
 
-local function done()
+-- `atLogin`: loaded inside the loading screen, before anything was shown
+local function done(atLogin)
   state = "loaded"
-  local ok, err = pcall(deps.loaded)
+  local ok, err = pcall(deps.loaded, atLogin == true)
   if not ok then deps.log("after the word data loaded: " .. tostring(err)) end
   return true
 end
 
-local function load()
-  if deps.isLoaded(WordData.ADDON) then return done() end
+local function load(atLogin)
+  if deps.isLoaded(WordData.ADDON) then return done(atLogin) end
   if not deps.exists(WordData.ADDON) then return fail(WordData.ADDON .. " is missing") end
   local mine, theirs = deps.version(MAIN), deps.version(WordData.ADDON)
   if mine ~= theirs then
@@ -71,7 +72,7 @@ local function load()
   end
   local ok, reason = deps.load(WordData.ADDON)
   if not ok then return fail(("%s did not load: %s"):format(WordData.ADDON, tostring(reason))) end
-  return done()
+  return done(atLogin)
 end
 
 -- `atLogin`: inside the loading screen, where a fight cannot stutter
@@ -82,7 +83,7 @@ function WordData.ensure(atLogin)
     state = "waiting" -- a second ask in the same fight waits with the first
     return false
   end
-  return load()
+  return load(atLogin)
 end
 
 function WordData.atLogin()

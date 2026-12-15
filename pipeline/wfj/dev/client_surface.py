@@ -7115,6 +7115,21 @@ def _taint_reads(saved: str, part: Any, ui: Path | None, section: str | None = N
     return out
 
 
+def _print_load(saved: str) -> dict[str, float] | None:
+    """Prints what the load read saw: the addon's memory with its word data folder's, its load times."""
+    load = read_load(saved)
+    if load:
+        total = load.get("kb", 0) + load.get("wordsKb", 0)
+        said = [f"{total / 1024:.0f} MB of Lua memory"] if "kb" in load else []
+        said += [f"files loaded in {load['files']:.0f} ms"] if "files" in load else []
+        said += [f"setup {load['setup']:.0f} ms"] if "setup" in load else []
+        if "words" in load:
+            said += [f"word data {'loaded' if load['words'] else 'not loaded'}"
+                     + (f" ({load['wordsKb'] / 1024:.0f} MB of the total)" if load.get("wordsKb") else "")]
+        print("addon load: " + ", ".join(said))
+    return load
+
+
 def _own_reads(saved: str, section: str | None = None, ui: Path | None = None) -> list[str]:
     """Prints what the tooltip read, the no-voice read and the names read saw and gives back their problems; for a
     run of one part (`section`), only that part's: the others' records are an earlier run's."""
@@ -7174,16 +7189,7 @@ def _own_reads(saved: str, section: str | None = None, ui: Path | None = None) -
         print(f"nameplates: range {v.get('nameplateMaxDistance')} (default {d.get('nameplateMaxDistance')}, the "
               f"client holds up to {plates['limit'] or 'unknown'}); English names over NPC heads "
               + ", ".join(f"{k} {v.get(k)}" for k in PLATE_WANT))
-    load = read_load(saved) if part("load") else None
-    if load:
-        total = load.get("kb", 0) + load.get("wordsKb", 0)
-        said = [f"{total / 1024:.0f} MB of Lua memory"] if "kb" in load else []
-        said += [f"files loaded in {load['files']:.0f} ms"] if "files" in load else []
-        said += [f"setup {load['setup']:.0f} ms"] if "setup" in load else []
-        if "words" in load:
-            said += [f"word data {'loaded' if load['words'] else 'not loaded'}"
-                     + (f" ({load['wordsKb'] / 1024:.0f} MB of the total)" if load.get("wordsKb") else "")]
-        print("addon load: " + ", ".join(said))
+    load = _print_load(saved) if part("load") else None
     out = included_problems(saved) + tooltip_problems(tooltips) if part("tooltips") else []
     out += no_voice_problems(no_voice) if part("novoice") else []
     out += names_problems(names, japanese) if part("names") else []

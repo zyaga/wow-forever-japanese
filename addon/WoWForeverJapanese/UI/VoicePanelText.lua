@@ -166,7 +166,8 @@ function Text.forget() lineSpansFor, lineSpans = nil, nil end
 function Text.pageSpans(item, segs, page)
   if lineSpansFor ~= item then
     lineSpansFor = item
-    WFJ.State.fire("wordsWanted", "voice") -- the panel's word cards and marks read the word data (ADR-119)
+    -- the panel's word cards and marks read the word data (ADR-119)
+    if WFJ.State then WFJ.State.fire("wordsWanted", "voice") end
     lineSpans = item and type(item.ja) == "string" and WFJ.Readings.lookup(item.kind, item.id, item.ja) or nil
   end
   if not segs or not segs[1] or not lineSpans then return WFJ.Readings.lookup(item.kind, item.id, page) end
