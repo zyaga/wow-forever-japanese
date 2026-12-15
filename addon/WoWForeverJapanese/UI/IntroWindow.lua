@@ -59,7 +59,8 @@ local CHANGE = 110 -- the Change button's room at the right of the hold-key poin
 local BORDER, BORDER_ON = { 0.45, 0.38, 0.25 }, W.GOLD
 
 -- What each choice writes: which language shows first, whether pointing at a word shows its card, and whether the
--- study tab comes up when saved words are due (playing only wants neither). Nothing else.
+-- study tab comes up and a flight opens the study card when saved words are due (playing only wants none of them).
+-- Nothing else.
 local WRITES = {
   ja = { direction = "ja", cards = true, tab = true },
   en = { direction = "en", cards = true, tab = true },
@@ -585,11 +586,14 @@ end
 -- Confirm: the selected choice's settings and the names choice, then the tour.
 function IntroWindow.pick(purpose)
   local w = WRITES[purpose]
-  -- confirming the choice the settings already match must not undo a study tab the player hid
+  -- confirming the choice the settings already match must not undo a study tab or flight opening the player changed
   local changed = shownPurpose() ~= purpose
   WFJ.Settings.set("direction", w.direction)
   WFJ.Settings.set("readings.enabled", w.cards)
-  if changed then WFJ.Settings.set("study.tab", w.tab) end
+  if changed then
+    WFJ.Settings.set("study.tab", w.tab)
+    WFJ.Settings.set("study.flight", w.tab)
+  end
   WFJ.Settings.set("names.japanese", IntroWindow.names == true)
   IntroWindow.show("info")
 end

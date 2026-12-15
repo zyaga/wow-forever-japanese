@@ -6,10 +6,11 @@
 -- Japanese sentence. Core/Study decides what comes
 -- next and when; this file only shows it. Both frames are movable and share one saved spot (WFJ_DB.study.point);
 -- the card collapses to the tab, either close button hides both for the session, and /wfj study, the minimap
--- menu, the key binding and the Words page open the card again whatever the tab setting says. In combat both hide
--- (a setting) with Show / Hide only: nothing here is a protected call. The word list's change event (State "words")
--- and a ticker that runs only while something is on screen keep the counts current. On the back, a play button
--- speaks the saved sentence in its NPC's recorded voice (UI/StudyVoice, ADR-092), at once when voice.study is on.
+-- menu, the key binding and the Words page open the card again whatever the tab setting says, and so does taking a
+-- flight path while words wait (a setting). In combat both hide (a setting) with Show / Hide only: nothing here is
+-- a protected call. The word list's change event (State "words") and a ticker that runs only while something is
+-- on screen keep the counts current. On the back, a play button speaks the saved sentence in its NPC's recorded
+-- voice (UI/StudyVoice, ADR-092), at once when voice.study is on.
 local _, WFJ = ...
 local StudyWindow = {}
 WFJ.StudyWindow = StudyWindow
@@ -594,6 +595,28 @@ function StudyWindow.open()
   nextCard(r)
   apply(r)
   return card
+end
+
+-- A flight is idle time: the card opens there, at its usual spot, when words wait. An open card is left alone
+-- (open() would turn an answer showing back to the front), and nothing waiting opens nothing.
+function StudyWindow.flightStarted()
+  if cardOpen or S().get("study.flight") ~= true then return end
+  if scan().waiting == 0 then return end
+  StudyWindow.open()
+end
+
+-- A loss of control is a flight only when the client says the player is on a taxi, and on Forever it says so about
+-- half a second after PLAYER_CONTROL_LOST, not at it [verified in game, 1.60.1.71427: UnitOnTaxi false at the event,
+-- true 0.5 s later]. So it asks again a few times; a stun or a fear never turns into a taxi and opens nothing.
+local TAXI_WAIT, TAXI_TRIES = 0.5, 6
+function StudyWindow.controlLost(try)
+  try = try or 0
+  if Compat.call("UnitOnTaxi", "player") then return StudyWindow.flightStarted() end
+  if try >= TAXI_TRIES then return end
+  Compat.call("C_Timer.After", TAXI_WAIT, function()
+    local guard = WFJ.step or function(_, fn) return pcall(fn) end
+    guard("studyflight", function() StudyWindow.controlLost(try + 1) end)
+  end)
 end
 
 function StudyWindow.collapse()

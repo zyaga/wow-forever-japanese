@@ -40,9 +40,10 @@ Options.PAGES = {
   { id = "words", title = "page.words", sections = {
     { title = "section.words", rows = { "wordsExplain", "words.saveClick", "words.screenshot", "wordsStatus",
       "wordsExport" } },
-    -- studying it (Core/Study, UI/StudyWindow): the tab, the daily cap, combat, the counts and the card
-    { title = "section.study", rows = { "studyExplain", "study.tab", "study.newPerDay", "study.combatHide",
-      "study.sound", "studyStatus", "studyOpen" } },
+    -- studying it (Core/Study, UI/StudyWindow): the tab, opening on a flight, the daily cap, combat, the counts and
+    -- the card
+    { title = "section.study", rows = { "studyExplain", "study.tab", "study.flight", "study.newPerDay",
+      "study.combatHide", "study.sound", "studyStatus", "studyOpen" } },
     -- the word status marks (Core/WordStatus, UI/WordMarks): the underline, the highlight, the score tag, one
     -- switch per place, the counts and the known words window
     { title = "section.marks", rows = { "marksExplain", "marks.enabled", "marks.underline", "marks.learning",

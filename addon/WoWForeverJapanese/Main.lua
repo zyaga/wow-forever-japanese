@@ -635,6 +635,7 @@ local function onEvent(self, event, name, ...)
       self:RegisterEvent("PLAYER_ENTERING_WORLD")
       self:RegisterEvent("PLAYER_REGEN_DISABLED")
       self:RegisterEvent("PLAYER_REGEN_ENABLED")
+      self:RegisterEvent("PLAYER_CONTROL_LOST")
       self:RegisterEvent("UPDATE_BINDINGS")
       self:RegisterEvent("BINDINGS_LOADED")
       self:RegisterEvent("PLAYER_LOGOUT")
@@ -667,6 +668,9 @@ local function onEvent(self, event, name, ...)
     WFJ.StudyWindow.setCombat(false)
     -- a change of the lent freeze key that waited for combat to end; last and guarded
     step("freezekey", WFJ.TooltipFreeze.flushKey)
+  elseif event == "PLAYER_CONTROL_LOST" then
+    -- a flight takes control away; so do a stun and a fear, which StudyWindow tells apart
+    step("studyflight", WFJ.StudyWindow.controlLost)
   elseif event == "PLAYER_LOGOUT" then
     WFJ.VoicePlayer.stop() -- the dialog channel is saved with the logout: put it back first
     WFJ.VoiceErrors.restore() -- and the error speech

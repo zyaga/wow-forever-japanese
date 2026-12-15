@@ -1,0 +1,1 @@
+- **Study on the flight.** Taking a flight path now opens the study card when words are due, so the trip becomes study time. A card already open stays as it is. Turn it off with **Open the study card when a flight starts** on the Words settings page.

@@ -366,6 +366,8 @@ Settings.define{ id = "marks.chat", kind = "boolean", default = false, apply = m
 local function studyChanged() WFJ.State.fire("study") end
 Settings.define{ id = "study.tab", kind = "boolean", default = true, apply = studyChanged,
   label = "Show the study tab when words are due", ja = "復習する単語があるとき学習タブを表示" }
+Settings.define{ id = "study.flight", kind = "boolean", default = true,
+  label = "Open the study card when a flight starts", ja = "飛行ルートで飛び立つとき学習カードを開く" }
 Settings.define{ id = "study.newPerDay", kind = "choice", choices = { "5", "10", "20", "50" }, default = "20",
   label = "New words per day", ja = "1日に始める新しい単語の数", apply = studyChanged }
 Settings.define{ id = "study.combatHide", kind = "boolean", default = true, apply = studyChanged,

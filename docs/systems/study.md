@@ -76,7 +76,7 @@ WFJ_Study = {
 `Study.answer` fires the State event `studied` with the card's key after each grade. `Core/WordStatus.sync` follows it (and runs at load): a word whose card is stable for 21 days or more (`s >= WordStatus.KNOWN_AT`) becomes Known in the [word status](word-status.md) list, unless it is Ignored. The stability is read, never written, and no grade ever moves a status down: a word graded Again keeps the status it had.
 
 ### The card
-The card (`WFJStudyCard`, 320 × 214, movable) shows one word at a time.
+The card (`WFJStudyCard`, 320 wide and at least 244 tall, movable) shows one word at a time.
 
 **The front**: the word, large, in the bundled font (20 pt on one line up to nine characters; a longer word, a saved phrase, drops to the sentence's 14 pt and may take two lines, and the sentence hangs under it); the saved sentence below it, wrapped (Japanese has no spaces, so the FontString wraps at any character); the **Show answer** button; a footer `N due, N new`. The tested word is marked in the sentence by the gold tint of a hovered word, kept over its byte span (`wf`..`wl` of the entry) for as long as the card shows it. A FontString cannot bold part of a line, so the mark is a texture the card draws itself over the word's rectangles, measured through `UI/Readings`' guarded span call (`View.spanAreas`, the one place that may ask the client for a span's screen areas); it is drawn when the card shows the word and once more a frame later, when a FontString shown this frame has its layout.
 
@@ -122,7 +122,7 @@ The sound plays alone on the Master channel through `PlaySoundFile`, each file s
 Every string is in English and Japanese, in the language the addon's windows use. For a Japanese word no English game text appears on the card: the meaning is the model-written one the word card already shows, and the sentence is the Japanese the player saw ([Word list → An entry](word-list.md#an-entry)). An English word's card shows the English sentence the client showed the player when they saved it, kept in their own word list.
 
 ### The tab and where it lives
-**The tab** (`WFJStudyTab`, 84 × 24, with its own close button) reads `N due` / `N語`, the count of due words plus new words under the cap. It shows only while that count is above zero, the setting `study.tab` is on (the default), the card is not open and nothing hides it; with nothing to study the player sees nothing, and the tab's frame is not even built until it is first needed. Clicking it opens the card at the same spot.
+**The tab** (`WFJStudyTab`, 116 × 36, with its own close button) reads `N due` / `N語`, the count of due words plus new words under the cap. It shows only while that count is above zero, the setting `study.tab` is on (the default), the card is not open and nothing hides it; with nothing to study the player sees nothing, and the tab's frame is not even built until it is first needed. Clicking it opens the card at the same spot.
 
 **Entry points.** These open the card whatever `study.tab` says and whether or not it was closed, on the next word or, with nothing due, the done state:
 
@@ -134,15 +134,17 @@ Every string is in English and Japanese, in the language the addon's windows use
 | **Study words: open / collapse the card** | the key binding `WFJ_STUDY` (unbound by default; it toggles: the card collapses when it is showing, else opens) |
 | **Open the study card** | the Words settings page's Study section |
 
+**Taking a flight path.** With `study.flight` on (the default; the welcome window's Just play choice turns it off, like the tab), starting a flight opens the card when words wait (the tab's count above zero), at its saved spot like every other way in. It opens a card collapsed to the tab or closed for the session; a card already open is left as it is (the word and an answer showing stay), and nothing waiting opens nothing. Main hears the client's `PLAYER_CONTROL_LOST` and calls `StudyWindow.controlLost()`, which calls `flightStarted()` once `UnitOnTaxi("player")` is true. On Forever that is about half a second after the event, not at it (checked in game on 1.60.1.71427: false at the event, true 0.5 s later), so it asks again every 0.5 s, six times at most; a stun or a fear is a loss of control that never becomes a taxi and opens nothing. A click on a flight node the server refuses starts no flight and opens nothing.
+
 The card's header carries three buttons of one size, 24 px, the client's own: the speaker (the sound setting; muted shows the muted speaker), **Collapse** (the client's hide button, the minus of the same red family as the close box) and **Close** (the X). The first two carry a one-line tooltip in the card's own tooltip frame, so the line can take the bundled face (the game's tooltip has no Japanese glyphs). **Collapse** returns to the tab. **Close** (the card's X, or the tab's) hides both the card and the tab until something opens the card again; the next login or `/reload` shows the tab as before. `study.tab` off never blocks the ways in above; it only stops the tab showing on its own.
 
 **Position.** Both frames are movable by dragging, clamped to the screen, and share one saved spot, `WFJ_DB.study.point` (`{ point, relativePoint, x, y }` against UIParent); the default is the right edge, middle (`RIGHT`, `-4, 0`). `/wfj study reset` clears the spot and puts both back.
 
 **Combat.** With `study.combatHide` on (the default), `PLAYER_REGEN_DISABLED` hides the tab and the card and `PLAYER_REGEN_ENABLED` shows again whatever was showing; with it off nothing changes in combat. Only `Show` and `Hide` on the addon's own frames; no protected call is made. The state at login is read from `InCombatLockdown()`.
 
-**The tick.** While the tab or the card is on screen a 15-second ticker (`C_Timer.NewTicker`) refreshes the counts, so a word that comes due shows on the tab, and a card in the done state asks for it; with both off screen (closed, collapsed with nothing waiting, hidden in combat) the ticker is cancelled. A save, a removal, a grade or a setting change refreshes at once: Core/Words fires the State event `words` on every change, the settings fire `study`, and the reveal key's `modifier` and `enabled` events only re-label what is on screen.
+**The tick.** While the tab or the card is on screen a 15-second ticker (`C_Timer.NewTicker`) refreshes the counts, so a word that comes due shows on the tab, and a card in the done state asks for it; with both off screen (closed, collapsed with nothing waiting, hidden in combat) the ticker is cancelled. A save, a removal, a grade or a setting change refreshes at once: Core/Words fires the State event `words` on every change, the settings fire `study`, and the `enabled` and `language` events (translation on or off, the reveal key flipping the language) only re-label what is on screen.
 
-**Settings.** The Words page's second section, **Study** / 学習: an explanation, `study.tab` ("Show the study tab when words are due"), `study.newPerDay` ("New words per day"), `study.combatHide` ("Hide the study window in combat"), `study.sound` ("Play a sound on Good"), a status line `N due, N new words left today`, and the Open button ([Settings → Settings pages](settings.md#settings-pages)). The About page's readings line names `/wfj study`.
+**Settings.** The Words page's second section, **Study** / 学習: an explanation, `study.tab` ("Show the study tab when words are due"), `study.flight` ("Open the study card when a flight starts"), `study.newPerDay` ("New words per day"), `study.combatHide` ("Hide the study window in combat"), `study.sound` ("Play a sound on Good"), a status line `N due, N new words left today`, and the Open button ([Settings → Settings pages](settings.md#settings-pages)). The About page's readings line names `/wfj study`.
 
 ## Key files
 - `addon/WoWForeverJapanese/Core/Fsrs.lua`: the FSRS-6 model: `W()` (a fresh copy of the 21 defaults), `retrievability`, `review` (pure)
@@ -154,7 +156,7 @@ The card's header carries three buttons of one size, 24 px, the client's own: th
 - `addon/WoWForeverJapanese/UI/Readings.lua`: `study` in `SURFACES`; `View.spanAreas`, the guarded span call the card measures its mark with
 - `addon/WoWForeverJapanese/Core/Words.lua`: `has(key)`, `lineSpans(entry)`, `source(surface, kind)`, and the `words` State event fired on every change
 - `addon/WoWForeverJapanese/UI/WordsWindow.lua`: the export window, refreshed by the `words` event
-- `addon/WoWForeverJapanese/Core/Settings.lua`: `study.tab`, `study.newPerDay`, `study.combatHide`, `study.sound` (State `study`); `voice.study` (State `voice`)
+- `addon/WoWForeverJapanese/Core/Settings.lua`: `study.tab`, `study.newPerDay`, `study.combatHide`, `study.sound` (State `study`), `study.flight` (read when a flight starts); `voice.study` (State `voice`)
 - `addon/WoWForeverJapanese/UI/Options.lua`, `UI/OptionsText.lua`: the Study section, the card's and the tab's strings, in English and Japanese
 - `addon/WoWForeverJapanese/UI/MinimapButton.lua`, `UI/Slash.lua`, `Bindings.xml`, `Core/Const.lua`: the other ways in
 - `addon/WoWForeverJapanese/Main.lua`: the `study` and `studywindow` load steps; `WoWForeverJapanese.toc`: `WFJ_Study` in `## SavedVariables`
