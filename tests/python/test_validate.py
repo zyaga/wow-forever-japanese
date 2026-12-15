@@ -298,7 +298,8 @@ def test_duplicated_toc_block_is_a_problem(root, tmp_path, planned):
     problems = validate.rule_regenerate(root / "data", Store(root / "data"), addon, planned)
     assert problems == [
         (
-            f"regenerate: {generate.TOC_NAME} needs exactly one generated block: 2 begin / 2 end marker(s) "
+            f"regenerate: {generate.TOC_NAME}: a TOC needs exactly one generated block: 2 begin / 2 end "
+            "marker(s) "
             f"({schema.TOC_BEGIN!r} … {schema.TOC_END!r})"
         )
     ]

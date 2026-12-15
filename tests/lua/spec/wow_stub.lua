@@ -453,6 +453,7 @@ function Stub.install(tocPath)
     if Stub.wordsRefused then return false, Stub.wordsRefused end
     if Stub.loadedAddons[name] then return true end
     Stub.wordLoads = Stub.wordLoads + 1
+    Stub.wordLoadTrace = debug.traceback("word data loaded from", 2) -- a test that sees an unexpected load says why
     require("tests.lua.spec.loader").load(WORDS)
     Stub.loadedAddons[name] = true
     return true

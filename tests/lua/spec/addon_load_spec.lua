@@ -603,7 +603,18 @@ describe("the word data folder", function()
   end)
 
   it("logs nothing on a good load and builds no frequency list before the first read", function()
-    local ns = boot()
+    -- where the list was first built, for a failure to name
+    local builtFrom
+    debug.sethook(function()
+      if builtFrom then return end
+      local info = debug.getinfo(2, "Sn")
+      if info and info.name == "build" and info.source:find("WordFrequency.lua", 1, true) then
+        builtFrom = debug.traceback("frequency list built from", 2)
+      end
+    end, "c")
+    local ok, ns = pcall(boot)
+    debug.sethook()
+    assert(ok, ns)
     for _, e in ipairs(WFJ_Log.entries) do assert.are_not.equal("worddata", e.kind, e.msg) end
     -- the list is built on first use, not at login
     local function upvalue(fn, wanted)
@@ -615,7 +626,7 @@ describe("the word data folder", function()
     end
     local lists = upvalue(upvalue(ns.WordFrequency.count, "build"), "lists")
     assert.is_table(lists)
-    assert.is_nil(next(lists))
+    assert.is_nil(next(lists), builtFrom)
     assert.is_true(ns.WordFrequency.count("ja") > 0)
     assert.is_not_nil(next(lists))
   end)
@@ -692,7 +703,7 @@ describe("the word data folder", function()
     local ns = boot(OFF)
     _G.WFJ_Anki = { kept = true }
     Stub.fireAll("PLAYER_LOGOUT")
-    assert.are.equal(0, Stub.wordLoads)
+    assert.are.equal(0, Stub.wordLoads, Stub.wordLoadTrace)
     assert.is_false(ns.WordData.loaded())
     assert.is_true(_G.WFJ_Anki.kept)
   end)
