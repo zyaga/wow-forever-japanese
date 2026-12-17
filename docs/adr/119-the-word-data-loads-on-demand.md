@@ -50,7 +50,7 @@ The word data is read only by the word cards (both directions), the chat word ca
 - The logout export for the Anki add-on is skipped when the word data never loaded in that session, so the last export is kept rather than written without furigana. Nothing in such a session can have changed the word list.
 - `Compat.memoryKB()` with no name counts both folders, so `/wfj debug` and the settings header show what the player's choices cost.
 - Rollback is a revert and a new release. A word data folder left behind is never loaded by an older addon, since it is load-on-demand and nothing asks for it.
-- Measured after the change by the window test on build 1.60.1.71427: the word data folder held 64.4 MB and the main folder 150.8 MB, 215 MB together. The test reads this partway through its run, after it has opened every window and read thousands of tooltips, so it is not a login figure and is not compared with the 200.3 MB above.
+- Measured after the change by the window test on build 1.60.1.71427: the word data folder held 64.4 MB and the main folder 150.8 MB, 215 MB together. The test reads this partway through its run, after it has opened every window and read thousands of tooltips, so it is not a login figure and is not compared with the 200.3 MB above. Read straight after login with `/wfjtest memory`, with every word feature on: the addon and its word data held 162.5 MB together (200.3 MB before), and the whole client Lua heap was 384.9 MB (422.7 MB before), both about 38 MB less.
 
 ## Alternatives considered
 - **Leaner rows or compression.** [ADR-008](008-generated-data-layout.md) keeps these as separate levers. They shrink every player's cost a little but still load everything for a player who uses none of it. Not chosen here; still available.
