@@ -5008,6 +5008,19 @@ local TEST_PARTS = {}
 for name in TEST_PART_NAMES:gmatch("[^, ]+") do TEST_PARTS[name] = true end
 local testRunning = false
 SlashCmdList.WFJTEST = function(how)
+  -- `memory` reads the memory at once and runs nothing else, so a read straight after login is not swollen by the
+  -- windows and tooltips a run opens; it is printed and kept in `probe.load` like the run's own read
+  if strtrim(how or "") == "memory" then
+    WFJScanLoadRead()
+    local load = probeDb().load
+    local function mb(kb) return kb and tostring(math.floor(kb / 1024 * 10 + 0.5) / 10) .. " MB" or "unknown" end
+    load.heapKb = collectgarbage("count")
+    load.at = date("%%Y-%%m-%%d %%H:%%M:%%S")
+    print("WFJ memory: addon " .. mb(load.kb) .. ", word data " .. mb(load.wordsKb) .. " (loaded "
+      .. tostring(load.words) .. "), together " .. mb((load.kb or 0) + (load.wordsKb or 0))
+      .. ", whole client Lua " .. mb(load.heapKb))
+    return
+  end
   -- the isolated test runs with translation off as well: one run with the addon writing nothing is half of it
   if strtrim(how or "") == "isolate" then
     if InCombatLockdown() then return end
