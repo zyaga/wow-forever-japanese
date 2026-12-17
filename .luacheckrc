@@ -47,12 +47,14 @@ globals = {
   "WFJ_ReadingCovers", -- the popup dictionary covers, for the in-game window test
   -- The TOC's AddonCompartmentFunc handlers (Blizzard's addon dropdown calls them by name)
   "WFJ_OnAddonCompartmentClick", "WFJ_OnAddonCompartmentEnter", "WFJ_OnAddonCompartmentLeave",
+  "WFJ_WordData", -- the word data folder hands its rows in through this (ADR-119)
   "WoWForeverJapanese_RegisterVoice", -- the voice pack calls it from its own chunk (ADR-061)
   "WoWForeverJapanese_ExpectVoicePacks", -- the voice entry names its packs from its own chunk
   "WoWForeverJapanese_VoiceNotMade", -- and the lines that have no voice yet
 }
 
 files["addon/WoWForeverJapanese/Data/"] = { ignore = { ".*" } }
+files["addon/WoWForeverJapanese_Words/Data/"] = { ignore = { ".*" } }
 files["tests/lua/"] = {
   std = "+busted",
   read_globals = {

@@ -1,1 +1,5 @@
+- **Less memory when you don't use word cards.** The data behind word cards, word status marks and chat word cards now loads only while one of them is on, or when you open a word window. Choose **Just play** in the welcome window (`/wfj intro`), which turns all three off, then `/reload`: the addon takes about 72 MB instead of about 190 MB.
+- **Nothing changes by default.** All three are on unless you turned them off, so the cards, marks and word windows work as before.
+- **A lighter word frequency list for everyone.** The list behind word ranks, the known words window and the comprehension score keeps no small table per word any more, so with everything on the addon takes about 163 MB instead of about 190 MB.
+- **Two folders in the download.** The word data ships as `WoWForeverJapanese_Words` beside the addon. The CurseForge app installs both; if you install by hand, copy both folders into `AddOns`.
 - **Study on the flight.** Taking a flight path now opens the study card when words are due, so the trip becomes study time. A card already open stays as it is. Turn it off with **Open the study card when a flight starts** on the Words settings page.

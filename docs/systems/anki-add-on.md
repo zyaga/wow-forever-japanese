@@ -28,7 +28,7 @@ sequenceDiagram
 ```
 
 ### The game's side: `WFJ_Anki`
-At `PLAYER_LOGOUT` (which the client fires at `/reload` too) the last step of `Main.lua`'s logout branch sets `WFJ_Anki` from `AnkiExport.save`. The step is guarded, so a fault in it costs none of the tables saved before it; a fault while building keeps the table that was loaded and records `ankiexport` in the problem log ([Diagnostics](diagnostics.md)). The table is account-wide and listed in the TOC's `## SavedVariables`.
+At `PLAYER_LOGOUT` (which the client fires at `/reload` too) the last step of `Main.lua`'s logout branch sets `WFJ_Anki` from `AnkiExport.save`. The step is guarded, so a fault in it costs none of the tables saved before it; a fault while building keeps the table that was loaded and records `ankiexport` in the problem log ([Diagnostics](diagnostics.md)). The step runs only when the word data folder loaded in that session ([ADR-119](../adr/119-the-word-data-loads-on-demand.md)): without it the furigana would be missing, so the last export is kept, and nothing in such a session can have changed the word list. The table is account-wide and listed in the TOC's `## SavedVariables`.
 
 ```lua
 WFJ_Anki = {

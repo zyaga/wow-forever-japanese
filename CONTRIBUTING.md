@@ -71,6 +71,7 @@ noreply address; the check refuses a personal one.
 |---|---|
 | `addon/WoWForeverJapanese/` | the addon. `Core/` is lookup, data and state and never touches a frame; `UI/` draws. |
 | `addon/WoWForeverJapanese/Data/` | generated Lua data. **Never edit by hand**: change `data/` and run `make generate`. |
+| `addon/WoWForeverJapanese_Words/` | the word data (readings, meanings, English word maps, chat words, frequency), a second folder the addon loads only while a word feature is on ([ADR-119](docs/adr/119-the-word-data-loads-on-demand.md)). Its `Data/` is generated too: never edit by hand. |
 | `data/` | the source of truth: one JSON line per translated field, keyed by game ID, with provenance |
 | `data/english/` | the English each line was translated from (for alignment and hashing; never shipped) |
 | `pipeline/` | the Python pipeline (`wfj` command): import, check, generate, validate, readings, fix reports, release |

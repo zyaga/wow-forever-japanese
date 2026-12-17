@@ -7,6 +7,7 @@ from pathlib import Path
 from wfj.core import chat_words as cw
 
 ADDON = Path("addon") / "WoWForeverJapanese"
+WORDS = Path("addon") / "WoWForeverJapanese_Words"  # the word data folder (ADR-119)
 MAX_GENERATED_BYTES = 6 * 1024 * 1024  # the chat lists are always in memory: a jump in size is looked at
 
 
@@ -48,7 +49,9 @@ def test_the_phrase_book_has_enough_phrases_and_no_topic_outgrows_the_card(root)
 
 
 def test_the_generated_chat_lists_stay_under_their_size(root):
-    files = sorted((root / ADDON / "Data" / "Chat").glob("Chat_*.lua"))
+    # the phrase list stays with the addon, the word lists load on demand with the word data
+    chat = [root / ADDON / "Data" / "Chat", root / WORDS / "Data" / "Chat"]
+    files = sorted(f for d in chat for f in d.glob("Chat_*.lua"))
     assert any(f.name == "Chat_list.lua" for f in files)
     assert any(f.name.startswith("Chat_ja_") for f in files) and any(f.name.startswith("Chat_en_") for f in files)
     assert sum(f.stat().st_size for f in files) < MAX_GENERATED_BYTES
@@ -56,7 +59,7 @@ def test_the_generated_chat_lists_stay_under_their_size(root):
 
 def test_an_english_word_gets_a_dictionary_form_not_a_cut_off_one(root):
     rows = {}
-    for f in (root / ADDON / "Data" / "Chat").glob("Chat_en_*.lua"):
+    for f in (root / WORDS / "Data" / "Chat").glob("Chat_en_*.lua"):
         for line in f.read_text(encoding="utf-8").splitlines():
             if line.startswith('  ["kill"] = '):
                 rows["kill"] = line

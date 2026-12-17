@@ -40,6 +40,7 @@ from wfj.io.names_store import load_lines as load_name_lines
 from wfj.paths import allowlist_path, data_root
 
 TOC_NAME = "WoWForeverJapanese.toc"
+WORDS_TOC_NAME = f"{schema.WORDS_ADDON}.toc"
 # the generated files that are not shards, in load order; the last three ship only when there is data for them
 FIXED = (
     "Data/Meta.lua", "Data/Vectors.lua", "Data/ErrorSounds.lua", "Data/Displays.lua", "Data/SpellShapes.lua",
@@ -58,6 +59,25 @@ def _pins_version(line: dict[str, Any]) -> bool:
 
 def default_addon_dir(root: Path) -> Path:
     return root.parent / "addon" / "WoWForeverJapanese"
+
+
+def words_dir(addon_dir: Path) -> Path:
+    """The word data folder, beside the addon's own (ADR-119)."""
+    return addon_dir.parent / schema.WORDS_ADDON
+
+
+def path_of(addon_dir: Path, rel: str) -> Path:
+    """Where a generated file lives: the word data folder for the word data, the addon's own folder
+    otherwise."""
+    return (words_dir(addon_dir) if schema.is_word_file(rel) else addon_dir) / rel
+
+
+def shown(addon_dir: Path, path: Path) -> str:
+    """A generated file's path as reported: `Data/…` in the addon's folder,
+    `WoWForeverJapanese_Words/Data/…` in the word data folder."""
+    if path.is_relative_to(addon_dir):
+        return path.relative_to(addon_dir).as_posix()
+    return path.relative_to(addon_dir.parent).as_posix()
 
 
 def vectors_rows(root: Path) -> list[dict]:
@@ -929,6 +949,26 @@ def toc_files(planned: dict[str, str]) -> list[str]:
     return [*(p for p in FIXED if p in planned), *shards, *names]
 
 
+def main_toc_files(planned: dict[str, str]) -> list[str]:
+    """The addon's own TOC block: everything but the word data, in `toc_files` order."""
+    return [f for f in toc_files(planned) if not schema.is_word_file(f)]
+
+
+def words_toc_files(planned: dict[str, str]) -> list[str]:
+    """The word data folder's TOC block, in `toc_files` order."""
+    return [f for f in toc_files(planned) if schema.is_word_file(f)]
+
+
+def tocs(addon_dir: Path, planned: dict[str, str]) -> list[tuple[Path, list[str]]]:
+    """Each TOC with the files its generated block lists. A plan with no word data and no word data folder
+    (a test store) has only the addon's."""
+    words_toc, words = words_dir(addon_dir) / WORDS_TOC_NAME, words_toc_files(planned)
+    out = [(addon_dir / TOC_NAME, main_toc_files(planned))]
+    if words or words_toc.exists():
+        out.append((words_toc, words))
+    return out
+
+
 def toc_with_block(toc_text: str, files: list[str]) -> str:
     """The TOC with its generated block replaced. Exactly one begin and one end marker, in that order."""
     lines = toc_text.splitlines()
@@ -936,26 +976,38 @@ def toc_with_block(toc_text: str, files: list[str]) -> str:
     ends = [i for i, ln in enumerate(lines) if ln.strip() == schema.TOC_END]
     if len(begins) != 1 or len(ends) != 1 or ends[0] < begins[0]:
         raise ValueError(
-            f"{TOC_NAME} needs exactly one generated block: {len(begins)} begin / {len(ends)} end marker(s) "
+            f"a TOC needs exactly one generated block: {len(begins)} begin / {len(ends)} end marker(s) "
             f"({schema.TOC_BEGIN!r} … {schema.TOC_END!r})"
         )
     new = lines[: begins[0]] + lua_writer.toc_block(files) + lines[ends[0] + 1 :]
     return "\n".join(new) + ("\n" if toc_text.endswith("\n") else "")
 
 
-def generated_on_disk(addon_dir: Path) -> set[str]:
-    """The files under Data/ that generate owns: `<Type>/<Type>_*.lua` and the `FIXED` files. Nothing else
-    under Data/ is ever deleted or diffed (a README or a stray note is left alone)."""
-    found: set[str] = set()
-    data = addon_dir / "Data"
+def generated_paths(addon_dir: Path) -> set[Path]:
+    """The files under either folder's Data/ that generate owns: `<Type>/<Type>_*.lua` and the `FIXED`
+    files. Nothing else under Data/ is ever deleted or diffed (a README or a stray note is left alone). A
+    generated file in the wrong folder (a word data file left in the addon's own) is found too, so it is
+    deleted or reported."""
+    found: set[Path] = set()
     for rel in FIXED:
         if (addon_dir / rel).is_file():
-            found.add(rel)
-    for prefix in (*schema.FILE_PREFIX.values(), NAMES_DIR.removeprefix("Data/")):
-        for p in (data / prefix).glob(f"{prefix}_*.lua"):
-            if p.is_file():
-                found.add(p.relative_to(addon_dir).as_posix())
+            found.add(addon_dir / rel)
+    for folder in (addon_dir, words_dir(addon_dir)):
+        data = folder / "Data"
+        for prefix in (*schema.FILE_PREFIX.values(), NAMES_DIR.removeprefix("Data/")):
+            for p in (data / prefix).glob(f"{prefix}_*.lua"):
+                if p.is_file():
+                    found.add(p)
     return found
+
+
+def generated_on_disk(addon_dir: Path) -> set[str]:
+    """`generated_paths` as `Data/…` paths, each relative to its own folder."""
+    folders = (addon_dir, words_dir(addon_dir))
+    return {
+        next(p.relative_to(f) for f in folders if p.is_relative_to(f)).as_posix()
+        for p in generated_paths(addon_dir)
+    }
 
 
 def same_bytes(path: Path, text: str) -> bool:
@@ -966,11 +1018,14 @@ def apply(planned: dict[str, str], addon_dir: Path) -> dict[str, list[str]]:
     """Writes only what changed. The TOC is read and its new text computed first, so a missing or duplicated
     block aborts before any shard is touched."""
     written, unchanged, deleted = [], [], []
-    toc_path = addon_dir / TOC_NAME
-    old = toc_path.read_bytes().decode("utf-8")
-    new = toc_with_block(old, toc_files(planned))
+    toc_texts = []
+    for toc_path, files in tocs(addon_dir, planned):
+        if not toc_path.is_file():
+            raise ValueError(f"{shown(addon_dir, toc_path)} is missing")
+        old = toc_path.read_bytes().decode("utf-8")
+        toc_texts.append((toc_path, old, toc_with_block(old, files)))
     for rel, text in sorted(planned.items()):
-        path = addon_dir / rel
+        path = path_of(addon_dir, rel)
         if path.is_dir():
             raise ValueError(f"{rel} exists as a directory; remove it")
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -979,14 +1034,16 @@ def apply(planned: dict[str, str], addon_dir: Path) -> dict[str, list[str]]:
         else:
             path.write_bytes(text.encode("utf-8"))
             written.append(rel)
-    for rel in sorted(generated_on_disk(addon_dir) - set(planned)):
-        (addon_dir / rel).unlink()
-        deleted.append(rel)
-    if new != old:
-        toc_path.write_bytes(new.encode("utf-8"))
-        written.append(TOC_NAME)
-    else:
-        unchanged.append(TOC_NAME)
+    wanted = {path_of(addon_dir, rel) for rel in planned}
+    for path in sorted(generated_paths(addon_dir) - wanted):
+        path.unlink()
+        deleted.append(shown(addon_dir, path))
+    for toc_path, old, new in toc_texts:
+        if new != old:
+            toc_path.write_bytes(new.encode("utf-8"))
+            written.append(shown(addon_dir, toc_path))
+        else:
+            unchanged.append(shown(addon_dir, toc_path))
     return {"written": written, "unchanged": unchanged, "deleted": deleted}
 
 

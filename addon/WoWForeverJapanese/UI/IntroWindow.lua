@@ -60,7 +60,8 @@ local BORDER, BORDER_ON = { 0.45, 0.38, 0.25 }, W.GOLD
 
 -- What each choice writes: which language shows first, whether pointing at a word shows its card, and whether the
 -- study tab comes up and a flight opens the study card when saved words are due (playing only wants none of them).
--- Nothing else.
+-- Chat word cards and word marks follow the cards: playing only turns all three off, so the word data is never
+-- loaded and its memory is never taken (ADR-119). Nothing else.
 local WRITES = {
   ja = { direction = "ja", cards = true, tab = true },
   en = { direction = "en", cards = true, tab = true },
@@ -590,6 +591,11 @@ function IntroWindow.pick(purpose)
   local changed = shownPurpose() ~= purpose
   WFJ.Settings.set("direction", w.direction)
   WFJ.Settings.set("readings.enabled", w.cards)
+  -- a learner's own choice for these two is kept on a confirm that changes nothing; playing only always clears them
+  if changed or not w.cards then
+    WFJ.Settings.set("chat.cards", w.cards)
+    WFJ.Settings.set("marks.enabled", w.cards)
+  end
   if changed then
     WFJ.Settings.set("study.tab", w.tab)
     WFJ.Settings.set("study.flight", w.tab)

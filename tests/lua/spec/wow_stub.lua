@@ -276,7 +276,8 @@ function Stub.install(tocPath)
   Stub.installKeyAPI()
   Stub.memoryUpdates = 0 -- the expensive call is counted
   _G.UpdateAddOnMemoryUsage = function() Stub.memoryUpdates = Stub.memoryUpdates + 1 end
-  _G.GetAddOnMemoryUsage = function() return 1234.5 end
+  -- the addon's own count; the word data folder's is 0, as for a folder not loaded
+  _G.GetAddOnMemoryUsage = function(name) return name == "WoWForeverJapanese" and 1234.5 or 0 end
   _G.print = function(...)
     local parts = {}
     for i = 1, select("#", ...) do parts[#parts + 1] = tostring((select(i, ...))) end
@@ -440,6 +441,26 @@ function Stub.install(tocPath)
   -- load-on-demand addons (Stub.loadedAddons[name] = true) and the tab / scroll-box helpers
   Stub.loadedAddons = {}
   _G.C_AddOns.IsAddOnLoaded = function(name) return Stub.loadedAddons[name] == true end
+  -- The word data folder (ADR-119), there unless Stub.wordsMissing; LoadAddOn runs its TOC the way the client does,
+  -- once, and counts the loads (Stub.wordLoads). Stub.wordsRefused = a reason makes the client refuse it.
+  -- Stub.wordsDisabled: unticked in the addon list, refused until EnableAddOn turns it back on
+  Stub.wordsMissing, Stub.wordsRefused, Stub.wordLoads, Stub.wordsDisabled = false, nil, 0, false
+  _G.C_AddOns.EnableAddOn = function(name) if name == "WoWForeverJapanese_Words" then Stub.wordsDisabled = false end end
+  local WORDS = "WoWForeverJapanese_Words"
+  _G.C_AddOns.DoesAddOnExist = function(name)
+    return name == "WoWForeverJapanese" or (name == WORDS and not Stub.wordsMissing)
+  end
+  _G.C_AddOns.LoadAddOn = function(name)
+    if name ~= WORDS or Stub.wordsMissing then return false, "MISSING" end
+    if Stub.wordsRefused then return false, Stub.wordsRefused end
+    if Stub.wordsDisabled then return false, "DISABLED" end
+    if Stub.loadedAddons[name] then return true end
+    Stub.wordLoads = Stub.wordLoads + 1
+    Stub.wordLoadTrace = debug.traceback("word data loaded from", 2) -- a test that sees an unexpected load says why
+    require("tests.lua.spec.loader").load(WORDS)
+    Stub.loadedAddons[name] = true
+    return true
+  end
   Stub.installPanelTemplates()
   Stub.installScrollUtil()
   return meta

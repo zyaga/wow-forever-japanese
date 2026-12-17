@@ -126,7 +126,12 @@ local function timedWords(item, marks)
   timed = Text.timedParts(item.ja, shipped.ja, marks, function(piece)
     return (WFJ.Placeholders.expand(piece, player))
   end)
-  if timed then cards = WFJ.Readings.lookup(item.kind, item.id, item.ja) or {} end
+  if timed then
+    -- the spoken words are marked whole from the word data: a voiced line asks for it while a word feature is on
+    -- (ADR-119)
+    if WFJ.State then WFJ.State.fire("wordsWanted", "voice") end
+    cards = WFJ.Readings.lookup(item.kind, item.id, item.ja) or {}
+  end
   return timed
 end
 
@@ -695,6 +700,8 @@ function Panel.init()
     update()
   end)
   WFJ.State.on("enabled", update)
+  -- the word data came after the line was read: its words are read again
+  WFJ.State.on("wordData", function() timedFor = nil; Text.forget(); update() end)
   WFJ.State.on("language", update)
   WFJ.State.on("voice", update)
   WFJ.State.on("names", function()

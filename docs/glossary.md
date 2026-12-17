@@ -789,9 +789,14 @@ _Avoid_: import window, known list, deck import
 → [Word status → The known words window](systems/word-status.md#the-known-words-window)
 
 **Frequency list**:
-How often each [[Word key]] of the game's shipped text is used, per kind of text (quest, NPC talk, book, window, item, spell), built by `make generate` from the shipped readings (`Data/Freq/`): Japanese words counted by use, English words by the lines that list them. The addon ranks the words from it (most used first) for the [[Learn-next set]], the rank on the [[Word card]] and the whole game's [[Comprehension score]]. Counts of single words only, never a line.
+How often each [[Word key]] of the game's shipped text is used, per kind of text (quest, NPC talk, book, window, item, spell), built by `make generate` from the shipped readings (`Data/Freq/`, in the [[Word data folder]]): Japanese words counted by use, English words by the lines that list them. The addon ranks the words from it (most used first) for the [[Learn-next set]], the rank on the [[Word card]] and the whole game's [[Comprehension score]]. Counts of single words only, never a line.
 _Avoid_: word frequency dictionary, corpus, an outside list (it is the game's own text)
 → [Word status → The frequency data](systems/word-status.md#the-frequency-data) · [ADR-111](adr/111-word-status-marks-frequency-and-score.md)
+
+**Word data folder**:
+`WoWForeverJapanese_Words`, the second addon folder in the release zip, beside `WoWForeverJapanese`. It holds the generated word data: readings, meanings, English word maps, the chat word lists and the [[Frequency list]]. Its TOC is `LoadOnDemand`, so the client loads it only when the addon asks: at login while any of word cards, chat word cards or word status marks is on, or when one is turned on or a word window opens (`Core/WordData.lua`). Without it the translation shows as usual and the word features show nothing. The client cannot unload it: turning the features off frees its memory at the next `/reload`. In Japanese: 単語データ.
+_Avoid_: word pack, words addon, dictionary pack (a "pack" is a voice pack), plugin
+→ [Readings → When the word data loads](systems/readings.md#when-the-word-data-loads) · [ADR-119](adr/119-the-word-data-loads-on-demand.md)
 
 **Window label**:
 A plain-text label in a window: a FontString showing one [[UI string]] (the quest window's 報酬 and 以下の報酬から1つ選択できます, the character sheet's section labels, mail's 宛先:) whose parent is not a Button or a protected frame, on a [[Surface]] that is a window: not a button, tab, menu, dropdown or tooltip, and not the HUD (tracker, alerts, error and combat text, unit frames, zone text; `View.NON_WINDOW`). The only interface text that takes a [[Word card]], apart from a window word on a [[Frozen tooltip]]. Narrower than [[Label]], which also covers buttons.
@@ -1112,6 +1117,6 @@ _Avoid_: test build, nightly, snapshot
 → [Release → Versioning](operations/release.md#versioning)
 
 **Package check**:
-`wfj package-check`: the gate between building the release zip and publishing it. The zip must hold exactly the addon folder's tracked files (dotfiles such as `.gitkeep` excepted) plus `LICENSE` and `ATTRIBUTION.md` under one `WoWForeverJapanese/` folder, every file the TOC lists, the TOC version of this release, a numeric CurseForge project id, and no dependency field. Nothing leaves the runner until it passes.
+`wfj package-check`: the gate between building the release zip and publishing it. The zip must hold exactly two folders: `WoWForeverJapanese/` with the addon folder's tracked files (dotfiles such as `.gitkeep` excepted) plus `LICENSE` and `ATTRIBUTION.md`, and the [[Word data folder]] with its tracked files; every file either TOC lists; this release's version in both TOCs; a numeric CurseForge project id and no dependency field in the main TOC; and `LoadOnDemand: 1` with its one dependency, the addon, in the word data TOC. Nothing leaves the runner until it passes.
 _Avoid_: zip test, smoke test, `toc-check` (that compares the TOC's `## Interface` with `clients.toml`)
 → [Release](operations/release.md)

@@ -249,11 +249,13 @@ A line's pack depends only on that line, so new lines never move old ones, and a
 
 ## Test install
 
-Copy the main addon as usual, then the entry and every pack beside it, as the CurseForge app would install them:
+Copy the main addon and its word data folder as usual, then the entry and every pack beside it, as the CurseForge app would install them:
 
 ```bash
 rsync -a --delete --exclude '.DS_Store' <worktree>/addon/WoWForeverJapanese/ \
   "<the Forever client's AddOns folder>/WoWForeverJapanese/"
+rsync -a --delete --exclude '.DS_Store' <worktree>/addon/WoWForeverJapanese_Words/ \
+  "<the Forever client's AddOns folder>/WoWForeverJapanese_Words/"
 for d in <worktree>/build/voice-pack/WoWForeverJapanese_Voice*/; do
   rsync -a --delete --exclude '.DS_Store' "$d" "<the Forever client's AddOns folder>/$(basename "$d")/"
 done

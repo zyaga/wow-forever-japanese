@@ -55,8 +55,9 @@ or Japanese)
    - Windows: `<World of Warcraft>\<Forever folder>\Interface\AddOns`
    - macOS: `<World of Warcraft>/<Forever folder>/Interface/AddOns`
 3. Unzip the download into that `AddOns` folder.
-4. Check the folder name: `AddOns` must hold a folder called exactly `WoWForeverJapanese` (not a folder inside
-   another folder).
+4. Check the folder names: `AddOns` must hold two folders called exactly `WoWForeverJapanese` and
+   `WoWForeverJapanese_Words` (not folders inside another folder). The second holds the word card data; the addon
+   loads it only while a word feature is on or a word window is opened.
 
 ### Turn it on in the game
 
@@ -362,7 +363,7 @@ Discord: [foreverjapanese.com/discord](https://foreverjapanese.com/discord)（�
    - Windows: `<World of Warcraft>\<Forever のフォルダ>\Interface\AddOns`
    - macOS: `<World of Warcraft>/<Forever のフォルダ>/Interface/AddOns`
 3. ダウンロードした zip をその `AddOns` フォルダに展開します。
-4. `AddOns` の中に `WoWForeverJapanese` という名前のフォルダがあることを確認します（フォルダの中にさらにフォルダが入っていないこと）。
+4. `AddOns` の中に `WoWForeverJapanese` と `WoWForeverJapanese_Words` という名前の2つのフォルダがあることを確認します（フォルダの中にさらにフォルダが入っていないこと）。2つ目は単語カードのデータで、単語の機能がオンの間だけ読み込まれます。
 
 #### ゲーム内で有効にする
 

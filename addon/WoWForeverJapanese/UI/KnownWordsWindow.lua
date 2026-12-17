@@ -76,6 +76,11 @@ function Window.import()
     W.put(frame.last, W.pick(Text.get("marks.refused")), 12)
     return nil
   end
+  -- matching needs the word data: before it loads (a fight, or a folder that would not load) the words stay in the box
+  if WFJ.WordData and not WFJ.WordData.loaded() then
+    W.put(frame.last, W.pick(Text.get("marks.waiting")), 12)
+    return nil
+  end
   local result = WFJ.WordImport.apply(lang, frame.text.getText(), as)
   box = #result.missing > 0 and "missing" or "paste"
   frame.text.editor:SetText(table.concat(result.missing, "\n"))
@@ -136,6 +141,7 @@ local function build()
 end
 
 function Window.open()
+  WFJ.State.fire("wordsWanted") -- the window shows the word data: loaded now, or once a fight is over
   if not frame then build() end
   lang = lang or Window.studied()
   relabel()

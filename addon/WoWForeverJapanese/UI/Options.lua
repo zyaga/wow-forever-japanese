@@ -33,6 +33,7 @@ Options.PAGES = {
       rows = { "area.quests", "area.gossip", "area.books", "area.itemTooltips", "area.spellTooltips",
         "area.interface" } },
     { title = "section.cards", columns = 2, rows = { "readings.enabled", "readings.glosses" } },
+    { rows = { "cardsMemory" } }, -- what turning the word features off saves, and that it takes a reload
     { title = "section.markers", rows = { "marker.stale", "marker.missing" } },
   } },
   -- the saved word list (Core/Words): how to save, the count and the export window. Remove last and Clear all live in
@@ -495,12 +496,14 @@ end
 function A.marksStatus(page, x, y, width)
   local counts = W.label(page, "", "", x, y, width)
   local score = W.label(page, "", "", x, y - 22, width)
+  -- filled only while the page is on screen: the counts build the word frequency list, which the settings
+  -- built at login must not do for a page nobody opened
   local function fill()
+    if not page:IsVisible() then return end
     local K = WFJ.KnownWordsWindow
     W.setPair(counts, K.countsText(K.studied()))
     W.setPair(score, K.scoreText(K.studied()))
   end
-  fill()
   Options.refreshers[#Options.refreshers + 1] = fill
   Options.marksStatus = counts
   return 66
@@ -539,6 +542,11 @@ function A.studyOpen(page, x, y)
   b:SetPoint("TOPLEFT", x, y)
   Options.studyOpen = b
   return 30
+end
+
+function A.cardsMemory(page, x, y, width)
+  local en, ja = Text.get("cards.memory")
+  return W.labelHeight(W.label(page, en, ja, x, y, width), 30)
 end
 
 function A.chatExplain(page, x, y, width)

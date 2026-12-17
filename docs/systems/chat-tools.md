@@ -47,8 +47,8 @@ Nothing is hooked and no chat line is changed. `UI/ChatLines` runs a timer every
 | layer | where it lives | what a row holds |
 |---|---|---|
 | the player's own words | `WFJ_ChatWords`, the account's saved variable (never shipped) | Japanese: reading, meaning. English: its Japanese, that Japanese's reading |
-| the chat list | `data/chat/words-ja.jsonl` (341 words), `words-en.jsonl` (361 words); shipped as `Data/Chat/Chat_list.lua` (`chatword`, `chatwordEn`) | Japanese: reading, meaning. English: its Japanese |
-| the general lists | generated from the shipped readings: `Data/Chat/Chat_ja_NN.lua` (`chatja`, about 65,500 words), `Chat_en_NN.lua` (`chaten`, about 18,600 words) | Japanese: the reading and meaning number used most. English: the Japanese dictionary form used most, its reading and meaning number |
+| the chat list | `data/chat/words-ja.jsonl` (341 words), `words-en.jsonl` (361 words); shipped as `Data/Chat/Chat_list.lua` (`chatword`, `chatwordEn`, with the phrase book's `phrase`) in the main folder, loaded at login | Japanese: reading, meaning. English: its Japanese |
+| the general lists | generated from the shipped readings: `Data/Chat/Chat_ja_NN.lua` (`chatja`, about 65,500 words), `Chat_en_NN.lua` (`chaten`, about 18,600 words), in the word data folder `WoWForeverJapanese_Words`, loaded only while a word feature is on ([ADR-119](../adr/119-the-word-data-loads-on-demand.md)) | Japanese: the reading and meaning number used most. English: the Japanese dictionary form used most, its reading and meaning number |
 
 An English word found in none of them falls back to the common word list (`English_Common.lua`), and a contraction takes its first word's card (`you're` takes `you`'s). A plural with no row of its own takes its singular's when the singular has four letters or more (`golds` takes `gold`'s); a shorter word never borrows a card, so `is` does not take `i`'s.
 
@@ -199,4 +199,4 @@ The in-game window test reads the chat tools after the names read and before the
 - **The X**: hides both frames for the session only; the button is back after the next login or reload.
 
 ## Related
-- [Readings](readings.md) · [Word list](word-list.md) · [Study](study.md) · [Word status](word-status.md) · [Settings](settings.md) · [Pipeline](pipeline.md) · [ADR-109](../adr/109-chat-tools.md) · [ADR-081](../adr/081-english-first-and-english-word-cards.md) · [Architecture → Addon modules](../architecture/addon-modules.md) · [App capabilities → Chat tools](../app-capabilities.md#chat-tools) · [Glossary](../glossary.md)
+- [Readings](readings.md) · [Word list](word-list.md) · [Study](study.md) · [Word status](word-status.md) · [Settings](settings.md) · [Pipeline](pipeline.md) · [ADR-109](../adr/109-chat-tools.md) · [ADR-081](../adr/081-english-first-and-english-word-cards.md) · [ADR-119](../adr/119-the-word-data-loads-on-demand.md) · [Architecture → Addon modules](../architecture/addon-modules.md) · [App capabilities → Chat tools](../app-capabilities.md#chat-tools) · [Glossary](../glossary.md)

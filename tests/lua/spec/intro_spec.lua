@@ -320,6 +320,26 @@ describe("UI/IntroWindow, the window", function()
     end)
   end)
 
+  it("Just play turns off every word feature, so the word data never loads; a study choice turns them on",
+  function()
+    local S = WFJ.Settings
+    local function confirm(purpose)
+      local f = IW.open()
+      f.cards[purpose].scripts.OnClick(f.cards[purpose])
+      f.confirm.scripts.OnClick(f.confirm)
+    end
+    confirm("play")
+    assert.are.same({ false, false, false },
+      { S.get("readings.enabled"), S.get("chat.cards"), S.get("marks.enabled") })
+    assert.is_false(WFJ.WordData.wanted())
+    confirm("ja")
+    assert.are.same({ true, true, true },
+      { S.get("readings.enabled"), S.get("chat.cards"), S.get("marks.enabled") })
+    S.set("chat.cards", false) -- a learner's own choice, kept by a confirm that changes nothing
+    confirm("ja")
+    assert.is_false(S.get("chat.cards"))
+  end)
+
   it("a click on a card only selects and describes it; nothing is written until Confirm", function()
     local f = IW.open()
     local before = settings()

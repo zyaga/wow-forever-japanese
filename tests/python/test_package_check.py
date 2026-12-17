@@ -82,7 +82,7 @@ def test_a_file_outside_the_allowed_set_fails(tmp_path, name):
 
 def test_a_second_top_level_folder_fails(tmp_path):
     problems = check(tmp_path, add=["Other/Other.toc"])
-    assert "top-level entry other than WoWForeverJapanese/: Other" in problems
+    assert "top-level entry other than WoWForeverJapanese/ and WoWForeverJapanese_Words/: Other" in problems
     assert "not a shipped file: Other/Other.toc" in problems
 
 
@@ -124,11 +124,12 @@ def test_dependencies_fail(tmp_path, field):
     assert check(tmp_path, extra=f"## {field}: Ace3") == [f"## {field}: the addon never depends on another addon"]
 
 
-def test_real_tracked_files_give_the_addon_folder(root):
+def test_real_tracked_files_give_the_two_folders(root):
     allowed = package_check.allowed_files(package_check.tracked_files(root))
     assert "WoWForeverJapanese/WoWForeverJapanese.toc" in allowed
+    assert "WoWForeverJapanese_Words/WoWForeverJapanese_Words.toc" in allowed
     assert "WoWForeverJapanese/LICENSE" in allowed and "WoWForeverJapanese/ATTRIBUTION.md" in allowed
-    assert all(name.startswith("WoWForeverJapanese/") for name in allowed)
+    assert all(name.startswith(("WoWForeverJapanese/", "WoWForeverJapanese_Words/")) for name in allowed)
     assert not any("/Data/" not in n and n.endswith((".py", ".jsonl")) for n in allowed)
 
 
@@ -157,3 +158,88 @@ def test_every_top_level_file_ships_or_is_ignored(root):
     ignored = set(meta.split("ignore:", 1)[1].split()) - {"-"}
     unlisted = sorted(top - set(ROOT_FILES) - ignored - {"addon"})
     assert unlisted == [], f"add to .pkgmeta ignore (or ship): {unlisted}"
+
+
+# The word data folder the addon loads on demand (ADR-119).
+WORDS_TRACKED = [
+    *TRACKED,
+    "addon/WoWForeverJapanese_Words/WoWForeverJapanese_Words.toc",
+    "addon/WoWForeverJapanese_Words/Words.lua",
+    "addon/WoWForeverJapanese_Words/Data/Reading/Reading_quest_0000.lua",
+]
+WORDS_TOC = """## Interface: 16001
+## Version: {version}
+{fields}
+Words.lua
+Data\\Reading\\Reading_quest_0000.lua
+"""
+WORDS_FIELDS = "## LoadOnDemand: 1\n## Dependencies: WoWForeverJapanese"
+
+
+def words_zip(path: Path, *, version="v1.2.3", fields=WORDS_FIELDS, drop=()) -> Path:
+    words = {
+        "WoWForeverJapanese_Words/WoWForeverJapanese_Words.toc": WORDS_TOC.format(version=version, fields=fields),
+        "WoWForeverJapanese_Words/Words.lua": "-- words\n",
+        "WoWForeverJapanese_Words/Data/Reading/Reading_quest_0000.lua": "-- rows\n",
+    }
+    for name in drop:
+        del words[name]
+    return _with(make_zip(path), words)
+
+
+def _with(path: Path, files: dict[str, str]) -> Path:
+    with zipfile.ZipFile(path, "a") as zf:
+        for name, body in files.items():
+            zf.writestr(name, body)
+    return path
+
+
+def words_check(tmp_path, **kw):
+    return package_check.check(words_zip(tmp_path / "w.zip", **kw), "1.2.3",
+                               package_check.allowed_files(WORDS_TRACKED))
+
+
+def test_the_word_data_folder_ships_beside_the_addon(tmp_path):
+    assert words_check(tmp_path) == []
+
+
+def test_a_zip_without_the_word_data_folder_fails(tmp_path):
+    problems = package_check.check(make_zip(tmp_path / "a.zip"), "1.2.3", package_check.allowed_files(WORDS_TRACKED))
+    assert "missing from the zip: WoWForeverJapanese_Words/WoWForeverJapanese_Words.toc" in problems
+    assert "missing from the zip: WoWForeverJapanese_Words/Words.lua" in problems
+
+
+def test_the_word_data_folder_lists_only_files_the_zip_has(tmp_path):
+    problems = words_check(tmp_path, drop=["WoWForeverJapanese_Words/Data/Reading/Reading_quest_0000.lua"])
+    assert "WoWForeverJapanese_Words's TOC lists a file the zip lacks: Data/Reading/Reading_quest_0000.lua" in problems
+
+
+def test_the_word_data_folder_carries_the_release_version(tmp_path):
+    assert words_check(tmp_path, version="@project-version@") == [
+        "WoWForeverJapanese_Words: ## Version is '@project-version@', expected 'v1.2.3'"
+    ]
+
+
+@pytest.mark.parametrize("fields", [
+    "## Dependencies: WoWForeverJapanese",  # loaded at login: the memory it exists to save
+    "## LoadOnDemand: 1",
+    "## LoadOnDemand: 1\n## Dependencies: WoWForeverJapanese, Ace3",
+    "## LoadOnDemand: 1\n## Dependencies: WoWForeverJapanese\n## OptionalDeps: Ace3",
+])
+def test_the_word_data_folder_loads_on_demand_after_the_addon_only(tmp_path, fields):
+    assert words_check(tmp_path, fields=fields) != []
+
+
+def test_the_word_data_folder_is_built_for_the_same_client(tmp_path):
+    zip_path = words_zip(tmp_path / "w.zip")
+    with zipfile.ZipFile(zip_path) as zf:
+        entries = {n: zf.read(n) for n in zf.namelist()}
+    toc = "WoWForeverJapanese_Words/WoWForeverJapanese_Words.toc"
+    entries[toc] = entries[toc].replace(b"## Interface: 16001", b"## Interface: 16000")
+    stale = tmp_path / "stale.zip"
+    with zipfile.ZipFile(stale, "w") as zf:
+        for n, body in entries.items():
+            zf.writestr(n, body)
+    problems = package_check.check(stale, "1.2.3", package_check.allowed_files(WORDS_TRACKED))
+    assert any("## Interface is '16000'" in p for p in problems)
+

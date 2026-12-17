@@ -2863,16 +2863,27 @@ local function WFJScanPlatesRead()
 end
 
 -- The load read: what the addon costs. Into `probe.load`: its own Lua memory in KB (the client's per-addon count) and,
--- from its problem log, how long its files took to load and its setup after them, in milliseconds.
+-- from its problem log, how long its files took to load and its setup after them, in milliseconds. The word data
+-- folder (ADR-119) is read too: `words` 1 when it is loaded, `wanted` 1 when one of the word features that need it
+-- is on in the addon's saved settings (unset is on), and its memory in `wordsKb`.
 local function WFJScanLoadRead()
   local db = probeDb()
   local record = {}
   db.load = record
   local update = (C_AddOns and C_AddOns.UpdateAddOnMemoryUsage) or UpdateAddOnMemoryUsage
   local get = (C_AddOns and C_AddOns.GetAddOnMemoryUsage) or GetAddOnMemoryUsage
+  local loaded = (C_AddOns and C_AddOns.IsAddOnLoaded) or IsAddOnLoaded
+  local words = "WoWForeverJapanese_Words"
   if update and get then
     update()
     record.kb = get("WoWForeverJapanese")
+    record.wordsKb = get(words)
+  end
+  if loaded then record.words = loaded(words) and 1 or 0 end
+  local settings = type(WFJ_DB) == "table" and type(WFJ_DB.settings) == "table" and WFJ_DB.settings or {}
+  record.wanted = 0
+  for _, id in ipairs({ "readings.enabled", "chat.cards", "marks.enabled" }) do
+    if settings[id] ~= false then record.wanted = 1 end
   end
   local timed = type(WFJ_Log) == "table" and WFJ_Log.load
   if type(timed) == "table" then record.files, record.setup = timed.files, timed.setup end
@@ -4997,6 +5008,19 @@ local TEST_PARTS = {}
 for name in TEST_PART_NAMES:gmatch("[^, ]+") do TEST_PARTS[name] = true end
 local testRunning = false
 SlashCmdList.WFJTEST = function(how)
+  -- `memory` reads the memory at once and runs nothing else, so a read straight after login is not swollen by the
+  -- windows and tooltips a run opens; it is printed and kept in `probe.load` like the run's own read
+  if strtrim(how or "") == "memory" then
+    WFJScanLoadRead()
+    local load = probeDb().load
+    local function mb(kb) return kb and tostring(math.floor(kb / 1024 * 10 + 0.5) / 10) .. " MB" or "unknown" end
+    load.heapKb = collectgarbage("count")
+    load.at = date("%%Y-%%m-%%d %%H:%%M:%%S")
+    print("WFJ memory: addon " .. mb(load.kb) .. ", word data " .. mb(load.wordsKb) .. " (loaded "
+      .. tostring(load.words) .. "), together " .. mb((load.kb or 0) + (load.wordsKb or 0))
+      .. ", whole client Lua " .. mb(load.heapKb))
+    return
+  end
   -- the isolated test runs with translation off as well: one run with the addon writing nothing is half of it
   if strtrim(how or "") == "isolate" then
     if InCombatLockdown() then return end
@@ -5961,7 +5985,8 @@ def read_plates(text: str) -> dict[str, Any] | None:
 def read_load(text: str) -> dict[str, float] | None:
     """The window test's load read out of a saved-variables file, or None when the run had none: the addon's own
     memory in KB (`kb`) and how long its files took to load and its setup after them, in ms (`files`, `setup`),
-    each left out when the client or the addon gave none."""
+    each left out when the client or the addon gave none; and the word data folder's: `words` 1 when it is loaded,
+    `wanted` 1 when a word feature that needs it is on, its memory in KB (`wordsKb`)."""
     from wfj.io import lua_reader
 
     db = lua_reader.parse_assignments(text).get("WFJScanDB")
@@ -5970,6 +5995,17 @@ def read_load(text: str) -> dict[str, float] | None:
     if record is None:
         return None
     return {k: float(v) for k, v in record.named().items() if isinstance(v, (int, float))}
+
+
+def load_problems(record: dict[str, float] | None) -> list[str]:
+    """The word data folder is loaded when a word feature is on (ADR-119)."""
+    if not record or "words" not in record or "wanted" not in record:
+        return []
+    # loaded with every word feature off is fine: a word window the run opened asks for it
+    if record["wanted"] and not record["words"]:
+        return ["load: a word feature is on but the word data folder (WoWForeverJapanese_Words) did not load; "
+                "see the problem log's worddata lines"]
+    return []
 
 
 def read_bagclick(text: str) -> dict[str, Any] | None:
@@ -7092,6 +7128,21 @@ def _taint_reads(saved: str, part: Any, ui: Path | None, section: str | None = N
     return out
 
 
+def _print_load(saved: str) -> dict[str, float] | None:
+    """Prints what the load read saw: the addon's memory with its word data folder's, its load times."""
+    load = read_load(saved)
+    if load:
+        total = load.get("kb", 0) + load.get("wordsKb", 0)
+        said = [f"{total / 1024:.0f} MB of Lua memory"] if "kb" in load else []
+        said += [f"files loaded in {load['files']:.0f} ms"] if "files" in load else []
+        said += [f"setup {load['setup']:.0f} ms"] if "setup" in load else []
+        if "words" in load:
+            said += [f"word data {'loaded' if load['words'] else 'not loaded'}"
+                     + (f" ({load['wordsKb'] / 1024:.0f} MB of the total)" if load.get("wordsKb") else "")]
+        print("addon load: " + ", ".join(said))
+    return load
+
+
 def _own_reads(saved: str, section: str | None = None, ui: Path | None = None) -> list[str]:
     """Prints what the tooltip read, the no-voice read and the names read saw and gives back their problems; for a
     run of one part (`section`), only that part's: the others' records are an earlier run's."""
@@ -7151,12 +7202,7 @@ def _own_reads(saved: str, section: str | None = None, ui: Path | None = None) -
         print(f"nameplates: range {v.get('nameplateMaxDistance')} (default {d.get('nameplateMaxDistance')}, the "
               f"client holds up to {plates['limit'] or 'unknown'}); English names over NPC heads "
               + ", ".join(f"{k} {v.get(k)}" for k in PLATE_WANT))
-    load = read_load(saved) if part("load") else None
-    if load:
-        said = [f"{load['kb'] / 1024:.0f} MB of Lua memory"] if "kb" in load else []
-        said += [f"files loaded in {load['files']:.0f} ms"] if "files" in load else []
-        said += [f"setup {load['setup']:.0f} ms"] if "setup" in load else []
-        print("addon load: " + ", ".join(said))
+    load = _print_load(saved) if part("load") else None
     out = included_problems(saved) + tooltip_problems(tooltips) if part("tooltips") else []
     out += no_voice_problems(no_voice) if part("novoice") else []
     out += names_problems(names, japanese) if part("names") else []
@@ -7165,6 +7211,7 @@ def _own_reads(saved: str, section: str | None = None, ui: Path | None = None) -
     out += freeze_problems(freeze) if part("freeze") else []
     out += plates_problems(plates) if part("plates") else []
     out += bagclick_problems(bagclick) if part("bagclick") else []
+    out += load_problems(load) if part("load") else []
     return out + _taint_reads(saved, part, ui, section)
 
 

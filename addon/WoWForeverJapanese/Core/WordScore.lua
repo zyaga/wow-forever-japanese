@@ -55,9 +55,9 @@ function Score.game(lang)
     local key = F.at(lang, rank)
     local status = Status.get(lang, key)
     if status ~= "ignored" then
-      local uses = F.uses(lang, key)
+      -- read by rank: the frequency list keeps one number array per kind, no table per word
       for at, kind in ipairs(F.KINDS) do
-        local n, k = uses[at] or 0, score.kinds[kind]
+        local n, k = F.usesAt(lang, rank, at) or 0, score.kinds[kind]
         k.counted, score.counted = k.counted + n, score.counted + n
         if status == "known" then k.known, score.known = k.known + n, score.known + n end
       end

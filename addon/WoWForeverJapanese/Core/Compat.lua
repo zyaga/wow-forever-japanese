@@ -188,11 +188,14 @@ function Compat.openOptions(page)
 end
 
 -- Addon memory in KB, or nil when the API is absent.
+-- With no name: the addon and its word data folder together (ADR-119), the memory the player's choices cost.
 function Compat.memoryKB(addon)
   local update, get = env("UpdateAddOnMemoryUsage"), env("GetAddOnMemoryUsage")
   if type(get) ~= "function" then return nil end
   if type(update) == "function" then update() end
   local ok, kb = pcall(get, addon or ADDON)
-  if ok and type(kb) == "number" then return kb end
-  return nil
+  if not ok or type(kb) ~= "number" then return nil end
+  if addon then return kb end
+  local okWords, words = pcall(get, ADDON .. "_Words")
+  return kb + ((okWords and type(words) == "number") and words or 0)
 end

@@ -12,7 +12,8 @@ local TAIL = {
   "Core/Placeholders.lua", "Core/Translator.lua", "Core/UIStringKeys.lua",
   "Core/UIStrings.lua", "Core/Objectives.lua", "Core/SurfaceState.lua",
   "Core/Collector.lua", "Core/CollectorSend.lua", "Core/CollectorRemind.lua", "Core/Intro.lua",
-  "Core/Words.lua", "Core/AnkiExport.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua", "Core/WordScore.lua",
+  "Core/Words.lua", "Core/AnkiExport.lua", "Core/WordData.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua",
+  "Core/WordScore.lua",
   "Core/WordMarks.lua",
   "Core/WordImport.lua", "Core/ChatWords.lua", "Core/ChatPhrases.lua", "Core/Fsrs.lua", "Core/Study.lua",
   "Core/RecentLines.lua", "Core/Reports.lua", "Core/ReportText.lua", "Core/Diag.lua", -- the fix reports, the log
@@ -560,5 +561,168 @@ describe("addon loads in TOC order and answers /wfj version", function()
       assert.is_nil(src:find("InterfaceOptions_AddCategory", 1, true), rel)
       assert.is_nil(src:find("InterfaceOptionsFrame", 1, true), rel)
     end
+  end)
+end)
+
+-- The word data ships in a second folder the client loads on demand (ADR-119).
+describe("the word data folder", function()
+  local OFF = { ["readings.enabled"] = false, ["chat.cards"] = false, ["marks.enabled"] = false }
+  local function boot(settings)
+    Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
+    Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()
+    -- a copy: a test that changes a setting writes into the saved table, and OFF is shared by the tests after it
+    local copy = {}
+    for k, v in pairs(settings or {}) do copy[k] = v end
+    _G.WFJ_DB = { schema = 1, settings = copy }
+    local ns = Loader.load("WoWForeverJapanese")
+    Stub.fireAll("ADDON_LOADED", "WoWForeverJapanese")
+    return ns
+  end
+
+  it("lists every word data file in its own TOC and none in the addon's", function()
+    local main = Loader.tocFiles(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
+    for _, f in ipairs(main) do
+      local word = f:find("^Data/Reading/") or f:find("^Data/Gloss/") or f:find("^Data/English/")
+        or f:find("^Data/Freq/") or (f:find("^Data/Chat/") and f ~= "Data/Chat/Chat_list.lua")
+      assert.is_falsy(word, f)
+    end
+    local words = Loader.tocFiles(H.WORDS_DIR .. "/" .. H.WORDS_ADDON .. ".toc")
+    assert.are.equal("Words.lua", words[1])
+    assert.is_true(#words > 1000)
+    local toc = H.readFile("addon/WoWForeverJapanese_Words/WoWForeverJapanese_Words.toc")
+    assert.is_truthy(toc:find("\n## LoadOnDemand: 1\n", 1, true))
+    assert.is_truthy(toc:find("\n## Dependencies: WoWForeverJapanese\n", 1, true))
+    local interface = H.readFile("addon/WoWForeverJapanese/WoWForeverJapanese.toc"):match("## Interface: ([^\n]+)")
+    assert.are.equal(interface, toc:match("## Interface: ([^\n]+)"))
+  end)
+
+  it("loads at login with the word features on, as shipped", function()
+    local ns = boot()
+    assert.are.equal(1, Stub.wordLoads)
+    assert.is_true(ns.WordData.loaded())
+    assert.is_true(ns.Data.count("reading") > 0)
+    assert.is_true(ns.Data.count("gloss") > 0)
+    assert.is_true(ns.WordFrequency.count("ja") > 0)
+  end)
+
+  it("logs nothing on a good load and builds no frequency list before the first read", function()
+    Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
+    Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()
+    _G.WFJ_DB = { schema = 1, settings = {} }
+    local ns = Loader.load("WoWForeverJapanese")
+    -- the first read of the list during the login, for a failure to name
+    local readFrom, original = nil, {}
+    for _, name in ipairs({ "count", "rank", "at", "usesAt", "forms", "read" }) do
+      local fn = ns.WordFrequency[name]
+      original[name] = fn
+      ns.WordFrequency[name] = function(...)
+        readFrom = readFrom or debug.traceback("frequency list read (" .. name .. ") from", 2)
+        return fn(...)
+      end
+    end
+    Stub.fireAll("ADDON_LOADED", "WoWForeverJapanese")
+    for _, e in ipairs(WFJ_Log.entries) do assert.are_not.equal("worddata", e.kind, e.msg) end
+    -- the list is built on first use, not at login
+    local function upvalue(fn, wanted)
+      for i = 1, 30 do
+        local name, value = debug.getupvalue(fn, i)
+        if name == nil then return nil end
+        if name == wanted then return value end
+      end
+    end
+    local lists = upvalue(upvalue(original.count, "build"), "lists")
+    assert.is_table(lists)
+    assert.is_nil(next(lists), readFrom)
+    assert.is_true(ns.WordFrequency.count("ja") > 0)
+    assert.is_not_nil(next(lists))
+  end)
+
+  it("stays unloaded with every word feature off, the phrase book still working", function()
+    local ns = boot(OFF)
+    assert.are.equal(0, Stub.wordLoads)
+    assert.are.equal(0, ns.Data.count("reading"))
+    assert.is_true(ns.Data.count("phrase") > 0) -- the hand-written chat list ships with the addon
+    assert.are.equal(0, #(ns.initErrors or {}))
+  end)
+
+  it("loads when a word window opens, and works the frequency list out again", function()
+    local ns = boot(OFF)
+    assert.are.equal(0, ns.WordFrequency.count("ja")) -- read before the data was there
+    ns.State.fire("wordsWanted")
+    assert.are.equal(1, Stub.wordLoads)
+    assert.is_true(ns.WordFrequency.count("ja") > 0)
+  end)
+
+  for _, window in ipairs({ "WordsWindow", "StudyWindow", "KnownWordsWindow", "ChatWordsWindow" }) do
+    it("loads when the " .. window .. " opens with every word feature off", function()
+      local ns = boot(OFF)
+      pcall(ns[window].open) -- the ask comes first; the stub lacks some of the window's frame templates
+      assert.are.equal(1, Stub.wordLoads)
+    end)
+  end
+
+  -- the voice panel's marks then light the recording's parts
+  it("leaves it unloaded for a voiced line with every word feature off", function()
+    local ns = boot(OFF)
+    ns.VoicePanelText.pageSpans({ kind = "quest", id = 1, ja = "テスト" }, nil, "テスト")
+    assert.are.equal(0, Stub.wordLoads)
+    assert.is_false(ns.WordData.loaded())
+  end)
+
+  it("loads a word window's ask put off by a fight once the fight is over", function()
+    local ns = boot(OFF)
+    Stub.combat = true
+    ns.State.fire("wordsWanted")
+    assert.are.equal(0, Stub.wordLoads)
+    Stub.combat = false
+    Stub.fireAll("PLAYER_REGEN_ENABLED")
+    assert.are.equal(1, Stub.wordLoads)
+  end)
+
+  it("loads when a word feature is turned on, after a fight when it is turned on in one", function()
+    local ns = boot(OFF)
+    Stub.combat = true
+    ns.Settings.set("chat.cards", true)
+    assert.are.equal(0, Stub.wordLoads)
+    Stub.combat = false
+    Stub.fireAll("PLAYER_REGEN_ENABLED")
+    assert.are.equal(1, Stub.wordLoads)
+    assert.is_true(ns.WordData.loaded())
+  end)
+
+  it("turns the folder back on and loads it when it was unticked in the addon list", function()
+    Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
+    Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()
+    Stub.wordsDisabled = true
+    _G.WFJ_DB = { schema = 1, settings = {} }
+    local ns = Loader.load("WoWForeverJapanese")
+    Stub.fireAll("ADDON_LOADED", "WoWForeverJapanese")
+    assert.is_false(Stub.wordsDisabled)
+    assert.is_true(ns.WordData.loaded())
+    assert.is_true(ns.Data.count("reading") > 0)
+  end)
+
+  it("shows no word data, raises nothing and logs once with the folder missing", function()
+    Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
+    Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()
+    Stub.wordsMissing = true
+    _G.WFJ_DB = { schema = 1, settings = {} }
+    local ns = Loader.load("WoWForeverJapanese")
+    Stub.fireAll("ADDON_LOADED", "WoWForeverJapanese")
+    assert.is_false(ns.WordData.loaded())
+    assert.are.equal(0, ns.Data.count("reading"))
+    assert.are.equal(0, #(ns.initErrors or {}))
+    local logged = 0
+    for _, e in ipairs(WFJ_Log.entries) do if e.kind == "worddata" then logged = logged + 1 end end
+    assert.are.equal(1, logged)
+  end)
+
+  it("keeps the last Anki export when the word data never loaded", function()
+    local ns = boot(OFF)
+    _G.WFJ_Anki = { kept = true }
+    Stub.fireAll("PLAYER_LOGOUT")
+    assert.are.equal(0, Stub.wordLoads, Stub.wordLoadTrace)
+    assert.is_false(ns.WordData.loaded())
+    assert.is_true(_G.WFJ_Anki.kept)
   end)
 end)
