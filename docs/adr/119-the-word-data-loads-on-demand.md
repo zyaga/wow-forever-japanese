@@ -42,15 +42,15 @@ The word data is read only by the word cards (both directions), the chat word ca
 8. **The window test reads it.** The load read records whether the word data folder is loaded, whether a word feature that needs it is on, and its memory. A run where the two disagree fails.
 
 ## Consequences
-- A player with word cards, chat word cards and word marks all off carries about 118 MB less Lua memory, and each garbage collection has about 30% less to walk. A default player sees no change in what loads or when.
-- The frequency list no longer holds a table per word, so it costs every player far less than the 30 MB measured before. The figure after the change is measured in game later.
+- A player with word cards, chat word cards and word marks all off never loads the word data folder, which held 64 MB in game after the change (118 MB before it), so each garbage collection has that much less to walk. A default player sees no change in what loads or when.
+- The frequency list no longer holds a table per word, so it costs every player far less than the 30 MB measured before.
 - A client addon cannot be unloaded. Turning the features off frees the memory only at the next `/reload`. The settings say so, in English and Japanese, under Word cards on the main page (`cards.memory`).
 - With every word feature off, opening a word window in combat shows the window without word data until the fight ends.
 - The release zip has two folders. A player who installs by hand and copies only the main folder gets no word data and one `worddata` line in the problem log; the rest of the addon works.
 - The logout export for the Anki add-on is skipped when the word data never loaded in that session, so the last export is kept rather than written without furigana. Nothing in such a session can have changed the word list.
 - `Compat.memoryKB()` with no name counts both folders, so `/wfj debug` and the settings header show what the player's choices cost.
 - Rollback is a revert and a new release. A word data folder left behind is never loaded by an older addon, since it is load-on-demand and nothing asks for it.
-- The memory after the change is measured in game later and is not recorded here.
+- Measured after the change by the window test on build 1.60.1.71427: the word data folder held 64.4 MB and the main folder 150.8 MB, 215 MB together. The test reads this partway through its run, after it has opened every window and read thousands of tooltips, so it is not a login figure and is not compared with the 200.3 MB above.
 
 ## Alternatives considered
 - **Leaner rows or compression.** [ADR-008](008-generated-data-layout.md) keeps these as separate levers. They shrink every player's cost a little but still load everything for a player who uses none of it. Not chosen here; still available.
