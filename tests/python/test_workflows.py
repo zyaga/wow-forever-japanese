@@ -6,6 +6,7 @@ every third-party action is pinned to a commit, and no event data is spliced int
 """
 
 import re
+import subprocess
 from pathlib import Path
 
 import pytest
@@ -286,8 +287,9 @@ def test_release_refuses_before_anything_else(release):
 def test_release_pushes_only_after_the_zip_is_checked(release):
     job = _block(release, "release", 2)
     order = [_step_named(job, n)[0] for n in (
-        "Changelog, commit and tag", "Build", "Check the zip", "Push the changelog commit and tag",
-        "Publish to CurseForge and GitHub", "Summary")]
+        "Changelog, commit and tag", "Build", "Check the zip", "Put the word data folder back for the second pass",
+        "Zip again as the publish step does", "Check the second zip", "Push the changelog commit and tag",
+        "Put the word data folder back for the publish pass", "Publish to CurseForge and GitHub", "Summary")]
     assert order == sorted(order)
     _, build = _step_named(job, "Build")
     _, publish = _step_named(job, "Publish to CurseForge and GitHub")
@@ -301,6 +303,51 @@ def test_release_pushes_only_after_the_zip_is_checked(release):
     steps = _steps(job)
     for step in steps[: steps.index(push)]:
         assert "git push" not in step and "secrets." not in step
+
+
+def test_the_zip_that_goes_up_is_made_the_way_the_checked_one_was(release):
+    """The packager zips a moved folder only in the pass that moves it, so each pass after the first starts with the
+    word data folder back at its source, and the publish pass is rehearsed and checked before the push."""
+    job = _block(release, "release", 2)
+    steps = _steps(job)
+    restage = "run: .github/scripts/restage-package.sh .release\n"
+    passes = (("Put the word data folder back for the second pass", "Zip again as the publish step does"),
+              ("Put the word data folder back for the publish pass", "Publish to CurseForge and GitHub"))
+    for put_back, packager in passes:
+        i, step = _step_named(job, put_back)
+        assert restage in step
+        assert f"name: {packager}\n" in steps[i + 1]  # nothing between the folder going back and the pass
+    _, second = _step_named(job, "Zip again as the publish step does")
+    _, publish = _step_named(job, "Publish to CurseForge and GitHub")
+    assert "args: -c -o -d # no fresh copy, no upload\n" in second and "args: -c -o\n" in publish
+    assert "wfj package-check" in _step_named(job, "Check the second zip")[1]
+    # a published zip that fails the check fails the run
+    _, summary = _step_named(job, "Summary")
+    assert "|| published=bad" in summary and "exit 1" in summary
+
+
+def test_restage_puts_the_word_data_folder_back_at_its_source(root, tmp_path):
+    script = root / ".github" / "scripts" / "restage-package.sh"
+    release = tmp_path / ".release"
+    (release / "WoWForeverJapanese").mkdir(parents=True)
+    words = release / "WoWForeverJapanese_Words"
+    (words / "Data").mkdir(parents=True)
+    (words / "Data" / "a.lua").write_text("x", encoding="utf-8")
+    assert subprocess.run(["bash", str(script), str(release)], capture_output=True).returncode == 0
+    assert not words.exists()
+    back = release / "WoWForeverJapanese" / "addon" / "WoWForeverJapanese_Words"
+    assert (back / "Data" / "a.lua").read_text(encoding="utf-8") == "x"
+    # nothing to put back: refused, so a pass never zips the main folder alone unnoticed
+    again = subprocess.run(["bash", str(script), str(release)], capture_output=True, text=True)
+    assert again.returncode == 1 and "is missing" in again.stderr
+
+
+def test_the_local_rehearsal_makes_the_second_zip_too(root):
+    makefile = (root / "Makefile").read_text(encoding="utf-8")
+    recipe = re.search(r"(?m)^package:.*\n((?:\t.*\n)+)", makefile).group(1)
+    i = recipe.index("restage-package.sh .release")
+    assert "-c -o -d" in recipe[i:] and recipe.count("wfj package-check") == 2
+    assert recipe.rindex("wfj package-check") > recipe.index("-c -o -d")
 
 
 def test_a_resumed_release_skips_the_commit_tag_and_push(release):

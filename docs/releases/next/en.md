@@ -1,0 +1,4 @@
+- **Word cards are back.** The 0.18.0 download left out the word data folder, so word cards, word status marks, chat word cards, the known words score and saving words all stopped working. This release ships both folders again.
+- **Restart the game after installing.** Install with the game closed, or fully restart it afterwards. A `/reload` does not pick up the new folder.
+- **Installing by hand?** Copy both folders into `AddOns`: `WoWForeverJapanese` and `WoWForeverJapanese_Words`.
+- **Still nothing on hover?** Type `/wfj intro`, choose **Study Japanese** (or **Study English**) and confirm. **Just play** turns the word features off.
