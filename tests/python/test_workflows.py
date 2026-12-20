@@ -412,10 +412,13 @@ def test_a_resume_refuses_an_already_published_version(release):
     assert 'gh release view "v$VERSION"' in guard and "exit 1" in guard
 
 
-def test_the_post_publish_check_never_fails_a_published_release(release):
+def test_a_published_zip_that_fails_the_check_fails_the_run_after_the_summary(release):
+    """A bad file that is live must not read as a good release. The summary is written first, and a re-run
+    uploads nothing twice: the plan job refuses a version whose GitHub release holds the zip."""
     _, summary = _step_named(_block(release, "release", 2), "Summary")
     assert "shopt -s nullglob" in summary
-    assert '|| echo "::warning::' in summary
+    assert "|| published=bad" in summary and '|| echo "::warning::' not in summary
+    assert summary.index('>> "$GITHUB_STEP_SUMMARY"') < summary.index("exit 1")
 
 
 def test_dependabot_watches_every_composite_action(root):
