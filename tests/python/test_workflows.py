@@ -333,12 +333,13 @@ def test_restage_puts_the_word_data_folder_back_at_its_source(root, tmp_path):
     words = release / "WoWForeverJapanese_Words"
     (words / "Data").mkdir(parents=True)
     (words / "Data" / "a.lua").write_text("x", encoding="utf-8")
-    assert subprocess.run(["bash", str(script), str(release)], capture_output=True).returncode == 0
+    command = ["bash", str(script), str(release)]
+    assert subprocess.run(command, check=False, capture_output=True).returncode == 0
     assert not words.exists()
     back = release / "WoWForeverJapanese" / "addon" / "WoWForeverJapanese_Words"
     assert (back / "Data" / "a.lua").read_text(encoding="utf-8") == "x"
     # nothing to put back: refused, so a pass never zips the main folder alone unnoticed
-    again = subprocess.run(["bash", str(script), str(release)], capture_output=True, text=True)
+    again = subprocess.run(command, check=False, capture_output=True, text=True)
     assert again.returncode == 1 and "is missing" in again.stderr
 
 
