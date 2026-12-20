@@ -136,6 +136,22 @@ jobs:
           zips=(.release/*.zip)
           if [ "${#zips[@]}" -ne 1 ]; then echo "::error::expected one zip in .release/, found ${#zips[@]}"; exit 1; fi
           wfj package-check "${zips[0]}" --version "$VERSION"
+      # The publish step zips the package folder again, and the packager adds the word data folder to a zip only
+      # in the pass that moves it. So that pass is run here first, without the upload, and its zip is checked: the
+      # file that goes up is made the same way as the one checked before anything is pushed.
+      - name: Put the word data folder back for the second pass
+        run: .github/scripts/restage-package.sh .release
+      - name: Zip again as the publish step does
+        uses: BigWigsMods/packager@01e8631a69c69d7654c788d152630d5fed9e3812 # v2.7.0
+        with:
+          args: -c -o -d # no fresh copy, no upload
+          pandoc: false
+      - name: Check the second zip
+        run: |
+          shopt -s nullglob
+          zips=(.release/*.zip)
+          if [ "${#zips[@]}" -ne 1 ]; then echo "::error::expected one zip in .release/, found ${#zips[@]}"; exit 1; fi
+          wfj package-check "${zips[0]}" --version "$VERSION"
 
       - name: Push the changelog commit and tag
         if: env.RESUME != 'true'
@@ -147,7 +163,10 @@ jobs:
         env:
           PUSH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      # -c -o: no fresh copy; zip the package folder that was just checked, then upload it.
+      - name: Put the word data folder back for the publish pass
+        run: .github/scripts/restage-package.sh .release
+      # -c -o: no fresh copy; zip the package folder that was just checked, the way the second zip was made, then
+      # upload it.
       - name: Publish to CurseForge and GitHub
         uses: BigWigsMods/packager@01e8631a69c69d7654c788d152630d5fed9e3812 # v2.7.0
         with:
@@ -182,9 +201,10 @@ jobs:
           shopt -s nullglob
           zips=(.release/*.zip)
           ARCHIVE="${zips[0]:-}"
-          # Already published: a failure here is reported, never a reason to re-run (that would upload twice).
-          wfj package-check "$ARCHIVE" --version "$VERSION" \
-            || echo "::warning::the published zip failed package-check; the file is live, see docs/operations/release.md"
+          # Already published: a failure here fails the run once the summary is written, so a bad file that is
+          # live is never read as a good release. A re-run uploads nothing twice (the plan job refuses it).
+          published=ok
+          wfj package-check "$ARCHIVE" --version "$VERSION" || published=bad
           {
             echo "## Released $VERSION"
             echo
@@ -194,6 +214,10 @@ jobs:
             echo
             cat .release-notes.md
           } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$published" != ok ]; then
+            echo "::error::the published zip failed package-check and the file is live: release a fixed version (docs/operations/release.md)"
+            exit 1
+          fi
         env:
           SERVER: ${{ github.server_url }}
           REPO: ${{ github.repository }}

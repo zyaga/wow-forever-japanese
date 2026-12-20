@@ -705,7 +705,7 @@ $(PACKAGER):
 
 GIT_ID := -c user.name=package -c user.email=package@localhost
 
-package: $(PACKAGER) ## rehearse the next release locally: build + check its zip from the committed tree (nothing is pushed or uploaded)
+package: $(PACKAGER) ## rehearse the next release locally: build + check its zip, then the publish step's second zip, from the committed tree (nothing is pushed or uploaded)
 	@$(PACKAGER_BASH) -c '[ "$${BASH_VERSINFO[0]}" -ge 4 ]' || { echo "package: the packager needs bash 4+ (macOS: brew install bash)"; exit 1; }
 	rm -rf build/package-src build/WoWForeverJapanese-*.zip
 	git clone --quiet --no-local . build/package-src
@@ -715,6 +715,9 @@ package: $(PACKAGER) ## rehearse the next release locally: build + check its zip
 	  && git $(GIT_ID) commit --quiet -m "Release $$version" -- CHANGELOG.md \
 	  && git $(GIT_ID) tag -a "v$$version" -m "Release $$version" \
 	  && { $(PACKAGER_BASH) $(abspath $(PACKAGER)) -d > ../package.log 2>&1 || { echo "package: the packager failed, see build/package.log"; exit 1; }; } \
+	  && $(PY) -m wfj package-check .release/*.zip --version "$$version" \
+	  && bash .github/scripts/restage-package.sh .release \
+	  && { $(PACKAGER_BASH) $(abspath $(PACKAGER)) -c -o -d > ../package-second.log 2>&1 || { echo "package: the packager's second pass failed, see build/package-second.log"; exit 1; }; } \
 	  && $(PY) -m wfj package-check .release/*.zip --version "$$version" \
 	  && cp .release/*.zip .. && echo "package: build/$$(basename .release/*.zip) (packager log: build/package.log)"
 

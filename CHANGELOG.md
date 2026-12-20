@@ -9,6 +9,9 @@ an old setting stops working). A release moves those lines under its version num
 
 ## Unreleased
 
+### Fixed
+- Word cards, word status marks, chat word cards, the known words score and saving words work again. The 0.18.0 download left out the word data folder, `WoWForeverJapanese_Words`, so none of them had anything to show. This release ships both folders. Install it with the game closed, or restart the game after installing: a `/reload` does not pick up a new folder.
+
 ## 0.18.0 - 2026-12-17
 
 ### Added
