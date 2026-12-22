@@ -433,7 +433,7 @@ import-collector: ## add one collector dump to data/english/ (replaces stand-in 
 	@$(MAKE) -s names
 
 # A machine draft (ADR-014): DRAFT=<file.jsonl> TYPE=<type> NAME=<draft name> MODEL=<model id> [CRITIC=<id>] DATE=<YYYY-MM-DD>
-# [REVERIFY=1] (ui, quest, objective, item, spell): every named line records the current English, so a stale line is judged fresh.
+# [REVERIFY=1] (ui, quest, objective, area, item, spell): every named line records the current English, so a stale line is judged fresh.
 import-draft: ## merge machine-drafted text into data/ as `machine` variants (never edits hand-written text), then check, tooltip words, names and the voice files owed (no audio)
 	@test -n "$(DRAFT)" -a -n "$(TYPE)" -a -n "$(NAME)" -a -n "$(MODEL)" -a -n "$(DATE)" || { echo "usage: make import-draft DRAFT=<file> TYPE=<type> NAME=<name> MODEL=<id> [CRITIC=<id>] DATE=<YYYY-MM-DD> [REVERIFY=1]"; exit 2; }
 	cd pipeline && $(PY) -m wfj import draft $(TYPE) $(abspath $(DRAFT)) --model $(MODEL) $(if $(CRITIC),--critic $(CRITIC)) --date $(DATE) --name $(NAME) $(if $(REVERIFY),--reverify)
