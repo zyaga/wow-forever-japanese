@@ -511,9 +511,11 @@ function VoicePlayer.resume()
   return startHead()
 end
 
+-- Pause while a line plays, resume while it waits, and the last line again once nothing is queued.
 function VoicePlayer.togglePause()
   if not queueOn() then return false end
-  if Q.paused or (Q.current() and not playing) then return VoicePlayer.resume() end
+  if not Q.current() then return VoicePlayer.replay() end
+  if Q.paused or not playing then return VoicePlayer.resume() end
   return VoicePlayer.pause()
 end
 
@@ -796,7 +798,8 @@ function VoicePlayer.init(savedDb)
       if english then VoicePlayer.stop() end
       return
     end
-    -- back to Japanese: a line that came up while English showed starts now
+    -- back to Japanese: a queued line whose turn came while English showed starts now (a line first written while
+    -- English showed was never queued: the player read it in English)
     if not english and Q.current() and not playing and not Q.paused and voiceAllowed() then return startHead() end
     notify()
   end)

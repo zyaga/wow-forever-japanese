@@ -96,12 +96,13 @@ IntroWindow.PAGES = {
 -- Each point's English and Japanese for the choice shown, with the keys named as they are set now; nothing for a
 -- point that does not apply (it is then left out of its page).
 local POINTS = {
-  lead = function(shown) return Text.get(shown == "en" and "intro.lead.en" or "intro.lead") end,
-  hold = function(shown)
-    return Text.get(shown == "en" and "intro.hold.en" or "intro.hold", KEY:format(WFJ.Options.keyName()))
+  lead = function() return Text.get(Text.directed("intro.lead")) end,
+  hold = function()
+    if IntroWindow.keyRefused then return Text.get("warn.combat") end
+    return Text.get(Text.directed("intro.hold"), KEY:format(WFJ.Options.keyName()))
   end,
   minimap = function() return Text.get("intro.minimap") end,
-  readings = function(shown) return Text.get(shown == "en" and "intro.readings.en" or "intro.readings") end,
+  readings = function() return Text.get(Text.directed("intro.readings")) end,
   words = function()
     local click = WFJ.Settings.get("words.saveClick")
     if click == "off" then return nil end
@@ -307,7 +308,10 @@ local function build()
   f.capture = WFJ.KeyCapture.new(start, { mode = "reveal", width = CHANGE, onKey = function(v)
     WFJ.Options.setModifier(v)
     IntroWindow.refill()
-  end, onRefused = function() IntroWindow.refill() end })
+  end, onRefused = function()
+    IntroWindow.keyRefused = true -- the hold point says why until the fight ends
+    IntroWindow.refill()
+  end })
   -- the voice download, on the last page while no voice pack has loaded
   f.voice = line(more)
   f.box = W.copyBox(more, LEFT, 0, TEXT_WIDTH - 12, WFJ.Options.VOICE_URL)
@@ -486,6 +490,18 @@ local function relayoutWhenFonts(f)
   end)
 end
 
+-- PLAYER_REGEN_DISABLED / ENABLED (Main): combat stops the Change button's listening; once it ends the hold point
+-- takes its own words back.
+function IntroWindow.setCombat(flag)
+  local f = IntroWindow.frame
+  if flag then
+    if f and f.capture:stop() then IntroWindow.keyRefused = true; IntroWindow.refill() end
+  elseif IntroWindow.keyRefused then
+    IntroWindow.keyRefused = nil
+    IntroWindow.refill()
+  end
+end
+
 -- Writes the lines for the choice shown and the reveal key as it is set now, marks the picked card, and lays the
 -- page on screen out.
 function IntroWindow.refill()
@@ -494,8 +510,7 @@ function IntroWindow.refill()
   local shown = shownPurpose()
   for _, def in ipairs(IntroWindow.PAGES) do
     local t = f.tour[def.id]
-    local title = (def.id == "start" and shown == "en") and "intro.tour.start.en" or ("intro.tour." .. def.id)
-    local titleEn, titleJa = Text.get(title)
+    local titleEn, titleJa = Text.get(Text.directed("intro.tour." .. def.id))
     W.put(t.head.ja, titleJa, 17)
     W.put(t.head.en, titleEn, 12)
     for i, key in ipairs(def.points) do

@@ -320,6 +320,19 @@ describe("/wfj covers every setting", function()
     assert.is_truthy(table.concat(Stub.prints, "\n"):find("modifier: Q (bound · override applied)", 1, true))
   end)
 
+  it("in English first the key messages say the key shows Japanese", function()
+    S.set("direction", "en")
+    wfj("modifier q")
+    Stub.prints = {}
+    wfj("")
+    assert.is_truthy(Stub.prints[1]:find("hold Q for Japanese", 1, true))
+    wfj("togglekey q")
+    assert.is_truthy(Stub.prints[#Stub.prints]:find("the key you hold for Japanese", 1, true))
+    Stub.bindings.W = "MOVEFORWARD"
+    wfj("modifier w")
+    assert.is_truthy(Stub.prints[#Stub.prints]:find("it shows Japanese instead", 1, true))
+  end)
+
   it("/wfj modifier on a key with an action says it is taken over; a polled key in combat applies now", function()
     Stub.bindings.W = "MOVEFORWARD"
     wfj("modifier w")

@@ -146,7 +146,8 @@ local function atlasExists(name)
   return type(T) == "table" and type(T.GetAtlasExists) == "function" and T.GetAtlasExists(name) == true
 end
 
--- The speaker shows the sound setting: lit while a Good plays the tick, muted while it does not.
+-- The speaker shows the sound setting: lit while the card's sounds play (Show answer, Good, Again), muted while
+-- they do not.
 local function setSpeaker(f)
   local b = f.mute
   local on = S().get("study.sound") == true

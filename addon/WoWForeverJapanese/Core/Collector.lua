@@ -92,7 +92,7 @@ end
 
 WFJ.Settings.define{ id = "collector.enabled", kind = "boolean", default = true,
   label = "Record English for future translations", ja = "今後の翻訳のために英語テキストを記録する" }
--- the once-a-day chat line that unsent English is waiting (Core/CollectorRemind)
+-- the once-a-day window that says unsent English is waiting (Core/CollectorRemind)
 WFJ.Settings.define{ id = "collector.remind", kind = "boolean", default = true,
   label = "Remind me when collected English is waiting to be sent",
   ja = "集めた英語が送信待ちのときに知らせる" }

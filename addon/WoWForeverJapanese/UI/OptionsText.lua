@@ -12,10 +12,9 @@ Text.T = {
   ["page.about"] = { en = "About & Help", ja = "情報とヘルプ" },
   ["page.words"] = { en = "Words", ja = "単語帳" },
   ["page.voice"] = { en = "Voice", ja = "音声" },
-  ["page.voicePanel"] = { en = "Voice panel", ja = "音声パネル" },
   ["tagline"] = {
-    en = "Japanese quest, NPC and tooltip text. Hold a key for the game's English.",
-    ja = "クエスト・NPC・ツールチップを日本語で。キーを押している間は英語で表示します。",
+    en = "Japanese quest, NPC and tooltip text. Hold a key to switch between Japanese and English.",
+    ja = "クエスト・NPC・ツールチップを日本語で。キーを押している間、日本語と英語が切り替わります。",
   },
 
   -- the word list (Core/Words): chat lines, the word card's hint
@@ -29,11 +28,12 @@ Text.T = {
   ["words.title"] = { en = "Word list", ja = "単語帳" },
   ["words.summary"] = { en = "%s words saved. Paste the text into a text file, a spreadsheet or Anki.",
     ja = "%s語を保存しています。テキストファイル、表計算ソフト、Ankiに貼り付けられます。" },
-  -- %s in the word list lines: the save click as set now (Text.saveClick)
+  -- %s in the word list lines: the save click as set now (Text.withSaveClick)
   ["words.empty"] = { en = "No words yet. Point at a Japanese word and save it with %s.",
     ja = "まだ単語がありません。日本語の単語にカーソルを合わせ、%sで保存します。" },
-  ["words.clickOff"] = { en = "the save click (turn it on in the Words settings)",
-    ja = "保存の操作（単語帳の設定でオンにします）" },
+  -- a line that names the save click has a second wording for when it is off
+  ["words.empty.off"] = { en = "No words yet. To save words, turn on the save click in the Words settings.",
+    ja = "まだ単語がありません。単語を保存するには、単語帳の設定で保存の操作をオンにします。" },
   ["words.copyHint"] = {
     en = "The text is selected: press Cmd+C (Mac) or Ctrl+C (Windows).\n"
       .. "In Anki, make Key the first field of the note type.",
@@ -212,7 +212,7 @@ Text.T = {
   ["study.title"] = { en = "Study", ja = "学習" },
   ["study.tab"] = { en = "%s due", ja = "%s語" },
   ["study.collapse"] = { en = "Collapse", ja = "たたむ" },
-  ["study.sound"] = { en = "Sound on Good: on / off", ja = "正解の音：オン／オフ" },
+  ["study.sound"] = { en = "Card sounds: on / off", ja = "カードの音：オン／オフ" },
   ["study.footer"] = { en = "%s due, %s new", ja = "復習%s・新規%s" },
   ["study.show"] = { en = "Show answer", ja = "答えを見る" },
   ["study.voice"] = { en = "Play the sentence: play / stop", ja = "文を読み上げる：再生／停止" },
@@ -261,6 +261,10 @@ Text.T = {
     en = "%s is used for \"%s\". While this addon is loaded, %s shows English instead.",
     ja = "%s は「%s」に割り当てられています。このアドオンが有効な間は、%s で英語が表示されます。",
   },
+  ["warn.takeover.en"] = {
+    en = "%s is used for \"%s\". While this addon is loaded, %s shows Japanese instead.",
+    ja = "%s は「%s」に割り当てられています。このアドオンが有効な間は、%s で日本語が表示されます。",
+  },
   ["warn.toggleConflict"] = {
     en = "%s is already the key for turning translation on / off.",
     ja = "%s はすでに翻訳のオン・オフ切り替えに使われています。",
@@ -268,6 +272,10 @@ Text.T = {
   ["warn.revealConflict"] = {
     en = "%s is already the key for showing English.",
     ja = "%s はすでに英語表示のキーに使われています。",
+  },
+  ["warn.revealConflict.en"] = {
+    en = "%s is already the key for showing Japanese.",
+    ja = "%s はすでに日本語表示のキーに使われています。",
   },
   ["warn.bindReplace"] = { en = "%s is used for \"%s\". Replace it?", ja = "%s は「%s」に割り当てられています。置き換えますか？" },
   ["warn.combat"] = { en = "Keys can't be changed in combat.", ja = "戦闘中はキーを変更できません。" },
@@ -401,9 +409,17 @@ Text.T = {
     en = "Hold %s to see the game's own English; let go to return to Japanese.",
     ja = "%sを押している間はゲーム本来の英語を表示し、離すと日本語に戻ります。",
   },
+  ["about.hold.en"] = {
+    en = "Hold %s to see the Japanese; let go to return to the game's own English.",
+    ja = "%sを押している間は日本語を表示し、離すとゲーム本来の英語に戻ります。",
+  },
   ["about.readings"] = {
     en = "Point at a word in a quest or NPC window to see its card. Save it with %s.",
     ja = "クエストやNPCの画面で単語にカーソルを合わせるとカードが出ます。%sで保存できます。",
+  },
+  ["about.readings.off"] = {
+    en = "Point at a word in a quest or NPC window to see its card. To save words, turn on the save click under Words.",
+    ja = "クエストやNPCの画面で単語にカーソルを合わせるとカードが出ます。保存するには単語帳の設定で保存の操作をオンにします。",
   },
   -- the About page's voice line (UI/Options aboutVoice); %s: the packs that loaded, in the line's language
   ["about.voice.none"] = {
@@ -609,15 +625,16 @@ Text.T = {
 }
 
 -- Slash reference on the About page (English: it is the literal grammar, like the chat output).
--- Every top-level verb of UI/Slash and every debug sub-verb (options_spec checks the list).
+-- Every top-level verb of UI/Slash and every debug sub-verb (optionstext_spec checks the list against it).
 Text.SLASH = {
   "/wfj  (status)  ·  /wfj on | off | toggle  ·  /wfj version",
   "/wfj modifier <key>  (alt, lalt, button4, q …)",
   "/wfj togglekey [<key> | none]  (f5, ctrl-j …)",
   "/wfj area quests off  ·  /wfj marker missing on",
   "/wfj readings [on | off]  ·  /wfj glosses [on | off]",
-  "/wfj config [collector | about]  ·  /wfj fix  (report a line)",
+  "/wfj config [words | voice | collector | about]  ·  /wfj fix  (report a line)",
   "/wfj bug  (report a bug or an idea)  ·  /wfj words  (the saved word list)",
+  "/wfj known  (the words you know)  ·  /wfj panel reset  (the voice panel back in place)",
   "/wfj study [reset]  (study your saved words; reset puts the card back)",
   "/wfj phrases  (the phrase book)  ·  /wfj chatwords  (your own chat words)",
   "/wfj collector [on | off | status | path | clear | send [all]]",
@@ -626,6 +643,7 @@ Text.SLASH = {
 -- The diagnostic verbs: part of the grammar, left off the About page.
 Text.SLASH_DEBUG = {
   "/wfj log [<n>]  (the problem log)",
+  "/wfj perf [<n> | reset | off | on]  (the addon's slowest passes)",
   "/wfj debug [hash | quest <id> | item <id> | spell <id>]",
   "/wfj debug [gossip | book | objective | fonts | ui [scan]]",
   "/wfj debug tooltip [on | off]  (record spell / item tooltip passes)",
@@ -634,19 +652,18 @@ Text.SLASH_DEBUG = {
 -- the translation-report issue form the fix window's report is pasted into
 Text.FIX_URL = "https://github.com/zyaga/wow-forever-japanese/issues/new?template=translation-report.yml"
 
--- The save click as set now, for the lines that name it → en, ja ("Ctrl+click" in both; a sentence when it is off).
-function Text.saveClick()
+-- A line naming the save click as set now ("Ctrl+click"), in both languages; its ".off" wording when it is off.
+function Text.withSaveClick(key)
   local c = WFJ.Settings and WFJ.Settings.get("words.saveClick") or "ctrl"
-  if c == "off" then return Text.T["words.clickOff"].en, Text.T["words.clickOff"].ja end
+  if c == "off" then return Text.get(key .. ".off") end
   local d = WFJ.Settings and WFJ.Settings.definition("words.saveClick")
-  local label = d and d.choiceText and d.choiceText[c] or "Ctrl+click"
-  return label, label
+  return Text.get(key, d and d.choiceText and d.choiceText[c] or "Ctrl+click")
 end
 
--- A line naming the save click, in both languages.
-function Text.withSaveClick(key)
-  local en, ja = Text.saveClick()
-  return Text.T[key].en:format(en), Text.T[key].ja:format(ja)
+-- The key of a line that says what the held key shows: its ".en" wording while English shows first.
+function Text.directed(key)
+  local other = key .. ".en"
+  return WFJ.State.direction == "en" and Text.T[other] and other or key
 end
 
 -- → en, ja; a missing key raises (a typo must fail the spec, not ship a blank).

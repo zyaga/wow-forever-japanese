@@ -1,6 +1,6 @@
 -- UI/SpellBookNames.lua: the spellbook's page in Japanese without writing into the game's text (surface
 -- "spellbook.names", ADR-058, ADR-106): each spell's name while names are on, and the words around it (the line
--- under a name, the level line, the section headers, the page number). An experiment a combat run must confirm.
+-- under a name, the level line, the section headers, the page number). It holds in combat too (ADR-058).
 -- The game measures each spell item's three lines when it refills a page (TrimTextSpace: GetText, GetStringHeight,
 -- GetLineHeight [verified: blizzard_playerspells/spellbook/blizzard_spellbookitem.lua:163-171, 173-181]), and text or
 -- a font this addon wrote there came back tainted and reached the action bars (ADR-058). So here:

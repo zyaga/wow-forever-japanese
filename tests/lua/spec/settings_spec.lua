@@ -105,6 +105,29 @@ describe("Settings registry", function()
     assert.are.equal("shift", db.settings.modifier)
   end)
 
+  it("a choice written with capitals can be set and is kept by a load, in any capitals", function()
+    local db = S.load(nil, 1, {})
+    assert.is_true(S.set("marks.highlight", "commonNew"))
+    assert.are.equal("commonNew", S.get("marks.highlight"))
+    assert.is_true(S.set("marks.highlight", "off"))
+    assert.is_true(S.set("marks.highlight", "COMMONNEW")) -- typed after /wfj
+    assert.are.equal("commonNew", db.settings["marks.highlight"])
+    S.load({ schema = 1, settings = { ["marks.highlight"] = "commonNew" } }, 1, {})
+    assert.are.equal("commonNew", S.get("marks.highlight"))
+  end)
+
+  it("every choice of every setting can be set", function()
+    S.load(nil, 1, {})
+    for _, d in ipairs(S.list()) do
+      if d.kind == "choice" and not d.check then
+        for _, c in ipairs(d.choices) do
+          assert.is_true(S.set(d.id, c), d.id .. " " .. c)
+          assert.are.equal(c, S.get(d.id), d.id)
+        end
+      end
+    end
+  end)
+
   it("raises on a duplicate define", function()
     assert.has_error(function() S.define{ id = "enabled", kind = "boolean", default = true } end)
     assert.has_error(function() S.define{ id = "weird", kind = "number", default = 1 } end)

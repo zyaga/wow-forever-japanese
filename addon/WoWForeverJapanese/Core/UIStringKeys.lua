@@ -551,8 +551,8 @@ UIStrings.ARGS = {
   CAA_SAY_PLAYER_RESOURCE_VOICE_TOOLTIP = { [1] = "entry" }, CAA_SAY_PLAYER_RESOURCE_VOLUME_TOOLTIP = { [1] = "entry" },
   -- the dialog templates (UI/Popups fills them from the dialog's own arguments, Index:formatArgs; a %s is a
   -- name, an amount or a sentence the client passes, copied as written) and the special dialogs' templates
-  ABANDON_QUEST_CONFIRM = { [1] = "verbatim" },
-  ABANDON_QUEST_CONFIRM_WITH_ITEMS = { [1] = "verbatim", [2] = "verbatim" },
+  ABANDON_QUEST_CONFIRM = { [1] = "questTitle" },
+  ABANDON_QUEST_CONFIRM_WITH_ITEMS = { [1] = "questTitle", [2] = "verbatim" },
   ADDON_ACTION_FORBIDDEN = { [1] = "verbatim" }, ADDON_PERFORMANCE_SPECIFIC_ERROR_TEXT = { [1] = "verbatim" },
   ANIMA_DIVERSION_CONFIRM_CHANNEL = { [1] = "verbatim", [2] = "verbatim" },
   ANIMA_DIVERSION_CONFIRM_REINFORCE = { [1] = "verbatim" }, AREA_SPIRIT_HEAL = { [2] = "verbatim" },

@@ -105,11 +105,41 @@ describe("UI/NamePlateSetting", function()
   end)
 
   it("a write a reload cut off is made at the next login", function()
-    boot("0", { schema = 1, settings = { ["names.japanese"] = true }, namePlatesWas = "0", intro = true,
-      asked = true, askedNames = true })
-    login() -- Japanese names were chosen in a fight and the interface was reloaded before it ended
+    boot("0", { schema = 1, settings = {}, intro = true, asked = true, askedNames = true })
+    login()
+    Stub.combat = true
+    S.set("names.japanese", true)
+    local saved = _G.WFJ_DB
+    _G.print = realPrint
+    Stub.combat = false
+    boot("0", saved) -- the interface is reloaded before the fight's end was seen
+    login()
     assert.are.same({ CVAR .. "=1" }, writes)
     assert.are.equal(0, lines())
+    assert.is_nil(_G.WFJ_DB.namePlatesPending)
+    -- and the other way: English names chosen in a fight, then a reload
+    Stub.combat = true
+    S.set("names.japanese", false)
+    saved = _G.WFJ_DB
+    _G.print = realPrint
+    Stub.combat = false
+    boot("1", saved)
+    login()
+    assert.are.same({ CVAR .. "=0" }, writes)
+    assert.is_nil(_G.WFJ_DB.namePlatesPending)
+  end)
+
+  it("a setting the player put back to its earlier value by hand is not written at the next login", function()
+    boot("0", { schema = 1, settings = {}, intro = true, asked = true, askedNames = true })
+    login()
+    S.set("names.japanese", true)
+    local saved = _G.WFJ_DB
+    _G.print = realPrint
+    boot("0", saved) -- turned off by hand on the client's options page, then a reload
+    login()
+    assert.are.same({}, writes)
+    assert.are.equal("0", cvar[CVAR])
+    assert.are.equal(1, lines()) -- the login says names over heads are English
   end)
 
   it("a client without the setting is left alone", function()

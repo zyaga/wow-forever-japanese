@@ -111,6 +111,8 @@ local function setup()
     areaEnabled = WFJ.State.areaEnabled,
     showsEnglish = WFJ.Modifier.english,
     lookup = function(kind, id) return DATA[kind] and DATA[kind][id] end,
+    kindOff = function(kind) return kind == "name" and not WFJ.State.names end,
+    name = function(en) return WFJ.Names and WFJ.Names.item(en) end,
     marker = function(n) return WFJ.Settings.get("marker." .. n) end,
     align = WFJ.Align.check,
   }))
@@ -178,7 +180,7 @@ describe("UI/Tooltip: hidden passes", function()
       tt.owner = "ActionButton1"
       hide(HIDDEN, { COUNTDOWN_EN })
       spellPass(tt, HIDDEN, 5)
-      assert.are.equal("Power Word: Shield ", text(1)) -- the name is never replaced
+      assert.are.equal("Power Word: Shield ", text(1)) -- names are English: the name is the client's
       assert.are.equal("ランク 1", right(1))
       assert.are.equal("射程 40ヤード", text(2))
       assert.are.equal("即時", text(3))
@@ -188,6 +190,29 @@ describe("UI/Tooltip: hidden passes", function()
       assert.is_truthy(WFJ.Tooltip.hidden.last:find("data rows 5, hidden: 4", 1, true))
       assert.is_truthy(WFJ.Tooltip.hidden.last:find("description row 5 from the client's data", 1, true))
       assert.is_true(WFJ.Font.dressed(_G.GameTooltipTextLeft5)) -- a written row wears the bundled face
+    end)
+
+    it("with Japanese names on the name row is Japanese too; English wanted gives the client's text back", function()
+      local WFJ, tt = setup()
+      WFJ.Names = { item = function(en) if en == "Power Word: Shield" then return "パワー・ワード：シールド" end end }
+      WFJ.State.setNames(true)
+      tt.owner = "ActionButton1"
+      hide(HIDDEN, { COUNTDOWN_EN })
+      spellPass(tt, HIDDEN, 5)
+      assert.are.equal("パワー・ワード：シールド", text(1))
+      assert.is_true(WFJ.Font.dressed(_G.GameTooltipTextLeft1))
+      assert.are.equal("ランク 1", right(1))
+      assert.are.equal(SHIELD_JA, text(5))
+      WFJ.Tooltip.restoreHidden()
+      assert.are.equal("Power Word: Shield ", text(1))
+      -- a name the list does not hold stays, and so does every name once names are English
+      WFJ.Names.item = function() return nil end
+      spellPass(tt, HIDDEN, 5)
+      assert.are.equal("Power Word: Shield ", text(1))
+      WFJ.Names.item = function() return "パワー・ワード：シールド" end
+      WFJ.State.setNames(false)
+      spellPass(tt, HIDDEN, 5)
+      assert.are.equal("Power Word: Shield ", text(1))
     end)
 
     it("the countdown row, hidden in the client's data too, is written by the client from the hidden cooldown",

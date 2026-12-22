@@ -9,11 +9,12 @@
 --   * The player's setting: the error frame calls PlayVocalErrorSound whatever the client's error speech setting
 --     (Sound_EnableErrorSpeech) says, and the client checks the setting inside that call. So a line plays here only
 --     while that setting is on, and the setting is never written: on means the Japanese line, off means silence.
---   * The English line: while this is on and a pack carries lines for the character, the English recordings for
+--   * The English line: while this is on, the screen shows Japanese and a pack carries lines for the character, the English recordings for
 --     the character's race and sex (Data/ErrorSounds.lua, the client's own sound table) are muted with
 --     MuteSoundFile, so the English line does not play under the Japanese one
 --     [unverified: whether a muted file silences the call on Forever; in-game check in docs/testing/strategy.md].
---     A mute lasts until the client closes, through a reload too; it is taken off when the feature is switched
+--     While the screen shows English (the reveal key, or English first) no Japanese line plays, so the mute is off
+--     and the game's own line is heard. A mute lasts until the client closes, through a reload too; it is taken off when the feature is switched
 --     off and at logout, and noted in WFJ_DB.voiceErrorFilesMuted while it holds so the next load can lift one a
 --     failed logout left. A Japanese line plays only while the mute holds. A saved
 --     WFJ_DB.voiceErrorSpeechMuted means the setting was turned off by this addon, not by the player: it is
@@ -112,7 +113,8 @@ local function liftLeftover()
 end
 
 local function wanted()
-  if not (WFJ.State.enabled and WFJ.Settings.get("voice.enabled") and WFJ.Settings.get("voice.errors")) then
+  if not (WFJ.State.enabled and WFJ.Settings.get("voice.enabled") and WFJ.Settings.get("voice.errors"))
+    or WFJ.State.showsEnglish() then
     return false
   end
   local race, sex = character()
@@ -221,6 +223,7 @@ function VoiceErrors.init(savedDb)
   if not subscribed then
     WFJ.State.on("voice", VoiceErrors.refresh)
     WFJ.State.on("enabled", VoiceErrors.refresh)
+    WFJ.State.on("language", VoiceErrors.refresh)
     subscribed = true
   end
   VoiceErrors.refresh()

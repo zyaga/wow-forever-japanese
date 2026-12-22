@@ -966,6 +966,21 @@ describe("UI/VoiceErrors: the character's own error lines in Japanese", function
     assert.are.equal(0, writes)
   end)
 
+  it("while English shows the English recordings are heard: the mute goes with the key and with the direction", function()
+    WFJ.VoiceErrors.init(db)
+    assert.are.same({ 901, 902 }, muted)
+    WFJ.State.setModifierHeld(true) -- Japanese first, the key held: the screen shows English
+    assert.are.same({ 901, 902 }, unmuted)
+    WFJ.State.setModifierHeld(false)
+    assert.are.same({ 901, 902, 901, 902 }, muted)
+    WFJ.State.setDirection("en") -- English first: heard until the key shows Japanese
+    assert.are.same({ 901, 902, 901, 902 }, unmuted)
+    WFJ.State.setModifierHeld(true)
+    assert.are.same({ 901, 902, 901, 902, 901, 902 }, muted)
+    WFJ.State.setModifierHeld(false)
+    WFJ.State.setDirection("ja")
+  end)
+
   it("with another voice chosen, plays it and still mutes the character's own race and sex", function()
     WFJ.Voice.register({ format = 2, folder = "WoWForeverJapanese_VoiceOther", lines = {}, errors = { kinds = {},
       voices = { ["dwarf-m"] = { ERR_USE_TOO_FAR = { "e-ERR_USE_TOO_FAR-dwarf-m.mp3", 0.8 } } } } })

@@ -16,7 +16,9 @@
 -- hand afterwards is left alone: with Japanese names on and one of the main settings off, one chat line says names
 -- over heads are English, when it happens and once at each login.
 -- Nameplate settings are refused in combat [likely; the in-game check is in docs/testing/strategy.md], so a write
--- asked for in combat waits for PLAYER_REGEN_ENABLED (Main routes it to flush).
+-- asked for in combat waits for PLAYER_REGEN_ENABLED (Main routes it to flush). It waits in the saved settings
+-- (namePlatesPending), so a reload during the fight does not lose it and a setting found at its earlier value at
+-- login is known to be the player's own doing.
 --   NamePlateSetting.start(db)   after the saved settings applied: follows the names choice from here on, and says
 --                                the login line when it is owed
 --   NamePlateSetting.flush()     combat ended
@@ -44,8 +46,7 @@ for key, cands in pairs(API) do Compat.declare(NAMESPACE, key, cands) end
 NamePlateSetting.API = API
 
 local db, watcher
-local pending = {} -- cvar → the value a write in combat is waiting to set
-local wasOn        -- whether every main setting was on at the last look, so the line is said when one goes off, once
+local wasOn -- whether every main setting was on at the last look, so the line is said when one goes off, once
 
 local function cvars()
   local C = Compat.resolve("C_CVar")
@@ -85,16 +86,23 @@ end
 local function write(cvar, value)
   local C = cvars()
   if not C then return end
+  local waiting = db.namePlatesPending
   if inCombat() then
-    pending[cvar] = value
+    waiting = waiting or {}
+    waiting[cvar] = value
+    db.namePlatesPending = waiting
     return
   end
-  pending[cvar] = nil
+  if waiting then
+    waiting[cvar] = nil
+    if next(waiting) == nil then db.namePlatesPending = nil end
+  end
   pcall(C.SetCVar, cvar, value) -- a value past the client's limit is never worth an error
 end
 
 local function current(cvar)
-  if pending[cvar] ~= nil then return pending[cvar] end -- a waiting write is what the setting will be
+  local waiting = db.namePlatesPending
+  if waiting and waiting[cvar] ~= nil then return waiting[cvar] end -- a waiting write is what the setting will be
   local C = cvars()
   return C and C.GetCVar(cvar)
 end
@@ -142,20 +150,20 @@ end
 local function onNames(japanese)
   if type(db) ~= "table" or allOn() == nil then return end
   if japanese then turnOn() else putBack() end
-  if next(pending) == nil then wasOn = allOn() end
+  if not db.namePlatesPending then wasOn = allOn() end
 end
 
 -- The client's setting may have changed under us (its own options page, another addon, a slash command).
 local function onChanged()
   local on = allOn()
   if on == nil then return end
-  if wasOn and not on and WFJ.State.names and next(pending) == nil then warn() end
+  if wasOn and not on and WFJ.State.names and not db.namePlatesPending then warn() end
   wasOn = on
 end
 
 function NamePlateSetting.flush()
-  if inCombat() then return end
-  for cvar, value in pairs(pending) do write(cvar, value) end
+  if type(db) ~= "table" or inCombat() then return end
+  for cvar, value in pairs(db.namePlatesPending or {}) do write(cvar, value) end
   wasOn = allOn()
 end
 
@@ -169,23 +177,17 @@ function NamePlateSetting.start(saved)
     watcher:SetScript("OnEvent", onChanged)
     WFJ.State.on("names", onNames)
   end
+  NamePlateSetting.flush() -- a choice made in a fight that a reload cut off, either way
   if WFJ.State.names then
-    -- a setting never asked for yet (one this version added, or a first choice a reload cut off) is turned on
-    -- here; one with a kept value that is off again was asked for in a fight and the interface reloaded before
-    -- it ended, so that write is made here too. Any other setting that is off is the player's, and they are
-    -- told what it means.
-    local asked = type(db.namePlatesAsked) == "table" and db.namePlatesAsked or nil
-    local was = kept()
-    if not asked then
+    -- a setting never asked for yet (one this version added) is turned on here. Any other setting that is off is
+    -- the player's, and they are told what it means.
+    if type(db.namePlatesAsked) ~= "table" then
       -- settings saved before the list of asked settings existed: Japanese names asked for the first setting
       -- then, so off now is the player's own choice
       db.namePlatesAsked = { [NamePlateSetting.CVAR] = true }
     end
-    for cvar, value in pairs(was or {}) do
-      if current(cvar) == value then write(cvar, want(cvar)) end
-    end
     turnOn()
-    if next(pending) == nil then
+    if not db.namePlatesPending then
       wasOn = allOn()
       if not wasOn then warn() end
     end

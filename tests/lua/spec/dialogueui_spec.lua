@@ -89,7 +89,9 @@ describe("UI/DialogueUI: Dialogue UI's quest and gossip window", function()
       enabled = function() return WFJ.State.enabled end,
       areaEnabled = WFJ.State.areaEnabled,
       showsEnglish = WFJ.Modifier.english,
-      kindOff = opts.titlesOff and function(kind) return kind == "quest.title" end or nil,
+      kindOff = function(kind)
+        return kind == "quest.title" and (opts.titlesOff or opts.titlesFollow and not WFJ.State.names)
+      end,
       lookup = function(kind, id)
         if opts.lookup then return opts.lookup(kind, id) end
         return data[kind] and data[kind][id]
@@ -291,6 +293,20 @@ describe("UI/DialogueUI: Dialogue UI's quest and gossip window", function()
       open("QUEST_DETAIL", QUEST)
       assert.are.equal("Sharptalonの鉤爪", frame.FrontFrame.Header.Title:GetText())
       assert.are.equal(WFJ.Font.PATH, (frame.FrontFrame.Header.Title:GetFont()))
+    end)
+
+    it("switching names with the page open changes its title at once, both ways", function()
+      load({ titlesFollow = true })
+      WFJ.State.setNames(true)
+      ship(QUEST_JA)
+      open("QUEST_DETAIL", QUEST)
+      local title = frame.FrontFrame.Header.Title
+      assert.are.equal("Sharptalonの鉤爪", title:GetText())
+      WFJ.State.setNames(false)
+      assert.are.equal(QUEST.title, title:GetText())
+      assert.are_not.equal(WFJ.Font.PATH, (title:GetFont()))
+      WFJ.State.setNames(true)
+      assert.are.equal("Sharptalonの鉤爪", title:GetText())
     end)
 
     it("with titles left to the client, the page header keeps the English title and the text is still Japanese",

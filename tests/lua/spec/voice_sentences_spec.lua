@@ -268,11 +268,11 @@ describe("UI/VoicePlayer: a line in sentences", function()
     setup("off")
     WFJ.Voice.expect({ FOLDER, "WoWForeverJapanese_VoiceLevels1to10Part2", "NotAPack", 7,
       "WoWForeverJapanese_VoiceOther" })
-    assert.are.same({ "Levels1to10Part2", "Other" }, WFJ.Voice.missing())
+    assert.are.same({ "Levels 1-10 (part 2)", "Other" }, WFJ.Voice.missing())
     WFJ.VoicePlayer.announcePacks()
     WFJ.VoicePlayer.announcePacks()
     assert.are.equal(1, #printed)
-    assert.truthy(printed[1]:find("did not load: Levels1to10Part2, Other", 1, true))
+    assert.truthy(printed[1]:find("did not load: Levels 1-10 (part 2), Other", 1, true))
   end)
 
   it("names no missing pack while the voice is off, or with no list from the entry", function()

@@ -154,6 +154,18 @@ describe("UI/DialogueUIBook: Dialogue UI's book window", function()
     assert.are.same({ "The first age was long.", "The second age was short." }, texts())
   end)
 
+  it("switching names with the book open writes the page again", function()
+    load()
+    ship({ [PLAIN] = PLAIN_JA })
+    DUI.openBook({ PLAIN })
+    DUI.flush()
+    ship({ [PLAIN] = "名前の入った段落。\n\n二番目の時代は短かった。" }) -- what the names step makes of the page now
+    WFJ.State.setNames(true)
+    DUI.flush()
+    assert.are.equal("名前の入った段落。", texts()[1])
+    assert.are.same(texts(), measured())
+  end)
+
   it("the reveal key puts the English back and measures again; letting go brings the Japanese back", function()
     load()
     ship({ [PLAIN] = PLAIN_JA })
