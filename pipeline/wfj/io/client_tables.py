@@ -795,7 +795,8 @@ def _hotfix_row(table: Table, rid: int, data: bytes) -> list[str | int]:
 
 
 def locked_count(ex: Extracted) -> int:
-    """How many of the table's rows the install holds encrypted (a copy of an encrypted row included)."""
+    """How many of the table's rows are known to be encrypted. A copy listed inside an encrypted section
+    cannot be counted, so `fill_locked` may add more."""
     return sum(s.records for s in ex.skipped) + ex.copies_hidden
 
 

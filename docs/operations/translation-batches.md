@@ -498,7 +498,8 @@ finder tables are names or developer rows, listed in `pipeline/family_rows.txt`.
 
 A finished translation that does not ship now needs a written reason (`pipeline/held_lines.tsv`, checked by
 `make validate`). Writing the list found four lines that only needed redrafting: the turn-in of 8391, the progress text
-of 90, and the objectives and description of 6606. The other 30 have no English on this build.
+of 90, and the objectives and description of 6606. The other 22 are listed: one is a place name alone, and the rest
+have no English on this build.
 
 Item 17067 has a row again on this build. Its hand-written line, held back until now because the item had no English,
 wrote the duration and a cooldown as numbers, so it was ruled out (a baked number) and ships the Japanese of item 13353,

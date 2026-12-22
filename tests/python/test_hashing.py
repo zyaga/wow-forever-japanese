@@ -78,7 +78,7 @@ def test_the_committed_client_english_keeps_its_value_codes():
                     old.append((type_, row["id"], row["field"]))
                 if row["field"] in ("description", "aura") and "{race}" in row["en"]:
                     tokenised += 1
-    assert kept == 109, kept  # on build 71542 (108 on 70888, 107 on 70862, 106 on 70755, 105 on 70707, 103 on 70425, 108 on 70170), after the served step drops the ids Forever lacks
+    assert kept == 114, kept  # on build 71542 with its encrypted rows (108 on 70888, 107 on 70862, 106 on 70755, 105 on 70707, 103 on 70425, 108 on 70170), after the served step drops the ids Forever lacks
     assert old == [], old
     assert tokenised == 0
 
