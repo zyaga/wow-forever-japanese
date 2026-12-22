@@ -129,6 +129,15 @@
 {"id": 1277640, "field": "aura", "en": "Warded against damage that would take Health below $s1%.", "hash": "01cbf0e92d6b8283", "src": "db2@1.60.1.71542"}
 {"id": 1277662, "field": "name", "en": "Confounding Flash", "hash": "d878232481a61444", "src": "db2@1.60.1.71542"}
 {"id": 1277663, "field": "name", "en": "Contingency Plan", "hash": "584b30b7c38163b4", "src": "db2@1.60.1.71542"}
+{"id": 1277741, "field": "name", "en": "Command: Bite!", "hash": "e1af5c55ac543d24", "src": "db2@1.60.1.71542"}
+{"id": 1277741, "field": "description", "en": "The caster commands their beast to bite their current target, inflicting Physical damage and additional Physical damage every $t2 sec for $d.", "hash": "e3f438dcb99df60c", "src": "db2@1.60.1.71542"}
+{"id": 1277741, "field": "aura", "en": "$s2 Physical damage inflicted every $t2 sec.", "hash": "30744182fac57db2", "src": "db2@1.60.1.71542"}
+{"id": 1277779, "field": "name", "en": "Blessed Moonwell Water", "hash": "508076ceb1458238", "src": "db2@1.60.1.71542"}
+{"id": 1277780, "field": "name", "en": "Dark Iron Brazier", "hash": "a152daaae3e60528", "src": "db2@1.60.1.71542"}
+{"id": 1277781, "field": "name", "en": "Wisplight Lantern", "hash": "d4eded4c122172a3", "src": "db2@1.60.1.71542"}
+{"id": 1277782, "field": "name", "en": "Moongazer's Lens", "hash": "3f5621f35bb8be44", "src": "db2@1.60.1.71542"}
+{"id": 1277783, "field": "name", "en": "Drums of Glory", "hash": "00782715058adb08", "src": "db2@1.60.1.71542"}
+{"id": 1277784, "field": "name", "en": "Shroud of Stars", "hash": "d596d58e0cb2af01", "src": "db2@1.60.1.71542"}
 {"id": 1277794, "field": "name", "en": "Tame Beast", "hash": "239fa1c74e83273e", "src": "db2@1.60.1.71542"}
 {"id": 1277794, "field": "description", "en": "Begins taming a Rockhide Boar to be your companion for 10 min. If you lose the beast's attention for any reason, the taming process will fail.", "hash": "2f79cf82c4275383", "src": "db2@1.60.1.71542"}
 {"id": 1277794, "field": "aura", "en": "Taming Boar", "hash": "c1ac9ff350c36f89", "src": "db2@1.60.1.71542"}
@@ -136,4 +145,6 @@
 {"id": 1277808, "field": "description", "en": "Plant a seedling.", "hash": "312e4f4db6db0fcc", "src": "db2@1.60.1.71542"}
 {"id": 1277851, "field": "name", "en": "Tame Boar", "hash": "db27033a9a3406f1", "src": "db2@1.60.1.71542"}
 {"id": 1277851, "field": "aura", "en": "Tamed.", "hash": "3cd09630fe483150", "src": "db2@1.60.1.71542"}
+{"id": 1277872, "field": "name", "en": "Taldramir, the Whispering Wood", "hash": "493c16aa31b875a0", "src": "db2@1.60.1.71542"}
+{"id": 1277872, "field": "description", "en": "Your healing spells have a chance to bestow a wisp onto your target which heals them for $1278877o1 health over $1278877d.\r\n\r\nIf brought below $1278877s2% health, it flourishes to instantly heal for its remaining potential.", "hash": "dc7fa4189ac27821", "src": "db2@1.60.1.71542"}
 {"id": 1277874, "field": "name", "en": "Burying", "hash": "6af640bd102dc78e", "src": "db2@1.60.1.71542"}

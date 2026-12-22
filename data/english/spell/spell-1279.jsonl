@@ -1,3 +1,8 @@
+{"id": 1279246, "field": "name", "en": "Greater Entangling Roots", "hash": "69e79c7e9bfa7430", "src": "db2@1.60.1.71542"}
+{"id": 1279246, "field": "description", "en": "Strangle the target near the brink of unconsciousness to allow for their swift removal from the Stormrage Barrow Dens.", "hash": "9041d90776d357d5", "src": "db2@1.60.1.71542"}
+{"id": 1279246, "field": "aura", "en": "Rooted and strangled.", "hash": "310b7cc58892ab78", "src": "db2@1.60.1.71542"}
+{"id": 1279248, "field": "name", "en": "Greater Entangling Roots", "hash": "69e79c7e9bfa7430", "src": "db2@1.60.1.71542"}
+{"id": 1279248, "field": "description", "en": "$@spelldesc1279246", "hash": "dc6e1ae2e428488c", "src": "db2@1.60.1.71542"}
 {"id": 1279399, "field": "name", "en": "Summon Warhorse", "hash": "913aba25c9964c5b", "src": "db2@1.60.1.71542"}
 {"id": 1279399, "field": "description", "en": "Summons a warhorse, which serves as a mount.", "hash": "0e0de767ffb084ec", "src": "db2@1.60.1.71542"}
 {"id": 1279399, "field": "aura", "en": "$?j1g[Increases ground speed by $j1g%. ][]", "hash": "2195529a9fc68c06", "src": "db2@1.60.1.71542"}
@@ -15,6 +20,8 @@
 {"id": 1279459, "field": "name", "en": "Rock Garden", "hash": "819f0b06d3b24555", "src": "db2@1.60.1.71542"}
 {"id": 1279461, "field": "name", "en": "Growing Herb", "hash": "2c825c2b01241113", "src": "db2@1.60.1.71542"}
 {"id": 1279462, "field": "name", "en": "Growing Herb", "hash": "2c825c2b01241113", "src": "db2@1.60.1.71542"}
+{"id": 1279507, "field": "name", "en": "Commune", "hash": "e1321f5fb0b99f90", "src": "db2@1.60.1.71542"}
+{"id": 1279507, "field": "description", "en": "$?pc151510[Use: Commune with slumbering druids within the Stormrage Barrow Dens.][]", "hash": "072dce45585d1e68", "src": "db2@1.60.1.71542"}
 {"id": 1279522, "field": "name", "en": "Color Test", "hash": "3c0a6bf1bc97c983", "src": "db2@1.60.1.71542"}
 {"id": 1279523, "field": "name", "en": "Remove Protection", "hash": "24f5c215888240b7", "src": "db2@1.60.1.71542"}
 {"id": 1279523, "field": "description", "en": "Dispel the warding magic from a member of the Blackthorn Pact.", "hash": "be2a53115516d53f", "src": "db2@1.60.1.71542"}

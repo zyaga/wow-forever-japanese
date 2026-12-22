@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Japanese
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-22 at commit `4fd3560a6`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-22 at commit `c56b2459e`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -9,15 +9,15 @@
 
 | Surface | English lines | Ship Japanese | Nothing to translate | Done | Not yet |
 |---|---|---|---|---|---|
-| Quest text | 25,328 | 25,307 | 17 | 100.0% | 4 |
+| Quest text | 25,328 | 25,311 | 17 | 100.0% | 0 |
 | NPC dialogue (gossip, speech) | 12,365 | 12,359 | 5 | 100.0% | 1 |
 | Book / letter pages | 1,257 | 1,205 | 52 | 100.0% | 0 |
 | Quest objective lines | 743 | 623 | 120 | 100.0% | 0 |
 | Exploration / event objectives | 249 | 247 | 2 | 100.0% | 0 |
-| Item descriptions | 10,809 | 10,806 | 0 | 100.0% | 3 |
-| Spell tooltips + auras | 26,052 | 26,000 | 1 | 99.8% | 51 |
-| Interface strings | 16,339 | 16,339 | 0 | 100.0% | 0 |
-| **All** | **93,142** | | | **99.9%** | **59** |
+| Item descriptions | 10,873 | 10,871 | 0 | 100.0% | 2 |
+| Spell tooltips + auras | 26,727 | 26,671 | 1 | 99.8% | 55 |
+| Interface strings | 16,340 | 16,340 | 0 | 100.0% | 0 |
+| **All** | **93,882** | | | **99.9%** | **58** |
 
 Lines shipped as their English under a maintainer ruling (`ruling: accept`, for names, classes,
 professions, internal strings): quest 340, gossip 94, item 927, spell 439, ui 313.
@@ -40,17 +40,18 @@ professions, internal strings): quest 340, gossip 94, item 927, spell 439, ui 31
 
 | Surface | Why | Lines |
 |---|---|---|
-| Quest text | rejected: alignment_failed:Orgrimmar | 3 |
-| Quest text | rejected: alignment_failed:Felicia | 1 |
 | NPC dialogue (gossip, speech) | rejected: not_japanese | 1 |
-| Item descriptions | rejected: no_english_id | 2 |
+| Item descriptions | no Japanese yet: the template cannot be drafted (branch_slots_unclear) | 1 |
 | Item descriptions | no Japanese yet: the template has too many optional parts for one translation | 1 |
-| Spell tooltips + auras | no Japanese yet: the template includes a spell the Forever tables do not hold | 37 |
+| Spell tooltips + auras | no Japanese yet: the template includes a spell the Forever tables do not hold | 35 |
 | Spell tooltips + auras | no Japanese yet: the template has too many optional parts for one translation | 8 |
+| Spell tooltips + auras | no Japanese yet: the template uses a template code the pipeline cannot place () | 3 |
 | Spell tooltips + auras | no Japanese yet: the template names the aura's caster, which only the game knows | 2 |
 | Spell tooltips + auras | no Japanese yet: the template includes an aura without saying which spell's | 2 |
+| Spell tooltips + auras | no Japanese yet: the template uses a template code the pipeline cannot place (auradesc) | 2 |
 | Spell tooltips + auras | no Japanese yet: the template does not say how many values it prints | 1 |
-| Spell tooltips + auras | rejected: no_english_id | 1 |
+| Spell tooltips + auras | no Japanese yet: the template cannot be drafted (inclusion_cycle 1299778) | 1 |
+| Spell tooltips + auras | no Japanese yet: the template cannot be drafted (branch_slots_unclear) | 1 |
 
 ### Interface lines left English, by reason
 
@@ -365,12 +366,12 @@ Lines are non-empty values; a server cache counts the records this install holds
 
 | Type | Lines that can carry a word list | With one | Done | Stale | Words | With a meaning |
 |---|---|---|---|---|---|---|
-| quest | 23,783 | 23,783 | 100.0% | 205 | 376,493 | 100.0% |
+| quest | 23,787 | 23,787 | 100.0% | 201 | 376,540 | 100.0% |
 | gossip | 12,219 | 12,219 | 100.0% | 0 | 121,017 | 100.0% |
-| ui | 15,511 | 15,511 | 100.0% | 0 | 48,449 | 100.0% |
+| ui | 15,512 | 15,512 | 100.0% | 0 | 48,452 | 100.0% |
 | book | 1,167 | 1,167 | 100.0% | 0 | 39,629 | 100.0% |
-| item | 11,250 | 11,250 | 100.0% | 34 | 61,703 | 100.0% |
-| spell | 26,202 | 26,202 | 100.0% | 1 | 169,823 | 100.0% |
+| item | 11,315 | 11,315 | 100.0% | 34 | 62,224 | 100.0% |
+| spell | 26,873 | 26,873 | 100.0% | 1 | 174,308 | 100.0% |
 
 Item and spell text shows its word cards on a frozen tooltip. Objective and area text
 take none; HTML book pages and lines holding a `|` escape are not counted.
@@ -382,11 +383,11 @@ translation uses for it. The pairs are read off the meanings the readings alread
 
 | Type | Lines with English and a word list | Words that can take a card | With one | Done |
 |---|---|---|---|---|
-| quest | 23,767 | 486,579 | 442,229 | 90.9% |
+| quest | 23,771 | 486,646 | 442,288 | 90.9% |
 | gossip | 12,213 | 160,073 | 146,593 | 91.6% |
-| ui | 14,532 | 49,585 | 44,519 | 89.8% |
+| ui | 14,533 | 49,588 | 44,522 | 89.8% |
 | book | 1,102 | 44,735 | 40,920 | 91.5% |
-| **All** | | **740,972** | **674,261** | **91.0%** |
+| **All** | | **741,042** | **674,323** | **91.0%** |
 
 A word is counted each time it occurs. Names (a capitalised word inside a sentence) and codes
 the client fills in are not counted, and neither are the words that take no card by design: the
@@ -403,9 +404,9 @@ outnumber lines.
 
 | Kind | Lines | Files | In step | Stale | Not made | Read by the narrator |
 |---|---|---|---|---|---|---|
-| Quest offer | 4,719 | 4,800 | 4,770 | 9 | 21 | 504 |
-| Quest progress | 3,629 | 3,681 | 3,601 | 7 | 73 | 143 |
-| Quest turn-in | 4,954 | 5,015 | 4,911 | 17 | 87 | 231 |
+| Quest offer | 4,720 | 4,801 | 4,770 | 9 | 22 | 504 |
+| Quest progress | 3,630 | 3,682 | 3,601 | 7 | 74 | 143 |
+| Quest turn-in | 4,955 | 5,016 | 4,911 | 17 | 88 | 231 |
 | NPC talk (greetings, gossip, quest text keyed by its English) | 2,681 | 3,292 | 3,250 | 0 | 42 | 3 |
 | Book and letter pages | 1,102 | 1,102 | 1,102 | 0 | 0 | 1,039 |
 | The character's error lines (one file per race and sex, and per NPC voice) | 50 | 3,600 | 3,600 | 0 | 0 | 0 |

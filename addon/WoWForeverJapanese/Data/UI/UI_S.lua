@@ -879,6 +879,7 @@ WFJ.Data.add("ui", {
   ["SPELL_FAILED_CUSTOM_ERROR_2714"] = { "Kindo'janに挑む資格があると認められていません。すべての部屋を完了する必要があります。", 0x80d9cb13, "." },
   ["SPELL_FAILED_CUSTOM_ERROR_2715"] = { "パーティーメンバーの1人以上が、Kindo'janに挑む資格があると認められていません。すべての部屋を完了する必要があります。", 0xb75f8ddc, "." },
   ["SPELL_FAILED_CUSTOM_ERROR_2716"] = { "Overcharged Manacellが必要です", 0xf820ea6e, "." },
+  ["SPELL_FAILED_CUSTOM_ERROR_2717"] = { "古代の傑作が必要です", 0x666eac81, "." },
   ["SPELL_FAILED_CUSTOM_ERROR_272"] = { "このトリンケットを使うには傭兵である必要があります。", 0x33e9ce7f, "." },
   ["SPELL_FAILED_CUSTOM_ERROR_2725"] = { "De Empire's Restに入りKindo'janに挑めるのは、Tier 8以上のみです。", 0x0c3f2208, "." },
   ["SPELL_FAILED_CUSTOM_ERROR_273"] = { "戦闘中である必要があります。", 0x491d87ac, "." },

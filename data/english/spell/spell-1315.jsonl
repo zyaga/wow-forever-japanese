@@ -1,8 +1,16 @@
+{"id": 1315044, "field": "name", "en": "Dummy", "hash": "b96ea884878ed073", "src": "db2@1.60.1.71542"}
+{"id": 1315045, "field": "name", "en": "Dummy", "hash": "b96ea884878ed073", "src": "db2@1.60.1.71542"}
+{"id": 1315047, "field": "name", "en": "Dummy", "hash": "b96ea884878ed073", "src": "db2@1.60.1.71542"}
+{"id": 1315056, "field": "name", "en": "Ancient Wisdom", "hash": "6a91d9759c201832", "src": "db2@1.60.1.71542"}
+{"id": 1315056, "field": "aura", "en": "Reacting to something nearby.", "hash": "4b408a4b2fb046ad", "src": "db2@1.60.1.71542"}
+{"id": 1315067, "field": "name", "en": "Ancient Wisdom", "hash": "6a91d9759c201832", "src": "db2@1.60.1.71542"}
+{"id": 1315067, "field": "aura", "en": "Your Shen'dorei Wisp is reacting to something nearby.", "hash": "7c1f850229191b1c", "src": "db2@1.60.1.71542"}
 {"id": 1315077, "field": "name", "en": "Lash of the Dark Rider", "hash": "4dec8e627780673a", "src": "db2@1.60.1.71542"}
 {"id": 1315077, "field": "description", "en": "Chance on melee attack to lash the target, inflicting $s1 Shadow damage.", "hash": "e715b1ba5f71c31a", "src": "db2@1.60.1.71542"}
 {"id": 1315080, "field": "name", "en": "Mount Speed", "hash": "f84a9c6f27b3fa2a", "src": "db2@1.60.1.71542"}
 {"id": 1315080, "field": "description", "en": "Increases movement speed while mounted by $s1% in Eastern and Western Plaguelands.", "hash": "2f341e73c1928cba", "src": "db2@1.60.1.71542"}
 {"id": 1315080, "field": "aura", "en": "Movement speed increased by $s1% while mounted.", "hash": "939516e9c948c73d", "src": "db2@1.60.1.71542"}
+{"id": 1315088, "field": "name", "en": "Ancient Wisdom", "hash": "6a91d9759c201832", "src": "db2@1.60.1.71542"}
 {"id": 1315190, "field": "name", "en": "Zarla's Snack Pouch", "hash": "8d0b22367e411d23", "src": "db2@1.60.1.71542"}
 {"id": 1315190, "field": "description", "en": "Calls forth a Black Dragon Whelp to protect you in battle for a short period of time.", "hash": "06da34e84e1fab37", "src": "db2@1.60.1.71542"}
 {"id": 1315212, "field": "name", "en": "Hearthstone", "hash": "230a3906066133f7", "src": "db2@1.60.1.71542"}
@@ -15,9 +23,12 @@
 {"id": 1315218, "field": "name", "en": "Holiday Cheer", "hash": "cbc2bc6c46f528c6", "src": "db2@1.60.1.71542"}
 {"id": 1315218, "field": "description", "en": "Fills targets with holiday cheer.", "hash": "0d3345d6fa117e96", "src": "db2@1.60.1.71542"}
 {"id": 1315226, "field": "name", "en": "Update Interactions", "hash": "4f1abef90f8abe56", "src": "db2@1.60.1.71542"}
+{"id": 1315234, "field": "name", "en": "Dummy", "hash": "b96ea884878ed073", "src": "db2@1.60.1.71542"}
 {"id": 1315237, "field": "name", "en": "Breath of Decay", "hash": "a3392be516478127", "src": "db2@1.60.1.71542"}
 {"id": 1315237, "field": "description", "en": "Breathes putrid rot and decay, inflicting $S1 Nature damage to all players within $r yds.\r\n\r\nIncreased Nature damage taken by $S2%.", "hash": "312f89a7b416e4a4", "src": "db2@1.60.1.71542"}
 {"id": 1315237, "field": "aura", "en": "Increased Nature damage taken by $S2%.", "hash": "d1873f3622bcb19d", "src": "db2@1.60.1.71542"}
+{"id": 1315246, "field": "name", "en": "Ping Pet", "hash": "97ffe9576fb5a849", "src": "db2@1.60.1.71542"}
+{"id": 1315261, "field": "name", "en": "Dummy", "hash": "b96ea884878ed073", "src": "db2@1.60.1.71542"}
 {"id": 1315267, "field": "name", "en": "Summon Tallstrider Hatchling", "hash": "645c369d5e5dad6d", "src": "db2@1.60.1.71542"}
 {"id": 1315267, "field": "description", "en": "Right Click to summon and dismiss your Tallstrider Hatchling.", "hash": "097b71e8856804b9", "src": "db2@1.60.1.71542"}
 {"id": 1315283, "field": "name", "en": "Create Elemental Attractor", "hash": "55ab094fbd645c63", "src": "db2@1.60.1.71542"}
@@ -25,6 +36,7 @@
 {"id": 1315286, "field": "aura", "en": "Stunned. Increases Fire damage taken by $s2%.", "hash": "ec527bc08926f22d", "src": "db2@1.60.1.71542"}
 {"id": 1315307, "field": "name", "en": "Beseech the Mists", "hash": "2e5adcbb02f02e5a", "src": "db2@1.60.1.71542"}
 {"id": 1315307, "field": "description", "en": "Summons a Mist-Forgotten Horror at a random location.", "hash": "f0755ac24d151263", "src": "db2@1.60.1.71542"}
+{"id": 1315309, "field": "name", "en": "Dummy", "hash": "b96ea884878ed073", "src": "db2@1.60.1.71542"}
 {"id": 1315330, "field": "name", "en": "Moon's Touch", "hash": "4034c0319b355e0a", "src": "db2@1.60.1.71542"}
 {"id": 1315330, "field": "description", "en": "Increases Intellect by $s1 at night.", "hash": "2ca27d14c256d211", "src": "db2@1.60.1.71542"}
 {"id": 1315339, "field": "name", "en": "Moon's Touch", "hash": "4034c0319b355e0a", "src": "db2@1.60.1.71542"}

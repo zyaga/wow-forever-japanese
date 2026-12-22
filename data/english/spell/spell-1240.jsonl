@@ -38,6 +38,7 @@
 {"id": 1240368, "field": "description", "en": "Allows a test professional to make basic contraptions up to a maximum potential skill of 300. Requires ingredients, materials, and sometimes even reagents! [DNT]", "hash": "1c16d6c94d509683", "src": "db2@1.60.1.71542"}
 {"id": 1240375, "field": "name", "en": "Test Profession", "hash": "16ec7cf436922487", "src": "db2@1.60.1.71542"}
 {"id": 1240375, "field": "description", "en": "Profession", "hash": "5f7ba5eb177479d9", "src": "db2@1.60.1.71542"}
+{"id": 1240568, "field": "name", "en": "Bell Turned On Dummy", "hash": "18a798c713191e62", "src": "db2@1.60.1.71542"}
 {"id": 1240571, "field": "name", "en": "S03 - Item - Scarlet Enclave - Paladin - Shockadin 2P Bonus", "hash": "bb0f83f941866c0f", "src": "db2@1.60.1.71542"}
 {"id": 1240571, "field": "description", "en": "While Shock and Awe is active, Crusader Strike and Exorcism grant you Holy Power, increasing all Holy damage you deal by $1226461s1%, stacking up to $1226461u times.", "hash": "b562c78ed4ba5529", "src": "db2@1.60.1.71542"}
 {"id": 1240573, "field": "name", "en": "S03 - Item - Scarlet Enclave - Paladin - Shockadin 6P Bonus", "hash": "98d58eff172a83dd", "src": "db2@1.60.1.71542"}

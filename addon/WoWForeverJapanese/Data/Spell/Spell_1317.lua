@@ -32,5 +32,10 @@ WFJ.Data.add("spell", {
   [1317692] = { "Beast Training、Feed Pet、Revive Petを習得します。", nil, 0x9352da05, nil, "um", 0 },
   [1317695] = { "Beast Training、Feed Pet、Revive Petを習得します。", nil, 0x9352da05, nil, "um", 0 },
   [1317740] = { "近くに宝箱があれば、最も近いものを見つけます。屋外でのみ使用できます。", nil, 0x4c47d05a, nil, "um", 0 },
+  [1317810] = { "Quel'Shallaの穢れの源は近くにあります……", "Quel'Shallaの穢れの源は近くにあります……", 0xad4108b1, 0xad4108b1, "uu", 0, 0 },
+  [1317819] = { nil, "FelguardからFel Energyを吸い取りました。", nil, 0x032157f3, "mu", nil, 0 },
+  [1317820] = { nil, "Fel ImpからFel Energyを吸い取りました。", nil, 0x5a5f2533, "mu", nil, 0 },
+  [1317821] = { nil, "FelhunterからFel Energyを吸い取りました。", nil, 0x3339f78f, "mu", nil, 0 },
+  [1317826] = { nil, "UmbrinothからFel Energyを吸い取りました。", nil, 0x7aa33dc7, "mu", nil, 0 },
   [1317999] = { nil, "ForestまたはGrasslandの地域では、Attack Powerがさらに$N1上昇します。", nil, 0xc5b620c2, "mu", nil, 1 },
 })

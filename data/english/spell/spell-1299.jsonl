@@ -1,13 +1,19 @@
 {"id": 1299003, "field": "name", "en": "Energizing Winds", "hash": "6bfe36e2d82f9f4b", "src": "db2@1.60.1.71542"}
 {"id": 1299003, "field": "aura", "en": "Essence infused with the winds.", "hash": "d3f66b73decc6975", "src": "db2@1.60.1.71542"}
+{"id": 1299004, "field": "name", "en": "Furious Assault", "hash": "5f9be85b46ef92b1", "src": "db2@1.60.1.71542"}
+{"id": 1299004, "field": "description", "en": "The totem wreathes Elder Tangleclaw's  paws in wind causing each melee attack to increase their attack speed by $s1%. This effect stacks.\r\n\r\nDestroying the totem resets this effect.", "hash": "4cbc59516778cc58", "src": "db2@1.60.1.71542"}
+{"id": 1299004, "field": "aura", "en": "Melee haste increased by $s1%.", "hash": "32458d2cff6c2ca4", "src": "db2@1.60.1.71542"}
 {"id": 1299005, "field": "name", "en": "Rustling Winds", "hash": "b2e7ab25f1a82559", "src": "db2@1.60.1.71542"}
 {"id": 1299013, "field": "name", "en": "Explosive Runeshard", "hash": "eba7a083af8040c6", "src": "db2@1.60.1.71542"}
 {"id": 1299013, "field": "description", "en": "Sling the Explosive Runeshard at a target location, signalling Maerion to attack.", "hash": "74a2d204ac6c7857", "src": "db2@1.60.1.71542"}
+{"id": 1299020, "field": "name", "en": "Call of the Earth", "hash": "42f39df2b7e0471e", "src": "db2@1.60.1.71542"}
+{"id": 1299020, "field": "description", "en": "The Earth Totem summons forth $s1 Earthen Rumblers to assist Elder Tangleclaw and then summons forth an additional Earthen Rumbler every $t1 sec until the totem is destroyed.", "hash": "f96259f338cefd84", "src": "db2@1.60.1.71542"}
 {"id": 1299026, "field": "name", "en": "Shatter Curse", "hash": "2fef3f67e149ccdc", "src": "db2@1.60.1.71542"}
 {"id": 1299026, "field": "description", "en": "Instantly removes all Curses and Banes, and reduces all Magical damage taken by $s1% for $d.", "hash": "db6f77e5b0a70972", "src": "db2@1.60.1.71542"}
 {"id": 1299026, "field": "aura", "en": "Reduces Magical damage taken by $s1%.", "hash": "d4bc37540a20c55a", "src": "db2@1.60.1.71542"}
 {"id": 1299038, "field": "name", "en": "Plainsrunning", "hash": "345427fdb1b2447e", "src": "db2@1.60.1.71542"}
 {"id": 1299038, "field": "aura", "en": "Movement speed increased by $w1%.", "hash": "d64ce2e8b7176631", "src": "db2@1.60.1.71542"}
+{"id": 1299039, "field": "name", "en": "Call of the Earth", "hash": "42f39df2b7e0471e", "src": "db2@1.60.1.71542"}
 {"id": 1299048, "field": "name", "en": "Explosive Runeshard", "hash": "eba7a083af8040c6", "src": "db2@1.60.1.71542"}
 {"id": 1299048, "field": "description", "en": "Sling the Explosive Runeshard at a target location, signalling Maerion to attack.", "hash": "74a2d204ac6c7857", "src": "db2@1.60.1.71542"}
 {"id": 1299048, "field": "aura", "en": "Debilitated by explosive shards.\r\nMovement speed reduced by $s2%.\r\nAttack speed slowed by $s3%.\r\nDamage taken increased by $s5%.", "hash": "71c2560cb016d37d", "src": "db2@1.60.1.71542"}
@@ -41,6 +47,7 @@
 {"id": 1299332, "field": "name", "en": "Lacerate", "hash": "2ddaf20b3d682230", "src": "db2@1.60.1.71542"}
 {"id": 1299332, "field": "description", "en": "Wounds the target causing them to bleed for $o1 damage over $d.", "hash": "47f171f505d2c468", "src": "db2@1.60.1.71542"}
 {"id": 1299332, "field": "aura", "en": "Bleeding for $s1 damage every $t1 sec.", "hash": "72a94853949619d1", "src": "db2@1.60.1.71542"}
+{"id": 1299337, "field": "name", "en": "Disrupt Barrier", "hash": "5d5052986587ce0a", "src": "db2@1.60.1.71542"}
 {"id": 1299341, "field": "name", "en": "Summon Bitter Baitling", "hash": "38aa4d0236d751b2", "src": "db2@1.60.1.71542"}
 {"id": 1299341, "field": "description", "en": "Summons a Bitter Baitling.", "hash": "cee0200de4823842", "src": "db2@1.60.1.71542"}
 {"id": 1299346, "field": "name", "en": "Trueshot Aura", "hash": "6a1625e3555605f2", "src": "db2@1.60.1.71542"}
@@ -113,20 +120,76 @@
 {"id": 1299746, "field": "aura", "en": "Magical damage and healing dealt is increased by $s1.", "hash": "07aebb47449fefd0", "src": "db2@1.60.1.71542"}
 {"id": 1299754, "field": "name", "en": "Increase Spell Dam Dragonkin 11", "hash": "69b108e8993cd837", "src": "db2@1.60.1.71542"}
 {"id": 1299754, "field": "description", "en": "Increases damage done to Dragonkin by magical spells and effects by up to $s1.", "hash": "075c4e516546cc17", "src": "db2@1.60.1.71542"}
+{"id": 1299778, "field": "name", "en": "Furious Swipes", "hash": "70092eb8eebe7933", "src": "db2@1.60.1.71542"}
+{"id": 1299778, "field": "description", "en": "The Ursa savagely swipes at its target inflicting $s1 Physical damage and increases the damage taken from $@spellname1299778 by $s2% for $d. This effect stacks.", "hash": "0e4a595ef5eb55d3", "src": "db2@1.60.1.71542"}
+{"id": 1299778, "field": "aura", "en": "$s2% increased damage taken from $@spellname1299778", "hash": "9cfc281f6d89bb65", "src": "db2@1.60.1.71542"}
+{"id": 1299779, "field": "name", "en": "Furious Swipes", "hash": "70092eb8eebe7933", "src": "db2@1.60.1.71542"}
+{"id": 1299779, "field": "description", "en": "$@spelldesc1299778", "hash": "ff8ad83cb5d6f9ec", "src": "db2@1.60.1.71542"}
+{"id": 1299779, "field": "aura", "en": "$@auradesc1299778", "hash": "ef8b28a002bac410", "src": "db2@1.60.1.71542"}
 {"id": 1299796, "field": "name", "en": "Insight", "hash": "8aa366b72d022d66", "src": "db2@1.60.1.71542"}
 {"id": 1299796, "field": "description", "en": "Increases your Spirit by $s1%.", "hash": "53de347cf5043470", "src": "db2@1.60.1.71542"}
 {"id": 1299796, "field": "aura", "en": "Spirit increased by $w1%.", "hash": "9348a814462d114d", "src": "db2@1.60.1.71542"}
 {"id": 1299850, "field": "name", "en": "Fireball", "hash": "c16308c21a375f45", "src": "db2@1.60.1.71542"}
 {"id": 1299850, "field": "description", "en": "Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 damage over $d.", "hash": "a6bc16f5251f44d2", "src": "db2@1.60.1.71542"}
 {"id": 1299850, "field": "aura", "en": "$s2 Fire damage every $t2 sec.", "hash": "fead54e567d755cf", "src": "db2@1.60.1.71542"}
+{"id": 1299862, "field": "name", "en": "Performing a Ritual", "hash": "835e21413bed2896", "src": "db2@1.60.1.71542"}
+{"id": 1299862, "field": "description", "en": "Perform a ritual with Elaren Stargrove.", "hash": "8e5aadb68150dafe", "src": "db2@1.60.1.71542"}
+{"id": 1299862, "field": "aura", "en": "Performing a ritual with Elaren Stargrove.", "hash": "e7c8bee8f8f370d3", "src": "db2@1.60.1.71542"}
+{"id": 1299865, "field": "name", "en": "[DNT] Cancel Aura", "hash": "db4eb7666e09baf9", "src": "db2@1.60.1.71542"}
 {"id": 1299869, "field": "name", "en": "Corpse Eater", "hash": "4795913a9549c174", "src": "db2@1.60.1.71542"}
 {"id": 1299869, "field": "description", "en": "Steals $s1 life from the target enemy. Deals $s2 times as much damage to Undead.", "hash": "5171f4e659da1b7f", "src": "db2@1.60.1.71542"}
+{"id": 1299870, "field": "name", "en": "Rejuvenation", "hash": "89ec430c1b7bff55", "src": "db2@1.60.1.71542"}
+{"id": 1299870, "field": "description", "en": "Heals an ally every $t1 sec for $d.", "hash": "9e55a345600ab300", "src": "db2@1.60.1.71542"}
+{"id": 1299870, "field": "aura", "en": "Healing $s1 damage every $t1 sec.", "hash": "c0a3840975cd3a7a", "src": "db2@1.60.1.71542"}
+{"id": 1299872, "field": "name", "en": "Thorns Aura", "hash": "5664420de6b87ced", "src": "db2@1.60.1.71542"}
+{"id": 1299872, "field": "aura", "en": "Causes Nature damage to any creature that strikes a nearby ally.", "hash": "598eb02eaed5e8b7", "src": "db2@1.60.1.71542"}
+{"id": 1299875, "field": "name", "en": "Thorns Aura", "hash": "5664420de6b87ced", "src": "db2@1.60.1.71542"}
+{"id": 1299875, "field": "description", "en": "Causes $s1 Nature damage to any creature that strikes a nearby party member.", "hash": "adf83243eaa96638", "src": "db2@1.60.1.71542"}
+{"id": 1299875, "field": "aura", "en": "$s1 Nature damage inflicted to melee attackers.", "hash": "d89ce2643def01b9", "src": "db2@1.60.1.71542"}
+{"id": 1299876, "field": "name", "en": "Mortal Wound", "hash": "06d8b0a5c5cbee37", "src": "db2@1.60.1.71542"}
+{"id": 1299876, "field": "aura", "en": "Healing reduced by $s1%.", "hash": "c820b7b9cc4f044a", "src": "db2@1.60.1.71542"}
+{"id": 1299877, "field": "name", "en": "Rage of the Blackmaw", "hash": "1ea46672bec5e9f3", "src": "db2@1.60.1.71542"}
+{"id": 1299877, "field": "description", "en": "Increases your attack speed by $s2% and the Physical damage it deals by $s1 for $d.", "hash": "fee41b068e0b99c6", "src": "db2@1.60.1.71542"}
+{"id": 1299877, "field": "aura", "en": "Physical damage dealt is increased by $s1.\r\nAttack speed increased by $s2%.", "hash": "bc6c8e1d090dadea", "src": "db2@1.60.1.71542"}
+{"id": 1299880, "field": "name", "en": "Charge", "hash": "024f52bd3f49c2c8", "src": "db2@1.60.1.71542"}
+{"id": 1299880, "field": "description", "en": "Charges an enemy, knocking it back and inflicting normal damage plus $s3.", "hash": "dd4784745378939a", "src": "db2@1.60.1.71542"}
+{"id": 1299880, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
+{"id": 1299884, "field": "name", "en": "Stealth", "hash": "87e718bee5e635c1", "src": "db2@1.60.1.71542"}
+{"id": 1299884, "field": "description", "en": "Enter stealth mode for $d.", "hash": "2b8d6e92eb39906a", "src": "db2@1.60.1.71542"}
+{"id": 1299884, "field": "aura", "en": "Stealthed.", "hash": "150ed46572cb7a09", "src": "db2@1.60.1.71542"}
+{"id": 1299885, "field": "name", "en": "Garrote", "hash": "4b2f4c6f97581185", "src": "db2@1.60.1.71542"}
+{"id": 1299885, "field": "description", "en": "Inflicts $s1 damage to an enemy every $t1 sec. for $d.", "hash": "02f9cbe1eebffb1c", "src": "db2@1.60.1.71542"}
+{"id": 1299885, "field": "aura", "en": "$s1 damage inflicted every $t1 sec.", "hash": "2613e2e65d0025e0", "src": "db2@1.60.1.71542"}
+{"id": 1299887, "field": "name", "en": "Rupture", "hash": "925da3d1185e038e", "src": "db2@1.60.1.71542"}
+{"id": 1299887, "field": "description", "en": "Inflicts Physical damage to an enemy every $t1 sec. for $d.", "hash": "922b603531dadde0", "src": "db2@1.60.1.71542"}
+{"id": 1299887, "field": "aura", "en": "Physical damage inflicted every $t1 sec.", "hash": "c8fd5ef350c4cc8c", "src": "db2@1.60.1.71542"}
+{"id": 1299893, "field": "name", "en": "Curse of Weakness", "hash": "4b68d537f037dcae", "src": "db2@1.60.1.71542"}
+{"id": 1299893, "field": "description", "en": "Reduces Physical damage caused by the target by $s1 for $d.", "hash": "053817be7123bd68", "src": "db2@1.60.1.71542"}
+{"id": 1299893, "field": "aura", "en": "Physical damage done reduced by $s1.", "hash": "212710bff4e92b4e", "src": "db2@1.60.1.71542"}
+{"id": 1299896, "field": "name", "en": "Shadow Bolt Volley", "hash": "62ed89ea2de9d24d", "src": "db2@1.60.1.71542"}
+{"id": 1299896, "field": "description", "en": "Hurls missiles of dark magic, inflicting Shadow damage to nearby enemies.", "hash": "ff49863129e1fd03", "src": "db2@1.60.1.71542"}
+{"id": 1299898, "field": "name", "en": "Healing Ward", "hash": "be19465b73d79a46", "src": "db2@1.60.1.71542"}
+{"id": 1299898, "field": "description", "en": "Summons a ward that lasts $d and periodically heals allies in an area around it.", "hash": "9c5eeccf9af29145", "src": "db2@1.60.1.71542"}
+{"id": 1299900, "field": "name", "en": "Fire Nova Totem", "hash": "51264f2dccc2eafb", "src": "db2@1.60.1.71542"}
+{"id": 1299900, "field": "description", "en": "Summons a Fire Nova Totem that lasts $d. The totem inflicts $1299910s1 fire damage to enemies within $1299910a1 yds every $1299929t1 sec.", "hash": "5a56df598d99f37e", "src": "db2@1.60.1.71542"}
+{"id": 1299908, "field": "name", "en": "Healing Ward", "hash": "be19465b73d79a46", "src": "db2@1.60.1.71542"}
+{"id": 1299909, "field": "name", "en": "Healing Aura", "hash": "bb2bd7ba9c4deca1", "src": "db2@1.60.1.71542"}
+{"id": 1299910, "field": "name", "en": "Fire Nova", "hash": "6c998853d3f25ec1", "src": "db2@1.60.1.71542"}
 {"id": 1299914, "field": "name", "en": "Spiritcaller Kilt", "hash": "49eec4f53b11c00f", "src": "db2@1.60.1.71542"}
 {"id": 1299915, "field": "name", "en": "Spiritcaller Gloves", "hash": "5df103e17f8de59b", "src": "db2@1.60.1.71542"}
 {"id": 1299916, "field": "name", "en": "Spiritcaller Mantle", "hash": "81d123fb3f5ccb65", "src": "db2@1.60.1.71542"}
 {"id": 1299917, "field": "name", "en": "Spiritcaller Boots", "hash": "3801fc6f96f623db", "src": "db2@1.60.1.71542"}
+{"id": 1299929, "field": "name", "en": "Fire Nova", "hash": "6c998853d3f25ec1", "src": "db2@1.60.1.71542"}
 {"id": 1299943, "field": "name", "en": "Blood Siphon", "hash": "7d1cfb78973fff4a", "src": "db2@1.60.1.71542"}
 {"id": 1299943, "field": "description", "en": "Inflicts $s1 damage per sec feeding back $s1 health per sec.", "hash": "4dce9102164294a0", "src": "db2@1.60.1.71542"}
 {"id": 1299943, "field": "aura", "en": "Inflicts $s1 damage per sec.\r\nFeeding back $s1 health per sec.", "hash": "5154ffbf41530c2b", "src": "db2@1.60.1.71542"}
 {"id": 1299948, "field": "name", "en": "Blood Siphon", "hash": "7d1cfb78973fff4a", "src": "db2@1.60.1.71542"}
 {"id": 1299948, "field": "description", "en": "Harmful spell casts have a chance to steal $1299943o1 life from the target enemy over $1299943d.", "hash": "ebee48c9a842dced", "src": "db2@1.60.1.71542"}
+{"id": 1299952, "field": "name", "en": "Shoot", "hash": "befeed7c70f5ab5b", "src": "db2@1.60.1.71542"}
+{"id": 1299952, "field": "description", "en": "Shoots at an enemy, inflicting Physical damage.", "hash": "75634826c9339361", "src": "db2@1.60.1.71542"}
+{"id": 1299956, "field": "name", "en": "Bloodlust", "hash": "b9545f229ef97d79", "src": "db2@1.60.1.71542"}
+{"id": 1299956, "field": "description", "en": "Increases an ally's attack speed by $s1% for $d.", "hash": "036d64ebc69c6540", "src": "db2@1.60.1.71542"}
+{"id": 1299956, "field": "aura", "en": "Attack speed and casting speed increased by $s1%.", "hash": "d874b14a96ab14ba", "src": "db2@1.60.1.71542"}
+{"id": 1299958, "field": "name", "en": "Healing Wave", "hash": "be19486873d819cb", "src": "db2@1.60.1.71542"}
+{"id": 1299958, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71542"}
+{"id": 1299972, "field": "name", "en": "Nature's Wrath", "hash": "f875733680ed78e2", "src": "db2@1.60.1.71542"}

@@ -47,17 +47,50 @@
 {"id": 1290355, "field": "name", "en": "[DNT] Diseased Visual State", "hash": "70336360698f2ef4", "src": "db2@1.60.1.71542"}
 {"id": 1290364, "field": "name", "en": "[DNT] Ombassa Trigger", "hash": "7cf6bdf8c4948f13", "src": "db2@1.60.1.71542"}
 {"id": 1290398, "field": "name", "en": "Faction Banner", "hash": "920e49ce79d643b5", "src": "db2@1.60.1.71542"}
+{"id": 1290463, "field": "name", "en": "Powerful Slam", "hash": "25e32e7e2cbb9ff8", "src": "db2@1.60.1.71542"}
+{"id": 1290463, "field": "description", "en": "Nanaya slams the ground, causing a powerful shockwave that stuns enemies within $a1 yds for $d.", "hash": "91f5e7565ff8010c", "src": "db2@1.60.1.71542"}
+{"id": 1290463, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
+{"id": 1290464, "field": "name", "en": "Sonic Screech", "hash": "4c0d1954c02ab30b", "src": "db2@1.60.1.71542"}
+{"id": 1290464, "field": "description", "en": "A Sonic Shockwave that deals $s1 Physical damage to all enemies in its path.\r\n", "hash": "ffa4eef1c0d2f8f4", "src": "db2@1.60.1.71542"}
+{"id": 1290472, "field": "name", "en": "Crystal Selection", "hash": "8033e6380edeca0f", "src": "db2@1.60.1.71542"}
 {"id": 1290481, "field": "name", "en": "Call Guards", "hash": "52af33d5ba453c27", "src": "db2@1.60.1.71542"}
+{"id": 1290506, "field": "name", "en": "Energize", "hash": "f097129b6175b9d4", "src": "db2@1.60.1.71542"}
+{"id": 1290507, "field": "name", "en": "Energize", "hash": "f097129b6175b9d4", "src": "db2@1.60.1.71542"}
+{"id": 1290508, "field": "name", "en": "Energize", "hash": "f097129b6175b9d4", "src": "db2@1.60.1.71542"}
+{"id": 1290509, "field": "name", "en": "Energize", "hash": "f097129b6175b9d4", "src": "db2@1.60.1.71542"}
+{"id": 1290510, "field": "name", "en": "Energized", "hash": "1d4e881ce9f9cdfa", "src": "db2@1.60.1.71542"}
+{"id": 1290511, "field": "name", "en": "Energized", "hash": "1d4e881ce9f9cdfa", "src": "db2@1.60.1.71542"}
+{"id": 1290512, "field": "name", "en": "Energized", "hash": "1d4e881ce9f9cdfa", "src": "db2@1.60.1.71542"}
+{"id": 1290513, "field": "name", "en": "Energized", "hash": "1d4e881ce9f9cdfa", "src": "db2@1.60.1.71542"}
+{"id": 1290533, "field": "name", "en": "Thrash", "hash": "b85b1231c9da412f", "src": "db2@1.60.1.71542"}
+{"id": 1290533, "field": "description", "en": "Gives the caster $s1 extra attacks.", "hash": "0f6e178acdb48dd2", "src": "db2@1.60.1.71542"}
+{"id": 1290536, "field": "name", "en": "Rend", "hash": "0b1786e1dc4c98f3", "src": "db2@1.60.1.71542"}
+{"id": 1290536, "field": "description", "en": "Inflicts Physical damage to an enemy every $t1 sec for $d.", "hash": "fa8ccd3ae954973c", "src": "db2@1.60.1.71542"}
+{"id": 1290536, "field": "aura", "en": "Physical damage inflicted every $t1 sec.", "hash": "c8fd5ef350c4cc8c", "src": "db2@1.60.1.71542"}
 {"id": 1290708, "field": "name", "en": "Stealth", "hash": "87e718bee5e635c1", "src": "db2@1.60.1.71542"}
 {"id": 1290708, "field": "description", "en": "Allows the rogue to sneak around, but reduces your speed by $s3%. Lasts until cancelled.", "hash": "e555a300f38d7c37", "src": "db2@1.60.1.71542"}
 {"id": 1290708, "field": "aura", "en": "Stealthed. Movement slowed by $s3%.", "hash": "baa30eb03bf0e7e0", "src": "db2@1.60.1.71542"}
 {"id": 1290709, "field": "name", "en": "Kill Credit (DNT)", "hash": "0dab0fa5cf43c242", "src": "db2@1.60.1.71542"}
 {"id": 1290710, "field": "name", "en": "Kill Credit (DNT)", "hash": "0dab0fa5cf43c242", "src": "db2@1.60.1.71542"}
+{"id": 1290729, "field": "name", "en": "Fel Kindling", "hash": "d22d853651221f2e", "src": "db2@1.60.1.71542"}
+{"id": 1290729, "field": "description", "en": "Vaelorian engulfs enemies in flame, inflicting $s1 Fire damage to nearby enemies and applying Fel Kindling to random targets.", "hash": "df62c6ba38ee4b1f", "src": "db2@1.60.1.71542"}
+{"id": 1290729, "field": "aura", "en": "Fel kindling inflicts $1313151s1 Fire damage to the target and its nearby allies for $1313151t1 sec.", "hash": "99bb760b55c01ab1", "src": "db2@1.60.1.71542"}
 {"id": 1290732, "field": "name", "en": "Root Self", "hash": "4d9aba80e25926fa", "src": "db2@1.60.1.71542"}
 {"id": 1290782, "field": "name", "en": "Translocation", "hash": "af1fcb78939bc623", "src": "db2@1.60.1.71542"}
+{"id": 1290791, "field": "name", "en": "Immolation Aura", "hash": "cc524f5d6efe9a15", "src": "db2@1.60.1.71542"}
+{"id": 1290791, "field": "description", "en": "$@spelldesc1290729", "hash": "fe561b3bbd2ec63c", "src": "db2@1.60.1.71542"}
+{"id": 1290792, "field": "name", "en": "Chaos Brand", "hash": "845df4a2691c4068", "src": "db2@1.60.1.71542"}
+{"id": 1290793, "field": "name", "en": "Chaos Brand", "hash": "845df4a2691c4068", "src": "db2@1.60.1.71542"}
+{"id": 1290793, "field": "description", "en": "Suffering $s1 Fire damage every $t1 sec, leaving patches of fel fire in their wake.", "hash": "8db5ba13ac371f44", "src": "db2@1.60.1.71542"}
+{"id": 1290793, "field": "aura", "en": "Suffering $s1 Fire damage every $t1 sec, leaving patches of fel fire in their wake.", "hash": "8db5ba13ac371f44", "src": "db2@1.60.1.71542"}
 {"id": 1290800, "field": "name", "en": "Deft Digits", "hash": "03e64f92e923091f", "src": "db2@1.60.1.71542"}
 {"id": 1290800, "field": "description", "en": "Improves hand agility and flexibility, increasing crafting speed by $w1%.", "hash": "1088568f7d4c0dad", "src": "db2@1.60.1.71542"}
 {"id": 1290800, "field": "aura", "en": "Crafting speed increased by $w1%.", "hash": "d62e06fefa9f7fdc", "src": "db2@1.60.1.71542"}
+{"id": 1290818, "field": "name", "en": "Powering Up", "hash": "a6ab5036302c6f51", "src": "db2@1.60.1.71542"}
+{"id": 1290819, "field": "name", "en": "Powering Up", "hash": "a6ab5036302c6f51", "src": "db2@1.60.1.71542"}
+{"id": 1290822, "field": "name", "en": "Powering Up", "hash": "a6ab5036302c6f51", "src": "db2@1.60.1.71542"}
+{"id": 1290823, "field": "name", "en": "Powering Up", "hash": "a6ab5036302c6f51", "src": "db2@1.60.1.71542"}
+{"id": 1290858, "field": "name", "en": "Pylon Powered", "hash": "420937c4903c418f", "src": "db2@1.60.1.71542"}
 {"id": 1290859, "field": "name", "en": "Darkspear Islands Iron Ration", "hash": "3e0d3b7ffc2dfa40", "src": "db2@1.60.1.71542"}
 {"id": 1290859, "field": "description", "en": "Restores $26474o1 health and $26475o2 mana over $26474d. Must remain seated while eating. Usable only inside Darkspear Islands.", "hash": "f40fa69005386fa7", "src": "db2@1.60.1.71542"}
 {"id": 1290860, "field": "name", "en": "Darkspear Islands Field Ration", "hash": "5a4836a96f9ac2c0", "src": "db2@1.60.1.71542"}
@@ -74,7 +107,9 @@
 {"id": 1290867, "field": "name", "en": "First Aid", "hash": "ea1f79a44f1fdabb", "src": "db2@1.60.1.71542"}
 {"id": 1290867, "field": "description", "en": "Heals $o1 damage over $d. Usable only inside Darkspear Islands.", "hash": "aa1d1278d959f527", "src": "db2@1.60.1.71542"}
 {"id": 1290867, "field": "aura", "en": "Healing $s1 damage every $t1 sec.", "hash": "c0a3840975cd3a7a", "src": "db2@1.60.1.71542"}
+{"id": 1290868, "field": "name", "en": "(DNT) Primeval Elemental Freeze Self", "hash": "90b3d7e378dbf9cf", "src": "db2@1.60.1.71542"}
 {"id": 1290875, "field": "name", "en": "Arcane Portal", "hash": "b79faf896b428353", "src": "db2@1.60.1.71542"}
+{"id": 1290947, "field": "name", "en": "Blood Bolt", "hash": "99440a6e8644bbb9", "src": "db2@1.60.1.71542"}
 {"id": 1290950, "field": "name", "en": "Brain Damage", "hash": "66e0d3553bde01f9", "src": "db2@1.60.1.71542"}
 {"id": 1290950, "field": "description", "en": "Wounds the target for $s1 damage and increases the casting time of all spells by $s2% for $d.", "hash": "4dfe9f76b02e878c", "src": "db2@1.60.1.71542"}
 {"id": 1290950, "field": "aura", "en": "Increasing casting time by $s2%.", "hash": "1c80d8efbc27a937", "src": "db2@1.60.1.71542"}
@@ -82,4 +117,12 @@
 {"id": 1290955, "field": "name", "en": "Hippogryph", "hash": "8cd9afaa3f5652b4", "src": "db2@1.60.1.71542"}
 {"id": 1290959, "field": "name", "en": "Hippogryph", "hash": "8cd9afaa3f5652b4", "src": "db2@1.60.1.71542"}
 {"id": 1290966, "field": "name", "en": "[DNT] Kill Credit", "hash": "5787af819f4bc284", "src": "db2@1.60.1.71542"}
+{"id": 1290978, "field": "name", "en": "Waterbolt", "hash": "ccf9c0e7c082b2c0", "src": "db2@1.60.1.71542"}
+{"id": 1290978, "field": "description", "en": "Launches a bolt of frost at the enemy, causing ${$m1/100*$<power>} to ${$M1/100*$<power>} Frost damage.", "hash": "2e8656ae5150c109", "src": "db2@1.60.1.71542"}
+{"id": 1290980, "field": "name", "en": "Freeze Water", "hash": "2d35a731eaa72559", "src": "db2@1.60.1.71542"}
+{"id": 1290980, "field": "description", "en": "$@spelldesc<1290983>\r\n", "hash": "c57bf1afa439790a", "src": "db2@1.60.1.71542"}
+{"id": 1290980, "field": "aura", "en": "Inflicting $1290983s3 Frost damage and slowing nearby players every $t1 sec.", "hash": "8d67176d12bfcb88", "src": "db2@1.60.1.71542"}
+{"id": 1290983, "field": "name", "en": "Freeze Water", "hash": "2d35a731eaa72559", "src": "db2@1.60.1.71542"}
+{"id": 1290983, "field": "description", "en": "Inflicts $s3 Frost damage to all enemies within $r yds, slowing their movement, attack, and spell casting speeds by $s1%.", "hash": "52bb70fcbb264440", "src": "db2@1.60.1.71542"}
+{"id": 1290983, "field": "aura", "en": "Attacks and movement speed slowed by $S1%.", "hash": "68a9bf2374e7a4d5", "src": "db2@1.60.1.71542"}
 {"id": 1290989, "field": "name", "en": "Kill Credit (DNT)", "hash": "0dab0fa5cf43c242", "src": "db2@1.60.1.71542"}

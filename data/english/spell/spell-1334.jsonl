@@ -25,6 +25,7 @@
 {"id": 1334297, "field": "description", "en": "Increases the Physical damage dealt by the caster by $s1% and enhances its armor by $s2% for $d.", "hash": "e8bc8bd570640313", "src": "db2@1.60.1.71542"}
 {"id": 1334297, "field": "aura", "en": "Physical damage dealt is increased by $s1%.\r\nArmor increased by $s2%.", "hash": "c9b08b16789c88fe", "src": "db2@1.60.1.71542"}
 {"id": 1334308, "field": "name", "en": "Portal Effect: Emerald Dream", "hash": "a2e62ac80d139996", "src": "db2@1.60.1.71542"}
+{"id": 1334315, "field": "name", "en": "[DNT] Visual", "hash": "91cb2f3c8db40f0e", "src": "db2@1.60.1.71542"}
 {"id": 1334458, "field": "name", "en": "Alliance Alterac Valley", "hash": "60240e19352a3581", "src": "db2@1.60.1.71542"}
 {"id": 1334459, "field": "name", "en": "Horde Alterac Valley", "hash": "7758fc523978b9ed", "src": "db2@1.60.1.71542"}
 {"id": 1334566, "field": "name", "en": "Drink Healing Potion", "hash": "845893e29debc21c", "src": "db2@1.60.1.71542"}

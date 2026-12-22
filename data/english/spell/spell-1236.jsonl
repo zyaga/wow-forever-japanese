@@ -150,6 +150,8 @@
 {"id": 1236656, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
 {"id": 1236675, "field": "name", "en": "Collapsing Cathedral", "hash": "bfbc506136ba2adc", "src": "db2@1.60.1.71542"}
 {"id": 1236675, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
+{"id": 1236676, "field": "name", "en": "Ensemble: Stillwater Fisher Attire", "hash": "1d0c0b07c06fa1fb", "src": "db2@1.60.1.71542"}
+{"id": 1236676, "field": "description", "en": "Collect the appearances of this armor set.", "hash": "3bcf52b26d5663c8", "src": "db2@1.60.1.71542"}
 {"id": 1236799, "field": "name", "en": "(DNT) Angela Spawn Visuals", "hash": "26bff5dbace75099", "src": "db2@1.60.1.71542"}
 {"id": 1236813, "field": "name", "en": "Experiment-800M", "hash": "6619995b66a549b8", "src": "db2@1.60.1.71542"}
 {"id": 1236814, "field": "name", "en": "Experiment-800M", "hash": "6619995b66a549b8", "src": "db2@1.60.1.71542"}

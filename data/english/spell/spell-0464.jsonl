@@ -30,6 +30,8 @@
 {"id": 464743, "field": "name", "en": "Force Dampeners", "hash": "ef8760065be37b38", "src": "db2@1.60.1.71542"}
 {"id": 464743, "field": "description", "en": "Reduces the melee and ranged attack power of nearby enemies by $s1 for $d.", "hash": "2eacb3df1ae5d59f", "src": "db2@1.60.1.71542"}
 {"id": 464743, "field": "aura", "en": "Melee and ranged attack power reduced by $s1.", "hash": "25ffd6c8bc7ae7f2", "src": "db2@1.60.1.71542"}
+{"id": 464808, "field": "name", "en": "Gill'el", "hash": "bd1eafb47be1c088", "src": "db2@1.60.1.71542"}
+{"id": 464847, "field": "name", "en": "Summon", "hash": "a060a71236d3f9b1", "src": "db2@1.60.1.71542"}
 {"id": 464945, "field": "name", "en": "Summon Thunderstrike", "hash": "8bcbea930f53ce25", "src": "db2@1.60.1.71542"}
 {"id": 464945, "field": "description", "en": "Transforms Shadowstrike into Thunderstrike.", "hash": "e0d5f71b32a0ac2f", "src": "db2@1.60.1.71542"}
 {"id": 464946, "field": "name", "en": "Summon Shadowstrike", "hash": "fd62d41f3a7e227e", "src": "db2@1.60.1.71542"}

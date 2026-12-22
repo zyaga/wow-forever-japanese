@@ -6,6 +6,8 @@
 {"id": 229056, "field": "name", "en": "Pumice Chunk", "hash": "c7499fb8b0e46964", "src": "db2@1.60.1.71542"}
 {"id": 229057, "field": "name", "en": "Impounded Goods", "hash": "2e1c0873591d7616", "src": "db2@1.60.1.71542"}
 {"id": 229362, "field": "name", "en": "Storehouse Key", "hash": "bd8018d058aded18", "src": "db2@1.60.1.71542"}
+{"id": 229368, "field": "name", "en": "Gill'el", "hash": "bd1eafb47be1c088", "src": "db2@1.60.1.71542"}
+{"id": 229368, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
 {"id": 229415, "field": "name", "en": "Survival Supplies", "hash": "c5311b28878a3a98", "src": "db2@1.60.1.71542"}
 {"id": 229415, "field": "description", "en": "Builds a foundation for a survival campsite. Bring additional supplies to this campsite to construct a shelter.", "hash": "ac130273fd850288", "src": "db2@1.60.1.71542"}
 {"id": 229416, "field": "name", "en": "Warm Fur", "hash": "8de5c43850d52645", "src": "db2@1.60.1.71542"}

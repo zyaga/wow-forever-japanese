@@ -21,6 +21,10 @@
 {"id": 267234, "field": "name", "en": "Twilight Bangle", "hash": "61f5ed9906094ded", "src": "db2@1.60.1.71542"}
 {"id": 267244, "field": "name", "en": "Care Package", "hash": "bd703468db94078b", "src": "db2@1.60.1.71542"}
 {"id": 267244, "field": "description", "en": "To: Freddie, From: Eleanor", "hash": "fb18ee04a922b08f", "src": "db2@1.60.1.71542"}
+{"id": 267246, "field": "name", "en": "Feltouched Moonwell Water", "hash": "017c51ad9568cdc4", "src": "db2@1.60.1.71542"}
+{"id": 267246, "field": "description", "en": "The liquid sloshes and bubbles even when left unattended.", "hash": "8b393bc275ff1334", "src": "db2@1.60.1.71542"}
+{"id": 267247, "field": "name", "en": "Lavaforged Crucible", "hash": "e2b71849c5323d09", "src": "db2@1.60.1.71542"}
+{"id": 267247, "field": "description", "en": "Caution: May contain molten lava.", "hash": "075a0f10b8dc3d01", "src": "db2@1.60.1.71542"}
 {"id": 267256, "field": "name", "en": "Field Marshal's Log", "hash": "1a0c0276649fd3ce", "src": "db2@1.60.1.71542"}
 {"id": 267256, "field": "description", "en": "A log with the official Farholde seal found off a Twilight's Hammer cultist.", "hash": "82620460aff5efab", "src": "db2@1.60.1.71542"}
 {"id": 267263, "field": "name", "en": "Bundle of Lion Pelts", "hash": "265ba8c0985ebff1", "src": "db2@1.60.1.71542"}
@@ -31,10 +35,18 @@
 {"id": 267289, "field": "name", "en": "Scarlet Dart Tuber", "hash": "cf0b5af542085d2a", "src": "db2@1.60.1.71542"}
 {"id": 267298, "field": "name", "en": "Taming Rod", "hash": "18f1f72a5c227b7a", "src": "db2@1.60.1.71542"}
 {"id": 267298, "field": "description", "en": "Begins taming an Ornery Galestrider to be your companion for 10 min. If you lose the beast's attention for any reason, the taming process will fail.", "hash": "45c6950e999c0092", "src": "db2@1.60.1.71542"}
+{"id": 267307, "field": "name", "en": "Wisp Rituals and You", "hash": "bd68c40dcd5f9ac4", "src": "db2@1.60.1.71542"}
+{"id": 267307, "field": "description", "en": "Full of pages describing wisps collecting wood and gold, converting trees into buildings, and frequent reminders regarding the risks of 'High Upkeep'.", "hash": "4c45dfec089da370", "src": "db2@1.60.1.71542"}
+{"id": 267309, "field": "name", "en": "Elaren's Ritual Notes", "hash": "ec8758c677c1cbf8", "src": "db2@1.60.1.71542"}
+{"id": 267309, "field": "description", "en": "A remarkably detailed and fairly complex presentation of what can be simply described as a shopping list.", "hash": "9aae87fda93f87ed", "src": "db2@1.60.1.71542"}
 {"id": 267336, "field": "name", "en": "Fluffy Wolf Fur", "hash": "c91140add7759b5e", "src": "db2@1.60.1.71542"}
 {"id": 267337, "field": "name", "en": "Fresh Pine Needles", "hash": "29ed6dac13a9a1ee", "src": "db2@1.60.1.71542"}
 {"id": 267341, "field": "name", "en": "Sweetpaw Jam", "hash": "d1ab83fad28b4301", "src": "db2@1.60.1.71542"}
 {"id": 267341, "field": "description", "en": "$@spelldesc1131 If you spend at least 10 sec eating, you will become well fed and gain $1294007s2% movement speed while in Hyjal for $1294007d. $@spelldesc1243969\nNever get between a furbolg and their favorite tasty treat.", "hash": "1694fea8a054e2cd", "src": "db2@1.60.1.71542"}
+{"id": 267359, "field": "name", "en": "Shurome's Empty Flask", "hash": "447e17b621fcbd88", "src": "db2@1.60.1.71542"}
+{"id": 267359, "field": "description", "en": "Fill Shurome's flask with corrupted water from the moonwell in Jaedenar.\nOnce contained drinking water.", "hash": "fcbedd66d086d48f", "src": "db2@1.60.1.71542"}
+{"id": 267360, "field": "name", "en": "Shurome's Flask of Corrupt Moonwell Water", "hash": "74e6d888ae78277e", "src": "db2@1.60.1.71542"}
+{"id": 267360, "field": "description", "en": "Will never again contain drinking water.", "hash": "1960a5f09f953780", "src": "db2@1.60.1.71542"}
 {"id": 267361, "field": "name", "en": "Enchanted Silver Ingot", "hash": "8758766d76e00163", "src": "db2@1.60.1.71542"}
 {"id": 267362, "field": "name", "en": "Pyrewood Blacksmith's Hammer", "hash": "087085107939eb96", "src": "db2@1.60.1.71542"}
 {"id": 267369, "field": "name", "en": "Wolfsbane", "hash": "bca7a940786d1172", "src": "db2@1.60.1.71542"}

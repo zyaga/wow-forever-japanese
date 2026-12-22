@@ -71,7 +71,7 @@ WFJ.Data.add("item", {
   [7451] = { "Green Whelp Bracersの製作方法を習得します。", 0xd62dbb2b, "u", 0 },
   [7452] = { "Dusky Bootsの製作方法を習得します。", 0x76c7b63b, "u", 0 },
   [7453] = { "Swift Bootsの製作方法を習得します。", 0x52be9776, "u", 0 },
-  [7462] = { "装備時: Defense +$N1（+$N2% Block Chance、Crit Avoid、Avoid）。", 0xfbb09b7b, "u", 2 },
+  [7462] = { "装備時: Defense +$N1（+$N2% Block Chance、Crit Avoid、Avoid）。", 0x65660f68, "u", 2 },
   [7464] = { "召喚円を使ってvoidwalkerを呼び出します。", 0x9c46052b, "u", 0 },
   [7506] = { "機械の対象を短時間操れるようにします。うまくいかないこともあり、機械をその場に固定してしまったり、ものすごく怒らせてしまったりすることもあります。ノームのエンジニアリングの真骨頂です。", 0xfd425ee0, "u", 0 },
   [7507] = { "マナを$N1回復します。", 0x09fdd6de, "u", 1 },

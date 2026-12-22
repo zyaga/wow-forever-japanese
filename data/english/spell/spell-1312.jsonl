@@ -36,6 +36,7 @@
 {"id": 1312719, "field": "aura", "en": "Restoring $w3% health and $w1% Mana per sec.", "hash": "8179b4fa9286981d", "src": "db2@1.60.1.71542"}
 {"id": 1312745, "field": "name", "en": "BB Shot", "hash": "ab1f0257693db44c", "src": "db2@1.60.1.71542"}
 {"id": 1312745, "field": "description", "en": "Attempt to Stun other players who also have a Replica Ironforge Air Rifle equipped.", "hash": "71aea935c4e3039d", "src": "db2@1.60.1.71542"}
+{"id": 1312757, "field": "name", "en": "Drain Mana", "hash": "346f2d0ad31676a2", "src": "db2@1.60.1.71542"}
 {"id": 1312869, "field": "name", "en": "Leech Poison", "hash": "f9a147b2ab6ccdbb", "src": "db2@1.60.1.71542"}
 {"id": 1312869, "field": "description", "en": "Drains $s1 health from an enemy every $t1 sec over $d, transferring it to you.", "hash": "7d0486fa166c4f10", "src": "db2@1.60.1.71542"}
 {"id": 1312869, "field": "aura", "en": "$s1 health leeched every $t1 sec.", "hash": "b1b7cf5ffd1f2ce0", "src": "db2@1.60.1.71542"}
@@ -48,3 +49,5 @@
 {"id": 1312934, "field": "aura", "en": "Fire Blast critical strike chance increased by $w1%.", "hash": "f6b1483caf3a445d", "src": "db2@1.60.1.71542"}
 {"id": 1312955, "field": "name", "en": "Thorns", "hash": "b7f89a75651e4598", "src": "db2@1.60.1.71542"}
 {"id": 1312955, "field": "description", "en": "When struck in combat, inflicts $s1 Fire damage to the attacker.", "hash": "ddbd4603dffccca9", "src": "db2@1.60.1.71542"}
+{"id": 1312982, "field": "name", "en": "Fiery Remains", "hash": "579bd6f7b744aaaf", "src": "db2@1.60.1.71542"}
+{"id": 1312982, "field": "description", "en": "The death of a Pit Lord causes a violent tear in the twisting nether that rends outward, dealing $123456 Fire damage to enemies within $123456a1 yds.", "hash": "c5a94499e47ca79f", "src": "db2@1.60.1.71542"}

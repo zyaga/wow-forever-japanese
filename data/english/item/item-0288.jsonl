@@ -1,3 +1,5 @@
+{"id": 288185, "field": "name", "en": "Adventurer's Tent", "hash": "f2167fb6deab59b6", "src": "db2@1.60.1.71542"}
+{"id": 288185, "field": "description", "en": "Builds a tent that allows you and your party members sitting nearby to increase Rested experience to $s2% of a level. No effect if Rested experience already exceeds that value.\r\n\r\nRequires a Campfire nearby. Has a cooldown of $1308027d.\r\n", "hash": "c96e45d58595c550", "src": "db2@1.60.1.71542"}
 {"id": 288206, "field": "name", "en": "Recipe: Draught of Water Walking", "hash": "bbe2a42740d72597", "src": "db2@1.60.1.71542"}
 {"id": 288206, "field": "description", "en": "Teaches you how to craft Draught of Water Walking.", "hash": "4bfe12bd49212a07", "src": "db2@1.60.1.71542"}
 {"id": 288336, "field": "name", "en": "Blue Firework", "hash": "0311d6519d3436ee", "src": "db2@1.60.1.71542"}

@@ -55,7 +55,7 @@ The harvest is local pipeline tooling. The addon never reads the archive or anyt
 - **Hotfixes carry real content on Forever.** Applied over the Forever archive, the hotfix cache replaces and adds ItemSparse rows (items such as 720 Brawler Gloves that the archive lacks) and replaces GlobalStrings texts (`SHARD_TRANSFER_*`). Tables extracted pre-hotfix miss those rows. ItemSubClass and QuestV2 have had no hotfix in any cache seen, so their declared types are still unchecked against a real hotfix.
 - **A running client does not break the archive read.** Full extractions with the client running read every archive row identically. A patch in progress remains the unverified cause of truncated / checksum / content-key errors.
 - **A layout change on Forever stops that table.** Its column map must be re-verified before it is extracted again. The quest-cache path is unaffected. Items, spells and UI text stay at the pinned build in the meantime.
-- **Rows in encrypted (unreleased) sections are absent.** Nothing in them can show in-game before release, so no translation is lost.
+- **Rows in encrypted sections are absent from the archive read.** This record first said that nothing in them can show in-game before release. That is wrong on Forever: the server gives players the key, so those items and spells are on their screens (see the amendment).
 - **Offline English sees rewording, not balance changes.** Spell description English is a template: numbers live in the spell-effect table. If Forever changes Tough Jerky from 61 to 80 health, `Restores $o1 health over $d` is unchanged and nothing offline flags it. ADR-007's in-game number check still catches it when the tooltip shows.
 - **Item / spell tooltip lines are checked against their own tooltip English and can go stale.** `client-text` stores the tooltip and buff text, and `check` takes an item / spell `description` line's hash from it instead of the name. A baseline taken from the name (`english.of: name`) never makes a line stale: a rename re-baselines it, and the line's own tooltip English, when it arrives, is judged fresh. Changed tooltip English makes the line `stale` (sticky), and the addon still gates it: Japanese with the stale marker when names and numbers still match the live tooltip, English when they don't ([ADR-007 addendum](007-unaligned-ships-with-runtime-gate.md)). Numbers are checked only in-game.
 - **Tests run without a game.** `casc_fixture.py` builds a minimal synthetic archive. `db2_fixture.py` writes synthetic WDC5 for the sparse, encrypted, pallet-array and malformed cases, and `test_dbcache.py` writes synthetic hotfix caches. `tests/fixtures/db2/` holds two small real tables (ItemSubClass 3 KB, QuestV2 34 KB) with wago's CSVs beside them, cut by `cut_db2_fixture.py`. `test_client_tables_install.py` runs only with `WFJ_WOW_DIR` and `WFJ_WAGO_DIR` set (its hotfix check also needs `WFJ_HOTFIXES`); CI skips it.
@@ -74,3 +74,17 @@ The harvest is local pipeline tooling. The addon never reads the archive or anyt
 - [ADR-004: Zero runtime dependencies](004-zero-runtime-dependencies.md) · [ADR-007: Unaligned ships with runtime gate](007-unaligned-ships-with-runtime-gate.md)
 - [Pipeline](../systems/pipeline.md) · [Local setup](../operations/local-setup.md) · [Data model](../architecture/data-model.md)
 - [ADR-027: A DB2 column map is verified per build, against a second client](027-column-maps-verified-per-build.md)
+
+## Amendment (2026-12-22): encrypted rows are read from wago.tools, and an unread one stops the import
+
+Players sent the tooltips of two items the tables did not have. Both rows are in the build, in encrypted sections: on
+1.60.1.71542 that is 89 rows of ItemSparse and 930 of Spell and SpellName. The archive reader has no key for them, and
+the client gets it from the server.
+
+1. `make tables-locked` runs `make tables-extract`, fetches the wago.tools copy of every table that has encrypted rows
+   (the same build only, by its stamp) and extracts again with those rows added. Only ids ours lacks are added. A row
+   the hotfix cache removed stays removed, and a value the archive gives is never replaced.
+2. `locked-rows.tsv`, next to the CSVs, lists each table with encrypted rows, how many there are and the ids added, or
+   `-` when nobody read them. The table imports refuse a folder with a `-`. `pipeline/locked_rows.tsv` is the committed
+   copy, since those rows' English carries the source `db2@<build>` like the rest of the table.
+3. The archive alone is still enough for a first read of a new build. wago.tools is needed to finish the round.

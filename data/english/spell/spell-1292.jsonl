@@ -16,6 +16,13 @@
 {"id": 1292052, "field": "description", "en": "Throw the bloodied bones of the Ashen Reign leaders into the slime altar.", "hash": "9b77f571013ef0dc", "src": "db2@1.60.1.71542"}
 {"id": 1292069, "field": "name", "en": "Increase Spell Dam Elemental 09", "hash": "c8312518d6d3416f", "src": "db2@1.60.1.71542"}
 {"id": 1292069, "field": "description", "en": "Increases damage done to Elementals by magical spells and effects by up to $s1.", "hash": "556b4ccdf30a206a", "src": "db2@1.60.1.71542"}
+{"id": 1292098, "field": "name", "en": "Coiled Gallows", "hash": "4508bad772a8ad53", "src": "db2@1.60.1.71542"}
+{"id": 1292098, "field": "description", "en": "Traps the target in a web, pacifying and immobilizing them for $d sec.", "hash": "726d55fe1d9a2b2c", "src": "db2@1.60.1.71542"}
+{"id": 1292098, "field": "aura", "en": "Immobilized.", "hash": "18deeb81fd599789", "src": "db2@1.60.1.71542"}
+{"id": 1292099, "field": "name", "en": "Coiled Gallows", "hash": "4508bad772a8ad53", "src": "db2@1.60.1.71542"}
+{"id": 1292100, "field": "name", "en": "Coiled Gallows", "hash": "4508bad772a8ad53", "src": "db2@1.60.1.71542"}
+{"id": 1292119, "field": "name", "en": "Coiled Gallows", "hash": "4508bad772a8ad53", "src": "db2@1.60.1.71542"}
+{"id": 1292120, "field": "name", "en": "Coiled Gallows", "hash": "4508bad772a8ad53", "src": "db2@1.60.1.71542"}
 {"id": 1292121, "field": "name", "en": "Lord of Shadowfang Keep", "hash": "57b13964a2960157", "src": "db2@1.60.1.71542"}
 {"id": 1292121, "field": "description", "en": "Increases movement speed by $s1% in Tirisfal Glades, Silverpine Forest, and Shadowfang Keep.", "hash": "dd6d5464544a6492", "src": "db2@1.60.1.71542"}
 {"id": 1292121, "field": "aura", "en": "In Tirisfal Glades, Silverpine Forest, or Shadowfang Keep, movement speed increased by $s1%.", "hash": "96f2b79356537806", "src": "db2@1.60.1.71542"}
@@ -46,26 +53,93 @@
 {"id": 1292252, "field": "name", "en": "Worgenbane", "hash": "1caeb5367a4b2a2f", "src": "db2@1.60.1.71542"}
 {"id": 1292252, "field": "description", "en": "Stuns target Worgen for $d.", "hash": "308da16106fbb8de", "src": "db2@1.60.1.71542"}
 {"id": 1292252, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
+{"id": 1292260, "field": "name", "en": "Coiled Gallows", "hash": "4508bad772a8ad53", "src": "db2@1.60.1.71542"}
+{"id": 1292260, "field": "aura", "en": "Fires a web missile at your location after $T1 sec.", "hash": "42a714843b7d9640", "src": "db2@1.60.1.71542"}
+{"id": 1292262, "field": "name", "en": "Shadowmeld", "hash": "083b84d70600d4a0", "src": "db2@1.60.1.71542"}
+{"id": 1292262, "field": "description", "en": "Enter stealth mode for $d.", "hash": "2b8d6e92eb39906a", "src": "db2@1.60.1.71542"}
+{"id": 1292262, "field": "aura", "en": "Shadowmelded.", "hash": "87ac43123a661283", "src": "db2@1.60.1.71542"}
+{"id": 1292264, "field": "name", "en": "Coiled Gallows", "hash": "4508bad772a8ad53", "src": "db2@1.60.1.71542"}
+{"id": 1292265, "field": "name", "en": "Out of the Shadows", "hash": "521b64cc12af5049", "src": "db2@1.60.1.71542"}
+{"id": 1292265, "field": "description", "en": "Exits stealth mode.", "hash": "2725160591bf7960", "src": "db2@1.60.1.71542"}
+{"id": 1292267, "field": "name", "en": "Coiled Gallows", "hash": "4508bad772a8ad53", "src": "db2@1.60.1.71542"}
+{"id": 1292267, "field": "description", "en": "Fires a bolt of web at the target, creating a web trap. Anything that touches this trap is webbed until the webbing is destroyed.", "hash": "a5220802117c67e4", "src": "db2@1.60.1.71542"}
 {"id": 1292268, "field": "name", "en": "Resist Disorient 07", "hash": "8662946dd52ab76d", "src": "db2@1.60.1.71542"}
 {"id": 1292268, "field": "description", "en": "Reduces the hit chance of Disorient effects against you by $s1%.", "hash": "496951a7a2fc0bf5", "src": "db2@1.60.1.71542"}
+{"id": 1292296, "field": "name", "en": "Coiled Gallows", "hash": "4508bad772a8ad53", "src": "db2@1.60.1.71542"}
+{"id": 1292296, "field": "description", "en": "$@spelldesc<1292267>", "hash": "e7a6bb0e7c46c3c5", "src": "db2@1.60.1.71542"}
+{"id": 1292319, "field": "name", "en": "Coiled Gallows", "hash": "4508bad772a8ad53", "src": "db2@1.60.1.71542"}
+{"id": 1292326, "field": "name", "en": "Coiled Gallows", "hash": "4508bad772a8ad53", "src": "db2@1.60.1.71542"}
+{"id": 1292327, "field": "name", "en": "Dreadful Pierce", "hash": "7c894d9376a51943", "src": "db2@1.60.1.71542"}
+{"id": 1292327, "field": "description", "en": "Deals $S1 Physical damage to the primary target.", "hash": "8ea854bc07d49765", "src": "db2@1.60.1.71542"}
+{"id": 1292328, "field": "name", "en": "Ruinous Blight", "hash": "7fd70a18a4b68d45", "src": "db2@1.60.1.71542"}
+{"id": 1292328, "field": "description", "en": "Inflicts $S1 Nature damage to all players within $r yds, applying an aura that inflicts $S2 Nature damage every $t2 sec.", "hash": "84f4c10104434144", "src": "db2@1.60.1.71542"}
+{"id": 1292328, "field": "aura", "en": "Inflicting $s2 Nature damage every $t2 sec.", "hash": "cf194c3c42c4985d", "src": "db2@1.60.1.71542"}
 {"id": 1292332, "field": "name", "en": "Prepare Fish", "hash": "81e5980dd9f3e95d", "src": "db2@1.60.1.71542"}
 {"id": 1292332, "field": "description", "en": "Use on unique fish to prepare them in a special way.", "hash": "38f4e9dcc53e7228", "src": "db2@1.60.1.71542"}
+{"id": 1292333, "field": "name", "en": "Burst", "hash": "96548e1cdd93e383", "src": "db2@1.60.1.71542"}
+{"id": 1292333, "field": "description", "en": "Bursts upon death, summoning a Deathvenom Skitterer.", "hash": "595de7a7b657302c", "src": "db2@1.60.1.71542"}
+{"id": 1292334, "field": "name", "en": "(DNT) Summon Swollen Horrors", "hash": "552d0da848681d13", "src": "db2@1.60.1.71542"}
+{"id": 1292352, "field": "name", "en": "Eternal Bondage", "hash": "4ee81dce891689d8", "src": "db2@1.60.1.71542"}
+{"id": 1292353, "field": "name", "en": "Eternal Bondage", "hash": "4ee81dce891689d8", "src": "db2@1.60.1.71542"}
+{"id": 1292353, "field": "aura", "en": "Sharing health with Ravus.", "hash": "330cdd52246dc80e", "src": "db2@1.60.1.71542"}
+{"id": 1292357, "field": "name", "en": "Eternal Bondage", "hash": "4ee81dce891689d8", "src": "db2@1.60.1.71542"}
+{"id": 1292357, "field": "aura", "en": "Sharing health with Darlissa.", "hash": "2891c80945d52488", "src": "db2@1.60.1.71542"}
+{"id": 1292358, "field": "name", "en": "Eternal Bondage", "hash": "4ee81dce891689d8", "src": "db2@1.60.1.71542"}
+{"id": 1292369, "field": "name", "en": "Ravus Reverer", "hash": "dadecfbd9fcefd16", "src": "db2@1.60.1.71542"}
+{"id": 1292369, "field": "description", "en": "Hopelessly revering Ravus. When he has enough reverers, he enrages.", "hash": "deb213cef5ec8d2f", "src": "db2@1.60.1.71542"}
+{"id": 1292369, "field": "aura", "en": "Fallen for Ravus' charms.", "hash": "16157c73a59dea5f", "src": "db2@1.60.1.71542"}
+{"id": 1292374, "field": "name", "en": "Darlissa Devotee", "hash": "dc8bbb74009d71f9", "src": "db2@1.60.1.71542"}
+{"id": 1292374, "field": "description", "en": "Hopelessly devoted to Darlissa. When she has enough devotees, she enrages.", "hash": "3dba37aba57e987d", "src": "db2@1.60.1.71542"}
+{"id": 1292374, "field": "aura", "en": "Fallen for Darlissa's charms.", "hash": "3c2c7a43155f9f30", "src": "db2@1.60.1.71542"}
+{"id": 1292375, "field": "name", "en": "Primal Attraction", "hash": "cfff3644c39050bd", "src": "db2@1.60.1.71542"}
+{"id": 1292375, "field": "description", "en": "Players are overwhelmed with love, and forced to walk towards their soulmate for $d. \r\n\r\nIf they reach them, they become $@spellname1292383.", "hash": "3e69ed874816713f", "src": "db2@1.60.1.71542"}
+{"id": 1292375, "field": "aura", "en": "Drawn towards Ravus.", "hash": "61d6c4ccb1bd11ee", "src": "db2@1.60.1.71542"}
+{"id": 1292376, "field": "name", "en": "Primal Attraction", "hash": "cfff3644c39050bd", "src": "db2@1.60.1.71542"}
+{"id": 1292376, "field": "description", "en": "$@1292375", "hash": "e0cea95078e64ce2", "src": "db2@1.60.1.71542"}
+{"id": 1292376, "field": "aura", "en": "Drawn towards Darlissa.", "hash": "f5c3f9e292fe3ca3", "src": "db2@1.60.1.71542"}
+{"id": 1292377, "field": "name", "en": "Primal Attraction", "hash": "cfff3644c39050bd", "src": "db2@1.60.1.71542"}
+{"id": 1292377, "field": "description", "en": "$@<1292375>", "hash": "b9b96be31180789f", "src": "db2@1.60.1.71542"}
+{"id": 1292377, "field": "aura", "en": "Drawn to your soulmate.", "hash": "1d88bcc0049ef224", "src": "db2@1.60.1.71542"}
+{"id": 1292381, "field": "name", "en": "Primal Attraction", "hash": "cfff3644c39050bd", "src": "db2@1.60.1.71542"}
+{"id": 1292381, "field": "description", "en": "$@<1292375>", "hash": "b9b96be31180789f", "src": "db2@1.60.1.71542"}
+{"id": 1292381, "field": "aura", "en": "Drawn to your soulmate.", "hash": "1d88bcc0049ef224", "src": "db2@1.60.1.71542"}
+{"id": 1292383, "field": "name", "en": "Love Crazed", "hash": "4746fa2645d3943c", "src": "db2@1.60.1.71542"}
+{"id": 1292387, "field": "name", "en": "Shadow Strike", "hash": "0cee28de835282a7", "src": "db2@1.60.1.71542"}
+{"id": 1292387, "field": "description", "en": "Hurls a shadow-infused dagger which inflicts $s1 Shadow damage and then inflicts $s2 Shadow damage every $t2 sec. Reduces the target's movement speed by $s3% and Armor by $s4%.", "hash": "1ad1a5aca20ffe24", "src": "db2@1.60.1.71542"}
+{"id": 1292387, "field": "aura", "en": "$s2 Shadow damage inflicted every $t2 sec.\r\nMovement speed reduced by $s3%.\r\nArmor reduced by $s4%.", "hash": "c4dd54254ff51ded", "src": "db2@1.60.1.71542"}
+{"id": 1292395, "field": "name", "en": "Fan of Knives", "hash": "4e308a0c5e4f29d4", "src": "db2@1.60.1.71542"}
+{"id": 1292395, "field": "description", "en": "The Warden periodically flings a flurry of knives at all enemies around her over $d, dealing $1292396s1 Physical damage and dealing $1292396s2 Physical damage every $1292396t2 sec.", "hash": "ca08700f78ad25ca", "src": "db2@1.60.1.71542"}
+{"id": 1292396, "field": "name", "en": "Fan of Knives", "hash": "4e308a0c5e4f29d4", "src": "db2@1.60.1.71542"}
+{"id": 1292396, "field": "description", "en": "The Warden flings a flurry of knives at all enemies around her over $d, inflicting $s1 Physical damage and inflicting $s2 Physical damage every $t2 sec.", "hash": "c5dbd1d9723681e9", "src": "db2@1.60.1.71542"}
+{"id": 1292396, "field": "aura", "en": "$s2 Physical damage inflicted every $t2 sec.", "hash": "30744182fac57db2", "src": "db2@1.60.1.71542"}
 {"id": 1292397, "field": "name", "en": "Out With a Bang", "hash": "7bab6217529e289e", "src": "db2@1.60.1.71542"}
 {"id": 1292397, "field": "description", "en": "$@spelldesc1292406", "hash": "fe99ec4dcc15a343", "src": "db2@1.60.1.71542"}
 {"id": 1292397, "field": "aura", "en": "Detonates after $t1 sec, leaving a damaging pool.", "hash": "b5f6254e67dd1ce8", "src": "db2@1.60.1.71542"}
 {"id": 1292399, "field": "name", "en": "Aviana's Blessing of the Feather", "hash": "3ddb92fb21c80f8b", "src": "db2@1.60.1.71542"}
 {"id": 1292399, "field": "description", "en": "Slows falling speed for $d.", "hash": "52529547b0d6c3e8", "src": "db2@1.60.1.71542"}
 {"id": 1292399, "field": "aura", "en": "Falling speed will be slowed temporarily. Combat will remove the blessing.", "hash": "e90a144d23a8c704", "src": "db2@1.60.1.71542"}
+{"id": 1292406, "field": "name", "en": "Out With a Bang", "hash": "7bab6217529e289e", "src": "db2@1.60.1.71542"}
+{"id": 1292406, "field": "description", "en": "Deals $s1 Shadow damage to all players within $r1 yards, creating a pool of shadow magic that deals $1292412s1 Shadow damage every $1292412t1 sec.", "hash": "729c219b01067aca", "src": "db2@1.60.1.71542"}
 {"id": 1292407, "field": "name", "en": "Out With a Bang", "hash": "7bab6217529e289e", "src": "db2@1.60.1.71542"}
 {"id": 1292407, "field": "description", "en": "$@spelldesc1292406\r\n", "hash": "fe99ec4dcc15a343", "src": "db2@1.60.1.71542"}
 {"id": 1292407, "field": "aura", "en": "Detonates after $t1 sec, leaving a damaging pool.", "hash": "b5f6254e67dd1ce8", "src": "db2@1.60.1.71542"}
+{"id": 1292412, "field": "name", "en": "Wicked Discharge", "hash": "58e89ffa629fef90", "src": "db2@1.60.1.71542"}
+{"id": 1292412, "field": "description", "en": "A shifting and shuddering pool of Shadow magic inflicts $1292412s1 Shadow damage every $1292412t1 sec.", "hash": "0a2e3830d2cc64c9", "src": "db2@1.60.1.71542"}
+{"id": 1292412, "field": "aura", "en": "Inflicting $s1 Shadow damage every $t1 sec.", "hash": "bf9631a07b386c8d", "src": "db2@1.60.1.71542"}
 {"id": 1292419, "field": "name", "en": "Shapeshift", "hash": "668f9e62aaddbb91", "src": "db2@1.60.1.71542"}
+{"id": 1292465, "field": "name", "en": "Ravish", "hash": "46fdcd6e63bf5ef1", "src": "db2@1.60.1.71542"}
+{"id": 1292465, "field": "description", "en": "Inflicts $s1 Physical damage to the current target.", "hash": "8815f75f24279b27", "src": "db2@1.60.1.71542"}
+{"id": 1292467, "field": "name", "en": "Blink", "hash": "951d75c0c1314e00", "src": "db2@1.60.1.71542"}
+{"id": 1292467, "field": "description", "en": "Teleports the caster to an enemy target.", "hash": "814c7e626795e4bd", "src": "db2@1.60.1.71542"}
+{"id": 1292474, "field": "name", "en": "Blink", "hash": "951d75c0c1314e00", "src": "db2@1.60.1.71542"}
+{"id": 1292474, "field": "aura", "en": "Blinking...", "hash": "e8b15d2fefd96faf", "src": "db2@1.60.1.71542"}
 {"id": 1292497, "field": "name", "en": "Summit Sentry", "hash": "802f598d610a317c", "src": "db2@1.60.1.71542"}
 {"id": 1292497, "field": "description", "en": "Release an enchanted sky sentinel to surveil the area.", "hash": "badea8fda5d0e1c1", "src": "db2@1.60.1.71542"}
 {"id": 1292497, "field": "aura", "en": "Vision granted.", "hash": "2ee645463641cbd1", "src": "db2@1.60.1.71542"}
 {"id": 1292532, "field": "name", "en": "Ancestry Warding", "hash": "6fcc6677965d66c8", "src": "db2@1.60.1.71542"}
 {"id": 1292532, "field": "description", "en": "Burn the crushed herbs, creating a cleansing smoke to ward against terror and haunting memories.", "hash": "ecd474f2fe4009c3", "src": "db2@1.60.1.71542"}
 {"id": 1292532, "field": "aura", "en": "Vision granted.", "hash": "2ee645463641cbd1", "src": "db2@1.60.1.71542"}
+{"id": 1292541, "field": "name", "en": "(DNT) Heart Firework Cosmetic", "hash": "596c5c96bd6f9ef9", "src": "db2@1.60.1.71542"}
 {"id": 1292546, "field": "name", "en": "Reduce Mechanic Duration - Snare/Root 10", "hash": "858bfa1faabe1d76", "src": "db2@1.60.1.71542"}
 {"id": 1292546, "field": "description", "en": "Reduces the duration of all movement impairing effects on you by $m2%.", "hash": "3922f0dae78c43b1", "src": "db2@1.60.1.71542"}
 {"id": 1292556, "field": "name", "en": "Undead Slayer 24", "hash": "7cdd75c871ee4fbc", "src": "db2@1.60.1.71542"}
@@ -82,14 +156,20 @@
 {"id": 1292575, "field": "aura", "en": "In Duskwood, movement speed increased by $s1%.", "hash": "0536a8718dabff1a", "src": "db2@1.60.1.71542"}
 {"id": 1292581, "field": "name", "en": "Lockpicking 04", "hash": "3daa594b5211ad4c", "src": "db2@1.60.1.71542"}
 {"id": 1292581, "field": "description", "en": "Lockpicking +$s1.", "hash": "1553bd05b6cd9b53", "src": "db2@1.60.1.71542"}
+{"id": 1292587, "field": "name", "en": "Spirits of Vengeance", "hash": "16f4119846cedf94", "src": "db2@1.60.1.71542"}
+{"id": 1292587, "field": "description", "en": "Frequently summons a Spirit of Vengeance. They are invulnerable creatures that attack enemies at random.", "hash": "875bd8f2d8091867", "src": "db2@1.60.1.71542"}
 {"id": 1292594, "field": "name", "en": "Debt Collection", "hash": "c9c05681c003200c", "src": "db2@1.60.1.71542"}
 {"id": 1292594, "field": "description", "en": "Grants $1292598s1 health and $1292598s2 mana every 5 sec for $1292598d when one of your spells is resisted.", "hash": "52b23aff753d229d", "src": "db2@1.60.1.71542"}
+{"id": 1292596, "field": "name", "en": "Spirits of Vengeance", "hash": "16f4119846cedf94", "src": "db2@1.60.1.71542"}
+{"id": 1292596, "field": "description", "en": "$@spelldesc1292587", "hash": "fe9a336fd00ee60d", "src": "db2@1.60.1.71542"}
 {"id": 1292598, "field": "name", "en": "Debt Collection", "hash": "c9c05681c003200c", "src": "db2@1.60.1.71542"}
 {"id": 1292598, "field": "description", "en": "Grants $s1 health and $s2 mana every 5 sec for $d when one of your spells is resisted.", "hash": "849cc6ea4b8658b4", "src": "db2@1.60.1.71542"}
 {"id": 1292598, "field": "aura", "en": "Regenerate $s1 health and $s2 mana every 5 sec.", "hash": "dedeab6bf100940b", "src": "db2@1.60.1.71542"}
 {"id": 1292602, "field": "name", "en": "Anvilmar's Curse", "hash": "aa794aed5f707375", "src": "db2@1.60.1.71542"}
 {"id": 1292602, "field": "description", "en": "Anvilmar causes the target's skin to become like stone, reducing attack speed and casting speed by $s1% but also making them immune to Poison and Bleed effects for $d.", "hash": "cab7910d1b10cd90", "src": "db2@1.60.1.71542"}
 {"id": 1292602, "field": "aura", "en": "Attack speed and casting speed reduced by $s1%.\r\nImmune to Poisons and Bleed effects.", "hash": "21b1aa1efb0d3cf6", "src": "db2@1.60.1.71542"}
+{"id": 1292604, "field": "name", "en": "Shadow Sphere", "hash": "c55f3ef871b8cc93", "src": "db2@1.60.1.71542"}
+{"id": 1292604, "field": "description", "en": "Sends a shadowy bolt at the closest enemy, inflicting $s1 Shadow damage.", "hash": "da26aabfb405d29b", "src": "db2@1.60.1.71542"}
 {"id": 1292621, "field": "name", "en": "Teleport Self", "hash": "7a99d58f7dc5a090", "src": "db2@1.60.1.71542"}
 {"id": 1292647, "field": "name", "en": "Pierce Heart", "hash": "07ea06ac3ae9a138", "src": "db2@1.60.1.71542"}
 {"id": 1292647, "field": "description", "en": "Wounds the target for $s1 damage. Naga are Stunned for $1292648d.", "hash": "85998e2ec66595eb", "src": "db2@1.60.1.71542"}
@@ -135,6 +215,10 @@
 {"id": 1292749, "field": "name", "en": "Martyrdom", "hash": "667ba655856267a5", "src": "db2@1.60.1.71542"}
 {"id": 1292749, "field": "description", "en": "Dying inflicts $1292746s1 Holy damage to all enemies within $1292746r yds.", "hash": "2bc2d7f95ec81ad5", "src": "db2@1.60.1.71542"}
 {"id": 1292749, "field": "aura", "en": "Dying inflicts $1292746s1 Holy damage to all enemies within $1292746r yds.", "hash": "2bc2d7f95ec81ad5", "src": "db2@1.60.1.71542"}
+{"id": 1292750, "field": "name", "en": "Knockdown Kick", "hash": "6dbe850762797663", "src": "db2@1.60.1.71542"}
+{"id": 1292750, "field": "description", "en": "Delivers a roundhouse kick, knocking the victim down.\r\n", "hash": "505f130bcbf727c4", "src": "db2@1.60.1.71542"}
+{"id": 1292753, "field": "name", "en": "Forceful Kick", "hash": "18de652953a6440c", "src": "db2@1.60.1.71542"}
+{"id": 1292753, "field": "description", "en": "Delivers a forceful kick, knocking the victim backwards.\r\n", "hash": "225783f742902bc2", "src": "db2@1.60.1.71542"}
 {"id": 1292765, "field": "name", "en": "Fade", "hash": "097ad25c2b8adacc", "src": "db2@1.60.1.71542"}
 {"id": 1292765, "field": "description", "en": "When damaged, has a chance to reduce threat level on all enemies by a small amount for $12685d.", "hash": "1157bfecd75b9e8c", "src": "db2@1.60.1.71542"}
 {"id": 1292765, "field": "aura", "en": "When damaged, has a chance to reduce threat level on all enemies by a small amount for $12685d.", "hash": "1157bfecd75b9e8c", "src": "db2@1.60.1.71542"}
@@ -144,12 +228,19 @@
 {"id": 1292804, "field": "name", "en": "Memory of the Mist", "hash": "3e692993ec99b9b7", "src": "db2@1.60.1.71542"}
 {"id": 1292804, "field": "description", "en": "Allow a wisp to rejoin its ancestral roots.", "hash": "2479e60cb0a6b448", "src": "db2@1.60.1.71542"}
 {"id": 1292804, "field": "aura", "en": "Returning.", "hash": "f418c88720db31da", "src": "db2@1.60.1.71542"}
+{"id": 1292828, "field": "name", "en": "Assimilate", "hash": "0ae9cbb2876ad6db", "src": "db2@1.60.1.71542"}
+{"id": 1292832, "field": "name", "en": "Assimilate", "hash": "0ae9cbb2876ad6db", "src": "db2@1.60.1.71542"}
+{"id": 1292832, "field": "aura", "en": "Stunned. Damage Taken increased by $s2%.", "hash": "88c590e903fcda14", "src": "db2@1.60.1.71542"}
+{"id": 1292836, "field": "name", "en": "Avatar of Vengeance", "hash": "38dba117e75219f7", "src": "db2@1.60.1.71542"}
+{"id": 1292836, "field": "description", "en": "Reduces damage by $s1%.\r\n", "hash": "f6bbb43f406b35c5", "src": "db2@1.60.1.71542"}
+{"id": 1292836, "field": "aura", "en": "Reduces damage taken by $s1%.", "hash": "9b1a4c664f2d535b", "src": "db2@1.60.1.71542"}
 {"id": 1292851, "field": "name", "en": "Lightning Bolt", "hash": "a8d4da7c51e97084", "src": "db2@1.60.1.71542"}
 {"id": 1292851, "field": "description", "en": "Blasts a target for $s1 Nature damage. Mechanical targets take $s2x damage.", "hash": "fc88d15e93326b2e", "src": "db2@1.60.1.71542"}
 {"id": 1292879, "field": "name", "en": "Lightning Bolt", "hash": "a8d4da7c51e97084", "src": "db2@1.60.1.71542"}
 {"id": 1292879, "field": "description", "en": "Blasts a target for $s1 Nature damage.", "hash": "37bddcc4fb608d30", "src": "db2@1.60.1.71542"}
 {"id": 1292880, "field": "name", "en": "Electrostatic Charge", "hash": "d2d5ba4bd2fbbb2d", "src": "db2@1.60.1.71542"}
 {"id": 1292880, "field": "description", "en": "When struck in combat has a $h% chance of inflicting $1292879s1 Nature damage to the attacker.", "hash": "0e1233be1522e5de", "src": "db2@1.60.1.71542"}
+{"id": 1292902, "field": "name", "en": "(DNT) Aura Area Trigger", "hash": "4018fadb708ce771", "src": "db2@1.60.1.71542"}
 {"id": 1292920, "field": "name", "en": "Grovekeeper Trousers", "hash": "950c4df6ff191118", "src": "db2@1.60.1.71542"}
 {"id": 1292921, "field": "name", "en": "Grovekeeper Grips", "hash": "02d0c22233a6b171", "src": "db2@1.60.1.71542"}
 {"id": 1292923, "field": "name", "en": "Grovekeeper Shoulderpads", "hash": "02991834bb121975", "src": "db2@1.60.1.71542"}
@@ -218,6 +309,8 @@
 {"id": 1292986, "field": "name", "en": "Handguards of Glory", "hash": "8fe0bc0bc7a92536", "src": "db2@1.60.1.71542"}
 {"id": 1292987, "field": "name", "en": "Pauldrons of Glory", "hash": "d3d7aee25d4728a0", "src": "db2@1.60.1.71542"}
 {"id": 1292988, "field": "name", "en": "Sabatons of Glory", "hash": "e4b5d9e7a2ddcba4", "src": "db2@1.60.1.71542"}
+{"id": 1292989, "field": "name", "en": "Enveloping Shadows", "hash": "55e4d557bb0a8688", "src": "db2@1.60.1.71542"}
+{"id": 1292989, "field": "description", "en": "The Warden envelops herself and all enemies in shadow, cloaking her movements. Affected targets take $1293002s2 Shadow damage every $1293002t2s. The Warden frequently ambushes a target throwing a barrage of knives toward their location.\r\n", "hash": "53a549d72b6c51a2", "src": "db2@1.60.1.71542"}
 {"id": 1292997, "field": "name", "en": "Archmagister's Wisdom", "hash": "8cce4ee225f55eeb", "src": "db2@1.60.1.71542"}
 {"id": 1292997, "field": "description", "en": "Increase experience gained from slaying Undead by $s1% for $d.", "hash": "138703acfb2f336a", "src": "db2@1.60.1.71542"}
 {"id": 1292997, "field": "aura", "en": "Increase experience gained from slaying Undead by $w1%.", "hash": "af1ef029ef4992d4", "src": "db2@1.60.1.71542"}

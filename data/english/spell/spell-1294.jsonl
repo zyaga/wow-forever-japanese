@@ -13,6 +13,7 @@
 {"id": 1294034, "field": "name", "en": "Mining 03", "hash": "bdeb972aa3e1255b", "src": "db2@1.60.1.71542"}
 {"id": 1294034, "field": "description", "en": "Mining +$s1.", "hash": "9486815c4215ba4a", "src": "db2@1.60.1.71542"}
 {"id": 1294048, "field": "name", "en": "Kill Credit (DNT)", "hash": "0dab0fa5cf43c242", "src": "db2@1.60.1.71542"}
+{"id": 1294051, "field": "name", "en": "Chaotic Attack", "hash": "2a35fd30b890747b", "src": "db2@1.60.1.71542"}
 {"id": 1294053, "field": "name", "en": "Lotus Claw", "hash": "56ed663df1d380f9", "src": "db2@1.60.1.71542"}
 {"id": 1294054, "field": "name", "en": "Enchant Gloves - Lotus Claw", "hash": "9b9df7af92fa35f1", "src": "db2@1.60.1.71542"}
 {"id": 1294054, "field": "description", "en": "Permanently enchant a pair of gloves to give a small chance to acquire Death Lotus when gathering any herb in Hyjal.", "hash": "4be535c6126b3b2e", "src": "db2@1.60.1.71542"}
@@ -65,6 +66,8 @@
 {"id": 1294135, "field": "description", "en": "Increased Daggers +$s1.", "hash": "54703ebc49b27a13", "src": "db2@1.60.1.71542"}
 {"id": 1294136, "field": "name", "en": "Increased Dagger 02", "hash": "db62bb0ffde90e28", "src": "db2@1.60.1.71542"}
 {"id": 1294136, "field": "description", "en": "Increased Daggers +$s1.", "hash": "54703ebc49b27a13", "src": "db2@1.60.1.71542"}
+{"id": 1294140, "field": "name", "en": "Time-Lost", "hash": "7c3c6cae1d7675da", "src": "db2@1.60.1.71542"}
+{"id": 1294140, "field": "aura", "en": "Time-lost soldiers, unaware the war is long over.", "hash": "8ad72a00d07025c5", "src": "db2@1.60.1.71542"}
 {"id": 1294146, "field": "name", "en": "Increased Dagger 03", "hash": "db62bb10fde90e29", "src": "db2@1.60.1.71542"}
 {"id": 1294146, "field": "description", "en": "Increased Daggers +$s1.", "hash": "54703ebc49b27a13", "src": "db2@1.60.1.71542"}
 {"id": 1294147, "field": "name", "en": "Increased Dagger 04", "hash": "db62bb11fde90e2a", "src": "db2@1.60.1.71542"}
@@ -129,6 +132,11 @@
 {"id": 1294277, "field": "name", "en": "Flag Tracking Quest", "hash": "80907e8b86d937cd", "src": "db2@1.60.1.71542"}
 {"id": 1294281, "field": "name", "en": "Resurrection", "hash": "4e95d3bcfd7d75d3", "src": "db2@1.60.1.71542"}
 {"id": 1294289, "field": "name", "en": "Centaur Hoofwarmers", "hash": "b2bafef0c8872d21", "src": "db2@1.60.1.71542"}
+{"id": 1294310, "field": "name", "en": "Mortal Strike", "hash": "ea2d918fe2742fc5", "src": "db2@1.60.1.71542"}
+{"id": 1294310, "field": "description", "en": "Inflicts $s1% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by $s2% for $d.", "hash": "9ac3230491b61200", "src": "db2@1.60.1.71542"}
+{"id": 1294310, "field": "aura", "en": "Healing effects reduced by $s2%.", "hash": "25749c0a8dddefc2", "src": "db2@1.60.1.71542"}
+{"id": 1294312, "field": "name", "en": "Mighty Blow", "hash": "f2c4833ba221b26f", "src": "db2@1.60.1.71542"}
+{"id": 1294312, "field": "description", "en": "Inflicts normal damage plus $s1 to an enemy, knocking it back.", "hash": "5b233dd615ef6af3", "src": "db2@1.60.1.71542"}
 {"id": 1294313, "field": "name", "en": "Terrifying Roar", "hash": "20f9196a334ac764", "src": "db2@1.60.1.71542"}
 {"id": 1294313, "field": "description", "en": "Causes nearby enemies to flee in fear for $d.", "hash": "9265f43a1eb28ebb", "src": "db2@1.60.1.71542"}
 {"id": 1294313, "field": "aura", "en": "Fleeing in fear.", "hash": "fa67e4a8461af331", "src": "db2@1.60.1.71542"}
@@ -180,6 +188,8 @@
 {"id": 1294533, "field": "name", "en": "[DNT] Set Data", "hash": "37f41ad0404fe202", "src": "db2@1.60.1.71542"}
 {"id": 1294537, "field": "name", "en": "Incinerator", "hash": "e9069b1aba1d637a", "src": "db2@1.60.1.71542"}
 {"id": 1294537, "field": "aura", "en": "Deals Fire damage every $t1 sec.", "hash": "9b32ec1ad532e541", "src": "db2@1.60.1.71542"}
+{"id": 1294592, "field": "name", "en": "Chaotic Attack", "hash": "2a35fd30b890747b", "src": "db2@1.60.1.71542"}
+{"id": 1294592, "field": "description", "en": "Vaelorian unleashes a barrage of chaotic missiles at random enemies, inflicting $s1 Chaos damage in a $a1 radius.", "hash": "786760f29f648458", "src": "db2@1.60.1.71542"}
 {"id": 1294601, "field": "name", "en": "Corrosive Breath", "hash": "9e21b346e7714044", "src": "db2@1.60.1.71542"}
 {"id": 1294601, "field": "description", "en": "Deals $S1 Nature damage to all enemies within $r1 yds of the target.", "hash": "f15cd9ebb7a62dc0", "src": "db2@1.60.1.71542"}
 {"id": 1294613, "field": "name", "en": "Spotter", "hash": "4becdc93f35fe4b7", "src": "db2@1.60.1.71542"}
@@ -232,6 +242,7 @@
 {"id": 1294788, "field": "description", "en": "Increases your chance to hit with spells by $s1%.\r\nIncreases your chance to hit with attacks and abilities by $s2%.\r\nReduces the chance for your attacks to be dodged by $s3%.\r\nReduces the chance for your attacks to be parried by $s4%.", "hash": "7c1b042c262d7493", "src": "db2@1.60.1.71542"}
 {"id": 1294794, "field": "name", "en": "Fist of Stone", "hash": "572aebb67e82adea", "src": "db2@1.60.1.71542"}
 {"id": 1294794, "field": "description", "en": "Chance on hit to restore $21951s1 mana. Restores $s1 times as much if attacking an Earth Elemental, Golem, or Titan-forged enemy.\r\n", "hash": "44aa1eac99068e2c", "src": "db2@1.60.1.71542"}
+{"id": 1294803, "field": "name", "en": "Avalanche Wave", "hash": "9cdf5418b6b09f31", "src": "db2@1.60.1.71542"}
 {"id": 1294848, "field": "name", "en": "Lunar Cascade", "hash": "e4e79e52b3b6758a", "src": "db2@1.60.1.71542"}
 {"id": 1294848, "field": "description", "en": "$@spelldesc1288388", "hash": "edd9c8af39a3974f", "src": "db2@1.60.1.71542"}
 {"id": 1294874, "field": "name", "en": "Umbral Mark", "hash": "12f74bf1a069cf14", "src": "db2@1.60.1.71542"}
@@ -258,11 +269,20 @@
 {"id": 1294929, "field": "name", "en": "Umbral Collapse", "hash": "1c618b962f4e5d1e", "src": "db2@1.60.1.71542"}
 {"id": 1294929, "field": "description", "en": "$@spelldesc1271351", "hash": "db5bf1917ce10bed", "src": "db2@1.60.1.71542"}
 {"id": 1294929, "field": "aura", "en": "Movement speed reduced by $s1%.\r\n$s2 Shadow damage inflicted every $t2 sec.", "hash": "2f70c7094393dd8c", "src": "db2@1.60.1.71542"}
+{"id": 1294938, "field": "name", "en": "Phasic Rend", "hash": "8e353809f070579c", "src": "db2@1.60.1.71542"}
+{"id": 1294938, "field": "description", "en": "Deals Arcane damage to all allies.", "hash": "c23f0ba130f71053", "src": "db2@1.60.1.71542"}
 {"id": 1294939, "field": "name", "en": "Dreadfrost Saber", "hash": "8ad89652f0da81be", "src": "db2@1.60.1.71542"}
 {"id": 1294939, "field": "description", "en": "Adds $s1 Frost damage to your melee attacks.", "hash": "535d3b28e2d56e8a", "src": "db2@1.60.1.71542"}
 {"id": 1294940, "field": "name", "en": "Dreadfrost Saber", "hash": "8ad89652f0da81be", "src": "db2@1.60.1.71542"}
 {"id": 1294940, "field": "description", "en": "Deals $s1 Frost Damage.", "hash": "f4e4e3dd0f12395c", "src": "db2@1.60.1.71542"}
 {"id": 1294940, "field": "aura", "en": "Deals $s1 Frost Damage.", "hash": "f4e4e3dd0f12395c", "src": "db2@1.60.1.71542"}
+{"id": 1294942, "field": "name", "en": "Prismatic Aegis", "hash": "db5ad0019b8beabe", "src": "db2@1.60.1.71542"}
+{"id": 1294943, "field": "name", "en": "Polymorph", "hash": "265007345ebb7046", "src": "db2@1.60.1.71542"}
+{"id": 1294943, "field": "description", "en": "Transforms an enemy into a sheep.", "hash": "fd4d656a53a72fc5", "src": "db2@1.60.1.71542"}
+{"id": 1294943, "field": "aura", "en": "Cannot attack or cast spells.", "hash": "03c3096f3d5d7df5", "src": "db2@1.60.1.71542"}
+{"id": 1294944, "field": "name", "en": "Summon Troops", "hash": "4de149c133bc590f", "src": "db2@1.60.1.71542"}
+{"id": 1294945, "field": "name", "en": "Summon Troops", "hash": "4de149c133bc590f", "src": "db2@1.60.1.71542"}
 {"id": 1294946, "field": "name", "en": "Critter-A-Way", "hash": "0c84caa336580879", "src": "db2@1.60.1.71542"}
 {"id": 1294946, "field": "description", "en": "Makes the air around the target uncomfortable, regardless of ambient temperature or weather.", "hash": "7d077aa87edf42f6", "src": "db2@1.60.1.71542"}
 {"id": 1294946, "field": "aura", "en": "It's too hot... AND it's too cold.", "hash": "ba47bd95fb2901d5", "src": "db2@1.60.1.71542"}
+{"id": 1294969, "field": "name", "en": "Summon Troops", "hash": "4de149c133bc590f", "src": "db2@1.60.1.71542"}

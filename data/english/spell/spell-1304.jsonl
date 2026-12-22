@@ -17,6 +17,14 @@
 {"id": 1304473, "field": "name", "en": "Curse of Thorns", "hash": "1fc35d56bd5ed752", "src": "db2@1.60.1.71542"}
 {"id": 1304473, "field": "description", "en": "Curses an enemy for $d, giving it $h% chance to take $6910s1 damage on attack.", "hash": "9901f804089fa770", "src": "db2@1.60.1.71542"}
 {"id": 1304473, "field": "aura", "en": "$h% chance to take $6910s1 damage on attack.", "hash": "fce0ca62154c1504", "src": "db2@1.60.1.71542"}
+{"id": 1304513, "field": "name", "en": "Amethyst Empowerment", "hash": "04e1a89c8d961266", "src": "db2@1.60.1.71542"}
+{"id": 1304518, "field": "name", "en": "Amethyst Attunement", "hash": "f1a0df4e68392ecf", "src": "db2@1.60.1.71542"}
+{"id": 1304518, "field": "description", "en": "Amethrax attunes to nearby amethyst crystals.", "hash": "82b40afcfa412e12", "src": "db2@1.60.1.71542"}
+{"id": 1304519, "field": "name", "en": "Amethrax Phase Transition", "hash": "3a727f34dab5918c", "src": "db2@1.60.1.71542"}
+{"id": 1304520, "field": "name", "en": "Amethrax Phase Transition", "hash": "3a727f34dab5918c", "src": "db2@1.60.1.71542"}
+{"id": 1304521, "field": "name", "en": "Amethrax Phase Transition", "hash": "3a727f34dab5918c", "src": "db2@1.60.1.71542"}
+{"id": 1304522, "field": "name", "en": "Amethyst Empowerment", "hash": "04e1a89c8d961266", "src": "db2@1.60.1.71542"}
+{"id": 1304536, "field": "name", "en": "Lightning Strike", "hash": "b103bbff647338c2", "src": "db2@1.60.1.71542"}
 {"id": 1304594, "field": "name", "en": "Warchief's Blessing", "hash": "26b9a73b03147c44", "src": "db2@1.60.1.71542"}
 {"id": 1304594, "field": "description", "en": "Increases hitpoints by 300. 15% haste to melee attacks. 10 mana regen every 5 sec.", "hash": "60558ecbe4cf476f", "src": "db2@1.60.1.71542"}
 {"id": 1304594, "field": "aura", "en": "Increases hitpoints by 300.\r\n15% melee haste.\r\n10 mana regen every 5 sec.", "hash": "ab96b99166a4fa93", "src": "db2@1.60.1.71542"}
@@ -35,6 +43,7 @@
 {"id": 1304759, "field": "name", "en": "Fengus' Ferocity", "hash": "0fae7dcabe81fd2d", "src": "db2@1.60.1.71542"}
 {"id": 1304759, "field": "description", "en": "Increases attack power by $s1 and spell damage and healing by up to $s3.", "hash": "893a136c9334330a", "src": "db2@1.60.1.71542"}
 {"id": 1304759, "field": "aura", "en": "Attack power increased by $s1.\r\nSpell damage and healing increased by up to $s3.", "hash": "0dd51ca0bd8bed0b", "src": "db2@1.60.1.71542"}
+{"id": 1304765, "field": "name", "en": "(DNT) Darkness Effect", "hash": "7af5467dd3f39e5c", "src": "db2@1.60.1.71542"}
 {"id": 1304767, "field": "name", "en": "Sayge's Dark Fortune of Resistance", "hash": "a9464036551dd03e", "src": "db2@1.60.1.71542"}
 {"id": 1304767, "field": "aura", "en": "Resistances increased by $s1.", "hash": "a7ceccf2963a972a", "src": "db2@1.60.1.71542"}
 {"id": 1304769, "field": "name", "en": "Sayge's Dark Fortune of Damage", "hash": "806ef3e4e1cb4f2f", "src": "db2@1.60.1.71542"}
@@ -43,6 +52,9 @@
 {"id": 1304771, "field": "aura", "en": "Armor increased by $s1%.", "hash": "b444932ff0bffebc", "src": "db2@1.60.1.71542"}
 {"id": 1304772, "field": "name", "en": "Sayge's Dark Fortune of Intelligence", "hash": "8a6fec00d4f7cdb0", "src": "db2@1.60.1.71542"}
 {"id": 1304772, "field": "aura", "en": "Intelligence increased by $s1%.", "hash": "121a08b7eeab7a4f", "src": "db2@1.60.1.71542"}
+{"id": 1304773, "field": "name", "en": "Transform", "hash": "debc0793699d2c0d", "src": "db2@1.60.1.71542"}
+{"id": 1304773, "field": "description", "en": "You transform into a serpent and heal to full health.", "hash": "1bebce01e901c64b", "src": "db2@1.60.1.71542"}
+{"id": 1304773, "field": "aura", "en": "Min'loth has assumed his true form.", "hash": "dc9c4f17fb56ed61", "src": "db2@1.60.1.71542"}
 {"id": 1304775, "field": "name", "en": "Sayge's Dark Fortune of Spirit", "hash": "43f84f4ac676adcf", "src": "db2@1.60.1.71542"}
 {"id": 1304775, "field": "aura", "en": "Spirit increased by $s1%.", "hash": "92bf71a8108d412f", "src": "db2@1.60.1.71542"}
 {"id": 1304778, "field": "name", "en": "Sayge's Dark Fortune of Stamina", "hash": "290888c85926a17d", "src": "db2@1.60.1.71542"}
@@ -52,9 +64,29 @@
 {"id": 1304782, "field": "name", "en": "Sayge's Dark Fortune of Strength", "hash": "27630abd229365f3", "src": "db2@1.60.1.71542"}
 {"id": 1304782, "field": "aura", "en": "Strength increased by $s1%.", "hash": "1edb61ed9bbff738", "src": "db2@1.60.1.71542"}
 {"id": 1304806, "field": "name", "en": "Excavation Tools stowed", "hash": "db2cee095668b8a5", "src": "db2@1.60.1.71542"}
+{"id": 1304853, "field": "name", "en": "Convo - Earth/Fire", "hash": "ebc84ad0c756bf45", "src": "db2@1.60.1.71542"}
+{"id": 1304886, "field": "name", "en": "(DNT) Death Transform", "hash": "abd7eb51e373d258", "src": "db2@1.60.1.71542"}
+{"id": 1304890, "field": "name", "en": "Nether Tear", "hash": "45153eac6059aa74", "src": "db2@1.60.1.71542"}
+{"id": 1304890, "field": "description", "en": "Umbrinoth summons a Nether Portal at a nearby location that periodically summons Fel Imps to assault enemies.", "hash": "276df20360cd7857", "src": "db2@1.60.1.71542"}
+{"id": 1304892, "field": "name", "en": "Nether Tear", "hash": "45153eac6059aa74", "src": "db2@1.60.1.71542"}
+{"id": 1304892, "field": "description", "en": "Umbrinoth summons a Nether Portal at a nearby location that periodically summons Fel Imps to assault enemies.", "hash": "276df20360cd7857", "src": "db2@1.60.1.71542"}
+{"id": 1304898, "field": "name", "en": "(DNT) Death Transform", "hash": "abd7eb51e373d258", "src": "db2@1.60.1.71542"}
+{"id": 1304907, "field": "name", "en": "Convo - Earth/Water", "hash": "d0d57fda1eac7b58", "src": "db2@1.60.1.71542"}
+{"id": 1304911, "field": "name", "en": "Convo - Earth/Wind", "hash": "ee0f700e2b3d7459", "src": "db2@1.60.1.71542"}
+{"id": 1304912, "field": "name", "en": "Convo - Fire/Water", "hash": "f785fa276aabacb4", "src": "db2@1.60.1.71542"}
+{"id": 1304913, "field": "name", "en": "Convo - Fire/Wind", "hash": "ea727eab0835e502", "src": "db2@1.60.1.71542"}
+{"id": 1304914, "field": "name", "en": "Convo - Water/Wind", "hash": "6d74752a3fa1556e", "src": "db2@1.60.1.71542"}
 {"id": 1304936, "field": "name", "en": "Furious Smash", "hash": "45dbb691634f0680", "src": "db2@1.60.1.71542"}
 {"id": 1304936, "field": "description", "en": "Inflicts $m1 to $m2 Frost damage to nearby enemies within $a1 yds.", "hash": "a2f549cce1374a38", "src": "db2@1.60.1.71542"}
+{"id": 1304937, "field": "name", "en": "Giant Crystal AoE", "hash": "a705d32d3626ae11", "src": "db2@1.60.1.71542"}
+{"id": 1304938, "field": "name", "en": "Spawn Dest Stalker For Crystal", "hash": "cc456e4df4e316fb", "src": "db2@1.60.1.71542"}
+{"id": 1304939, "field": "name", "en": "Faulty Wiring", "hash": "f4e3738d9f9a2c14", "src": "db2@1.60.1.71542"}
+{"id": 1304940, "field": "name", "en": "Faulty Wiring", "hash": "f4e3738d9f9a2c14", "src": "db2@1.60.1.71542"}
 {"id": 1304941, "field": "name", "en": "Jorell's Lab", "hash": "0ce0a00063baabd1", "src": "db2@1.60.1.71542"}
+{"id": 1304942, "field": "name", "en": "Faulty Wiring", "hash": "f4e3738d9f9a2c14", "src": "db2@1.60.1.71542"}
+{"id": 1304943, "field": "name", "en": "Tiny Crystal AoE", "hash": "5071ba6ec1257c9a", "src": "db2@1.60.1.71542"}
+{"id": 1304944, "field": "name", "en": "Spawn Dest Stalker For Tiny Crystal", "hash": "69d52da410893032", "src": "db2@1.60.1.71542"}
+{"id": 1304967, "field": "name", "en": "Totemic Resurgence", "hash": "692647802b8b30ae", "src": "db2@1.60.1.71542"}
 {"id": 1304982, "field": "name", "en": "Allistarj's Resolve", "hash": "e30e940e3692eb6b", "src": "db2@1.60.1.71542"}
 {"id": 1304982, "field": "aura", "en": "Unkillable without a Stone of Binding.", "hash": "f2d6e0a6d982032b", "src": "db2@1.60.1.71542"}
 {"id": 1304986, "field": "name", "en": "Grol's Rage", "hash": "c0042aacae8a5963", "src": "db2@1.60.1.71542"}

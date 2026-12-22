@@ -466,9 +466,11 @@ player, had `$R` where the quest speaks of two Skyborne elves; its English is ba
 such a word back when it has an earlier line to compare with, and here there was none.
 
 Quest cache: 5,911 records, 143 of them placeholders; 202 quests with earlier English that this build did not answer
-keep it. Client tables: the wago.tools cross-check finds no value that differs; the rows wago has and ours lacks are the
-encrypted sections again (ItemSparse 89, Spell and SpellName 930, ItemEffect 55, QuestV2 92, GlobalStrings 1,
-SpellItemEnchantment 1); QuestV2's highest id is 100,489. The UI extract: 3 files differ from 71346 (the language list,
+keep it. Client tables: the wago.tools cross-check finds no value that differs. The rows wago has and ours lacks are the
+encrypted sections (ItemSparse 89, Spell and SpellName 930, ItemEffect 55, QuestV2 92, GlobalStrings 1,
+SpellItemEnchantment 1). Every round before this one listed them and went on. Players see those items and spells, so
+they are now added from wago.tools (`make tables-locked`, 18 tables; the ids are in `pipeline/locked_rows.tsv`), and the
+import stops when they are missing. QuestV2's highest id is 100,489. The UI extract: 3 files differ from 71346 (the language list,
 the shared XML's file list and a new shop file); none is a window the addon hooks. Served text: no new column.
 Client-table rows: 49 new NPC lines, listed as `gossip`. Eight of them no send had carried, and 19 older rows were in the
 same state, although the table holds their whole English and an NPC line's key is only the hash of that English. The
@@ -483,10 +485,20 @@ them shipped Japanese (5659, three lines).
 |---|---|---|---|
 | quest | 14 turn-ins, 5 progress (five came out as they were) | the descriptions of 7795, 7800, 7805, 7811, 7818, 7823, 7824 and 7836 stay stale: the build serves no English for them; three hand-written turn-ins (5922, 5928, 5930) were read again and kept | 121 titles, 109 objectives, 109 descriptions, 49 progress, 62 turn-ins |
 | gossip | none | one line in an in-game language | 94 from the sends, 27 from the tables |
-| item | 22 lines | 279976 (too many forms of one line); 20221's only English was the bare label `Use:`, so it stopped shipping | 104 that ship; 266147 and 266153 are drafted but have no item row in the build, so they wait |
-| spell | 47 descriptions and auras | 1454, hand-written, kept; 40 descriptions and 10 auras the client's own data leaves incomplete | 43 descriptions, 24 auras |
-| ui | 3 (the Health tooltips) | none | 5 (three PvP flag lines, two in-game mails) |
+| item | 22 lines | 279976 (too many forms of one line); 277519 (a branch the cutter cannot place); 20221's only English was the bare label `Use:`, so it stopped shipping | 105, and 65 more from the encrypted rows, among them 266147 and 266153, which two players had sent |
+| spell | 47 descriptions and auras | 1454, hand-written, kept; 44 descriptions and 11 auras that cannot be drafted (below) | 43 descriptions, 24 auras, and 670 lines from the encrypted rows |
+| ui | 3 (the Health tooltips) | none | 6 (three PvP flag lines, two in-game mails, one cast error from the encrypted rows) |
 | objective, area, book | none | 11 book pages (pictures, or a name) | 22 objectives |
+
+57 tooltips stay English, each with its reason in [Coverage](coverage.md): 35 include a spell that
+is not in the build or has no text (Feral Charge, 1238122, among them: it includes the buff text of a spell that has
+only a description), 9 hold a code the tables cannot fill, 9 have too many forms of one line, 2 have branches the cutter
+cannot place, one counts something the tooltip does not print, and one includes itself. 63 rows of the encrypted achievement, map and group
+finder tables are names or developer rows, listed in `pipeline/family_rows.txt`.
+
+A finished translation that does not ship now needs a written reason (`pipeline/held_lines.tsv`, checked by
+`make validate`). Writing the list found four lines that only needed redrafting: the turn-in of 8391, the progress text
+of 90, and the objectives and description of 6606. The other 30 have no English on this build.
 
 Item 17067 has a row again on this build. Its hand-written line, held back until now because the item had no English,
 wrote the duration and a cooldown as numbers, so it was ruled out (a baked number) and ships the Japanese of item 13353,

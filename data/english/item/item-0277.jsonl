@@ -130,12 +130,15 @@
 {"id": 277154, "field": "name", "en": "Corrupted Gemstone", "hash": "96a44abcca6c30c2", "src": "db2@1.60.1.71542"}
 {"id": 277158, "field": "name", "en": "Wrapped Reading Material", "hash": "6ee83b813751e437", "src": "db2@1.60.1.71542"}
 {"id": 277172, "field": "name", "en": "Corrupted Chillhowl Shard", "hash": "67fca80b08e33f25", "src": "db2@1.60.1.71542"}
+{"id": 277172, "field": "description", "en": "Combine all shards found within the Barrow Deeps into something new.", "hash": "cffee2ca3c3f5990", "src": "db2@1.60.1.71542"}
 {"id": 277174, "field": "name", "en": "Corrupted Dreadspinner Shard", "hash": "5053d76467451095", "src": "db2@1.60.1.71542"}
+{"id": 277174, "field": "description", "en": "Combine all shards found within the Barrow Deeps into something new.", "hash": "cffee2ca3c3f5990", "src": "db2@1.60.1.71542"}
 {"id": 277175, "field": "name", "en": "Corrupted Tangleclaw Shard", "hash": "6ae5006768b1f92e", "src": "db2@1.60.1.71542"}
-{"id": 277175, "field": "description", "en": "Use: Combine all shards found within the Barrow Deeps into something new.", "hash": "7f1df2b41a9103cb", "src": "collector@1.60.1.71427"}
+{"id": 277175, "field": "description", "en": "Combine all shards found within the Barrow Deeps into something new.", "hash": "cffee2ca3c3f5990", "src": "db2@1.60.1.71542"}
 {"id": 277178, "field": "name", "en": "Corrupted Sorrowful Shard", "hash": "126f17789853f54e", "src": "db2@1.60.1.71542"}
+{"id": 277178, "field": "description", "en": "Combine all shards found within the Barrow Deeps into something new.", "hash": "cffee2ca3c3f5990", "src": "db2@1.60.1.71542"}
 {"id": 277179, "field": "name", "en": "Corrupted Amethrax Shard", "hash": "2965b577ca02c06e", "src": "db2@1.60.1.71542"}
-{"id": 277179, "field": "description", "en": "Use: Combine all shards found within the Barrow Deeps into something new.", "hash": "7f1df2b41a9103cb", "src": "collector@1.60.1.71427"}
+{"id": 277179, "field": "description", "en": "Combine all shards found within the Barrow Deeps into something new.", "hash": "cffee2ca3c3f5990", "src": "db2@1.60.1.71542"}
 {"id": 277190, "field": "name", "en": "Fang of Githyiss", "hash": "c0cb6394dcf78856", "src": "db2@1.60.1.71542"}
 {"id": 277194, "field": "name", "en": "Trollbane Conquests", "hash": "3401d39665c9f9b6", "src": "db2@1.60.1.71542"}
 {"id": 277195, "field": "name", "en": "The Forsaken Ally", "hash": "32ee1f1c31cbe887", "src": "db2@1.60.1.71542"}
@@ -270,6 +273,7 @@
 {"id": 277518, "field": "name", "en": "Last Week's Ration", "hash": "e86bb432a0cc763e", "src": "db2@1.60.1.71542"}
 {"id": 277518, "field": "description", "en": "Restores $s1 health.\r\n", "hash": "4d16029e51e0e10a", "src": "db2@1.60.1.71542"}
 {"id": 277519, "field": "name", "en": "Nelanna's Enchanted Jewel", "hash": "5584fa0e8e5df26f", "src": "db2@1.60.1.71542"}
+{"id": 277519, "field": "description", "en": "Consume the gem to empower a Watcher's Signet to its next rank. $?pc159364[\r\n\r\nYour current standing with The Watchers allows you to upgrade your ring to ][]$?pc159368[Rank 2.][]$?pc159369[Rank 3.][]$?pc159366[its highest potential.][]", "hash": "3c211631a9e581d0", "src": "db2@1.60.1.71542"}
 {"id": 277533, "field": "name", "en": "Fel Tainted Journal", "hash": "3c52dfc9bbb147f1", "src": "db2@1.60.1.71542"}
 {"id": 277534, "field": "name", "en": "Arena Spoils", "hash": "fdb3e609a120823c", "src": "db2@1.60.1.71542"}
 {"id": 277555, "field": "name", "en": "Monster - Shield, Skyborne (Gray)", "hash": "10ef0957bfe3f032", "src": "db2@1.60.1.71542"}

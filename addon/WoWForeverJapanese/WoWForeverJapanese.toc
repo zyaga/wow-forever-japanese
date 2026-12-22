@@ -93,6 +93,7 @@ Data\Item\Item_0033.lua
 Data\Item\Item_0034.lua
 Data\Item\Item_0046.lua
 Data\Item\Item_0074.lua
+Data\Item\Item_0098.lua
 Data\Item\Item_0122.lua
 Data\Item\Item_0172.lua
 Data\Item\Item_0180.lua
@@ -140,6 +141,7 @@ Data\Item\Item_0240.lua
 Data\Item\Item_0241.lua
 Data\Item\Item_0242.lua
 Data\Item\Item_0243.lua
+Data\Item\Item_0244.lua
 Data\Item\Item_0245.lua
 Data\Item\Item_0246.lua
 Data\Item\Item_0247.lua
@@ -243,6 +245,7 @@ Data\Spell\Spell_0079.lua
 Data\Spell\Spell_0088.lua
 Data\Spell\Spell_0104.lua
 Data\Spell\Spell_0134.lua
+Data\Spell\Spell_0142.lua
 Data\Spell\Spell_0150.lua
 Data\Spell\Spell_0167.lua
 Data\Spell\Spell_0219.lua

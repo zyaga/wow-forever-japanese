@@ -1,9 +1,21 @@
+{"id": 1321022, "field": "name", "en": "Bitter Cold", "hash": "902ffff5eee71839", "src": "db2@1.60.1.71542"}
+{"id": 1321040, "field": "name", "en": "Create Item", "hash": "afadcc2f172246a1", "src": "db2@1.60.1.71542"}
+{"id": 1321097, "field": "name", "en": "Create Item", "hash": "afadcc2f172246a1", "src": "db2@1.60.1.71542"}
 {"id": 1321139, "field": "name", "en": "Night Watchman's Torch", "hash": "3644c6cf78affe53", "src": "db2@1.60.1.71542"}
 {"id": 1321139, "field": "description", "en": "Light the Night Watchman's Torch.", "hash": "49e8f9faaf833460", "src": "db2@1.60.1.71542"}
 {"id": 1321139, "field": "aura", "en": "Illuminated by the Night Watchman's Torch.\r\n\r\nThis effect will end if you enter combat.", "hash": "21cf2df8cf1ec58b", "src": "db2@1.60.1.71542"}
 {"id": 1321196, "field": "name", "en": "Chain Lightning", "hash": "a424aa7106c28efc", "src": "db2@1.60.1.71542"}
 {"id": 1321196, "field": "description", "en": "Strikes an enemy with a lightning bolt that arcs to another nearby enemy. The spell affects up to $x1 targets, inflicting greater Nature damage to each successive target.", "hash": "245b0721929b5b67", "src": "db2@1.60.1.71542"}
 {"id": 1321197, "field": "name", "en": "Spirit Wolves", "hash": "9a8fc0ccc4b6269e", "src": "db2@1.60.1.71542"}
+{"id": 1321200, "field": "name", "en": "Verdant Sea Turtle", "hash": "f473a30cf240c8c7", "src": "db2@1.60.1.71542"}
+{"id": 1321200, "field": "description", "en": "Summons and dismisses a rideable sea turtle.", "hash": "17cef60bb96ec65d", "src": "db2@1.60.1.71542"}
+{"id": 1321200, "field": "aura", "en": "$?j1g[Increases ground speed by $j1g%. ][]", "hash": "2195529a9fc68c06", "src": "db2@1.60.1.71542"}
+{"id": 1321221, "field": "name", "en": "Crimson Rooster", "hash": "f38697edf8f619ff", "src": "db2@1.60.1.71542"}
+{"id": 1321221, "field": "description", "en": "Summons and dismisses a rideable rooster.", "hash": "c9219780f126174c", "src": "db2@1.60.1.71542"}
+{"id": 1321221, "field": "aura", "en": "$?j1g[Increases ground speed by $j1g%. ][]", "hash": "2195529a9fc68c06", "src": "db2@1.60.1.71542"}
+{"id": 1321233, "field": "name", "en": "Spectral Wolf Pack", "hash": "bddcd622d2ca27bc", "src": "db2@1.60.1.71542"}
+{"id": 1321233, "field": "description", "en": "Summons and dismisses a rideable spectral wolf pack. Up to two nearby party members may join in the pack when mounting.", "hash": "a5f0fe0e0240d2c4", "src": "db2@1.60.1.71542"}
+{"id": 1321233, "field": "aura", "en": "$?j1g[Increases ground speed by $j1g%. ][]", "hash": "2195529a9fc68c06", "src": "db2@1.60.1.71542"}
 {"id": 1321234, "field": "name", "en": "Rend", "hash": "0b1786e1dc4c98f3", "src": "db2@1.60.1.71542"}
 {"id": 1321320, "field": "name", "en": "Shiny Silver Coin", "hash": "02d4af2386a5f09c", "src": "db2@1.60.1.71542"}
 {"id": 1321320, "field": "description", "en": "$@spelldesc1321323", "hash": "7f1bac1573d5d902", "src": "db2@1.60.1.71542"}
@@ -35,19 +47,32 @@
 {"id": 1321861, "field": "name", "en": "Resting", "hash": "0ebee6536cdf344b", "src": "db2@1.60.1.71542"}
 {"id": 1321861, "field": "description", "en": "Resting.", "hash": "8bafdccab782f187", "src": "db2@1.60.1.71542"}
 {"id": 1321861, "field": "aura", "en": "Resting.", "hash": "8bafdccab782f187", "src": "db2@1.60.1.71542"}
-{"id": 1321936, "field": "name", "en": "Disease Cloud", "hash": "95273b4925a3f04a", "src": "db2@1.60.1.70124"}
-{"id": 1321936, "field": "description", "en": "A putrid cloud of disease surrounds the caster, dealing Nature damage to nearby enemies.\r\n", "hash": "009cc2695903d3d0", "src": "db2@1.60.1.70124"}
-{"id": 1321936, "field": "aura", "en": "Damaging nearby enemies every $t1 sec.", "hash": "727f1b3c25054f5c", "src": "db2@1.60.1.70124"}
-{"id": 1321937, "field": "name", "en": "Disease Cloud", "hash": "95273b4925a3f04a", "src": "db2@1.60.1.70124"}
-{"id": 1321937, "field": "description", "en": "A putrid cloud of disease surrounds the caster, dealing Nature damage to nearby enemies.\r\n", "hash": "009cc2695903d3d0", "src": "db2@1.60.1.70124"}
-{"id": 1321938, "field": "name", "en": "Knockdown", "hash": "6f9508bc7debff6d", "src": "db2@1.60.1.70124"}
-{"id": 1321938, "field": "description", "en": "Inflicts $s2 damage to an enemy, stunning it for $d.\r\n", "hash": "9f56403fdcaeb36a", "src": "db2@1.60.1.70124"}
-{"id": 1321938, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.70124"}
-{"id": 1321952, "field": "name", "en": "Gargoyle Strike", "hash": "7c1243e50f94722a", "src": "db2@1.60.1.70124"}
-{"id": 1321952, "field": "description", "en": "Inflicts Nature damage to an enemy.", "hash": "6878f321f28a86b5", "src": "db2@1.60.1.70124"}
-{"id": 1321960, "field": "name", "en": "Move to Highest Threat Target Primer", "hash": "fc86e8ffe9ace003", "src": "db2@1.60.1.70124"}
-{"id": 1321998, "field": "name", "en": "Immolation", "hash": "7ac18bc777244e61", "src": "db2@1.60.1.70124"}
-{"id": 1321998, "field": "description", "en": "Burns nearby enemies for $1321999s1 fire damage every $t1 seconds.\r\n", "hash": "eb96a68bc61d483d", "src": "db2@1.60.1.70124"}
-{"id": 1321998, "field": "aura", "en": "Burns nearby enemies for $1321999s1 fire damage every $t1 seconds.", "hash": "eb96a68bc61d483d", "src": "db2@1.60.1.70124"}
-{"id": 1321999, "field": "name", "en": "Immolation", "hash": "7ac18bc777244e61", "src": "db2@1.60.1.70124"}
-{"id": 1321999, "field": "description", "en": "Burns nearby enemies for $s1 Fire damage periodically.\r\n", "hash": "c01d7a2018c9f554", "src": "db2@1.60.1.70124"}
+{"id": 1321907, "field": "name", "en": "Frenzy", "hash": "a4ed88dc0ed0da9b", "src": "db2@1.60.1.71542"}
+{"id": 1321907, "field": "description", "en": "Decreases the time between your attacks by $s1% for $d.\r\n", "hash": "72269c6817800846", "src": "db2@1.60.1.71542"}
+{"id": 1321907, "field": "aura", "en": "Attack speed increased by $s1%.", "hash": "8859e2db81bfd99e", "src": "db2@1.60.1.71542"}
+{"id": 1321914, "field": "name", "en": "Banshee Curse", "hash": "955d8656b7258d57", "src": "db2@1.60.1.71542"}
+{"id": 1321914, "field": "description", "en": "Reduces an enemy's chance to hit by $s1% for $d.\r\n", "hash": "721628d1ffca9b10", "src": "db2@1.60.1.71542"}
+{"id": 1321914, "field": "aura", "en": "Chance to hit reduced by $s1%.", "hash": "1ffeb3a17c7cdb6e", "src": "db2@1.60.1.71542"}
+{"id": 1321919, "field": "name", "en": "Anti-Magic Shell", "hash": "f6517e107fb51269", "src": "db2@1.60.1.71542"}
+{"id": 1321919, "field": "description", "en": "Creates an anti-magic shell around the caster that will absorb up to $s2 magic damage.  Lasts $d.\r\n", "hash": "e4caf343c62c8884", "src": "db2@1.60.1.71542"}
+{"id": 1321919, "field": "aura", "en": "Shielded against magical damage.", "hash": "bcea0c1f57469d16", "src": "db2@1.60.1.71542"}
+{"id": 1321922, "field": "name", "en": "Banshee Wail", "hash": "34a7914261e66414", "src": "db2@1.60.1.71542"}
+{"id": 1321922, "field": "description", "en": "Wails with anguish, inflicting Shadow damage to an enemy.\r\n", "hash": "4b691c292abede64", "src": "db2@1.60.1.71542"}
+{"id": 1321931, "field": "name", "en": "Crypt Scarabs", "hash": "dd0a94f74c35abbc", "src": "db2@1.60.1.71542"}
+{"id": 1321931, "field": "description", "en": "Summons $s1 $lCrypt Scarab:Crypt Scarabs; to aid the caster in battle for $d.\r\n", "hash": "25f2ef8052a0851e", "src": "db2@1.60.1.71542"}
+{"id": 1321936, "field": "name", "en": "Disease Cloud", "hash": "95273b4925a3f04a", "src": "db2@1.60.1.71542"}
+{"id": 1321936, "field": "description", "en": "A putrid cloud of disease surrounds the caster, dealing Nature damage to nearby enemies.\r\n", "hash": "009cc2695903d3d0", "src": "db2@1.60.1.71542"}
+{"id": 1321936, "field": "aura", "en": "Damaging nearby enemies every $t1 sec.", "hash": "727f1b3c25054f5c", "src": "db2@1.60.1.71542"}
+{"id": 1321937, "field": "name", "en": "Disease Cloud", "hash": "95273b4925a3f04a", "src": "db2@1.60.1.71542"}
+{"id": 1321937, "field": "description", "en": "A putrid cloud of disease surrounds the caster, dealing Nature damage to nearby enemies.\r\n", "hash": "009cc2695903d3d0", "src": "db2@1.60.1.71542"}
+{"id": 1321938, "field": "name", "en": "Knockdown", "hash": "6f9508bc7debff6d", "src": "db2@1.60.1.71542"}
+{"id": 1321938, "field": "description", "en": "Inflicts $s2 damage to an enemy, stunning it for $d.\r\n", "hash": "9f56403fdcaeb36a", "src": "db2@1.60.1.71542"}
+{"id": 1321938, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
+{"id": 1321952, "field": "name", "en": "Gargoyle Strike", "hash": "7c1243e50f94722a", "src": "db2@1.60.1.71542"}
+{"id": 1321952, "field": "description", "en": "Inflicts Nature damage to an enemy.", "hash": "6878f321f28a86b5", "src": "db2@1.60.1.71542"}
+{"id": 1321960, "field": "name", "en": "Move to Highest Threat Target Primer", "hash": "fc86e8ffe9ace003", "src": "db2@1.60.1.71542"}
+{"id": 1321998, "field": "name", "en": "Immolation", "hash": "7ac18bc777244e61", "src": "db2@1.60.1.71542"}
+{"id": 1321998, "field": "description", "en": "Burns nearby enemies for $1321999s1 fire damage every $t1 seconds.\r\n", "hash": "eb96a68bc61d483d", "src": "db2@1.60.1.71542"}
+{"id": 1321998, "field": "aura", "en": "Burns nearby enemies for $1321999s1 fire damage every $t1 seconds.", "hash": "eb96a68bc61d483d", "src": "db2@1.60.1.71542"}
+{"id": 1321999, "field": "name", "en": "Immolation", "hash": "7ac18bc777244e61", "src": "db2@1.60.1.71542"}
+{"id": 1321999, "field": "description", "en": "Burns nearby enemies for $s1 Fire damage periodically.\r\n", "hash": "c01d7a2018c9f554", "src": "db2@1.60.1.71542"}

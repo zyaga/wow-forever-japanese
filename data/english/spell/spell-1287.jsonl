@@ -3,6 +3,8 @@
 {"id": 1287080, "field": "aura", "en": "Trapped in a web!", "hash": "83394f550231c655", "src": "db2@1.60.1.71542"}
 {"id": 1287099, "field": "name", "en": "Toss Enchanted Seeds", "hash": "d11f27efbd1f5185", "src": "db2@1.60.1.71542"}
 {"id": 1287099, "field": "description", "en": "Sprinkle enchanted seeds on a ruined war machine to speed its reclamation by nature.", "hash": "e5fbb7ab6a20b4a9", "src": "db2@1.60.1.71542"}
+{"id": 1287127, "field": "name", "en": "Cosmetic Lightning", "hash": "0e2f2049d11b2727", "src": "db2@1.60.1.71542"}
+{"id": 1287151, "field": "name", "en": "Eating", "hash": "8101588824f1349c", "src": "db2@1.60.1.71542"}
 {"id": 1287162, "field": "name", "en": "Stealth", "hash": "87e718bee5e635c1", "src": "db2@1.60.1.71542"}
 {"id": 1287162, "field": "aura", "en": "Stealthed.", "hash": "150ed46572cb7a09", "src": "db2@1.60.1.71542"}
 {"id": 1287171, "field": "name", "en": "Reset Talents", "hash": "2b3a887cea9d2f33", "src": "db2@1.60.1.71542"}
@@ -13,6 +15,10 @@
 {"id": 1287327, "field": "name", "en": "Place Sacred Stag Bundle", "hash": "7a9160dd60f29b10", "src": "db2@1.60.1.71542"}
 {"id": 1287327, "field": "description", "en": "Place the last remains of the stag as an offering to return to nature.", "hash": "159829e018b713f0", "src": "db2@1.60.1.71542"}
 {"id": 1287329, "field": "name", "en": "[DNT] Spirit of the Stag", "hash": "403d9d201b0a0628", "src": "db2@1.60.1.71542"}
+{"id": 1287360, "field": "name", "en": "Threatening", "hash": "328a31976531be67", "src": "db2@1.60.1.71542"}
+{"id": 1287444, "field": "name", "en": "Stealth", "hash": "87e718bee5e635c1", "src": "db2@1.60.1.71542"}
+{"id": 1287444, "field": "description", "en": "Enter stealth mode for $d.", "hash": "2b8d6e92eb39906a", "src": "db2@1.60.1.71542"}
+{"id": 1287444, "field": "aura", "en": "Stealthed.", "hash": "150ed46572cb7a09", "src": "db2@1.60.1.71542"}
 {"id": 1287455, "field": "name", "en": "Brimstone Flare", "hash": "a2ffd06bcd338be4", "src": "db2@1.60.1.71542"}
 {"id": 1287455, "field": "description", "en": "Victory!", "hash": "84cae0122b39c1e4", "src": "db2@1.60.1.71542"}
 {"id": 1287496, "field": "name", "en": "Summon Poison Cloud", "hash": "8d583ce0a96b2ef0", "src": "db2@1.60.1.71542"}
@@ -39,6 +45,11 @@
 {"id": 1287735, "field": "name", "en": "Piercing Wail", "hash": "b1717570fc4c5733", "src": "db2@1.60.1.71542"}
 {"id": 1287735, "field": "description", "en": "Stuns all players for $d. ", "hash": "ed8ba63b29f92a06", "src": "db2@1.60.1.71542"}
 {"id": 1287735, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
+{"id": 1287747, "field": "name", "en": "Berserk", "hash": "b1e2ab079742debf", "src": "db2@1.60.1.71542"}
+{"id": 1287747, "field": "aura", "en": "Attack speed increased by $s1%.", "hash": "8859e2db81bfd99e", "src": "db2@1.60.1.71542"}
+{"id": 1287756, "field": "name", "en": "Fiery Talons", "hash": "ebfe9068a01b81eb", "src": "db2@1.60.1.71542"}
+{"id": 1287756, "field": "description", "en": "Instantly burns an enemy, then inflicts additional Fire damage every $t2 sec for $d.", "hash": "55f29cd13cea7188", "src": "db2@1.60.1.71542"}
+{"id": 1287756, "field": "aura", "en": "$s2 Fire damage inflicted every $t2 sec.", "hash": "bc8b83576a7fa5c2", "src": "db2@1.60.1.71542"}
 {"id": 1287760, "field": "name", "en": "(DNT) Moonbeam Cosmetic", "hash": "b0673bd93272934a", "src": "db2@1.60.1.71542"}
 {"id": 1287768, "field": "name", "en": "Unholy Might", "hash": "ec4e2ed723092af2", "src": "db2@1.60.1.71542"}
 {"id": 1287768, "field": "description", "en": "Increases attack power by $s1 for $d.", "hash": "760ba7f2b0db0a3c", "src": "db2@1.60.1.71542"}
@@ -61,6 +72,15 @@
 {"id": 1287842, "field": "name", "en": "Bastion of Tyranny", "hash": "4c8e30a998520111", "src": "db2@1.60.1.71542"}
 {"id": 1287842, "field": "description", "en": "Increases maximum health by $s1 for $d. This effect is doubled in Strongholds and Cities.", "hash": "2ff64b557d961bcc", "src": "db2@1.60.1.71542"}
 {"id": 1287842, "field": "aura", "en": "Health increased by $w1.", "hash": "9cbb49a4032a90f7", "src": "db2@1.60.1.71542"}
+{"id": 1287872, "field": "name", "en": "Tail Lash", "hash": "ea4db003cd1b6a4f", "src": "db2@1.60.1.71542"}
+{"id": 1287872, "field": "description", "en": "Swipes at the target with a heavy tail, inflicting Physical damage.\r\n", "hash": "d5b6731b04ab7398", "src": "db2@1.60.1.71542"}
+{"id": 1287876, "field": "name", "en": "Trihorn Charge", "hash": "7940293b6fb49ce0", "src": "db2@1.60.1.71542"}
+{"id": 1287876, "field": "description", "en": "Charge at the target, inflicting $1287879s1% melee damage as Physical and knocking them back.", "hash": "2f4590c131a07e80", "src": "db2@1.60.1.71542"}
+{"id": 1287879, "field": "name", "en": "Trihorn Charge", "hash": "7940293b6fb49ce0", "src": "db2@1.60.1.71542"}
+{"id": 1287879, "field": "description", "en": "Charge at the target, inflicting $1287879s1% melee damage as Physical and knocking them back.\r\n", "hash": "2f4590c131a07e80", "src": "db2@1.60.1.71542"}
+{"id": 1287886, "field": "name", "en": "Puncture", "hash": "d5749fc8f01a2453", "src": "db2@1.60.1.71542"}
+{"id": 1287886, "field": "description", "en": "Inflicts $s1% melee damage as Physical and increases the damage taken from Puncture by $s2% for $d. This effect stacks.\r\n", "hash": "19a1037504a5a971", "src": "db2@1.60.1.71542"}
+{"id": 1287886, "field": "aura", "en": "Damage taken from Puncture increased by $s2%.", "hash": "805c6e01fcdfe2fc", "src": "db2@1.60.1.71542"}
 {"id": 1287900, "field": "name", "en": "Create Sapta", "hash": "92efbfd1ddcb6a5a", "src": "db2@1.60.1.71542"}
 {"id": 1287963, "field": "name", "en": "Beacon of Moonlight", "hash": "8dcb770f5108da61", "src": "db2@1.60.1.71542"}
 {"id": 1287963, "field": "description", "en": "Summon a ring of light on a specific location that lasts for $d. Reveals ghosts of the past.", "hash": "0773cb4c20bc7f55", "src": "db2@1.60.1.71542"}

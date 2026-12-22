@@ -1,3 +1,8 @@
+{"id": 1291019, "field": "name", "en": "Metamorphosis", "hash": "42ff2385c40545f8", "src": "db2@1.60.1.71542"}
+{"id": 1291019, "field": "description", "en": "Vaelorian abandons his mortal form, transforming into a powerful demon. While transformed his attacks become infused with chaotic fel energy.", "hash": "14b7bcc5e8daf277", "src": "db2@1.60.1.71542"}
+{"id": 1291019, "field": "aura", "en": "Transformed into a demon, empowering Vaelorian's attacks with chaotic fel energy.", "hash": "b61ad6c30f01f577", "src": "db2@1.60.1.71542"}
+{"id": 1291026, "field": "name", "en": "Chaotic Attack", "hash": "2a35fd30b890747b", "src": "db2@1.60.1.71542"}
+{"id": 1291028, "field": "name", "en": "Chaotic Attack", "hash": "2a35fd30b890747b", "src": "db2@1.60.1.71542"}
 {"id": 1291059, "field": "name", "en": "Shifting Power Cooldown Reduction", "hash": "fbd111c6d9a72e17", "src": "db2@1.60.1.71542"}
 {"id": 1291059, "field": "description", "en": "Reduces the cooldown of your Shifting Power ability by ${$m1/-1000}.1 sec.", "hash": "2db774ba15ea366e", "src": "db2@1.60.1.71542"}
 {"id": 1291060, "field": "name", "en": "Increased Enrage Rage", "hash": "5d7b20b9dd2c9a1c", "src": "db2@1.60.1.71542"}
@@ -12,10 +17,15 @@
 {"id": 1291077, "field": "description", "en": "Increases the duration of your Flame Shock ability by ${$m1/1000} sec.", "hash": "07523bbd691b6716", "src": "db2@1.60.1.71542"}
 {"id": 1291078, "field": "name", "en": "Lightning Bolt Can Activate Maelstrom Weapon", "hash": "8ce8084631f0d90c", "src": "db2@1.60.1.71542"}
 {"id": 1291078, "field": "description", "en": "Your Lightning Bolt ability can now also trigger the Maelstrom Weapon talent, but with a $s1% reduced chance.", "hash": "b06eebe232245407", "src": "db2@1.60.1.71542"}
+{"id": 1291080, "field": "name", "en": "Boulder Toss", "hash": "305b0f4ad4dcfe53", "src": "db2@1.60.1.71542"}
+{"id": 1291082, "field": "name", "en": "Boulder Toss", "hash": "305b0f4ad4dcfe53", "src": "db2@1.60.1.71542"}
 {"id": 1291083, "field": "name", "en": "Swift Judgement Cooldown Reduction", "hash": "d127fbb89b7bd7ab", "src": "db2@1.60.1.71542"}
 {"id": 1291083, "field": "description", "en": "Reduces the cooldown of your Swift Judgement talent by ${$m1/-1000} sec.", "hash": "9082ce9d88bbbd22", "src": "db2@1.60.1.71542"}
+{"id": 1291084, "field": "name", "en": "Boulder Toss", "hash": "305b0f4ad4dcfe53", "src": "db2@1.60.1.71542"}
+{"id": 1291085, "field": "name", "en": "Boulder Toss", "hash": "305b0f4ad4dcfe53", "src": "db2@1.60.1.71542"}
 {"id": 1291086, "field": "name", "en": "Judgement Increased Damage", "hash": "1f308dacadab37fd", "src": "db2@1.60.1.71542"}
 {"id": 1291086, "field": "description", "en": "Increases the damage of your Judgement ability by $s1%.", "hash": "b53ba568cf6b2cbd", "src": "db2@1.60.1.71542"}
+{"id": 1291087, "field": "name", "en": "Boulder Toss", "hash": "305b0f4ad4dcfe53", "src": "db2@1.60.1.71542"}
 {"id": 1291088, "field": "name", "en": "Boulder Toss", "hash": "305b0f4ad4dcfe53", "src": "db2@1.60.1.71542"}
 {"id": 1291088, "field": "description", "en": "Boulder Toss hits you for $s2 Physical damage and launches you backwards.", "hash": "dd0abd40f4f5c081", "src": "db2@1.60.1.71542"}
 {"id": 1291089, "field": "name", "en": "Holy Light Mana Cost Reduction", "hash": "03de945660dc7848", "src": "db2@1.60.1.71542"}
@@ -27,6 +37,8 @@
 {"id": 1291101, "field": "name", "en": "Analyzing Weaknesses", "hash": "3aafeeaf68ea352f", "src": "db2@1.60.1.71542"}
 {"id": 1291101, "field": "description", "en": "Increases your critical strike chance with all spells and attacks by $s1% for $d or until you deal a non-periodic critical effect.", "hash": "a474208cc7b38802", "src": "db2@1.60.1.71542"}
 {"id": 1291101, "field": "aura", "en": "Critical chance with all spells and attacks increased by $s1% until you deal a non-periodic critical effect.", "hash": "5134aa4b71ee51ad", "src": "db2@1.60.1.71542"}
+{"id": 1291102, "field": "name", "en": "Crush Armor", "hash": "0cbfe6d731dcd710", "src": "db2@1.60.1.71542"}
+{"id": 1291102, "field": "aura", "en": "Armor reduced by ${$abs($s2)}%.", "hash": "d5accb443b6a2b3d", "src": "db2@1.60.1.71542"}
 {"id": 1291103, "field": "name", "en": "Serenity", "hash": "00f9a0f67ad4e574", "src": "db2@1.60.1.71542"}
 {"id": 1291103, "field": "description", "en": "Increases Spirit by $s1 for $d.", "hash": "b9a2a05585121e7f", "src": "db2@1.60.1.71542"}
 {"id": 1291103, "field": "aura", "en": "Spirit increased by $s1.", "hash": "4b61379df9520bde", "src": "db2@1.60.1.71542"}
@@ -39,12 +51,38 @@
 {"id": 1291138, "field": "description", "en": "Basaltus stomps the ground, dealing $s1 Physical damage to all players, launching them high into the air.\r\n", "hash": "7e1a1922dfc2672e", "src": "db2@1.60.1.71542"}
 {"id": 1291139, "field": "name", "en": "Avalanche Wave", "hash": "9cdf5418b6b09f31", "src": "db2@1.60.1.71542"}
 {"id": 1291139, "field": "description", "en": "Basaltus stomps the ground, dealing $s1 Physical damage to all players, launching them high into the air.", "hash": "7e1a1922dfc2672e", "src": "db2@1.60.1.71542"}
+{"id": 1291141, "field": "name", "en": "Arcane Bloom", "hash": "1ae15c45be150bb7", "src": "db2@1.60.1.71542"}
+{"id": 1291142, "field": "name", "en": "Arcane Bloom", "hash": "1ae15c45be150bb7", "src": "db2@1.60.1.71542"}
+{"id": 1291142, "field": "aura", "en": "Unstable arcane particles coalesce around your body.", "hash": "6e37da69de909d44", "src": "db2@1.60.1.71542"}
+{"id": 1291143, "field": "name", "en": "Arcane Bloom", "hash": "1ae15c45be150bb7", "src": "db2@1.60.1.71542"}
+{"id": 1291144, "field": "name", "en": "Arcane Bloom", "hash": "1ae15c45be150bb7", "src": "db2@1.60.1.71542"}
+{"id": 1291145, "field": "name", "en": "Arcane Bloom", "hash": "1ae15c45be150bb7", "src": "db2@1.60.1.71542"}
+{"id": 1291146, "field": "name", "en": "Phasic Rend", "hash": "8e353809f070579c", "src": "db2@1.60.1.71542"}
+{"id": 1291146, "field": "description", "en": "Slashes through the target's phase, dealing Arcane damage and building unstable energy.", "hash": "ac4aa5435dc22612", "src": "db2@1.60.1.71542"}
+{"id": 1291147, "field": "name", "en": "Phasic Rend", "hash": "8e353809f070579c", "src": "db2@1.60.1.71542"}
+{"id": 1291147, "field": "aura", "en": "You are accumulating unstable phase energy.", "hash": "40248e2f75bb160a", "src": "db2@1.60.1.71542"}
+{"id": 1291148, "field": "name", "en": "Prismatic Aegis", "hash": "db5ad0019b8beabe", "src": "db2@1.60.1.71542"}
 {"id": 1291149, "field": "name", "en": "Prismatic Aegis", "hash": "db5ad0019b8beabe", "src": "db2@1.60.1.71542"}
 {"id": 1291149, "field": "aura", "en": "Absorbs $w1 damage. Immune to interrupts.", "hash": "20faca483a59bd99", "src": "db2@1.60.1.71542"}
 {"id": 1291150, "field": "name", "en": "Prismatic Aegis", "hash": "db5ad0019b8beabe", "src": "db2@1.60.1.71542"}
+{"id": 1291151, "field": "name", "en": "Prismatic Aegis", "hash": "db5ad0019b8beabe", "src": "db2@1.60.1.71542"}
+{"id": 1291152, "field": "name", "en": "Prismatic Aegis", "hash": "db5ad0019b8beabe", "src": "db2@1.60.1.71542"}
+{"id": 1291152, "field": "description", "en": "A barrage of prismatic missiles deals $s1 Arcane damage to all nearby enemies.", "hash": "2af806ca2dd1d1dc", "src": "db2@1.60.1.71542"}
+{"id": 1291167, "field": "name", "en": "Blizzard", "hash": "9de5abdaf27c2139", "src": "db2@1.60.1.71542"}
+{"id": 1291167, "field": "description", "en": "$@spelldesc1291168", "hash": "fe76d8ab32c5a349", "src": "db2@1.60.1.71542"}
+{"id": 1291168, "field": "name", "en": "Blizzard", "hash": "9de5abdaf27c2139", "src": "db2@1.60.1.71542"}
+{"id": 1291168, "field": "description", "en": "The caster calls down a blizzard that lasts for $1291167d that inflicts $s1 Frost damage every $t1 sec to all enemies in the area and reduces their movement speed by $s2%.", "hash": "88cf13bb4188a25c", "src": "db2@1.60.1.71542"}
+{"id": 1291168, "field": "aura", "en": "$s1 Frost damage inflicted every $t1 sec.\r\n$s2% reduced movement speed.", "hash": "fb71ca91e6893f8e", "src": "db2@1.60.1.71542"}
+{"id": 1291176, "field": "name", "en": "Blast Wave", "hash": "9eeb2174eb6fecfe", "src": "db2@1.60.1.71542"}
+{"id": 1291176, "field": "description", "en": "Unleashes a wave of flame, inflicting Fire damage to nearby enemies and reducing their movement speed for $d.", "hash": "7ebaea7040d4910c", "src": "db2@1.60.1.71542"}
+{"id": 1291176, "field": "aura", "en": "Reduced movement speed.", "hash": "eadcb05af3f29532", "src": "db2@1.60.1.71542"}
 {"id": 1291218, "field": "name", "en": "Summon Fiery Assistant", "hash": "4b99c6491d085da5", "src": "db2@1.60.1.71542"}
 {"id": 1291218, "field": "description", "en": "Summons forth a Fiery Assistant to assist you for $d.", "hash": "882f806f46265e7e", "src": "db2@1.60.1.71542"}
 {"id": 1291225, "field": "name", "en": "Spawn Cosmetics", "hash": "6ad3670f50bf30be", "src": "db2@1.60.1.71542"}
+{"id": 1291274, "field": "name", "en": "Poison Cloud", "hash": "5b08308c67162f04", "src": "db2@1.60.1.71542"}
+{"id": 1291301, "field": "name", "en": "Poison", "hash": "43f9da16eae9c502", "src": "db2@1.60.1.71542"}
+{"id": 1291301, "field": "aura", "en": "$s1 Nature damage every $t1 sec.", "hash": "c85cbfd4b28e1f68", "src": "db2@1.60.1.71542"}
+{"id": 1291313, "field": "name", "en": "Poison Cloud", "hash": "5b08308c67162f04", "src": "db2@1.60.1.71542"}
 {"id": 1291335, "field": "name", "en": "Mark of the Wild", "hash": "1724e26f240abe23", "src": "db2@1.60.1.71542"}
 {"id": 1291335, "field": "description", "en": "Increases the friendly target's armor by $s1, all attributes by $s2, and all resistances by $s3 for $d.", "hash": "21e62ed00e772256", "src": "db2@1.60.1.71542"}
 {"id": 1291335, "field": "aura", "en": "Increases armor by $s1, all attributes by $s2, and all resistances by $s3.", "hash": "cf69858b90abd742", "src": "db2@1.60.1.71542"}
@@ -59,22 +97,51 @@
 {"id": 1291346, "field": "name", "en": "Seaforium Blasting Powder", "hash": "b603bb809459b75a", "src": "db2@1.60.1.71542"}
 {"id": 1291346, "field": "description", "en": "The blasting powder explodes, inflicting $s1 Fire damage to everyone within $A1 yds.", "hash": "7802eb20fb68afc5", "src": "db2@1.60.1.71542"}
 {"id": 1291347, "field": "name", "en": "Flight Path", "hash": "47e776b07200930e", "src": "db2@1.60.1.71542"}
+{"id": 1291380, "field": "name", "en": "Chain Lightning", "hash": "a424aa7106c28efc", "src": "db2@1.60.1.71542"}
+{"id": 1291380, "field": "description", "en": "Hurls a lightning bolt at the enemy, dealing $s1 Nature damage and then jumping to additional nearby enemies. Each jump reduces the damage by 10%. Affects $x1 total targets.\r\n", "hash": "fb269c8555b49fd1", "src": "db2@1.60.1.71542"}
+{"id": 1291383, "field": "name", "en": "Arcane Bloom", "hash": "1ae15c45be150bb7", "src": "db2@1.60.1.71542"}
+{"id": 1291383, "field": "description", "en": "Deals $s1 Arcane damage every $t1 sec.\r\n", "hash": "da5c3e9cc79e7bce", "src": "db2@1.60.1.71542"}
+{"id": 1291383, "field": "aura", "en": "Deals $s1 Arcane damage every $t1 sec.", "hash": "da5c3e9cc79e7bce", "src": "db2@1.60.1.71542"}
+{"id": 1291398, "field": "name", "en": "Prismatic Aegis", "hash": "db5ad0019b8beabe", "src": "db2@1.60.1.71542"}
+{"id": 1291398, "field": "aura", "en": "Cannot be retargeted by Prismatic Aegis.", "hash": "c666d2004c55395e", "src": "db2@1.60.1.71542"}
 {"id": 1291434, "field": "name", "en": "Burning Tent", "hash": "8d1813b80a65506d", "src": "db2@1.60.1.71542"}
 {"id": 1291435, "field": "name", "en": "Burning Tent", "hash": "8d1813b80a65506d", "src": "db2@1.60.1.71542"}
 {"id": 1291436, "field": "name", "en": "Burning Tent", "hash": "8d1813b80a65506d", "src": "db2@1.60.1.71542"}
 {"id": 1291437, "field": "name", "en": "Burning Tent", "hash": "8d1813b80a65506d", "src": "db2@1.60.1.71542"}
+{"id": 1291446, "field": "name", "en": "(DNT) Drowned City Pearl Channel Visuals", "hash": "df85a04c9877cc0c", "src": "db2@1.60.1.71542"}
+{"id": 1291448, "field": "name", "en": "Disrupt Barrier", "hash": "5d5052986587ce0a", "src": "db2@1.60.1.71542"}
+{"id": 1291499, "field": "name", "en": "Dismissal", "hash": "c5a1fc51f48c1286", "src": "db2@1.60.1.71542"}
+{"id": 1291499, "field": "description", "en": "You are not yet permitted into the Crystalline Highlands.", "hash": "6cd5bc4bbca386f5", "src": "db2@1.60.1.71542"}
+{"id": 1291515, "field": "name", "en": "Germinate", "hash": "8fbac84d79eb1ecf", "src": "db2@1.60.1.71542"}
+{"id": 1291515, "field": "aura", "en": "Releasing $@spellname1291516 that blind units while inside the spore cloud.", "hash": "4aa8c2aeee229936", "src": "db2@1.60.1.71542"}
+{"id": 1291516, "field": "name", "en": "Spores", "hash": "48e1fcc70ae7786a", "src": "db2@1.60.1.71542"}
+{"id": 1291516, "field": "description", "en": "Releases toxic spores, slowing enemies' movement speed by $s1%, reducing their chance to hit with attacks by $s3%, and silencing them for $d.", "hash": "8f20c43c3f94c1af", "src": "db2@1.60.1.71542"}
+{"id": 1291516, "field": "aura", "en": "Blinded and silenced.\r\nMovement speed reduced by $s1%.\r\nChance to hit with attacks reduced by $s3%.", "hash": "ed62c1c4884e7c31", "src": "db2@1.60.1.71542"}
+{"id": 1291517, "field": "name", "en": "Germinate", "hash": "8fbac84d79eb1ecf", "src": "db2@1.60.1.71542"}
+{"id": 1291517, "field": "description", "en": "Releases toxic spores, slowing enemies' movement by $1291516s1% and silencing them for $1291516d.", "hash": "561a2407bc846bee", "src": "db2@1.60.1.71542"}
 {"id": 1291542, "field": "name", "en": "Beast Slaying 06", "hash": "9f32959b5a146a28", "src": "db2@1.60.1.71542"}
 {"id": 1291542, "field": "description", "en": "+$s1 Attack Power against Beasts.", "hash": "2e7564c4ad94b3c2", "src": "db2@1.60.1.71542"}
 {"id": 1291545, "field": "name", "en": "Reanimated!", "hash": "7486e234e7b063a5", "src": "db2@1.60.1.71542"}
+{"id": 1291548, "field": "name", "en": "Germinate", "hash": "8fbac84d79eb1ecf", "src": "db2@1.60.1.71542"}
 {"id": 1291549, "field": "name", "en": "Gather Toxin", "hash": "9d2e73bc70e07470", "src": "db2@1.60.1.71542"}
 {"id": 1291549, "field": "description", "en": "Use on a gnawed corpse to attempt to extract a sample of necrotic toxin.", "hash": "a001a5ca52dca9ab", "src": "db2@1.60.1.71542"}
 {"id": 1291551, "field": "name", "en": "Wound", "hash": "062777a5e248cc08", "src": "db2@1.60.1.71542"}
 {"id": 1291551, "field": "description", "en": "Wounds the target for $s1 Physical damage.", "hash": "4c07068542af90b8", "src": "db2@1.60.1.71542"}
+{"id": 1291554, "field": "name", "en": "Blinded", "hash": "f3d985cb34c663a1", "src": "db2@1.60.1.71542"}
+{"id": 1291554, "field": "aura", "en": "Blinded. Hit chance with attacks is reduced by $s1%.", "hash": "bfc71c81db017d0a", "src": "db2@1.60.1.71542"}
 {"id": 1291562, "field": "name", "en": "Create Toxin", "hash": "a65fc750982601b9", "src": "db2@1.60.1.71542"}
 {"id": 1291568, "field": "name", "en": "Sear", "hash": "0b39cde369b2eea4", "src": "db2@1.60.1.71542"}
 {"id": 1291568, "field": "description", "en": "Harmful spell casts sear the target for $1291570s1 Fire damage.", "hash": "61a883a26f84ee32", "src": "db2@1.60.1.71542"}
 {"id": 1291570, "field": "name", "en": "Sear", "hash": "0b39cde369b2eea4", "src": "db2@1.60.1.71542"}
 {"id": 1291570, "field": "description", "en": "Damaging spell casts sear the target for $1291570s1 Fire damage.", "hash": "f488b800a95e5f65", "src": "db2@1.60.1.71542"}
+{"id": 1291629, "field": "name", "en": "Summon Troops - Huntress", "hash": "fb55e74299da11e7", "src": "db2@1.60.1.71542"}
+{"id": 1291630, "field": "name", "en": "Summon Troops - Dryad", "hash": "08954e3a1c56707d", "src": "db2@1.60.1.71542"}
+{"id": 1291631, "field": "name", "en": "Summon Troops - Druid of the Claw", "hash": "8110e68bd708747c", "src": "db2@1.60.1.71542"}
+{"id": 1291632, "field": "name", "en": "Summon Troops - Treant", "hash": "19fdb7386c150c80", "src": "db2@1.60.1.71542"}
+{"id": 1291633, "field": "name", "en": "Summon Troops - Druid of the Talon", "hash": "34989de1ea501181", "src": "db2@1.60.1.71542"}
+{"id": 1291634, "field": "name", "en": "Summon Troops - Archer", "hash": "6ee94fc45fd64083", "src": "db2@1.60.1.71542"}
+{"id": 1291635, "field": "name", "en": "Time-Lost", "hash": "7c3c6cae1d7675da", "src": "db2@1.60.1.71542"}
+{"id": 1291635, "field": "aura", "en": "Time-lost soldiers, unaware the war is long over.", "hash": "8ad72a00d07025c5", "src": "db2@1.60.1.71542"}
 {"id": 1291644, "field": "name", "en": "Unstable Mana Rift", "hash": "98a587b511d58f92", "src": "db2@1.60.1.71542"}
 {"id": 1291644, "field": "aura", "en": "This rift will collapse soon.", "hash": "8ebf8119ff4be006", "src": "db2@1.60.1.71542"}
 {"id": 1291646, "field": "name", "en": "Unstable Mana Rift", "hash": "98a587b511d58f92", "src": "db2@1.60.1.71542"}
@@ -84,12 +151,21 @@
 {"id": 1291663, "field": "name", "en": "Poison", "hash": "43f9da16eae9c502", "src": "db2@1.60.1.71542"}
 {"id": 1291663, "field": "description", "en": "Poisons target for $s1 Nature damage every $t1 sec for $d.", "hash": "c6bab04662dda29a", "src": "db2@1.60.1.71542"}
 {"id": 1291663, "field": "aura", "en": "$s1 Nature damage inflicted every $t1 sec.", "hash": "f6322beccc18b2dd", "src": "db2@1.60.1.71542"}
+{"id": 1291672, "field": "name", "en": "Regenesis", "hash": "9c70449fecce9f94", "src": "db2@1.60.1.71542"}
 {"id": 1291686, "field": "name", "en": "Firebelch", "hash": "f636af69f4d2ffb5", "src": "db2@1.60.1.71542"}
 {"id": 1291686, "field": "description", "en": "Chance on hit to blast the target for $1291662s1 Fire damage.", "hash": "043e6e60112c186d", "src": "db2@1.60.1.71542"}
+{"id": 1291692, "field": "name", "en": "Throw Dynamite", "hash": "2beb24a66d18b2b8", "src": "db2@1.60.1.71542"}
+{"id": 1291692, "field": "description", "en": "Inflicts $s1 Fire damage to all enemies in a selected area.", "hash": "ee6c0689890eac39", "src": "db2@1.60.1.71542"}
 {"id": 1291698, "field": "name", "en": "Toxic Sporidium", "hash": "f59ca4dbb9d019ba", "src": "db2@1.60.1.71542"}
 {"id": 1291698, "field": "description", "en": "When struck in combat, inflicts $s2 Nature damage to the attacker.", "hash": "51efc24bad9e3c41", "src": "db2@1.60.1.71542"}
+{"id": 1291712, "field": "name", "en": "Head Smash", "hash": "9ae3a09b00ea47bf", "src": "db2@1.60.1.71542"}
+{"id": 1291712, "field": "description", "en": "Inflicts normal damage plus $s1 on an enemy, stunning it for $d.", "hash": "d87266b08bba0bdd", "src": "db2@1.60.1.71542"}
+{"id": 1291712, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
 {"id": 1291715, "field": "name", "en": "Herbalism 02", "hash": "78c23cb972c68ad7", "src": "db2@1.60.1.71542"}
 {"id": 1291715, "field": "description", "en": "Herbalism +$s1.", "hash": "413ab943f91d674f", "src": "db2@1.60.1.71542"}
+{"id": 1291730, "field": "name", "en": "Pierce Armor", "hash": "8ecb1e30806a56bd", "src": "db2@1.60.1.71542"}
+{"id": 1291730, "field": "description", "en": "Reduces an enemy's armor by $s1% for $d.", "hash": "2309ec8a7fc0ed91", "src": "db2@1.60.1.71542"}
+{"id": 1291730, "field": "aura", "en": "Armor reduced by $s1%.", "hash": "7bc8160feb000a50", "src": "db2@1.60.1.71542"}
 {"id": 1291748, "field": "name", "en": "-25% Movement Speed", "hash": "6dda87353be0d4b6", "src": "db2@1.60.1.71542"}
 {"id": 1291748, "field": "description", "en": "Movement speed reduced by ${-1*$s1}%.", "hash": "a5e901d056cdfca4", "src": "db2@1.60.1.71542"}
 {"id": 1291749, "field": "name", "en": "Swimming Speed 33%", "hash": "c085c7b986980c91", "src": "db2@1.60.1.71542"}
@@ -100,6 +176,7 @@
 {"id": 1291782, "field": "name", "en": "Skum's Bucket", "hash": "8c5f17f2350c1946", "src": "db2@1.60.1.71542"}
 {"id": 1291782, "field": "description", "en": "Restores ${($s1/5)*$d} mana over $d. Must remain seated while drinking.", "hash": "f502561a4ad8f81d", "src": "db2@1.60.1.71542"}
 {"id": 1291782, "field": "aura", "en": "Restores $/5;s1 mana per sec.", "hash": "2af9bc7664392037", "src": "db2@1.60.1.71542"}
+{"id": 1291792, "field": "name", "en": "Despawn", "hash": "2c6dd4a169423cd6", "src": "db2@1.60.1.71542"}
 {"id": 1291796, "field": "name", "en": "Embrace of the Viper", "hash": "02aa57ad3dfbe3e7", "src": "db2@1.60.1.71542"}
 {"id": 1291796, "field": "description", "en": "Taking damage while at or below $s1% health causes you to restore $1291797o1 health and mana over $1291797d. This effect can only trigger once every ${$proccooldown/60} min.", "hash": "9088f5da1fadc8eb", "src": "db2@1.60.1.71542"}
 {"id": 1291797, "field": "name", "en": "Embrace of the Viper", "hash": "02aa57ad3dfbe3e7", "src": "db2@1.60.1.71542"}

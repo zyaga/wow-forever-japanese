@@ -55,9 +55,9 @@
 {"id": 282291, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
 {"id": 282294, "field": "name", "en": "Guild Tabard", "hash": "4a798f6117cc3550", "src": "db2@1.60.1.71542"}
 {"id": 282315, "field": "name", "en": "Ancient Hilt", "hash": "19aee449064f6bc2", "src": "db2@1.60.1.71542"}
-{"id": 282315, "field": "description", "en": "The hilt is unfathomably ancient, but the metal that peeks through the dust and grime still shines brightly. This weapon was clearly a masterwork before it was broken.", "hash": "f7c48cda3afe8898", "src": "db2@1.60.1.71542"}
+{"id": 282315, "field": "description", "en": "Place the Ancient Hilt.\nThe hilt is unfathomably ancient, but the metal that peeks through the dust and grime still shines brightly. This weapon was clearly a masterwork before it was broken.", "hash": "32573d31356751fe", "src": "db2@1.60.1.71542"}
 {"id": 282337, "field": "name", "en": "Befouled Water Globe", "hash": "74ee35567c7c8078", "src": "db2@1.60.1.71542"}
-{"id": 282337, "field": "description", "en": "The last remnant of the ancient elemental defender of a Highborne city.", "hash": "21d434b4809a2ee5", "src": "db2@1.60.1.71542"}
+{"id": 282337, "field": "description", "en": "$@spelldesc1314190\nThe last remnant of the ancient elemental defender of a Highborne city.", "hash": "1eaa00f3950edc3f", "src": "db2@1.60.1.71542"}
 {"id": 282338, "field": "name", "en": "Hallowed Memorandum", "hash": "9246c933756747db", "src": "db2@1.60.1.71542"}
 {"id": 282346, "field": "name", "en": "Tainted Tablet", "hash": "918917d0271ff7ee", "src": "db2@1.60.1.71542"}
 {"id": 282380, "field": "name", "en": "Glyphic Parchment", "hash": "6fd02ac30c3ccbc6", "src": "db2@1.60.1.71542"}
@@ -117,6 +117,7 @@
 {"id": 282706, "field": "name", "en": "Rotting Meat", "hash": "b0f911838ba80dc8", "src": "db2@1.60.1.71542"}
 {"id": 282706, "field": "description", "en": "There's no questioning how Foulbelly earned that name.", "hash": "5f9003959592dac2", "src": "db2@1.60.1.71542"}
 {"id": 282707, "field": "name", "en": "Arcanum of Binding", "hash": "5745d8cc8216f3fa", "src": "db2@1.60.1.71542"}
+{"id": 282707, "field": "description", "en": "Permanently enchants an item to allow the binding of ancient spirits to an unfinished masterwork.\r\n", "hash": "b59a8b63050dcf17", "src": "db2@1.60.1.71542"}
 {"id": 282710, "field": "name", "en": "Dun Garok Rifle", "hash": "72c51d840d0362d3", "src": "db2@1.60.1.71542"}
 {"id": 282711, "field": "name", "en": "Naga Maiden's Gown", "hash": "48d38692a9113bb6", "src": "db2@1.60.1.71542"}
 {"id": 282712, "field": "name", "en": "Libram of Binding", "hash": "47fb76ebef31611f", "src": "db2@1.60.1.71542"}

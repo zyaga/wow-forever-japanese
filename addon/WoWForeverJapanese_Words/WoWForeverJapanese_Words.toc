@@ -1126,6 +1126,7 @@ Data\Reading\Reading_item_0033.lua
 Data\Reading\Reading_item_0034.lua
 Data\Reading\Reading_item_0046.lua
 Data\Reading\Reading_item_0074.lua
+Data\Reading\Reading_item_0098.lua
 Data\Reading\Reading_item_0122.lua
 Data\Reading\Reading_item_0172.lua
 Data\Reading\Reading_item_0180.lua
@@ -1173,6 +1174,7 @@ Data\Reading\Reading_item_0240.lua
 Data\Reading\Reading_item_0241.lua
 Data\Reading\Reading_item_0242.lua
 Data\Reading\Reading_item_0243.lua
+Data\Reading\Reading_item_0244.lua
 Data\Reading\Reading_item_0245.lua
 Data\Reading\Reading_item_0246.lua
 Data\Reading\Reading_item_0247.lua
@@ -1314,6 +1316,7 @@ Data\Reading\Reading_spell_0079.lua
 Data\Reading\Reading_spell_0088.lua
 Data\Reading\Reading_spell_0104.lua
 Data\Reading\Reading_spell_0134.lua
+Data\Reading\Reading_spell_0142.lua
 Data\Reading\Reading_spell_0150.lua
 Data\Reading\Reading_spell_0167.lua
 Data\Reading\Reading_spell_0219.lua

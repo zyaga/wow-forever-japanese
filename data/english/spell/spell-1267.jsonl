@@ -9,8 +9,14 @@
 {"id": 1267143, "field": "name", "en": "Throw Rock", "hash": "8406e6ae241ef7fa", "src": "db2@1.60.1.71542"}
 {"id": 1267143, "field": "description", "en": "Throws a rock at an enemy, inflicting Physical damage.", "hash": "866d669fa987d3f7", "src": "db2@1.60.1.71542"}
 {"id": 1267176, "field": "name", "en": "Illusion", "hash": "7bda89f9044dddfb", "src": "db2@1.60.1.71542"}
+{"id": 1267189, "field": "name", "en": "Summon Arcane Companion", "hash": "c078c9f1788da247", "src": "db2@1.60.1.71542"}
+{"id": 1267189, "field": "description", "en": "Summons forth a Conjured Arcane Elemental to assist you.", "hash": "75c4dc1b3ec5c4ca", "src": "db2@1.60.1.71542"}
+{"id": 1267192, "field": "name", "en": "Summon Watery Companion", "hash": "27f84d1ee8ec11a4", "src": "db2@1.60.1.71542"}
+{"id": 1267192, "field": "description", "en": "Summons forth a Conjured Water Elemental to assist you.", "hash": "60102e99a39b148e", "src": "db2@1.60.1.71542"}
 {"id": 1267193, "field": "name", "en": "Dismissal", "hash": "c5a1fc51f48c1286", "src": "db2@1.60.1.71542"}
 {"id": 1267193, "field": "description", "en": "You are not yet permitted into the city of Dalaran.", "hash": "312c457f6f95e079", "src": "db2@1.60.1.71542"}
+{"id": 1267194, "field": "name", "en": "Summon Fiery Companion", "hash": "13aae2f175833ebf", "src": "db2@1.60.1.71542"}
+{"id": 1267194, "field": "description", "en": "Summons forth a Conjured Water Elemental to assist you.", "hash": "60102e99a39b148e", "src": "db2@1.60.1.71542"}
 {"id": 1267199, "field": "name", "en": "Arcane Transference", "hash": "d7a16573b52998d5", "src": "db2@1.60.1.71542"}
 {"id": 1267199, "field": "description", "en": "Halt! A Kirin Tor guard has marked you for transference.", "hash": "ad1fb21398ad29db", "src": "db2@1.60.1.71542"}
 {"id": 1267199, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}

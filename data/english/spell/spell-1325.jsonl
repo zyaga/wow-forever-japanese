@@ -1,4 +1,8 @@
 {"id": 1325081, "field": "name", "en": "Orc Mask", "hash": "d3e5fe98c7685b12", "src": "db2@1.60.1.71542"}
+{"id": 1325145, "field": "name", "en": "Adventurer's Tent", "hash": "f2167fb6deab59b6", "src": "db2@1.60.1.71542"}
+{"id": 1325145, "field": "description", "en": "Builds a tent that allows you and your party members sitting nearby to increase Rested experience to $s2% of a level. No effect if Rested experience already exceeds that value.\r\n\r\nRequires a Campfire nearby. Has a cooldown of $1308027d.\r\n", "hash": "c96e45d58595c550", "src": "db2@1.60.1.71542"}
+{"id": 1325147, "field": "name", "en": "Adventurer's Tent", "hash": "f2167fb6deab59b6", "src": "db2@1.60.1.71542"}
+{"id": 1325147, "field": "aura", "en": "You are inspired by the intrepid adventurers around you. Your next Camp Tent will appear as an Adventurer's Tent.", "hash": "e83cd5e026594cca", "src": "db2@1.60.1.71542"}
 {"id": 1325180, "field": "name", "en": "Sift Soil", "hash": "45c1e6453050abef", "src": "db2@1.60.1.71542"}
 {"id": 1325180, "field": "description", "en": "Sift through an Un'Goro Dirt Pile.", "hash": "645bcd54dde33089", "src": "db2@1.60.1.71542"}
 {"id": 1325228, "field": "name", "en": "The Green Tower", "hash": "9ce6b425326ce158", "src": "db2@1.60.1.71542"}

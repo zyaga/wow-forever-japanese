@@ -38,6 +38,8 @@
 {"id": 1318108, "field": "name", "en": "Dragon's Call", "hash": "5e4082d6ca81491a", "src": "db2@1.60.1.71542"}
 {"id": 1318110, "field": "name", "en": "Lydros' Inspection", "hash": "9f259623dfa1453b", "src": "db2@1.60.1.71542"}
 {"id": 1318110, "field": "aura", "en": "Holding Sonya's Darkened Glaive aloft for Lydros to inspect.", "hash": "0bfb7cbde846620d", "src": "db2@1.60.1.71542"}
+{"id": 1318117, "field": "name", "en": "DNT", "hash": "0011f6a20dfbb637", "src": "db2@1.60.1.71542"}
+{"id": 1318117, "field": "description", "en": "Smites an enemy, inflicting Holy damage.", "hash": "20941603b5439484", "src": "db2@1.60.1.71542"}
 {"id": 1318121, "field": "name", "en": "Huge Bomb", "hash": "7ece2440d892f047", "src": "db2@1.60.1.71542"}
 {"id": 1318121, "field": "description", "en": "Thrown attacks blow up on impact, causing $1318031s1 Fire damage to nearby enemies.", "hash": "7696e5a4b3501ac0", "src": "db2@1.60.1.71542"}
 {"id": 1318123, "field": "name", "en": "Huge Bombs", "hash": "e37c8e73243f9252", "src": "db2@1.60.1.71542"}
@@ -75,6 +77,8 @@
 {"id": 1318250, "field": "name", "en": "Puncture", "hash": "d5749fc8f01a2453", "src": "db2@1.60.1.71542"}
 {"id": 1318250, "field": "description", "en": "Puncture the target, inflicting $s1 Physical damage.", "hash": "970d45f0a0a3e668", "src": "db2@1.60.1.71542"}
 {"id": 1318270, "field": "name", "en": "Teleport to Purple Parlor", "hash": "65d79d867e72ea9a", "src": "db2@1.60.1.71542"}
+{"id": 1318286, "field": "name", "en": "Summon Azurky", "hash": "304bf7a27a30999d", "src": "db2@1.60.1.71542"}
+{"id": 1318286, "field": "description", "en": "Right Click to summon and dismiss your [PH] Camelot Murloc YoA 2026.", "hash": "c0808f26912c09dc", "src": "db2@1.60.1.71542"}
 {"id": 1318287, "field": "name", "en": "Teleport to Violet Citadel", "hash": "2f21ce2fa197c3b6", "src": "db2@1.60.1.71542"}
 {"id": 1318301, "field": "name", "en": "[DNT] Create Item", "hash": "f72c617ae3ff3ae6", "src": "db2@1.60.1.71542"}
 {"id": 1318304, "field": "name", "en": "[DNT] Create Item", "hash": "f72c617ae3ff3ae6", "src": "db2@1.60.1.71542"}

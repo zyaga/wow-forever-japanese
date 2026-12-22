@@ -1,10 +1,22 @@
+{"id": 1281372, "field": "name", "en": "[DNT] Clear Quest", "hash": "b3dac2ff51ec0833", "src": "db2@1.60.1.71542"}
 {"id": 1281378, "field": "name", "en": "Dispel Shadow", "hash": "b6e8701c7124517e", "src": "db2@1.60.1.71542"}
+{"id": 1281382, "field": "name", "en": "[DNT] Flag Quest", "hash": "b242efdb1965b529", "src": "db2@1.60.1.71542"}
 {"id": 1281431, "field": "name", "en": "Dream Visual (DNT)", "hash": "1c762dcaa789e94a", "src": "db2@1.60.1.71542"}
 {"id": 1281434, "field": "name", "en": "Nightmare Visual (DNT)", "hash": "359911e47b40b95e", "src": "db2@1.60.1.71542"}
 {"id": 1281437, "field": "name", "en": "Nightmare Visual (DNT)", "hash": "359911e47b40b95e", "src": "db2@1.60.1.71542"}
 {"id": 1281438, "field": "name", "en": "Nightmare Visual (DNT)", "hash": "359911e47b40b95e", "src": "db2@1.60.1.71542"}
 {"id": 1281439, "field": "name", "en": "Nightmare Visual (DNT)", "hash": "359911e47b40b95e", "src": "db2@1.60.1.71542"}
 {"id": 1281440, "field": "name", "en": "Nightmare Visual (DNT)", "hash": "359911e47b40b95e", "src": "db2@1.60.1.71542"}
+{"id": 1281467, "field": "name", "en": "[DNT] Unsprouted Pod", "hash": "da8be304c2e4002d", "src": "db2@1.60.1.71542"}
+{"id": 1281469, "field": "name", "en": "Cursed", "hash": "e8c8fe27f911746b", "src": "db2@1.60.1.71542"}
+{"id": 1281469, "field": "aura", "en": "This plant is afflicted with a terrible curse that prevents it from sprouting.", "hash": "001598656da9328e", "src": "db2@1.60.1.71542"}
+{"id": 1281470, "field": "name", "en": "Diseased", "hash": "cde6b4493afaedce", "src": "db2@1.60.1.71542"}
+{"id": 1281470, "field": "aura", "en": "This plant is plagued with a dreadful disease that prevents it from sprouting.", "hash": "c9f562b4b6c75aca", "src": "db2@1.60.1.71542"}
+{"id": 1281471, "field": "name", "en": "Poisoned", "hash": "c7dcf9d566b70dbd", "src": "db2@1.60.1.71542"}
+{"id": 1281471, "field": "aura", "en": "This plant is addled with a withering poison that prevents it from sprouting.", "hash": "f92a7bf4053c11c7", "src": "db2@1.60.1.71542"}
+{"id": 1281472, "field": "name", "en": "Cleansed", "hash": "6ed83ee2036bc0ef", "src": "db2@1.60.1.71542"}
+{"id": 1281503, "field": "name", "en": "Strangulated", "hash": "6beff1316af57351", "src": "db2@1.60.1.71542"}
+{"id": 1281503, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
 {"id": 1281530, "field": "name", "en": "[TEST] Mount Rental - Alliance", "hash": "896a94df3249de87", "src": "db2@1.60.1.71542"}
 {"id": 1281530, "field": "description", "en": "Allows you to rent a mount for 2 min.", "hash": "9bd8c14ac2da267c", "src": "db2@1.60.1.71542"}
 {"id": 1281530, "field": "aura", "en": "$?j1g[Increases ground speed by $j1g%. ][]", "hash": "2195529a9fc68c06", "src": "db2@1.60.1.71542"}
@@ -23,8 +35,16 @@
 {"id": 1281781, "field": "aura", "en": "Immobilized.\r\nNature damage inflicted every $t2 sec.", "hash": "e6768e6a91f2334b", "src": "db2@1.60.1.71542"}
 {"id": 1281782, "field": "name", "en": "Force of Nature", "hash": "76b661984cc42adc", "src": "db2@1.60.1.71542"}
 {"id": 1281782, "field": "description", "en": "Periodically summons Treants who attack nearby enemies.", "hash": "542ac3edd1618e53", "src": "db2@1.60.1.71542"}
+{"id": 1281815, "field": "name", "en": "Begin Game", "hash": "9bc1331e351b79a1", "src": "db2@1.60.1.71542"}
+{"id": 1281815, "field": "description", "en": "Interact with the fungus to reveal the mycelium network.", "hash": "ef0a8ca9c3941432", "src": "db2@1.60.1.71542"}
+{"id": 1281832, "field": "name", "en": "Poke", "hash": "0ad5887de92ef6cc", "src": "db2@1.60.1.71542"}
+{"id": 1281832, "field": "description", "en": "Toggle the state of the target mushroom and its neighbors.", "hash": "794908fefd68b0a7", "src": "db2@1.60.1.71542"}
+{"id": 1281840, "field": "name", "en": "Energized", "hash": "1d4e881ce9f9cdfa", "src": "db2@1.60.1.71542"}
+{"id": 1281840, "field": "aura", "en": "This mushroom is communicating via the mycelium network.", "hash": "c374c11205ceead7", "src": "db2@1.60.1.71542"}
 {"id": 1281887, "field": "name", "en": "Recently Entangled", "hash": "2992d7b2a7bc7816", "src": "db2@1.60.1.71542"}
 {"id": 1281887, "field": "description", "en": "Recently Entangled.", "hash": "462460ad3f319897", "src": "db2@1.60.1.71542"}
 {"id": 1281959, "field": "name", "en": "Teleport", "hash": "93978a5639a52dd4", "src": "db2@1.60.1.71542"}
 {"id": 1281960, "field": "name", "en": "Teleport", "hash": "93978a5639a52dd4", "src": "db2@1.60.1.71542"}
 {"id": 1281961, "field": "name", "en": "Teleport", "hash": "93978a5639a52dd4", "src": "db2@1.60.1.71542"}
+{"id": 1281971, "field": "name", "en": "Taking Moonwell Sample", "hash": "a2aa24dfce53ed61", "src": "db2@1.60.1.71542"}
+{"id": 1281971, "field": "description", "en": "Fill Shurome's flask with corrupted water from the moonwell in Jaedenar. This sample is for your own personal use.", "hash": "81528681621d804c", "src": "db2@1.60.1.71542"}

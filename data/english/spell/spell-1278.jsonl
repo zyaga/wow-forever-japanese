@@ -21,14 +21,26 @@
 {"id": 1278201, "field": "name", "en": "Sing", "hash": "0b3ae0a379959c0a", "src": "db2@1.60.1.71542"}
 {"id": 1278759, "field": "name", "en": "Hurricane", "hash": "0e04feb83dba35cd", "src": "db2@1.60.1.71542"}
 {"id": 1278759, "field": "aura", "en": "$s1 damage every $17402t3 sec, and increasing the time between attacks by $s2%.", "hash": "8d2ab8f427cb5aa2", "src": "db2@1.60.1.71542"}
+{"id": 1278799, "field": "name", "en": "Awakened Wisp", "hash": "e6b8d0d00517d3c5", "src": "db2@1.60.1.71542"}
+{"id": 1278799, "field": "description", "en": "$@spelldesc1277872", "hash": "dc2b1367e12a56a2", "src": "db2@1.60.1.71542"}
+{"id": 1278799, "field": "aura", "en": "Targets of your healing spells are healed for $1278877s~1 every $1278877t1 sec for $1278877d. If they fall below $1278877s~2% health, they will heal for the remaining amount instantly.", "hash": "286d7f2e2426dd91", "src": "db2@1.60.1.71542"}
+{"id": 1278877, "field": "name", "en": "Awakened Wisp", "hash": "e6b8d0d00517d3c5", "src": "db2@1.60.1.71542"}
+{"id": 1278877, "field": "description", "en": "$@spelldesc1277872", "hash": "dc2b1367e12a56a2", "src": "db2@1.60.1.71542"}
+{"id": 1278877, "field": "aura", "en": "Healing for $w1 every $t1 sec. If brought below $w2% health, heal for the remainder of this effect.", "hash": "66af18ca1ff55a11", "src": "db2@1.60.1.71542"}
 {"id": 1278902, "field": "name", "en": "Skyborne Portal to Dalaran", "hash": "47770a6ec347e479", "src": "db2@1.60.1.71542"}
 {"id": 1278903, "field": "name", "en": "Skyborne Portal to Dalaran", "hash": "47770a6ec347e479", "src": "db2@1.60.1.71542"}
+{"id": 1278906, "field": "name", "en": "Depleted Wisp", "hash": "691948a6e7c43e3d", "src": "db2@1.60.1.71542"}
+{"id": 1278906, "field": "description", "en": "$@spelldesc1277872", "hash": "dc2b1367e12a56a2", "src": "db2@1.60.1.71542"}
+{"id": 1278906, "field": "aura", "en": "This wisp from Taldramir has exhausted all of its remaining power to save you from an emergency.", "hash": "708425ab280b0f8a", "src": "db2@1.60.1.71542"}
 {"id": 1278910, "field": "name", "en": "Always Injured", "hash": "d0432a6d8d4839a8", "src": "db2@1.60.1.71542"}
 {"id": 1278910, "field": "description", "en": "Deal $s1% of your maximum health every $t1 sec.\r\n\r\nFor testing purposes only, of course.", "hash": "c3eaac6730e2a555", "src": "db2@1.60.1.71542"}
 {"id": 1278910, "field": "aura", "en": "Deals $w1% of your maximum health every $t1 sec.\r\n\r\nFor testing purposes only, of course.", "hash": "220314e470de60b9", "src": "db2@1.60.1.71542"}
 {"id": 1278934, "field": "name", "en": "Summoning", "hash": "5db0bc8c6a1a7cf2", "src": "db2@1.60.1.71542"}
 {"id": 1278940, "field": "name", "en": "Summoning", "hash": "5db0bc8c6a1a7cf2", "src": "db2@1.60.1.71542"}
+{"id": 1278949, "field": "name", "en": "Cleanse Bough", "hash": "60ca37439912eb4b", "src": "db2@1.60.1.71542"}
 {"id": 1278951, "field": "name", "en": "Flight Path", "hash": "47e776b07200930e", "src": "db2@1.60.1.71542"}
+{"id": 1278957, "field": "name", "en": "Being Hunted", "hash": "8ca8c8bb144d1054", "src": "db2@1.60.1.71542"}
+{"id": 1278957, "field": "aura", "en": "The Cenarion Circle is searching for you.", "hash": "169ab4005d84a233", "src": "db2@1.60.1.71542"}
 {"id": 1278965, "field": "name", "en": "Hurricane", "hash": "0e04feb83dba35cd", "src": "db2@1.60.1.71542"}
 {"id": 1278965, "field": "aura", "en": "$s1 damage every $16914t3 sec, and increasing the time between attacks by $s2%.", "hash": "5410bb5304b661d4", "src": "db2@1.60.1.71542"}
 {"id": 1278968, "field": "name", "en": "Hurricane", "hash": "0e04feb83dba35cd", "src": "db2@1.60.1.71542"}

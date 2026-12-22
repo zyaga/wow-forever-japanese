@@ -965,3 +965,10 @@ ee211b5631	Concern	To Whom it May Concern, The bearer of this n
 3c9da65485	Strike	the victim of a Critical Strike. Lasts
 605a4586a1	Absorb	an active Physical damage Absorb effect.
 7814586a61	Value	Block Value increased by
+23ca9e5e74	Attempt	Calibrated to a signal labeled 'Triangulation Attempt #4'. (the label's own words)
+23ca9e5e74	Triangulation	Calibrated to a signal labeled 'Triangulation Attempt #4'. (the label's own words)
+4c45dfec08	Upkeep	reminders regarding the risks of 'High Upkeep'. (a phrase, not a name)
+4c45dfec08	High	reminders regarding the risks of 'High Upkeep'. (a phrase, not a name)
+f71d865e2c	Rested	to increase Rested experience to $s2% of a level. (a capitalised game word, not a name)
+88c590e903	Taken	Stunned. Damage Taken increased by $s2%. (a capitalised game word, not a name)
+a89b3771bf	Spores	Releasing Spores that blind units while inside the spore cloud. (a capitalised common word)

@@ -2,18 +2,33 @@
 {"id": 1305047, "field": "aura", "en": "Cannot be bandaged again.", "hash": "1a380a5402b765ee", "src": "db2@1.60.1.71542"}
 {"id": 1305053, "field": "name", "en": "Shadow Barrage", "hash": "f4618a3f7e15cba7", "src": "db2@1.60.1.71542"}
 {"id": 1305053, "field": "description", "en": "The Warden flings a flurry of shadow-infused knives at all enemies around her over $d, dealing $s1 Shadow damage and leaving behind a pool of shadow that lasts for $d.", "hash": "41baf2d2a82203cd", "src": "db2@1.60.1.71542"}
+{"id": 1305105, "field": "name", "en": "Stalagmite Upheaval", "hash": "4efa4017391f43a4", "src": "db2@1.60.1.71542"}
+{"id": 1305105, "field": "description", "en": "$@spelldesc1302987", "hash": "5c24225a5b3b23ec", "src": "db2@1.60.1.71542"}
 {"id": 1305116, "field": "name", "en": "Release Tomb Dust", "hash": "87fcb6001fbc6ae6", "src": "db2@1.60.1.71542"}
 {"id": 1305116, "field": "description", "en": "Throw the loosely tied pouch of tomb dust into The Great Sea.", "hash": "ce53b4ddf1e71a45", "src": "db2@1.60.1.71542"}
 {"id": 1305122, "field": "name", "en": "DNT", "hash": "0011f6a20dfbb637", "src": "db2@1.60.1.71542"}
+{"id": 1305127, "field": "name", "en": "Amethyst Expulsion", "hash": "ba026995f8e259f9", "src": "db2@1.60.1.71542"}
+{"id": 1305127, "field": "description", "en": "Amethrax releases stored amethyst energy.", "hash": "c684e508ab76b8f4", "src": "db2@1.60.1.71542"}
+{"id": 1305128, "field": "name", "en": "Amethyst Expulsion", "hash": "ba026995f8e259f9", "src": "db2@1.60.1.71542"}
+{"id": 1305130, "field": "name", "en": "Crystal Target", "hash": "eda5bedd868eeee5", "src": "db2@1.60.1.71542"}
 {"id": 1305136, "field": "name", "en": "Area", "hash": "08d3c26dabffb64c", "src": "db2@1.60.1.71542"}
 {"id": 1305136, "field": "description", "en": "Another mug, aye.", "hash": "da214a55eca81d01", "src": "db2@1.60.1.71542"}
 {"id": 1305137, "field": "name", "en": "DNT", "hash": "0011f6a20dfbb637", "src": "db2@1.60.1.71542"}
 {"id": 1305189, "field": "name", "en": "Soul of Stromgarde", "hash": "98dd9cf92f6618d7", "src": "db2@1.60.1.71542"}
 {"id": 1305189, "field": "description", "en": "Increases the damage of nearby allies by $s1% for $d.", "hash": "9dd27ffb9847425e", "src": "db2@1.60.1.71542"}
 {"id": 1305189, "field": "aura", "en": "Damage increased by $s1%.", "hash": "b556e36189b38b27", "src": "db2@1.60.1.71542"}
+{"id": 1305319, "field": "name", "en": "(DNT) Combat Pulse", "hash": "1b7357f578a16622", "src": "db2@1.60.1.71542"}
+{"id": 1305327, "field": "name", "en": "Shadow Pool", "hash": "ec05950fc6551b9d", "src": "db2@1.60.1.71542"}
+{"id": 1305327, "field": "description", "en": "The Warden creates an area of deep shadow that inflicts $1305343s1 Shadow damage every $1305343t1 sec.", "hash": "be490e0bc6586a78", "src": "db2@1.60.1.71542"}
 {"id": 1305338, "field": "name", "en": "Snowdrift", "hash": "9598e00cb054793f", "src": "db2@1.60.1.71542"}
 {"id": 1305338, "field": "description", "en": "A patch of upheaved snow that inflicts $s1 Frost damage to any enemy standing on it every $t1 sec.", "hash": "8c21bc45faf2de66", "src": "db2@1.60.1.71542"}
 {"id": 1305338, "field": "aura", "en": "Inflicts $s1 Frost damage every $t1 sec.", "hash": "1b1f6a2c9f5e24b9", "src": "db2@1.60.1.71542"}
+{"id": 1305343, "field": "name", "en": "Shadow Pool", "hash": "ec05950fc6551b9d", "src": "db2@1.60.1.71542"}
+{"id": 1305343, "field": "description", "en": "$@spelldesc1305327", "hash": "5c8975e3eba0aa2e", "src": "db2@1.60.1.71542"}
+{"id": 1305343, "field": "aura", "en": "$s1 Shadow damage every $t1 sec.", "hash": "b42367aef52ef947", "src": "db2@1.60.1.71542"}
+{"id": 1305350, "field": "name", "en": "Trap of Night", "hash": "54dfb6ee9f389d86", "src": "db2@1.60.1.71542"}
+{"id": 1305350, "field": "description", "en": "Roots the target and nearby allies in place for $d.", "hash": "d1870828bf8e5946", "src": "db2@1.60.1.71542"}
+{"id": 1305350, "field": "aura", "en": "Rooted.", "hash": "9bb1efcf10b38d14", "src": "db2@1.60.1.71542"}
 {"id": 1305356, "field": "name", "en": "Mirage", "hash": "e94ab0fb6dff9ba5", "src": "db2@1.60.1.71542"}
 {"id": 1305394, "field": "name", "en": "Fatal Wound", "hash": "ebdc0703e5b14cb5", "src": "db2@1.60.1.71542"}
 {"id": 1305394, "field": "description", "en": "Delivers a fatal wound for $s1 Physical damage. Deals $s2% increased damage to targets below $s3% health.", "hash": "bbacb8064ada61da", "src": "db2@1.60.1.71542"}
@@ -49,8 +64,14 @@
 {"id": 1305855, "field": "name", "en": "Blind", "hash": "951d75b9c1314df9", "src": "db2@1.60.1.71542"}
 {"id": 1305855, "field": "description", "en": "Kargra's eyes see beyond the mortal realms, reducing her chance to hit with attacks by $S1%.", "hash": "f8386eb1ac429e94", "src": "db2@1.60.1.71542"}
 {"id": 1305855, "field": "aura", "en": "Chance to hit with attacks reduced by $S1%.", "hash": "05f73d77d763276e", "src": "db2@1.60.1.71542"}
+{"id": 1305867, "field": "name", "en": "Geode Pulse", "hash": "c06006eeaa9aa5d8", "src": "db2@1.60.1.71542"}
+{"id": 1305867, "field": "description", "en": "An initial blast of $s1 Arcane damage followed by $s2 Arcane damage inflicted every $t2 sec.\r\n", "hash": "b8e03abf07764446", "src": "db2@1.60.1.71542"}
+{"id": 1305867, "field": "aura", "en": "$s2 Arcane damage inflicted every $t2 sec.", "hash": "bb06124b51786eed", "src": "db2@1.60.1.71542"}
+{"id": 1305868, "field": "name", "en": "Geode Pulse", "hash": "c06006eeaa9aa5d8", "src": "db2@1.60.1.71542"}
+{"id": 1305869, "field": "name", "en": "Geode Pulse", "hash": "c06006eeaa9aa5d8", "src": "db2@1.60.1.71542"}
 {"id": 1305943, "field": "name", "en": "Carrying Unstable Potion", "hash": "0146ca88a4f38d3f", "src": "db2@1.60.1.71542"}
 {"id": 1305943, "field": "aura", "en": "Carrying an unstable potion. It will destabilize and become inert in 5 minutes.", "hash": "867171930cda72b9", "src": "db2@1.60.1.71542"}
 {"id": 1305964, "field": "name", "en": "Give Potion", "hash": "46eda6728dd6287c", "src": "db2@1.60.1.71542"}
 {"id": 1305967, "field": "name", "en": "[DNT] Initialize Currency - Class Talent Reset Charges", "hash": "f225232e01c790b9", "src": "db2@1.60.1.71542"}
 {"id": 1305992, "field": "name", "en": "[DNT] Initialize Currency - Legacy Talent Reset Charges", "hash": "f73415b6f04638fc", "src": "db2@1.60.1.71542"}
+{"id": 1305995, "field": "name", "en": "Summon Giant Crystal", "hash": "1cf3b4e433cefc1a", "src": "db2@1.60.1.71542"}

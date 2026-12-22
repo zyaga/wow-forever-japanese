@@ -16,6 +16,9 @@
 {"id": 1306225, "field": "name", "en": "Drowning Grasp", "hash": "c1eda45ccb352c53", "src": "db2@1.60.1.71542"}
 {"id": 1306225, "field": "description", "en": "Inflicts Frost damage to nearby enemies, immobilizing them for up to $d.", "hash": "1eb0ef79be5f0091", "src": "db2@1.60.1.71542"}
 {"id": 1306225, "field": "aura", "en": "Immobilized.", "hash": "18deeb81fd599789", "src": "db2@1.60.1.71542"}
+{"id": 1306262, "field": "name", "en": "Unstable Amethyst", "hash": "7b22559b0ac31beb", "src": "db2@1.60.1.71542"}
+{"id": 1306262, "field": "description", "en": "$s1 Arcane damage inflicted every $t1 sec.\r\n", "hash": "d8708d964c16c02d", "src": "db2@1.60.1.71542"}
+{"id": 1306262, "field": "aura", "en": "$s1 Arcane damage inflicted every $t1 sec.", "hash": "d8708d964c16c02d", "src": "db2@1.60.1.71542"}
 {"id": 1306267, "field": "name", "en": "Traveler's Mark", "hash": "85105f74080e379a", "src": "db2@1.60.1.71542"}
 {"id": 1306267, "field": "description", "en": "Place a Traveler's Sign that lasts for 1 min. A message can be written on the sign, causing it to last for 1 hour and making it visible to other players.", "hash": "4a7551751d699b56", "src": "db2@1.60.1.71542"}
 {"id": 1306267, "field": "aura", "en": "Carving traveler's marks.", "hash": "c3102aabb80d884b", "src": "db2@1.60.1.71542"}
@@ -170,6 +173,8 @@
 {"id": 1306699, "field": "aura", "en": "In a Mountainous area, healing done increased by up to $w1 and spell damage done increased by up to $w2.", "hash": "36b14d053258b4d1", "src": "db2@1.60.1.71542"}
 {"id": 1306700, "field": "name", "en": "Place Vial", "hash": "49d60329e9fae909", "src": "db2@1.60.1.71542"}
 {"id": 1306700, "field": "description", "en": "Open a vial and place on the ground at a high vantage point.", "hash": "841fffbc7fa4a160", "src": "db2@1.60.1.71542"}
+{"id": 1306734, "field": "name", "en": "Combine Insignias", "hash": "07d98c546b273179", "src": "db2@1.60.1.71542"}
+{"id": 1306734, "field": "description", "en": "Combine $M2 Operative Insignias.", "hash": "d8f108bfbdbf218f", "src": "db2@1.60.1.71542"}
 {"id": 1306742, "field": "name", "en": "Feral Combat", "hash": "88ae461c33fbf609", "src": "db2@1.60.1.71542"}
 {"id": 1306749, "field": "name", "en": "Steadfast", "hash": "b44abfa356743bde", "src": "db2@1.60.1.71542"}
 {"id": 1306749, "field": "aura", "en": "Block Value increased by $s1%.", "hash": "7814586a61134d35", "src": "db2@1.60.1.71542"}
@@ -186,9 +191,15 @@
 {"id": 1306794, "field": "description", "en": "Elune empowers the Huntress with rage, inflicting $s1 Arcane damage to enemies within $a yds and inflicting $1306811s1 Arcane damage every $t2 sec.", "hash": "557004d25059e1e7", "src": "db2@1.60.1.71542"}
 {"id": 1306798, "field": "name", "en": "Feral Combat", "hash": "88ae461c33fbf609", "src": "db2@1.60.1.71542"}
 {"id": 1306798, "field": "description", "en": "You have $sk134/$<sc> skill in $@spellname1306798.\r\n\r\nLevel $PL target:\r\nHit, Dodge, and Parry: ${$<hdp>}.1%\r\nCritical Hit: ${$<cr>}.1%\r\nGlancing Blow Penalty: ${$<gp>}%\r\nGlancing Blow Chance: ${$<gc>}%\r\n$@expandkey[\r\nLevel ${$PL+1} target:\r\nHit, Dodge, and Parry: ${$<hdp1>}.1%\r\nCritical Hit: ${$<cr1>}.1%\r\nGlancing Blow Penalty: ${$<gp1>}%\r\nGlancing Blow Chance: ${$<gc1>}%\r\n\r\nLevel ${$PL+2} target:\r\nHit, Dodge, and Parry: ${$<hdp2>}.1%\r\nCritical Hit: ${$<cr2>}.1%\r\nGlancing Blow Penalty: ${$<gp2>}%\r\nGlancing Blow Chance: ${$<gc2>}%\r\n\r\nLevel ${$PL+3} target:\r\nHit, Dodge, and Parry: ${$<hdp3>}.1%\r\nCritical Hit: ${$<cr3>}.1%\r\nGlancing Blow Penalty: ${$<gp3>}%\r\nGlancing Blow Chance: ${$<gc3>}%\r\n\r\n$@spelldesc1302929\r\n]", "hash": "cf7f52666ee17ecb", "src": "db2@1.60.1.71542"}
+{"id": 1306800, "field": "name", "en": "Alcaz Operative", "hash": "1d69f889edb470cf", "src": "db2@1.60.1.71542"}
+{"id": 1306800, "field": "description", "en": "Disguise yourself as a Defias operative from Alcaz Island for $d.", "hash": "9a8a1bf2efbc8d51", "src": "db2@1.60.1.71542"}
+{"id": 1306800, "field": "aura", "en": "Disguised as a Defias operative.", "hash": "390ee25419b85cab", "src": "db2@1.60.1.71542"}
 {"id": 1306811, "field": "name", "en": "Lunar Rage", "hash": "2d4d34c5c3a4f503", "src": "db2@1.60.1.71542"}
 {"id": 1306811, "field": "description", "en": "Burns the enemy for Arcane damage and inflicts additional damage over $d.", "hash": "ba2c738b36f59f68", "src": "db2@1.60.1.71542"}
 {"id": 1306811, "field": "aura", "en": "Arcane damage inflicted every $t1 sec.", "hash": "91a112e842fa9bcb", "src": "db2@1.60.1.71542"}
+{"id": 1306816, "field": "name", "en": "Bigger Rock to the Face", "hash": "ea42a19a8919353e", "src": "db2@1.60.1.71542"}
+{"id": 1306816, "field": "description", "en": "Bash the target in the face, causing $m1 Physical damage every $t1 sec for 20 sec.", "hash": "bb437f8f6cb2a203", "src": "db2@1.60.1.71542"}
+{"id": 1306816, "field": "aura", "en": "Bleeding for $w1 Physical damage every $t1 sec for 20 sec.", "hash": "396c266786aaeebe", "src": "db2@1.60.1.71542"}
 {"id": 1306860, "field": "name", "en": "Open Bottle", "hash": "9f95fbb24be758a3", "src": "db2@1.60.1.71542"}
 {"id": 1306891, "field": "name", "en": "Lunar Rage", "hash": "2d4d34c5c3a4f503", "src": "db2@1.60.1.71542"}
 {"id": 1306900, "field": "name", "en": "Mod Crit Chance At Target Health 06%", "hash": "2442309a36a8bd1b", "src": "db2@1.60.1.71542"}

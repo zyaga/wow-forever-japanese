@@ -212,6 +212,10 @@
 {"id": 286651, "field": "name", "en": "Flamestarter's Signet", "hash": "0a1885944f0d997e", "src": "db2@1.60.1.71542"}
 {"id": 286658, "field": "name", "en": "Umbral Scaled Belt", "hash": "6658acc291c5fee0", "src": "db2@1.60.1.71542"}
 {"id": 286662, "field": "name", "en": "Deep-Dweller's Grips", "hash": "35ef4acd7c9f9dac", "src": "db2@1.60.1.71542"}
+{"id": 286724, "field": "name", "en": "Verdant Sea Turtle", "hash": "f473a30cf240c8c7", "src": "db2@1.60.1.71542"}
+{"id": 286724, "field": "description", "en": "Teaches you how to summon this mount.", "hash": "720161a49ee51ea5", "src": "db2@1.60.1.71542"}
+{"id": 286727, "field": "name", "en": "Crimson Rooster", "hash": "f38697edf8f619ff", "src": "db2@1.60.1.71542"}
+{"id": 286727, "field": "description", "en": "Teaches you how to summon this mount.", "hash": "720161a49ee51ea5", "src": "db2@1.60.1.71542"}
 {"id": 286728, "field": "name", "en": "Kolkar Hammer", "hash": "5f1e5aa34ffd0bdc", "src": "db2@1.60.1.71542"}
 {"id": 286729, "field": "name", "en": "Kolkar Bow", "hash": "8f8ba21901d31390", "src": "db2@1.60.1.71542"}
 {"id": 286730, "field": "name", "en": "Pristine Orcish Dagger", "hash": "8abb0d74a14a8601", "src": "db2@1.60.1.71542"}
@@ -238,6 +242,8 @@
 {"id": 286753, "field": "name", "en": "Snarlsnout Shooter", "hash": "e81a45ad57e40b38", "src": "db2@1.60.1.71542"}
 {"id": 286754, "field": "name", "en": "Ukta's Conduit", "hash": "b479f5302ca9cd34", "src": "db2@1.60.1.71542"}
 {"id": 286755, "field": "name", "en": "Helm Splitter", "hash": "160ed81182118572", "src": "db2@1.60.1.71542"}
+{"id": 286756, "field": "name", "en": "Spectral Wolf Pack", "hash": "bddcd622d2ca27bc", "src": "db2@1.60.1.71542"}
+{"id": 286756, "field": "description", "en": "Teaches you how to summon this mount.", "hash": "720161a49ee51ea5", "src": "db2@1.60.1.71542"}
 {"id": 286977, "field": "name", "en": "Sword of the Fallen", "hash": "54d6b35ad8fa1a74", "src": "db2@1.60.1.71542"}
 {"id": 286978, "field": "name", "en": "Rotmender's Garb", "hash": "83e854b44252c2e0", "src": "db2@1.60.1.71542"}
 {"id": 286979, "field": "name", "en": "Rotmender's Gloves", "hash": "320c208b5f2ef278", "src": "db2@1.60.1.71542"}

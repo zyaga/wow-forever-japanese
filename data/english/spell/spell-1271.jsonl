@@ -52,8 +52,12 @@
 {"id": 1271352, "field": "aura", "en": "$s1 Shadow damage inflicted every $t1 sec. Upon removal, an Umbral Void forms. Enemies within 20 yds suffer $1294914s2 Shadow damage every $1294914t2 sec, have their movement speed reduced by $1294914s1% and are slowly pulled toward the void. Any player that touches the Void is instantly killed.", "hash": "a1e695377c31358d", "src": "db2@1.60.1.71542"}
 {"id": 1271357, "field": "name", "en": "Collapsing Star", "hash": "89be1f6370461b99", "src": "db2@1.60.1.71542"}
 {"id": 1271357, "field": "description", "en": "$@spelldesc1271351", "hash": "db5bf1917ce10bed", "src": "db2@1.60.1.71542"}
+{"id": 1271375, "field": "name", "en": "Blizzard", "hash": "9de5abdaf27c2139", "src": "db2@1.60.1.71542"}
+{"id": 1271375, "field": "description", "en": "$@spelldesc1271394", "hash": "db5bf3a07ce18b74", "src": "db2@1.60.1.71542"}
 {"id": 1271393, "field": "name", "en": "Test Dissolve", "hash": "77e65813f87a8687", "src": "db2@1.60.1.71542"}
-{"id": 1271394, "field": "description", "en": "The caster calls down a blizzard that lasts for 10 sec that inflicts 231 Frost damage every 3 sec to all enemies in the area and reduces their movement speed by 50%.", "hash": "5c512d9709ee4b81", "src": "collector@1.60.1.70888"}
+{"id": 1271394, "field": "name", "en": "Blizzard", "hash": "9de5abdaf27c2139", "src": "db2@1.60.1.71542"}
+{"id": 1271394, "field": "description", "en": "The caster calls down a blizzard that lasts for $1271375d that inflicts $s1 Frost damage every $t1 sec to all enemies in the area and reduces their movement speed by $s2%.", "hash": "e1a817d4f9abf91e", "src": "db2@1.60.1.71542"}
+{"id": 1271394, "field": "aura", "en": "$s1 Frost damage inflicted every $t1 sec.\r\n$s2% reduced movement speed.", "hash": "fb71ca91e6893f8e", "src": "db2@1.60.1.71542"}
 {"id": 1271396, "field": "name", "en": "Portal to Rohaashi Spires", "hash": "82ce5121124aa3c6", "src": "db2@1.60.1.71542"}
 {"id": 1271412, "field": "name", "en": "Lunar Mark Protection", "hash": "44da3600d3e887a2", "src": "db2@1.60.1.71542"}
 {"id": 1271412, "field": "description", "en": "Bounce Protection", "hash": "84727607c217b635", "src": "db2@1.60.1.71542"}
@@ -61,6 +65,7 @@
 {"id": 1271414, "field": "name", "en": "Collapsing Star", "hash": "89be1f6370461b99", "src": "db2@1.60.1.71542"}
 {"id": 1271414, "field": "description", "en": "$@spelldesc1271351", "hash": "db5bf1917ce10bed", "src": "db2@1.60.1.71542"}
 {"id": 1271414, "field": "aura", "en": "Movement speed reduced by $s1%.\r\n$s2 Arcane damage inflicted every $t2 sec.", "hash": "a51d44bd686c50b2", "src": "db2@1.60.1.71542"}
+{"id": 1271419, "field": "name", "en": "Intruders!", "hash": "0659bd0dec07e61b", "src": "db2@1.60.1.71542"}
 {"id": 1271421, "field": "name", "en": "Forge Craftsman's Writ", "hash": "ea25e95459b07223", "src": "db2@1.60.1.71542"}
 {"id": 1271421, "field": "description", "en": "Rewrite an undesired Craftsman's Writ, resulting in a random writ from the same tier.", "hash": "03dc560aa783bb8d", "src": "db2@1.60.1.71542"}
 {"id": 1271422, "field": "name", "en": "Forge Journeyman Writ", "hash": "0733e16c9b7c6534", "src": "db2@1.60.1.71542"}
@@ -95,6 +100,9 @@
 {"id": 1271575, "field": "name", "en": "Zephras High Order Conversation", "hash": "8a48fe5352ce7cdb", "src": "db2@1.60.1.71542"}
 {"id": 1271593, "field": "name", "en": "Fear", "hash": "097bdd043b6b8a3a", "src": "db2@1.60.1.71542"}
 {"id": 1271593, "field": "aura", "en": "Fleeing in fear.", "hash": "fa67e4a8461af331", "src": "db2@1.60.1.71542"}
+{"id": 1271604, "field": "name", "en": "Searing Scales", "hash": "adb8dc2f04861fa5", "src": "db2@1.60.1.71542"}
+{"id": 1271604, "field": "description", "en": "The caster radiates heat, causing players within $A1 yds to suffer $s1 Fire damage every $t1 sec for $d.", "hash": "ac199cbc3f3d86f8", "src": "db2@1.60.1.71542"}
+{"id": 1271604, "field": "aura", "en": "$s1 Fire damage inflicted every $t1 sec.", "hash": "5a5656deae0c1567", "src": "db2@1.60.1.71542"}
 {"id": 1271632, "field": "name", "en": "Astral Bulwark", "hash": "25ffe6919c865145", "src": "db2@1.60.1.71542"}
 {"id": 1271632, "field": "description", "en": "Absorbs $s1 damage, draining mana instead. Drains $e mana per damage absorbed. Lasts $d.", "hash": "03cabc72a14b1eb4", "src": "db2@1.60.1.71542"}
 {"id": 1271632, "field": "aura", "en": "Absorbs physical damage, draining mana instead.", "hash": "d9625b22f2b3c130", "src": "db2@1.60.1.71542"}
@@ -103,7 +111,11 @@
 {"id": 1271688, "field": "aura", "en": "Mining.", "hash": "1c15fccbace16c6f", "src": "db2@1.60.1.71542"}
 {"id": 1271691, "field": "name", "en": "Mining Lode", "hash": "59a9adc24b7aa0c0", "src": "db2@1.60.1.71542"}
 {"id": 1271691, "field": "description", "en": "Mining.\r\n", "hash": "1c15fccbace16c6f", "src": "db2@1.60.1.71542"}
+{"id": 1271753, "field": "name", "en": "Shadowstep", "hash": "090d407791fba601", "src": "db2@1.60.1.71542"}
 {"id": 1271759, "field": "name", "en": "Starfall", "hash": "c6c6cea4db691368", "src": "db2@1.60.1.71542"}
+{"id": 1271761, "field": "name", "en": "Grievous Garrote", "hash": "7dffdff7286c8e9e", "src": "db2@1.60.1.71542"}
+{"id": 1271761, "field": "description", "en": "The caster causes a hemorrhaging wound to the target, inflicting $s1% weapon damage and an additional $s2 Physical damage every $t2 sec until healed past $s4% of their maximum health.", "hash": "e7691366f66a7651", "src": "db2@1.60.1.71542"}
+{"id": 1271761, "field": "aura", "en": "$s2 Physical damage inflicted every $t2 sec.\r\nYou will bleed until healed past $s4% of your maximum health.", "hash": "7804afe59c8c9b03", "src": "db2@1.60.1.71542"}
 {"id": 1271816, "field": "name", "en": "Unnerving Mist", "hash": "2b3d36f9c9040bfe", "src": "db2@1.60.1.71542"}
 {"id": 1271816, "field": "aura", "en": "The heavy mist conceals units unless they're nearby.", "hash": "724c0bd66ecb1ebe", "src": "db2@1.60.1.71542"}
 {"id": 1271819, "field": "name", "en": "(DNT) Fog of War Visual", "hash": "e9a09961d5532a05", "src": "db2@1.60.1.71542"}

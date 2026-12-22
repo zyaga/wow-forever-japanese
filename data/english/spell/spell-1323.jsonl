@@ -1,5 +1,13 @@
 {"id": 1323075, "field": "name", "en": "Lunch for Kyle", "hash": "57a1d4eab5f708f2", "src": "db2@1.60.1.71542"}
 {"id": 1323075, "field": "description", "en": "Serves Kyle his lunch!", "hash": "43ed5da465ca21ae", "src": "db2@1.60.1.71542"}
+{"id": 1323128, "field": "name", "en": "[DNT] FPT - Westfall", "hash": "15844a3aa8016eb9", "src": "db2@1.60.1.71542"}
+{"id": 1323129, "field": "name", "en": "[DNT] FPT - Arathi", "hash": "7c40bd413d55e0ea", "src": "db2@1.60.1.71542"}
+{"id": 1323130, "field": "name", "en": "[DNT] FPT - Wetlands", "hash": "83f2c2aa72c9caad", "src": "db2@1.60.1.71542"}
+{"id": 1323131, "field": "name", "en": "[DNT] FPT - Badlands", "hash": "2c93837f6237580a", "src": "db2@1.60.1.71542"}
+{"id": 1323132, "field": "name", "en": "[DNT] FPT - Riverglades", "hash": "e513adcb31383f72", "src": "db2@1.60.1.71542"}
+{"id": 1323133, "field": "name", "en": "[DNT] FPT - Redridge", "hash": "e0d890c48c2e62f7", "src": "db2@1.60.1.71542"}
+{"id": 1323134, "field": "name", "en": "[DNT] FPT - Hillsbrad", "hash": "25803cd517a20360", "src": "db2@1.60.1.71542"}
+{"id": 1323135, "field": "name", "en": "[DNT] FPT - Duskwood", "hash": "e7922d930fdc1dc5", "src": "db2@1.60.1.71542"}
 {"id": 1323136, "field": "name", "en": "[DNT] FPT - Stormwind", "hash": "39ff7ec64cbb3138", "src": "db2@1.60.1.71542"}
 {"id": 1323184, "field": "name", "en": "Shark Attack", "hash": "18306d3cd8debcd9", "src": "db2@1.60.1.71542"}
 {"id": 1323184, "field": "description", "en": "Swimming in dangerous waters may attract nearby Darkspear Sharks!\r\n\r\nBeing bitten will cause you to take damage equal to $1286850s1% of your health every $t1 sec.\r\n", "hash": "d7fdc4a2b024e84f", "src": "db2@1.60.1.71542"}
@@ -30,6 +38,11 @@
 {"id": 1323420, "field": "name", "en": "Totemic Recall", "hash": "a7b0bf2dafccd22a", "src": "db2@1.60.1.71542"}
 {"id": 1323420, "field": "description", "en": "Returns your totems to the earth, giving you $s1% of the mana required to cast each totem destroyed by Totemic Recall.", "hash": "7e7acb66623a1b8f", "src": "db2@1.60.1.71542"}
 {"id": 1323433, "field": "name", "en": "Dummy", "hash": "b96ea884878ed073", "src": "db2@1.60.1.71542"}
+{"id": 1323449, "field": "name", "en": "Spectral Wolf Pack", "hash": "bddcd622d2ca27bc", "src": "db2@1.60.1.71542"}
+{"id": 1323449, "field": "aura", "en": "Riding along as part of the Spectral Wolf Pack while near the pack leader.", "hash": "57175086c6b6d117", "src": "db2@1.60.1.71542"}
+{"id": 1323476, "field": "name", "en": "Spirit of the Spectral Wolf Pack", "hash": "a2ea0211e0d63c6d", "src": "db2@1.60.1.71542"}
+{"id": 1323476, "field": "aura", "en": "The Spectral Wolf Pack calls. Mount up to join!", "hash": "0abac57076d56863", "src": "db2@1.60.1.71542"}
+{"id": 1323493, "field": "name", "en": "[DNT] Summon Spectral Wolf", "hash": "3cc2e1eb55a1c1eb", "src": "db2@1.60.1.71542"}
 {"id": 1323500, "field": "name", "en": "Stun", "hash": "0b3dc5a2a5416483", "src": "db2@1.60.1.71542"}
 {"id": 1323500, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
 {"id": 1323522, "field": "name", "en": "Seals", "hash": "be9458a39129bb0a", "src": "db2@1.60.1.71542"}
@@ -66,6 +79,9 @@
 {"id": 1323858, "field": "description", "en": "Provide the Shaman with water enchanted totems. \r\n\r\nYou currently have access to:\r\n\r\n$?pc166263\r\n[$@spellicon8166 $@spellname8166][]\r\n$?pc166264\r\n[$@spellicon8170 $@spellname8170][]", "hash": "f4456c0cdbbcaa01", "src": "db2@1.60.1.71542"}
 {"id": 1323859, "field": "name", "en": "Water Totems", "hash": "f1325475103d672b", "src": "db2@1.60.1.71542"}
 {"id": 1323859, "field": "description", "en": "Provide the Shaman with water enchanted totems. \r\n\r\nYou currently have access to:\r\n\r\n$?pc166265\r\n[$@spellicon5394 \r\n$@spellname5394][]\r\n$?pc166266\r\n[$@spellicon8181 $@spellname8181][]\r\n$?pc166267\r\n[$@spellicon5675 $@spellname5675][]\r\n$?pc166268\r\n[$@spellicon16190 $@spellname16190][]\r\n", "hash": "cca83ffae598bbcc", "src": "db2@1.60.1.71542"}
+{"id": 1323877, "field": "name", "en": "Spectral Wolf Pack", "hash": "bddcd622d2ca27bc", "src": "db2@1.60.1.71542"}
+{"id": 1323902, "field": "name", "en": "Spirit of the Spectral Wolf Pack", "hash": "a2ea0211e0d63c6d", "src": "db2@1.60.1.71542"}
+{"id": 1323903, "field": "name", "en": "Spirit of the Spectral Wolf Pack", "hash": "a2ea0211e0d63c6d", "src": "db2@1.60.1.71542"}
 {"id": 1323958, "field": "name", "en": "[DNT] Generic Reset", "hash": "5dc2b453ad7ee111", "src": "db2@1.60.1.71542"}
 {"id": 1323959, "field": "name", "en": "[DNT] Generic Reset", "hash": "5dc2b453ad7ee111", "src": "db2@1.60.1.71542"}
 {"id": 1323963, "field": "name", "en": "Furious Precision", "hash": "c8ae577cd53b4fe4", "src": "db2@1.60.1.71542"}
@@ -84,3 +100,5 @@
 {"id": 1323969, "field": "aura", "en": "Successful melee attacks restore $w1 Health.", "hash": "39f1c37cd44f8332", "src": "db2@1.60.1.71542"}
 {"id": 1323994, "field": "name", "en": "Eternal Night", "hash": "0bce4aed1e2dd57c", "src": "db2@1.60.1.71542"}
 {"id": 1323995, "field": "name", "en": "[DNT] Disarm", "hash": "e278a9fc82a2ecae", "src": "db2@1.60.1.71542"}
+{"id": 1323998, "field": "name", "en": "Ensemble: Gilded Blademaster's Armor", "hash": "aa37e2f82bf9fb41", "src": "db2@1.60.1.71542"}
+{"id": 1323998, "field": "description", "en": "Collect the appearances of this armor set.", "hash": "3bcf52b26d5663c8", "src": "db2@1.60.1.71542"}

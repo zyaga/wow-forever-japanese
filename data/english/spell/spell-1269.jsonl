@@ -7,6 +7,7 @@
 {"id": 1269048, "field": "name", "en": "Assimilation", "hash": "928912e8f690ffa7", "src": "db2@1.60.1.71542"}
 {"id": 1269048, "field": "description", "en": "$@spelldesc<1269532>\r\n", "hash": "705ff1913c61b353", "src": "db2@1.60.1.71542"}
 {"id": 1269048, "field": "aura", "en": "Conjuring a pool of Assimilation magic at a random location every $T1 sec.", "hash": "467c1db782e9b83c", "src": "db2@1.60.1.71542"}
+{"id": 1269062, "field": "name", "en": "(DNT) Cast Major Spell", "hash": "4967ca8e28bbae54", "src": "db2@1.60.1.71542"}
 {"id": 1269135, "field": "name", "en": "Apparition", "hash": "8c67eeb5e218a9b6", "src": "db2@1.60.1.71542"}
 {"id": 1269140, "field": "name", "en": "Prototype Recalibrator", "hash": "67432b94557a282d", "src": "db2@1.60.1.71542"}
 {"id": 1269140, "field": "description", "en": "Tinker with your prototype gadget, hoping for a positive result.", "hash": "e4d582e10983aef8", "src": "db2@1.60.1.71542"}

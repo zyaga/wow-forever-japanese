@@ -24,9 +24,14 @@
 {"id": 1310132, "field": "description", "en": "Combine a Bundle of Herbs, a Bundle of Dried Cedar Twigs, Sinew Thread, and Ceremonial Flint and Tinder to create Prepared Incense.", "hash": "8e38e0e9a4158938", "src": "db2@1.60.1.71542"}
 {"id": 1310133, "field": "name", "en": "Spread Incense", "hash": "c795fa91d4f813ef", "src": "db2@1.60.1.71542"}
 {"id": 1310133, "field": "description", "en": "Spread the ceremonial incense.", "hash": "b388b7b9024f53bc", "src": "db2@1.60.1.71542"}
+{"id": 1310142, "field": "name", "en": "Lightning Strike", "hash": "b103bbff647338c2", "src": "db2@1.60.1.71542"}
+{"id": 1310146, "field": "name", "en": "Regenesis", "hash": "9c70449fecce9f94", "src": "db2@1.60.1.71542"}
+{"id": 1310148, "field": "name", "en": "Regenesis", "hash": "9c70449fecce9f94", "src": "db2@1.60.1.71542"}
+{"id": 1310151, "field": "name", "en": "Regenesis", "hash": "9c70449fecce9f94", "src": "db2@1.60.1.71542"}
 {"id": 1310155, "field": "name", "en": "Carrying Unstable Potion", "hash": "0146ca88a4f38d3f", "src": "db2@1.60.1.71542"}
 {"id": 1310155, "field": "aura", "en": "Carrying an unstable potion. It will destabilize and become inert in 5 minutes.", "hash": "867171930cda72b9", "src": "db2@1.60.1.71542"}
 {"id": 1310156, "field": "name", "en": "Opening", "hash": "c8c8439c6bc312c3", "src": "db2@1.60.1.71542"}
+{"id": 1310158, "field": "name", "en": "Frigid Squall", "hash": "e4d4f9c7f773ac39", "src": "db2@1.60.1.71542"}
 {"id": 1310161, "field": "name", "en": "Eating...", "hash": "45e4141be97ee0bb", "src": "db2@1.60.1.71542"}
 {"id": 1310162, "field": "name", "en": "Eating...", "hash": "45e4141be97ee0bb", "src": "db2@1.60.1.71542"}
 {"id": 1310163, "field": "name", "en": "Eating...", "hash": "45e4141be97ee0bb", "src": "db2@1.60.1.71542"}
@@ -70,6 +75,12 @@
 {"id": 1310243, "field": "name", "en": "Rend", "hash": "0b1786e1dc4c98f3", "src": "db2@1.60.1.71542"}
 {"id": 1310243, "field": "description", "en": "Inflicts Physical damage to an enemy every $t1 sec. for $d.", "hash": "922b603531dadde0", "src": "db2@1.60.1.71542"}
 {"id": 1310243, "field": "aura", "en": "Physical damage inflicted every $t1 sec.", "hash": "c8fd5ef350c4cc8c", "src": "db2@1.60.1.71542"}
+{"id": 1310251, "field": "name", "en": "Roar", "hash": "0b1a1ea203fda02f", "src": "db2@1.60.1.71542"}
+{"id": 1310266, "field": "name", "en": "Radiating Heat", "hash": "483146a1a91471ac", "src": "db2@1.60.1.71542"}
+{"id": 1310267, "field": "name", "en": "Radiating Heat", "hash": "483146a1a91471ac", "src": "db2@1.60.1.71542"}
+{"id": 1310267, "field": "description", "en": "Inflicts $1310266s1 Fire damage every $t1 sec to units within $1310266a1 yds.", "hash": "3777191326e697b9", "src": "db2@1.60.1.71542"}
+{"id": 1310267, "field": "aura", "en": "Inflicts $1310266s1 Fire damage every $t1 sec to all nearby units.", "hash": "0705b5e27e4ef7b0", "src": "db2@1.60.1.71542"}
+{"id": 1310274, "field": "name", "en": "Stalagmite Upheaval", "hash": "4efa4017391f43a4", "src": "db2@1.60.1.71542"}
 {"id": 1310285, "field": "name", "en": "Curse of the Satyr", "hash": "cb02803369729830", "src": "db2@1.60.1.71542"}
 {"id": 1310285, "field": "description", "en": "Transforms a random enemy within $R1 yds into a satyr for $D sec. They're forced to speak demonic, and their casting speed is reduced by $S4%.", "hash": "dbe76720fe9839d0", "src": "db2@1.60.1.71542"}
 {"id": 1310285, "field": "aura", "en": "Transformed into a satyr. Speaking demonic, and casting speed is reduced by $S4%.", "hash": "25694a58a661b860", "src": "db2@1.60.1.71542"}
@@ -95,6 +106,15 @@
 {"id": 1310331, "field": "description", "en": "Right Click to summon and dismiss your panda cub.", "hash": "3bbaa8c61861487c", "src": "db2@1.60.1.71542"}
 {"id": 1310338, "field": "name", "en": "[DNT] Greenhouse", "hash": "fe9e07ce2471bf68", "src": "db2@1.60.1.71542"}
 {"id": 1310349, "field": "name", "en": "DNT", "hash": "0011f6a20dfbb637", "src": "db2@1.60.1.71542"}
+{"id": 1310353, "field": "name", "en": "Frostbolt", "hash": "07e909249a76c75c", "src": "db2@1.60.1.71542"}
+{"id": 1310353, "field": "description", "en": "Inflicts Frost damage to an enemy and reduces its movement speed for $d.", "hash": "025dbef14d3459ab", "src": "db2@1.60.1.71542"}
+{"id": 1310353, "field": "aura", "en": "Reduced movement speed.", "hash": "eadcb05af3f29532", "src": "db2@1.60.1.71542"}
+{"id": 1310354, "field": "name", "en": "Frost Nova", "hash": "814b760c7d985bff", "src": "db2@1.60.1.71542"}
+{"id": 1310354, "field": "description", "en": "Inflicts Frost damage to nearby enemies, immobilizing them for up to $d.", "hash": "1eb0ef79be5f0091", "src": "db2@1.60.1.71542"}
+{"id": 1310354, "field": "aura", "en": "Immobilized.", "hash": "18deeb81fd599789", "src": "db2@1.60.1.71542"}
+{"id": 1310365, "field": "name", "en": "Poison Bolt Volley", "hash": "b04460f2b16e9e95", "src": "db2@1.60.1.71542"}
+{"id": 1310365, "field": "description", "en": "Shoots poison at an enemy, inflicting Nature damage, then additional damage every $t2 sec for $d.", "hash": "019706bad62b6bfb", "src": "db2@1.60.1.71542"}
+{"id": 1310365, "field": "aura", "en": "$s2 Nature damage inflicted every $t2 sec.", "hash": "d8c7b0a1d17a619d", "src": "db2@1.60.1.71542"}
 {"id": 1310377, "field": "name", "en": "[DNT] Greenhouse", "hash": "fe9e07ce2471bf68", "src": "db2@1.60.1.71542"}
 {"id": 1310385, "field": "name", "en": "Lightning", "hash": "1cc421734b5c79f8", "src": "db2@1.60.1.71542"}
 {"id": 1310387, "field": "name", "en": "Smoking", "hash": "5828626dda7187c9", "src": "db2@1.60.1.71542"}
@@ -119,6 +139,23 @@
 {"id": 1310503, "field": "name", "en": "Mark of the Wild", "hash": "1724e26f240abe23", "src": "db2@1.60.1.71542"}
 {"id": 1310503, "field": "description", "en": "Increases the friendly target's armor by $s1, all attributes by $s2 and all resistances by $s3 for $d.", "hash": "48c4c0cd51264e51", "src": "db2@1.60.1.71542"}
 {"id": 1310503, "field": "aura", "en": "Armor increased by $s1, all attributes by $s2 and all resistances by $s3.", "hash": "4ce7615dfee222dc", "src": "db2@1.60.1.71542"}
+{"id": 1310505, "field": "name", "en": "Desaturate", "hash": "1ed47d1fef8b5e34", "src": "db2@1.60.1.71542"}
+{"id": 1310506, "field": "name", "en": "Activate", "hash": "6fe8ceb4f8802433", "src": "db2@1.60.1.71542"}
+{"id": 1310507, "field": "name", "en": "Activate", "hash": "6fe8ceb4f8802433", "src": "db2@1.60.1.71542"}
+{"id": 1310508, "field": "name", "en": "Activate", "hash": "6fe8ceb4f8802433", "src": "db2@1.60.1.71542"}
+{"id": 1310509, "field": "name", "en": "Activate", "hash": "6fe8ceb4f8802433", "src": "db2@1.60.1.71542"}
+{"id": 1310512, "field": "name", "en": "Conflagration", "hash": "dcef55a8e8c2f472", "src": "db2@1.60.1.71542"}
+{"id": 1310512, "field": "description", "en": "Sets an enemy aflame, inflicting $o1 Fire damage over $d and sending it into a state of panic. While the target is affected, the flames periodically scorch its nearby allies for $16806s1 damage as well.", "hash": "8f9b2abfa8b67c3b", "src": "db2@1.60.1.71542"}
+{"id": 1310512, "field": "aura", "en": "You're burning!", "hash": "ec8091ec9d214ab0", "src": "db2@1.60.1.71542"}
+{"id": 1310513, "field": "name", "en": "Chain Lightning", "hash": "a424aa7106c28efc", "src": "db2@1.60.1.71542"}
+{"id": 1310513, "field": "description", "en": "Strikes an enemy with a lightning bolt that arcs to another nearby enemy. The spell affects up to $x1 targets, causing Nature damage to each.", "hash": "91b98b1ace781456", "src": "db2@1.60.1.71542"}
+{"id": 1310514, "field": "name", "en": "Howling Blast", "hash": "84106d2245e2d1dd", "src": "db2@1.60.1.71542"}
+{"id": 1310514, "field": "description", "en": "Blast the target with a frigid wind inflicting $s1 Frost damage to all enemies within $a1 yds and reducing their movement speed by $s2% for $d.\r\n", "hash": "cebc326a9dd5d033", "src": "db2@1.60.1.71542"}
+{"id": 1310514, "field": "aura", "en": "Movement speed reduced by $s2%.", "hash": "08fe79f089dfc8da", "src": "db2@1.60.1.71542"}
+{"id": 1310515, "field": "name", "en": "Demoralizing Roar", "hash": "c5003e5f4f80db28", "src": "db2@1.60.1.71542"}
+{"id": 1310515, "field": "description", "en": "Reduces the melee attack power of nearby enemies by $s1 for $d.", "hash": "7d2c89200e8517b0", "src": "db2@1.60.1.71542"}
+{"id": 1310515, "field": "aura", "en": "Melee attack power reduced by $s1.", "hash": "100ea0c6aa28746c", "src": "db2@1.60.1.71542"}
+{"id": 1310516, "field": "name", "en": "Lightning Strike", "hash": "b103bbff647338c2", "src": "db2@1.60.1.71542"}
 {"id": 1310530, "field": "name", "en": "Binding Webs", "hash": "c8ff6fddff81500b", "src": "db2@1.60.1.71542"}
 {"id": 1310530, "field": "description", "en": "Sticky webs bind the target's feet, slowing their movement speed by $S1% as long as they remain within the webbing.", "hash": "a1c608c6a16f9543", "src": "db2@1.60.1.71542"}
 {"id": 1310530, "field": "aura", "en": "Movement speed slowed by $S1%.", "hash": "7558307f0a6ef8bc", "src": "db2@1.60.1.71542"}
@@ -178,6 +215,8 @@
 {"id": 1310728, "field": "description", "en": "Increases the maximum number of targets you may have Sapped by $s1, and increases your movement speed by $s2% for $1329282d after Sapping a target.", "hash": "1c64971a51aebdac", "src": "db2@1.60.1.71542"}
 {"id": 1310735, "field": "name", "en": "Unsealed Wrath", "hash": "61d24d2f3c481b09", "src": "db2@1.60.1.71542"}
 {"id": 1310735, "field": "description", "en": "Your melee attacks store a copy of your active Seal for $1311701d, stacking up to $1311701u times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack.", "hash": "2254d2eaa1dd4c0d", "src": "db2@1.60.1.71542"}
+{"id": 1310753, "field": "name", "en": "Mark of the Raven", "hash": "7f0b81e25c564e46", "src": "db2@1.60.1.71542"}
+{"id": 1310753, "field": "aura", "en": "$s1 Arcane damage every $t1 sec.", "hash": "056e3661cba3527a", "src": "db2@1.60.1.71542"}
 {"id": 1310785, "field": "name", "en": "Sniper Shot", "hash": "f720c75ad65396f8", "src": "db2@1.60.1.71542"}
 {"id": 1310785, "field": "description", "en": "A long-range shot that deals ranged damage plus $s1 and increases the range of your next $n Shots by $s2 yards for $d.", "hash": "21accfdef7e77b8b", "src": "db2@1.60.1.71542"}
 {"id": 1310785, "field": "aura", "en": "Shot range increased by $s2.", "hash": "b6f07a04acaed762", "src": "db2@1.60.1.71542"}

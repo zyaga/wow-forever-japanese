@@ -1,14 +1,15 @@
-{"id": 1322000, "field": "name", "en": "Flame Buffet", "hash": "8501a903f9c8ef69", "src": "db2@1.60.1.70124"}
-{"id": 1322000, "field": "description", "en": "Grants the caster a chance on hit to increase Fire damage taken by an enemy by $s1 for $d.\r\n", "hash": "0e7c457d0557bb1e", "src": "db2@1.60.1.70124"}
-{"id": 1322001, "field": "name", "en": "Flame Buffet", "hash": "8501a903f9c8ef69", "src": "db2@1.60.1.70124"}
-{"id": 1322001, "field": "description", "en": "Increases Fire damage taken by an enemy by $s1 for $d.\r\n", "hash": "6ca87730eb20f2c2", "src": "db2@1.60.1.70124"}
-{"id": 1322001, "field": "aura", "en": "Fire damage taken is increased by $s1.", "hash": "be4d5e705fcb6f1b", "src": "db2@1.60.1.70124"}
-{"id": 1322004, "field": "name", "en": "Infernal", "hash": "e729bf315e08b4bf", "src": "db2@1.60.1.70124"}
-{"id": 1322004, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.70124"}
-{"id": 1322005, "field": "name", "en": "Infernal", "hash": "e729bf315e08b4bf", "src": "db2@1.60.1.70124"}
-{"id": 1322005, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.70124"}
+{"id": 1322000, "field": "name", "en": "Flame Buffet", "hash": "8501a903f9c8ef69", "src": "db2@1.60.1.71542"}
+{"id": 1322000, "field": "description", "en": "Grants the caster a chance on hit to increase Fire damage taken by an enemy by $s1 for $d.\r\n", "hash": "0e7c457d0557bb1e", "src": "db2@1.60.1.71542"}
+{"id": 1322001, "field": "name", "en": "Flame Buffet", "hash": "8501a903f9c8ef69", "src": "db2@1.60.1.71542"}
+{"id": 1322001, "field": "description", "en": "Increases Fire damage taken by an enemy by $s1 for $d.\r\n", "hash": "6ca87730eb20f2c2", "src": "db2@1.60.1.71542"}
+{"id": 1322001, "field": "aura", "en": "Fire damage taken is increased by $s1.", "hash": "be4d5e705fcb6f1b", "src": "db2@1.60.1.71542"}
+{"id": 1322004, "field": "name", "en": "Infernal", "hash": "e729bf315e08b4bf", "src": "db2@1.60.1.71542"}
+{"id": 1322004, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
+{"id": 1322005, "field": "name", "en": "Infernal", "hash": "e729bf315e08b4bf", "src": "db2@1.60.1.71542"}
+{"id": 1322005, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
 {"id": 1322007, "field": "name", "en": "Summon Voidwalker", "hash": "efc807f53254d107", "src": "db2@1.60.1.71542"}
 {"id": 1322007, "field": "description", "en": "Summons a Voidwalker under the command of the Warlock.", "hash": "e766a608e584028d", "src": "db2@1.60.1.71542"}
+{"id": 1322008, "field": "name", "en": "Moon Glaive", "hash": "f921552c93ce7e23", "src": "db2@1.60.1.71542"}
 {"id": 1322054, "field": "name", "en": "Summon Skeletal Servant", "hash": "4b7bfb2e55e60278", "src": "db2@1.60.1.71542"}
 {"id": 1322054, "field": "description", "en": "Summons $s1 $lSkeletal Servant:Skeletal Servants; to accompany the caster until dismissed.", "hash": "2e4fdb3c6f182639", "src": "db2@1.60.1.71542"}
 {"id": 1322065, "field": "name", "en": "[DNT]Avatar of Hakkar Player Checker", "hash": "f1cd31c632798dcc", "src": "db2@1.60.1.71542"}
@@ -27,8 +28,8 @@
 {"id": 1322299, "field": "aura", "en": "Increased armor.", "hash": "d44e6a602bca0b87", "src": "db2@1.60.1.71542"}
 {"id": 1322303, "field": "name", "en": "Corpse Chopper", "hash": "ca31c697068ca438", "src": "db2@1.60.1.71542"}
 {"id": 1322303, "field": "description", "en": "Chop nearby Humanoid or Undead corpse in two, restoring $1322305s1 Health, $1322305s2 Mana, and ${$1322305s3/10} Rage.", "hash": "52063f378dd4c05f", "src": "db2@1.60.1.71542"}
-{"id": 1322304, "field": "name", "en": "Crystal Breaker", "hash": "b60a97586d9424da", "src": "db2@1.60.1.70338"}
-{"id": 1322304, "field": "description", "en": "A massive crystalline punch dealing $s1 Physical damage in a cone and knocking back all targets struck.", "hash": "18fcd8528d66fd19", "src": "db2@1.60.1.70338"}
+{"id": 1322304, "field": "name", "en": "Crystal Breaker", "hash": "b60a97586d9424da", "src": "db2@1.60.1.71542"}
+{"id": 1322304, "field": "description", "en": "A massive crystalline punch dealing $s1 Physical damage in a cone and knocking back all targets struck.", "hash": "18fcd8528d66fd19", "src": "db2@1.60.1.71542"}
 {"id": 1322305, "field": "name", "en": "Corpse Chopper", "hash": "ca31c697068ca438", "src": "db2@1.60.1.71542"}
 {"id": 1322305, "field": "description", "en": "Restore $s1 Health, $s2 Mana, and ${$s3/10} Rage.", "hash": "08c6a32ce0fa40c1", "src": "db2@1.60.1.71542"}
 {"id": 1322311, "field": "name", "en": "Recently Siphoned the Grave", "hash": "59834f29586d3af0", "src": "db2@1.60.1.71542"}
@@ -47,5 +48,6 @@
 {"id": 1322629, "field": "name", "en": "Capturing", "hash": "80059cb85822275e", "src": "db2@1.60.1.71542"}
 {"id": 1322670, "field": "name", "en": "Improved Shifting Power", "hash": "9dac4d55c6701d26", "src": "db2@1.60.1.71542"}
 {"id": 1322670, "field": "description", "en": "Reduces the cooldown of your Shifting Power spell by ${$m1/-1000} sec.", "hash": "9860d8d1697e4b84", "src": "db2@1.60.1.71542"}
+{"id": 1322724, "field": "name", "en": "Spectral Wolf Pack", "hash": "bddcd622d2ca27bc", "src": "db2@1.60.1.71542"}
 {"id": 1322901, "field": "name", "en": "Dummy", "hash": "b96ea884878ed073", "src": "db2@1.60.1.71542"}
 {"id": 1322935, "field": "name", "en": "Dummy", "hash": "b96ea884878ed073", "src": "db2@1.60.1.71542"}

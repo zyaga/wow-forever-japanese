@@ -92,6 +92,10 @@
 {"id": 285350, "field": "name", "en": "Alliance Outrunner Staff", "hash": "29496889f2953a8e", "src": "db2@1.60.1.71542"}
 {"id": 285351, "field": "name", "en": "Foreman's Enforcers", "hash": "c801f40131f291b4", "src": "db2@1.60.1.71542"}
 {"id": 285351, "field": "description", "en": "Torn at the seams from brutal enforcement of productivity.", "hash": "bb402501a4d49055", "src": "db2@1.60.1.71542"}
+{"id": 285352, "field": "name", "en": "Tabard of Eternal Exploration", "hash": "f6d40c974fb87814", "src": "db2@1.60.1.71542"}
+{"id": 285353, "field": "name", "en": "Eternal Explorer's Backpack", "hash": "8cad1e6255d00272", "src": "db2@1.60.1.71542"}
+{"id": 285354, "field": "name", "en": "Azurky", "hash": "49eb9f7054d2f562", "src": "db2@1.60.1.71542"}
+{"id": 285354, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
 {"id": 285356, "field": "name", "en": "Advisor Emerson's Instructions", "hash": "0580313ea849c5f3", "src": "db2@1.60.1.71542"}
 {"id": 285357, "field": "name", "en": "Advisor Nazgrel's Instructions", "hash": "1a4d7e3d2f1efe40", "src": "db2@1.60.1.71542"}
 {"id": 285359, "field": "name", "en": "Warm Apple Juice", "hash": "b3f60f74f8ec4c71", "src": "db2@1.60.1.71542"}

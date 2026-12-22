@@ -198,6 +198,8 @@
 {"id": 275740, "field": "name", "en": "Ring of Nature's Cycles", "hash": "89121d71e854b6b2", "src": "db2@1.60.1.71542"}
 {"id": 275741, "field": "name", "en": "Ketharas' Linked Belt", "hash": "c0f27610b581d40d", "src": "db2@1.60.1.71542"}
 {"id": 275742, "field": "name", "en": "Demonbane Blade", "hash": "fc3639ab01b55b9d", "src": "db2@1.60.1.71542"}
+{"id": 275818, "field": "name", "en": "Pinky", "hash": "8a77d3145da55dba", "src": "db2@1.60.1.71542"}
+{"id": 275818, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
 {"id": 275824, "field": "name", "en": "Wardcleaver", "hash": "6858b40517851ac4", "src": "db2@1.60.1.71542"}
 {"id": 275827, "field": "name", "en": "Wool-Stitched Waistband", "hash": "5b8108521e2d2ba0", "src": "db2@1.60.1.71542"}
 {"id": 275831, "field": "name", "en": "Highfeather Bangle", "hash": "4390824eecd2769a", "src": "db2@1.60.1.71542"}

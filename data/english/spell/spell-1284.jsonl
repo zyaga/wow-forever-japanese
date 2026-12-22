@@ -5,6 +5,11 @@
 {"id": 1284035, "field": "description", "en": "Cure a sickly animal afflicted by fel taint.", "hash": "c145bd63a373ffc9", "src": "db2@1.60.1.71542"}
 {"id": 1284040, "field": "name", "en": "Portal to Stormwind", "hash": "f7bca2a219341cac", "src": "db2@1.60.1.71542"}
 {"id": 1284041, "field": "name", "en": "Portal to Stormwind", "hash": "f7bca2a219341cac", "src": "db2@1.60.1.71542"}
+{"id": 1284070, "field": "name", "en": "[DNT] Tap Archimonde", "hash": "d08d3727d343cf17", "src": "db2@1.60.1.71542"}
+{"id": 1284093, "field": "name", "en": "Create Bomb", "hash": "aebc61d22572469c", "src": "db2@1.60.1.71542"}
+{"id": 1284093, "field": "description", "en": "Create a Crystal Detonation Device with $s2 Fused Wiring, $s3 Thorium Tubes, and $s4 Dense Blasting Powder.", "hash": "f2dc5355e1696757", "src": "db2@1.60.1.71542"}
+{"id": 1284094, "field": "name", "en": "Detonate Crystal", "hash": "ff0e202cedcfbfba", "src": "db2@1.60.1.71542"}
+{"id": 1284168, "field": "name", "en": "Begin Game", "hash": "9bc1331e351b79a1", "src": "db2@1.60.1.71542"}
 {"id": 1284169, "field": "name", "en": "Summon Hippogryph", "hash": "ccca34d89da3f0a0", "src": "db2@1.60.1.71542"}
 {"id": 1284191, "field": "name", "en": "Ride Hippogryph", "hash": "419036c7b00df602", "src": "db2@1.60.1.71542"}
 {"id": 1284192, "field": "name", "en": "Force Summoner to Ride Vehicle", "hash": "51ee77d4a3a36700", "src": "db2@1.60.1.71542"}
@@ -25,19 +30,39 @@
 {"id": 1284435, "field": "name", "en": "Enrage", "hash": "64ece3953c46c879", "src": "db2@1.60.1.71542"}
 {"id": 1284435, "field": "aura", "en": "Physical damage dealt is increased by $s1.\r\nAttack speed increased by $s2%.", "hash": "bc6c8e1d090dadea", "src": "db2@1.60.1.71542"}
 {"id": 1284450, "field": "name", "en": "Stasis", "hash": "8d38dca6cedae110", "src": "db2@1.60.1.71542"}
+{"id": 1284493, "field": "name", "en": "Weave Spool of Moonthread", "hash": "09f9d4780f1c07bb", "src": "db2@1.60.1.71542"}
+{"id": 1284493, "field": "description", "en": "Combine $s2 Linen Moonthread, Woolen Moonthread, Silk Moonthread, Mageweave Moonthread, and Runecloth Moonthread into a Spool of Moonthread.", "hash": "7c03a27010b8d36f", "src": "db2@1.60.1.71542"}
+{"id": 1284495, "field": "name", "en": "Geenia's Enchanted Sewing Needle Proc [DNT]", "hash": "b3f3f12f8967fc31", "src": "db2@1.60.1.71542"}
+{"id": 1284504, "field": "name", "en": "Geenia's Enchanted Sewing Needle Proc [DNT]", "hash": "b3f3f12f8967fc31", "src": "db2@1.60.1.71542"}
 {"id": 1284536, "field": "name", "en": "Holy Purpose", "hash": "b98d2a26028db0e1", "src": "db2@1.60.1.71542"}
 {"id": 1284536, "field": "description", "en": "Your next Holy Nova costs no Mana.", "hash": "3b7cd96de16a4222", "src": "db2@1.60.1.71542"}
 {"id": 1284536, "field": "aura", "en": "Your next Holy Nova costs no Mana.", "hash": "3b7cd96de16a4222", "src": "db2@1.60.1.71542"}
+{"id": 1284543, "field": "name", "en": "Theramore Marine Disguise", "hash": "56ed3ad4038e3934", "src": "db2@1.60.1.71542"}
+{"id": 1284543, "field": "description", "en": "Disguise yourself to look like a Theramore Marine.", "hash": "a8b91affebe7cef3", "src": "db2@1.60.1.71542"}
+{"id": 1284543, "field": "aura", "en": "Disguised.", "hash": "005f62fd110016c7", "src": "db2@1.60.1.71542"}
 {"id": 1284560, "field": "name", "en": "Darkspear Islands Flag", "hash": "6d7516642002394d", "src": "db2@1.60.1.71542"}
 {"id": 1284560, "field": "description", "en": "You are holding the Darkspear Flag.\r\nTake this flag to any controlled point to gain Victory Points.\r\n", "hash": "4d8866b3b603440d", "src": "db2@1.60.1.71542"}
 {"id": 1284560, "field": "aura", "en": "You are holding the Darkspear Flag.\r\nTake this flag to any controlled point to gain Victory Points.", "hash": "4d8866b3b603440d", "src": "db2@1.60.1.71542"}
 {"id": 1284659, "field": "name", "en": "Collect Grovewalker Sap", "hash": "0958ba969be38e17", "src": "db2@1.60.1.71542"}
 {"id": 1284701, "field": "name", "en": "Sprinkle Concoction", "hash": "6ffd0bc65cc0c814", "src": "db2@1.60.1.71542"}
 {"id": 1284701, "field": "description", "en": "Use the Concoction of Cleansing on animals that have been experimented on with fel ash.", "hash": "8ab34ce534500f90", "src": "db2@1.60.1.71542"}
+{"id": 1284722, "field": "name", "en": "Insert Blue Crystal", "hash": "87028d4a8f4f9a6b", "src": "db2@1.60.1.71542"}
+{"id": 1284731, "field": "name", "en": "Insert Green Crystal", "hash": "32fdfcc4d7ff5044", "src": "db2@1.60.1.71542"}
+{"id": 1284732, "field": "name", "en": "Insert Red Crystal", "hash": "510c7cf5d4483eb1", "src": "db2@1.60.1.71542"}
+{"id": 1284733, "field": "name", "en": "Insert Yellow Crystal", "hash": "e9586944955a7acb", "src": "db2@1.60.1.71542"}
 {"id": 1284734, "field": "name", "en": "Mod Speed 05", "hash": "2a1fccb1738d75a1", "src": "db2@1.60.1.71542"}
 {"id": 1284734, "field": "description", "en": "Increases running and swimming speed by $s1%.", "hash": "8cde9701f0951402", "src": "db2@1.60.1.71542"}
 {"id": 1284734, "field": "aura", "en": "Running and swimming speed increased by $s1%.", "hash": "9f1cfad87a097a9f", "src": "db2@1.60.1.71542"}
 {"id": 1284777, "field": "name", "en": "Resurrection", "hash": "4e95d3bcfd7d75d3", "src": "db2@1.60.1.71542"}
 {"id": 1284777, "field": "description", "en": "$@spelldesc20770", "hash": "e77fdb08faac5abc", "src": "db2@1.60.1.71542"}
+{"id": 1284780, "field": "name", "en": "Throw Device", "hash": "0464808bd417af35", "src": "db2@1.60.1.71542"}
+{"id": 1284780, "field": "description", "en": "Throw the makeshift bomb to destroy the partially harvested crystal. It is recommended to keep your distance.", "hash": "b3ce5098b50702cc", "src": "db2@1.60.1.71542"}
 {"id": 1284783, "field": "name", "en": "Increase Reputation", "hash": "5b39825024f3b628", "src": "db2@1.60.1.71542"}
 {"id": 1284783, "field": "description", "en": "Increase your reputation permanently with the furbolg of Barkskin Burrow.", "hash": "900cff67df2a86dc", "src": "db2@1.60.1.71542"}
+{"id": 1284784, "field": "name", "en": "Throw Device", "hash": "0464808bd417af35", "src": "db2@1.60.1.71542"}
+{"id": 1284784, "field": "description", "en": "$@spelldesc1284780", "hash": "ed519e5f13e4d62d", "src": "db2@1.60.1.71542"}
+{"id": 1284811, "field": "name", "en": "Resurrection", "hash": "4e95d3bcfd7d75d3", "src": "db2@1.60.1.71542"}
+{"id": 1284937, "field": "name", "en": "Enveloping Shadows", "hash": "55e4d557bb0a8688", "src": "db2@1.60.1.71542"}
+{"id": 1284962, "field": "name", "en": "Kneel", "hash": "335c6916a25d8365", "src": "db2@1.60.1.71542"}
+{"id": 1284964, "field": "name", "en": "Death", "hash": "b746adec816d41f4", "src": "db2@1.60.1.71542"}
+{"id": 1284964, "field": "description", "en": "The subject dies", "hash": "0fda4706bbd0e77b", "src": "db2@1.60.1.71542"}

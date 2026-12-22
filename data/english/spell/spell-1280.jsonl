@@ -3,11 +3,35 @@
 {"id": 1280003, "field": "aura", "en": "Taming Crawler", "hash": "167046fafb12168e", "src": "db2@1.60.1.71542"}
 {"id": 1280004, "field": "name", "en": "Tame Crawler", "hash": "82e5cfd9e666d009", "src": "db2@1.60.1.71542"}
 {"id": 1280004, "field": "aura", "en": "Tamed.", "hash": "3cd09630fe483150", "src": "db2@1.60.1.71542"}
+{"id": 1280011, "field": "name", "en": "Rending Whirl", "hash": "4b70b1ca31e321aa", "src": "db2@1.60.1.71542"}
+{"id": 1280011, "field": "description", "en": "Inflicts $s1 Physical damage to all players within $A1 yds and an additional $s2 Physical damage every $t2 sec for $d.", "hash": "9e04799aa911aa05", "src": "db2@1.60.1.71542"}
+{"id": 1280011, "field": "aura", "en": "$s2 Physical damage inflicted every $t2 sec.", "hash": "30744182fac57db2", "src": "db2@1.60.1.71542"}
 {"id": 1280044, "field": "name", "en": "Tame Galestrider", "hash": "6bfb384ac8e0ba1d", "src": "db2@1.60.1.71542"}
 {"id": 1280044, "field": "aura", "en": "Tamed.", "hash": "3cd09630fe483150", "src": "db2@1.60.1.71542"}
 {"id": 1280046, "field": "name", "en": "Tame Galestrider", "hash": "6bfb384ac8e0ba1d", "src": "db2@1.60.1.71542"}
 {"id": 1280046, "field": "description", "en": "Begins taming an Ornery Galestrider to be your companion for 10 min. If you lose the beast's attention for any reason, the taming process will fail.", "hash": "45c6950e999c0092", "src": "db2@1.60.1.71542"}
 {"id": 1280046, "field": "aura", "en": "Taming Ornery Galestrider", "hash": "f63b003604ea6dab", "src": "db2@1.60.1.71542"}
+{"id": 1280081, "field": "name", "en": "Force Compliance", "hash": "e591e7d30b8f6529", "src": "db2@1.60.1.71542"}
+{"id": 1280081, "field": "description", "en": "Calls nearby Redridge Prisoners to assist the caster.", "hash": "302bfa44499fc3db", "src": "db2@1.60.1.71542"}
+{"id": 1280082, "field": "name", "en": "Force Compliance", "hash": "e591e7d30b8f6529", "src": "db2@1.60.1.71542"}
+{"id": 1280085, "field": "name", "en": "Force Compliance", "hash": "e591e7d30b8f6529", "src": "db2@1.60.1.71542"}
+{"id": 1280085, "field": "description", "en": "$@spelldesc1280081", "hash": "ecc692b5c27b2bb8", "src": "db2@1.60.1.71542"}
+{"id": 1280130, "field": "name", "en": "Punt", "hash": "0ad71c4b0100ed15", "src": "db2@1.60.1.71542"}
+{"id": 1280146, "field": "name", "en": "Stolen Book", "hash": "54ccddf49294927c", "src": "db2@1.60.1.71542"}
+{"id": 1280146, "field": "aura", "en": "Wielding knowledge beyond his comprehension!", "hash": "4e18b73ebd0869b1", "src": "db2@1.60.1.71542"}
+{"id": 1280259, "field": "name", "en": "Convert", "hash": "f3f061ae48c7f6da", "src": "db2@1.60.1.71542"}
+{"id": 1280259, "field": "description", "en": "Nargurk binds the target's will to their own, controlling their actions for up to $d or until the target's health is reduced to 50% of their maximum life.\r\n\r\n", "hash": "1da9c371ff2a0e37", "src": "db2@1.60.1.71542"}
+{"id": 1280259, "field": "aura", "en": "Charmed.\r\nRemoved if reduced to $s3% of the target's maximum life.", "hash": "48e2a0d653aee784", "src": "db2@1.60.1.71542"}
+{"id": 1280262, "field": "name", "en": "Shadow Infusion", "hash": "ebf700b7c6e37344", "src": "db2@1.60.1.71542"}
+{"id": 1280262, "field": "description", "en": "Nargurk infuses their staff with Shadow magic, causing melee attacks to inflict additional Shadow damage.", "hash": "9c2b4bff750bf3da", "src": "db2@1.60.1.71542"}
+{"id": 1280262, "field": "aura", "en": "Melee attacks inflict additional Shadow damage.", "hash": "3f12f0aa0ac35666", "src": "db2@1.60.1.71542"}
+{"id": 1280265, "field": "name", "en": "Shadow Infusion", "hash": "ebf700b7c6e37344", "src": "db2@1.60.1.71542"}
+{"id": 1280265, "field": "description", "en": "$@spelldesc1280262", "hash": "ecc717c2ca6b7379", "src": "db2@1.60.1.71542"}
+{"id": 1280274, "field": "name", "en": "Taking Moonwell Sample", "hash": "a2aa24dfce53ed61", "src": "db2@1.60.1.71542"}
+{"id": 1280274, "field": "description", "en": "Fill Shurome's flask with corrupted water from the moonwell in Jaedenar.", "hash": "36beb4b10e2ef236", "src": "db2@1.60.1.71542"}
+{"id": 1280290, "field": "name", "en": "Detonate", "hash": "a7e295b0d227bcf1", "src": "db2@1.60.1.71542"}
+{"id": 1280290, "field": "description", "en": "Sacrifice yourself to deal damage to Archimonde equal to your current health.", "hash": "c0957a1db794f506", "src": "db2@1.60.1.71542"}
+{"id": 1280294, "field": "name", "en": "Wisp", "hash": "0bc419a7af360b96", "src": "db2@1.60.1.71542"}
 {"id": 1280322, "field": "name", "en": "Carry Tool", "hash": "5439858f21eaa9dc", "src": "db2@1.60.1.71542"}
 {"id": 1280341, "field": "name", "en": "Uncommon Fishing", "hash": "fc30020ba2434aa8", "src": "db2@1.60.1.71542"}
 {"id": 1280341, "field": "aura", "en": "Fishing boosted from time spent near Fishing Rack. Additional rewards while fishing for $d.", "hash": "91488389947cdd5f", "src": "db2@1.60.1.71542"}
@@ -25,6 +49,12 @@
 {"id": 1280354, "field": "description", "en": "Consecrates the caster's weapon, inflicting $s1 additional damage on its next attack. All damage inflicted is based on Holy magic.", "hash": "d04665c0cd6af27f", "src": "db2@1.60.1.71542"}
 {"id": 1280356, "field": "name", "en": "Shadow Bolt Volley", "hash": "62ed89ea2de9d24d", "src": "db2@1.60.1.71542"}
 {"id": 1280356, "field": "description", "en": "Hurls missiles of dark magic, inflicting Shadow damage to nearby enemies.", "hash": "ff49863129e1fd03", "src": "db2@1.60.1.71542"}
+{"id": 1280359, "field": "name", "en": "Wispflight", "hash": "0d3f99460534d6b0", "src": "db2@1.60.1.71542"}
+{"id": 1280359, "field": "description", "en": "The wisp offers a blessing upon contact, increasing movement speed by $s1% and granting fall damage immunity.", "hash": "e52564483bd9ef92", "src": "db2@1.60.1.71542"}
+{"id": 1280359, "field": "aura", "en": "Blessed by a passing wisp. Your movement speed is increased by $w1% and you land softly when falling.", "hash": "578e22b536db3a20", "src": "db2@1.60.1.71542"}
+{"id": 1280442, "field": "name", "en": "Tree of Life", "hash": "1a6e27e57937048e", "src": "db2@1.60.1.71542"}
+{"id": 1280443, "field": "name", "en": "Scorched Bark", "hash": "c166c84e1ee75c8a", "src": "db2@1.60.1.71542"}
+{"id": 1280443, "field": "aura", "en": "Will become reinvigorated and begin summoning wisps at $s3% health. Higher health increases the number summoned per cast.", "hash": "1b2d313a4f507d24", "src": "db2@1.60.1.71542"}
 {"id": 1280445, "field": "name", "en": "DNT", "hash": "0011f6a20dfbb637", "src": "db2@1.60.1.71542"}
 {"id": 1280445, "field": "description", "en": "Smites an enemy, inflicting Holy damage.", "hash": "20941603b5439484", "src": "db2@1.60.1.71542"}
 {"id": 1280455, "field": "name", "en": "DNT", "hash": "0011f6a20dfbb637", "src": "db2@1.60.1.71542"}
@@ -47,13 +77,21 @@
 {"id": 1280540, "field": "name", "en": "Lunar Strike", "hash": "170a11d9434ed0d1", "src": "db2@1.60.1.71542"}
 {"id": 1280540, "field": "description", "en": "Do damage divided evenly among all affected targets", "hash": "ea674863a8a1437b", "src": "db2@1.60.1.71542"}
 {"id": 1280553, "field": "name", "en": "Trevan's Weapon Notes", "hash": "32ead44eb701fdc0", "src": "db2@1.60.1.71542"}
+{"id": 1280555, "field": "name", "en": "Hand of Doom", "hash": "e884027d50c5e484", "src": "db2@1.60.1.71542"}
+{"id": 1280555, "field": "description", "en": "Deal $s1 Fire damage to all enemies and increase their damage taken from this effect by $s2%. Lasts forever.", "hash": "ef5ce60ba3a16e2c", "src": "db2@1.60.1.71542"}
+{"id": 1280555, "field": "aura", "en": "Damage taken by Hand of Doom increased by $w2%.", "hash": "acee4f556f962ddd", "src": "db2@1.60.1.71542"}
 {"id": 1280564, "field": "name", "en": "Rejuvenation", "hash": "89ec430c1b7bff55", "src": "db2@1.60.1.71542"}
 {"id": 1280564, "field": "description", "en": "Heals an ally every $t1 sec for $d.", "hash": "9e55a345600ab300", "src": "db2@1.60.1.71542"}
 {"id": 1280564, "field": "aura", "en": "Restoring $s1 Health every $t1 sec.", "hash": "1f2cc31571c43e75", "src": "db2@1.60.1.71542"}
 {"id": 1280586, "field": "name", "en": "Take Tool from Fox", "hash": "2e208ca42bd40f77", "src": "db2@1.60.1.71542"}
+{"id": 1280601, "field": "name", "en": "Air Burst", "hash": "60906aa07e99e9a1", "src": "db2@1.60.1.71542"}
+{"id": 1280601, "field": "description", "en": "Inflicts $s1 Nature damage and knocks enemies high into the air.", "hash": "48f74a193a40769e", "src": "db2@1.60.1.71542"}
 {"id": 1280634, "field": "name", "en": "Tranquility", "hash": "f3d301a233979744", "src": "db2@1.60.1.71542"}
 {"id": 1280634, "field": "description", "en": "Heals all nearby allies for $s1 every $t1 sec over $d.", "hash": "5727afafef09ea1b", "src": "db2@1.60.1.71542"}
 {"id": 1280634, "field": "aura", "en": "Heals nearby party members for $s1 every $t1 sec.", "hash": "793ba8c5c7683984", "src": "db2@1.60.1.71542"}
+{"id": 1280639, "field": "name", "en": "Grip of the Legion", "hash": "4e1198dc5b3060ce", "src": "db2@1.60.1.71542"}
+{"id": 1280639, "field": "description", "en": "Grip the enemy tightly in the fist of the legion, inflicting $s1 Shadow damage every $t1 sec for $d.", "hash": "9fbbdbb4d4a24d06", "src": "db2@1.60.1.71542"}
+{"id": 1280639, "field": "aura", "en": "$w1% Shadow damage inflicted every $t1 sec.", "hash": "f205fcee2fc2e400", "src": "db2@1.60.1.71542"}
 {"id": 1280662, "field": "name", "en": "Boar's Delight", "hash": "8d1512b864a76b33", "src": "db2@1.60.1.71542"}
 {"id": 1280662, "field": "description", "en": "Great sustenance fills the caster, increasing Physical damage dealt by $s1% and size by $s2%.", "hash": "44d52c98818f3895", "src": "db2@1.60.1.71542"}
 {"id": 1280662, "field": "aura", "en": "Damage increased by $s1%.", "hash": "b556e36189b38b27", "src": "db2@1.60.1.71542"}

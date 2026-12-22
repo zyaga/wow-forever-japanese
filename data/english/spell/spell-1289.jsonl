@@ -68,6 +68,8 @@
 {"id": 1289200, "field": "description", "en": "Permanently unlock \"the Tailor\" title for all characters on your account.\n\nCharacters that wish to display this title must have $s2 skill in Tailoring.", "hash": "ba41d3f02a7eedb4", "src": "db2@1.60.1.71542"}
 {"id": 1289210, "field": "name", "en": "Fletching Wood Bundle", "hash": "0c62735247d47fa7", "src": "db2@1.60.1.71542"}
 {"id": 1289210, "field": "description", "en": "Fletch to create Makeshift Stickin' Spears.", "hash": "696ff13b6a2183e5", "src": "db2@1.60.1.71542"}
+{"id": 1289213, "field": "name", "en": "Conjure Spirit", "hash": "c0311b92fa3b9505", "src": "db2@1.60.1.71542"}
+{"id": 1289213, "field": "description", "en": "Summons a Drowned Spirit from the corpse of a nearby Troll.", "hash": "237e0c62cf4bc638", "src": "db2@1.60.1.71542"}
 {"id": 1289220, "field": "name", "en": "Kill Credit (DNT)", "hash": "0dab0fa5cf43c242", "src": "db2@1.60.1.71542"}
 {"id": 1289238, "field": "name", "en": "Tiger's Fury", "hash": "ae4896c360bd4329", "src": "db2@1.60.1.71542"}
 {"id": 1289238, "field": "description", "en": "Increases Physical damage done by $s1% for $d.", "hash": "895da44bdba35534", "src": "db2@1.60.1.71542"}
@@ -80,10 +82,19 @@
 {"id": 1289250, "field": "aura", "en": "$s1 Physical damage inflicted every $t1 sec.", "hash": "936495c8f3d8ac17", "src": "db2@1.60.1.71542"}
 {"id": 1289255, "field": "name", "en": "Rock Throw", "hash": "d4893c24d7d2f281", "src": "db2@1.60.1.71542"}
 {"id": 1289256, "field": "name", "en": "Rock Throw", "hash": "d4893c24d7d2f281", "src": "db2@1.60.1.71542"}
+{"id": 1289276, "field": "name", "en": "Conjure Spirit", "hash": "c0311b92fa3b9505", "src": "db2@1.60.1.71542"}
+{"id": 1289276, "field": "description", "en": "Summons a Drowned Spirit from the corpse of a nearby Troll.\r\n", "hash": "237e0c62cf4bc638", "src": "db2@1.60.1.71542"}
 {"id": 1289277, "field": "name", "en": "Rock Throw", "hash": "d4893c24d7d2f281", "src": "db2@1.60.1.71542"}
+{"id": 1289279, "field": "name", "en": "(DNT) Spawn Visuals", "hash": "47a409d63cfa7d0a", "src": "db2@1.60.1.71542"}
+{"id": 1289280, "field": "name", "en": "Souldrained", "hash": "39d4a9ce0c07b281", "src": "db2@1.60.1.71542"}
+{"id": 1289280, "field": "description", "en": "Unable to be targeted by Conjure Spirit.\r\n", "hash": "99e0e519693abe77", "src": "db2@1.60.1.71542"}
+{"id": 1289280, "field": "aura", "en": "Unable to be targeted by Conjure Spirit.", "hash": "99e0e519693abe77", "src": "db2@1.60.1.71542"}
 {"id": 1289292, "field": "name", "en": "Rock Throw", "hash": "d4893c24d7d2f281", "src": "db2@1.60.1.71542"}
+{"id": 1289302, "field": "name", "en": "Conjure Spirit", "hash": "c0311b92fa3b9505", "src": "db2@1.60.1.71542"}
 {"id": 1289305, "field": "name", "en": "Transmute: Red Power Crystal to Blue Power Crystal", "hash": "a07b6e07446b8ebe", "src": "db2@1.60.1.71542"}
 {"id": 1289305, "field": "description", "en": "Transmutes a Red Power Crystal into a Blue Power Crystal.", "hash": "db58d7c01a52fde1", "src": "db2@1.60.1.71542"}
+{"id": 1289322, "field": "name", "en": "Shadow Bolt", "hash": "ea2555140aa56399", "src": "db2@1.60.1.71542"}
+{"id": 1289322, "field": "description", "en": "Hurls a bolt of dark magic at an enemy, inflicting Shadow damage.", "hash": "42ce84488001b714", "src": "db2@1.60.1.71542"}
 {"id": 1289375, "field": "name", "en": "Biting Chill", "hash": "e0fdff617b3d9382", "src": "db2@1.60.1.71542"}
 {"id": 1289375, "field": "description", "en": "The freezing winds of the Southern Peaks reduce your movement speed and inflict Frost damage periodically.", "hash": "122146b1f3683f83", "src": "db2@1.60.1.71542"}
 {"id": 1289375, "field": "aura", "en": "$s1 Frost damage inflicted every $t1 sec.\r\nMovement speed reduced by $s2%.", "hash": "2b0696ec23786ecb", "src": "db2@1.60.1.71542"}
@@ -175,6 +186,7 @@
 {"id": 1289727, "field": "description", "en": "Repair a damaged pylon in Shen'dralas with $s1 Coalesced Mana Crystals.", "hash": "7ff1b38763020983", "src": "db2@1.60.1.71542"}
 {"id": 1289849, "field": "name", "en": "Main Gauche", "hash": "cd3cc36df1314024", "src": "db2@1.60.1.71542"}
 {"id": 1289849, "field": "description", "en": "Grants a chance for your Main Hand melee auto attacks to trigger an instant extra attack with your Off Hand weapon for $s1% of normal damage.\r\n", "hash": "ff921709e34b93bb", "src": "db2@1.60.1.71542"}
+{"id": 1289865, "field": "name", "en": "(DNT) Boss Spell Immunity", "hash": "0d9d1e0dd0cfbd16", "src": "db2@1.60.1.71542"}
 {"id": 1289866, "field": "name", "en": "Phantasmal Blade", "hash": "9ce610f7e5c1b1a6", "src": "db2@1.60.1.71542"}
 {"id": 1289866, "field": "description", "en": "Execute severely wounded wildlife within Shen'dralas.", "hash": "47b5e0611c071bef", "src": "db2@1.60.1.71542"}
 {"id": 1289894, "field": "name", "en": "Ghostly Beast", "hash": "5df7cfb182fbcd2c", "src": "db2@1.60.1.71542"}

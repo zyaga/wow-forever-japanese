@@ -4,6 +4,9 @@ WFJ.Data.add("spell", {
   [1267046] = { "敵を打ち据え、Holyダメージを与えます。", nil, 0x20941603, nil, "um", 0 },
   [1267113] = { "ダメージを$N1%軽減します。", "ダメージを受けません。", 0xf27200df, 0xf75b02dd, "uu", 1, 0 },
   [1267143] = { "敵に岩を投げつけ、Physicalダメージを与えます。", nil, 0x866d669f, nil, "um", 0 },
+  [1267189] = { "Conjured Arcane Elementalを召喚し、あなたを助けさせます。", nil, 0x75c4dc1b, nil, "um", 0 },
+  [1267192] = { "Conjured Water Elementalを召喚し、あなたを助けさせます。", nil, 0x60102e99, nil, "um", 0 },
   [1267193] = { "まだDalaranの街に入ることは許可されていません。", nil, 0x312c457f, nil, "um", 0 },
+  [1267194] = { "Conjured Water Elementalを召喚し、あなたを助けさせます。", nil, 0x60102e99, nil, "um", 0 },
   [1267199] = { "止まれ！Kirin Torの衛兵があなたを転送の対象に指定しました。", "スタンしています。", 0xad1fb213, 0x27f95286, "uu", 0, 0 },
 })

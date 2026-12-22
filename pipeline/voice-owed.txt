@@ -20,6 +20,7 @@
 6241-completion
 6241-description
 6241-progress
+6606-description
 7042-completion
 7042-completion_qtaurenmaleshaman
 7790-completion
@@ -70,6 +71,7 @@
 82084-progress_qhumanmaleofficial
 8250-completion
 8253-completion
+8391-completion
 83934-completion
 83934-description
 84149-completion
@@ -100,6 +102,7 @@
 84399-progress_qhumanfemalewarrior
 87295-completion
 87295-progress
+90-progress
 91900-completion
 91900-completion_qorcfemalestandard
 91900-progress_qhumanfemalewarrior

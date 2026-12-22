@@ -164,7 +164,7 @@
 {"id": 279415, "field": "description", "en": "All that remains of a manifestation of fiery hatred.", "hash": "627fc455263ded49", "src": "db2@1.60.1.71542"}
 {"id": 279448, "field": "name", "en": "Bloodsplattered Bandana", "hash": "d6df230026469de1", "src": "db2@1.60.1.71542"}
 {"id": 279450, "field": "name", "en": "Fractured Insignia", "hash": "aff8a3f5f1b00d8a", "src": "db2@1.60.1.71542"}
-{"id": 279450, "field": "description", "en": "Use: Combine 6 Operative Insignias.", "hash": "1f4ca0faaad3a7de", "src": "collector@1.60.1.70938"}
+{"id": 279450, "field": "description", "en": "Combine $M2 Operative Insignias.", "hash": "d8f108bfbdbf218f", "src": "db2@1.60.1.71542"}
 {"id": 279464, "field": "name", "en": "Monster Shoulder (DNT)", "hash": "229e47c0275e0e7c", "src": "db2@1.60.1.71542"}
 {"id": 279465, "field": "name", "en": "Monster Chest (DNT)", "hash": "3b07fbcfa06bd7c9", "src": "db2@1.60.1.71542"}
 {"id": 279466, "field": "name", "en": "Monster Waist (DNT)", "hash": "e88cfe2a4007f1c1", "src": "db2@1.60.1.71542"}
@@ -173,11 +173,12 @@
 {"id": 279469, "field": "name", "en": "Grimy Key", "hash": "54981823ef9919f5", "src": "db2@1.60.1.71542"}
 {"id": 279470, "field": "name", "en": "Monster Hand (DNT)", "hash": "c68e06c3a7ba0455", "src": "db2@1.60.1.71542"}
 {"id": 279471, "field": "name", "en": "Alcaz Operative Insignia", "hash": "0ae5b1c7726283d4", "src": "db2@1.60.1.71542"}
+{"id": 279471, "field": "description", "en": "Disguise yourself as a Defias operative from Alcaz Island for $d.", "hash": "9a8a1bf2efbc8d51", "src": "db2@1.60.1.71542"}
 {"id": 279472, "field": "name", "en": "Pristine Pesterhide Pelt", "hash": "cbf68cfb20b7a36e", "src": "db2@1.60.1.71542"}
 {"id": 279473, "field": "name", "en": "Makeshift Belt", "hash": "efd672cb5b2f500f", "src": "db2@1.60.1.71542"}
 {"id": 279474, "field": "name", "en": "Dustwallow Dirk", "hash": "d70e955e59d15c2a", "src": "db2@1.60.1.71542"}
 {"id": 279480, "field": "name", "en": "Bigger Rock on Bigger Stick", "hash": "5e0425e62be198aa", "src": "db2@1.60.1.71542"}
-{"id": 279480, "field": "description", "en": "Chance on hit: Bash the target in the face, causing 14 Physical damage every 2 sec for 20 sec.$B$B\"That's more like it!\"", "hash": "f4f864cef74d9f20", "src": "collector@1.60.1.70888"}
+{"id": 279480, "field": "description", "en": "Bash the target in the face, causing $m1 Physical damage every $t1 sec for 20 sec.\nThat's more like it!", "hash": "d40e17a331dc42cd", "src": "db2@1.60.1.71542"}
 {"id": 279481, "field": "name", "en": "Package of Pristine Pelts", "hash": "b8e416f6a6c6f6bb", "src": "db2@1.60.1.71542"}
 {"id": 279482, "field": "name", "en": "Mantle of Malignant Ascension", "hash": "b8fa777bae28be71", "src": "db2@1.60.1.71542"}
 {"id": 279484, "field": "name", "en": "Shawl of the Seventh Vision", "hash": "f77114f744dab2eb", "src": "db2@1.60.1.71542"}

@@ -1,13 +1,19 @@
+{"id": 1309003, "field": "name", "en": "Heartbreak", "hash": "0c0c6e7252f64b1e", "src": "db2@1.60.1.71542"}
 {"id": 1309005, "field": "name", "en": "Buriza-Do Spike", "hash": "fcc03c847ba9b7eb", "src": "db2@1.60.1.71542"}
 {"id": 1309005, "field": "description", "en": "Deal $s2 Frost damage and slow movement speed by $s1% for $d. Strikes up to ${$x2-1} additional nearby enemies, may strike the original target multiple times.", "hash": "27921a251c6e7585", "src": "db2@1.60.1.71542"}
 {"id": 1309005, "field": "aura", "en": "Movement slowed by $w1%.", "hash": "be1d3d2480027757", "src": "db2@1.60.1.71542"}
 {"id": 1309013, "field": "name", "en": "DNT", "hash": "0011f6a20dfbb637", "src": "db2@1.60.1.71542"}
+{"id": 1309016, "field": "name", "en": "Love Crazed", "hash": "4746fa2645d3943c", "src": "db2@1.60.1.71542"}
+{"id": 1309016, "field": "description", "en": "Increases your attack speed by $s2% and the Physical damage it deals by $s1 for $d.", "hash": "fee41b068e0b99c6", "src": "db2@1.60.1.71542"}
+{"id": 1309016, "field": "aura", "en": "Physical damage dealt is increased by $s1.\r\nAttack speed increased by $s2%.", "hash": "bc6c8e1d090dadea", "src": "db2@1.60.1.71542"}
 {"id": 1309050, "field": "name", "en": "Cat Form", "hash": "ed928dc95b5c5fa4", "src": "db2@1.60.1.71542"}
 {"id": 1309054, "field": "name", "en": "Feline Blessing of the Silent Shadow", "hash": "ff9c8e5172d11bd5", "src": "db2@1.60.1.71542"}
 {"id": 1309054, "field": "description", "en": "Stealth to sneak around. Can only be used when out of combat.", "hash": "03854a1328c03f19", "src": "db2@1.60.1.71542"}
 {"id": 1309054, "field": "aura", "en": "Stealthed. You will be revealed if you are too close to enemies or enter combat.", "hash": "f49ee9ce75cbde25", "src": "db2@1.60.1.71542"}
 {"id": 1309062, "field": "name", "en": "Idol of Primal Attraction", "hash": "1a4f9a09cc09595f", "src": "db2@1.60.1.71542"}
 {"id": 1309062, "field": "description", "en": "Shred damage extends the duration of your Rake on the target by ${$s1/1000} sec. Against Demons, this duration is extended by an additional ${$s2/1000} sec.", "hash": "53dfa6710b98a5e7", "src": "db2@1.60.1.71542"}
+{"id": 1309064, "field": "name", "en": "Furious Smash", "hash": "45dbb691634f0680", "src": "db2@1.60.1.71542"}
+{"id": 1309064, "field": "description", "en": "$@spelldesc1302766", "hash": "5c239b41534a5ca7", "src": "db2@1.60.1.71542"}
 {"id": 1309069, "field": "name", "en": "Rend Flesh", "hash": "d971b5d24327bb13", "src": "db2@1.60.1.71542"}
 {"id": 1309069, "field": "description", "en": "Inflicts $s1 damage to an enemy every $t1 sec. for $d.", "hash": "02f9cbe1eebffb1c", "src": "db2@1.60.1.71542"}
 {"id": 1309069, "field": "aura", "en": "$s1 damage inflicted every $t1 sec.", "hash": "2613e2e65d0025e0", "src": "db2@1.60.1.71542"}
@@ -21,6 +27,7 @@
 {"id": 1309143, "field": "name", "en": "Timer", "hash": "d0ae6636d5565887", "src": "db2@1.60.1.71542"}
 {"id": 1309170, "field": "name", "en": "[DNT] Can't Be Healed", "hash": "06adfa23c605ee47", "src": "db2@1.60.1.71542"}
 {"id": 1309170, "field": "aura", "en": "Healing reduced by $s1%.", "hash": "c820b7b9cc4f044a", "src": "db2@1.60.1.71542"}
+{"id": 1309189, "field": "name", "en": "Deathblow", "hash": "0012c417f67b5461", "src": "db2@1.60.1.71542"}
 {"id": 1309191, "field": "name", "en": "Riftbite", "hash": "97d16971f83042e6", "src": "db2@1.60.1.71542"}
 {"id": 1309191, "field": "description", "en": "Deal $s1 Arcane damage to the target. Deals $s2 times as much damage if the target is casting.", "hash": "272e5187cdbca9e1", "src": "db2@1.60.1.71542"}
 {"id": 1309208, "field": "name", "en": "Cerulean Prideclaw", "hash": "66edc0264cad6ccb", "src": "db2@1.60.1.71542"}
@@ -168,6 +175,7 @@
 {"id": 1309678, "field": "description", "en": "[NYI] Grants you a shield which absorbs up to $s1 damage over $d. Fire damage is reduced by $s2% while the shield is active.", "hash": "0690948f45a67370", "src": "db2@1.60.1.71542"}
 {"id": 1309685, "field": "name", "en": "Satchel of Potions", "hash": "e8bfc0399b633a8c", "src": "db2@1.60.1.71542"}
 {"id": 1309685, "field": "description", "en": "Reach into the bag and hope for the best.", "hash": "6b1ca24c5c1998bd", "src": "db2@1.60.1.71542"}
+{"id": 1309693, "field": "name", "en": "(DNT) Dummy Heartbreak Aura", "hash": "de81b50d3c7b7e0b", "src": "db2@1.60.1.71542"}
 {"id": 1309702, "field": "name", "en": "Spawn Forsaken Adventurer", "hash": "7aa4915c6e0ef752", "src": "db2@1.60.1.71542"}
 {"id": 1309718, "field": "name", "en": "Axe Pin", "hash": "b8aaa559d0e8a342", "src": "db2@1.60.1.71542"}
 {"id": 1309718, "field": "description", "en": "If an enemy strikes the imbiber, the attacker is struck by a swift axe, pinning them to the ground temporarily.", "hash": "548b1644ce46102a", "src": "db2@1.60.1.71542"}

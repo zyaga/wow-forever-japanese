@@ -52,6 +52,47 @@
 {"id": 1324322, "field": "description", "en": "Summon Arcane Elemenetal.", "hash": "7e274ea4911e9eb6", "src": "db2@1.60.1.71542"}
 {"id": 1324323, "field": "name", "en": "Summon Arcane Elemental", "hash": "46674d85f06153ff", "src": "db2@1.60.1.71542"}
 {"id": 1324323, "field": "description", "en": "Chance on damaging spell to summon an Arcane elemental to aid you in combat.", "hash": "288d1e972f4e1384", "src": "db2@1.60.1.71542"}
+{"id": 1324335, "field": "name", "en": "[DNT] FPT - Ashenvale", "hash": "edd22fb52b7f4e35", "src": "db2@1.60.1.71542"}
+{"id": 1324336, "field": "name", "en": "[DNT] FPT - Ashenvale, Splintertree Post", "hash": "5d698725fe7b5adb", "src": "db2@1.60.1.71542"}
+{"id": 1324337, "field": "name", "en": "[DNT] FPT - Ashenvale, Zoram'gar Outpost", "hash": "b56d7e6a8fcb95cf", "src": "db2@1.60.1.71542"}
+{"id": 1324338, "field": "name", "en": "[DNT] FPT - Azshara", "hash": "ab9c94aecad9a11b", "src": "db2@1.60.1.71542"}
+{"id": 1324339, "field": "name", "en": "[DNT] FPT - Blasted Lands", "hash": "e6b3390da35923ec", "src": "db2@1.60.1.71542"}
+{"id": 1324340, "field": "name", "en": "[DNT] FPT - Burning Steppes", "hash": "b8a01ad5762da0ec", "src": "db2@1.60.1.71542"}
+{"id": 1324341, "field": "name", "en": "[DNT] FPT - Darkshore", "hash": "2f1579a6bcc62f20", "src": "db2@1.60.1.71542"}
+{"id": 1324342, "field": "name", "en": "[DNT] FPT - Desolace", "hash": "e120d346e7101996", "src": "db2@1.60.1.71542"}
+{"id": 1324343, "field": "name", "en": "[DNT] FPT - Dustwallow Marsh", "hash": "0bac861943004305", "src": "db2@1.60.1.71542"}
+{"id": 1324344, "field": "name", "en": "[DNT] FPT - Eastern Plaguelands", "hash": "d2500e8f9e7eafe5", "src": "db2@1.60.1.71542"}
+{"id": 1324345, "field": "name", "en": "[DNT] FPT - Felwood", "hash": "1866178d2ec0bca5", "src": "db2@1.60.1.71542"}
+{"id": 1324346, "field": "name", "en": "[DNT] FPT - Feralas", "hash": "7ec4e1eb3566373e", "src": "db2@1.60.1.71542"}
+{"id": 1324347, "field": "name", "en": "[DNT] FPT - Feralas, Feathermoon", "hash": "aa6d77ad3391e1d2", "src": "db2@1.60.1.71542"}
+{"id": 1324348, "field": "name", "en": "[DNT] FPT - Feralas,Thalanaar", "hash": "7b6be6ea88628d68", "src": "db2@1.60.1.71542"}
+{"id": 1324349, "field": "name", "en": "[DNT] FPT - Ironforge", "hash": "aa40201ba1909827", "src": "db2@1.60.1.71542"}
+{"id": 1324350, "field": "name", "en": "[DNT] FPT - Loch Modan", "hash": "894860e67f12320b", "src": "db2@1.60.1.71542"}
+{"id": 1324351, "field": "name", "en": "[DNT] FPT - Moonglade", "hash": "d16593efd8a5ce94", "src": "db2@1.60.1.71542"}
+{"id": 1324352, "field": "name", "en": "[DNT] FPT - Mount Hyjal, Summit of Eternity", "hash": "58615e3480ff92bc", "src": "db2@1.60.1.71542"}
+{"id": 1324353, "field": "name", "en": "[DNT] FPT - Mount Hyjal, Tainted Foothills", "hash": "f0e8ffeaa89ab6b2", "src": "db2@1.60.1.71542"}
+{"id": 1324354, "field": "name", "en": "[DNT] FPT - Orgrimmar", "hash": "e1a263191f3fe21d", "src": "db2@1.60.1.71542"}
+{"id": 1324355, "field": "name", "en": "[DNT] FPT - Searing Gorge", "hash": "96490898ee4958b2", "src": "db2@1.60.1.71542"}
+{"id": 1324356, "field": "name", "en": "[DNT] FPT - Silithus", "hash": "6ab63c02315adc9c", "src": "db2@1.60.1.71542"}
+{"id": 1324357, "field": "name", "en": "[DNT] FPT - Silverpine Forest", "hash": "04fe6c6baa71ef43", "src": "db2@1.60.1.71542"}
+{"id": 1324358, "field": "name", "en": "[DNT] FPT - Stonetalon Mountains", "hash": "e18b0fb28946d833", "src": "db2@1.60.1.71542"}
+{"id": 1324359, "field": "name", "en": "[DNT] FPT - Stranglethorn", "hash": "2fd936d157237313", "src": "db2@1.60.1.71542"}
+{"id": 1324360, "field": "name", "en": "[DNT] FPT - Stranglethorn, Booty Bay", "hash": "05c3f01fa448dc27", "src": "db2@1.60.1.71542"}
+{"id": 1324361, "field": "name", "en": "[DNT] FPT - Stranglethorn, Grom'gol", "hash": "c09e6f24cc0c7e01", "src": "db2@1.60.1.71542"}
+{"id": 1324362, "field": "name", "en": "[DNT] FPT - Swamp of Sorrows", "hash": "10ec032fbc1ae8b8", "src": "db2@1.60.1.71542"}
+{"id": 1324363, "field": "name", "en": "[DNT] FPT - Tanaris", "hash": "2c44381539a44ede", "src": "db2@1.60.1.71542"}
+{"id": 1324364, "field": "name", "en": "[DNT] FPT - Teldrassil", "hash": "e45145750b6a683e", "src": "db2@1.60.1.71542"}
+{"id": 1324365, "field": "name", "en": "[DNT] FPT - The Barrens", "hash": "07467322a8a2aa28", "src": "db2@1.60.1.71542"}
+{"id": 1324366, "field": "name", "en": "[DNT] FPT - The Barrens, Camp Taurajo", "hash": "0701ab2b1ebd6ddd", "src": "db2@1.60.1.71542"}
+{"id": 1324367, "field": "name", "en": "[DNT] FPT - The Barrens, Crossroads", "hash": "760cf75b43410608", "src": "db2@1.60.1.71542"}
+{"id": 1324368, "field": "name", "en": "[DNT] FPT - The Barrens, Ratchet", "hash": "0b5763584a51fa33", "src": "db2@1.60.1.71542"}
+{"id": 1324369, "field": "name", "en": "[DNT] FPT - The Hinterlands", "hash": "3c4d8160b2a36cef", "src": "db2@1.60.1.71542"}
+{"id": 1324370, "field": "name", "en": "[DNT] FPT - Thousand Needles", "hash": "df587920bf8efb35", "src": "db2@1.60.1.71542"}
+{"id": 1324371, "field": "name", "en": "[DNT] FPT - Thunder Bluff", "hash": "b584646124a86e0e", "src": "db2@1.60.1.71542"}
+{"id": 1324372, "field": "name", "en": "[DNT] FPT - Undercity", "hash": "77333c7bdb52701c", "src": "db2@1.60.1.71542"}
+{"id": 1324373, "field": "name", "en": "[DNT] FPT - Un'Goro Crater", "hash": "a6ab48229e6dc337", "src": "db2@1.60.1.71542"}
+{"id": 1324374, "field": "name", "en": "[DNT] FPT - Western Plaguelands", "hash": "cd1ba34af3bc3df7", "src": "db2@1.60.1.71542"}
+{"id": 1324375, "field": "name", "en": "[DNT] FPT - Winterspring", "hash": "2376531b294d2970", "src": "db2@1.60.1.71542"}
 {"id": 1324401, "field": "name", "en": "Counterspell - Silenced", "hash": "6dabe1443ff4fd64", "src": "db2@1.60.1.71542"}
 {"id": 1324401, "field": "aura", "en": "Silenced.", "hash": "20816e3405060606", "src": "db2@1.60.1.71542"}
 {"id": 1324415, "field": "name", "en": "Shackle Undead", "hash": "496f003f938da3d8", "src": "db2@1.60.1.71542"}
@@ -191,6 +232,8 @@
 {"id": 1324618, "field": "name", "en": "Terrifying Roar", "hash": "20f9196a334ac764", "src": "db2@1.60.1.71542"}
 {"id": 1324618, "field": "description", "en": "Causes nearby enemies to flee in fear for $d.", "hash": "9265f43a1eb28ebb", "src": "db2@1.60.1.71542"}
 {"id": 1324618, "field": "aura", "en": "Fleeing in fear.", "hash": "fa67e4a8461af331", "src": "db2@1.60.1.71542"}
+{"id": 1324635, "field": "name", "en": "Wormhole", "hash": "795c1739670fabd7", "src": "db2@1.60.1.71542"}
+{"id": 1324635, "field": "description", "en": "Creates an unstable wormhole that can be used to travel around Eastern Kingdoms and Kalimdor.", "hash": "75c43036886d80e5", "src": "db2@1.60.1.71542"}
 {"id": 1324661, "field": "name", "en": "Portable Repair Bot", "hash": "ac19efafcc693e34", "src": "db2@1.60.1.71542"}
 {"id": 1324661, "field": "description", "en": "Unfolds into a Portable Repair Bot that can repair damaged items and purchase unwanted goods. After 5 minutes its internal motor fails.", "hash": "0ac7a0d045d6bb51", "src": "db2@1.60.1.71542"}
 {"id": 1324673, "field": "name", "en": "Increased Fire Resist 10", "hash": "4a7e15c1110c37e8", "src": "db2@1.60.1.71542"}

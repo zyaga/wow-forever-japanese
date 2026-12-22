@@ -1,26 +1,54 @@
+{"id": 1285053, "field": "name", "en": "Glorp", "hash": "ece3999c3397e176", "src": "db2@1.60.1.71542"}
+{"id": 1285053, "field": "description", "en": "Inflict Nature damage and reduce the target's movement speed by $s2%, stacking up to $U times.", "hash": "ea32e0b79cbe53d1", "src": "db2@1.60.1.71542"}
+{"id": 1285053, "field": "aura", "en": "Movement speed reduced by $w2% and your feet feel gross.", "hash": "beb07504205746a6", "src": "db2@1.60.1.71542"}
+{"id": 1285187, "field": "name", "en": "Doom", "hash": "0939e74d485005fe", "src": "db2@1.60.1.71542"}
+{"id": 1285368, "field": "name", "en": "Gathering Intelligence", "hash": "a6a4fdf6203133fe", "src": "db2@1.60.1.71542"}
+{"id": 1285368, "field": "aura", "en": "You hope that Jaina doesn't detect you.", "hash": "b074059de6503188", "src": "db2@1.60.1.71542"}
+{"id": 1285369, "field": "name", "en": "Standing \"Guard\"", "hash": "ee75333c6a098212", "src": "db2@1.60.1.71542"}
+{"id": 1285369, "field": "aura", "en": "You are very, very sneaky.", "hash": "2b886debdf1fa54f", "src": "db2@1.60.1.71542"}
 {"id": 1285370, "field": "name", "en": "DNT", "hash": "0011f6a20dfbb637", "src": "db2@1.60.1.71542"}
 {"id": 1285370, "field": "description", "en": "Smites an enemy, inflicting Holy damage.", "hash": "20941603b5439484", "src": "db2@1.60.1.71542"}
+{"id": 1285371, "field": "name", "en": "Remove Disguise", "hash": "8f763bc2e61300a4", "src": "db2@1.60.1.71542"}
+{"id": 1285371, "field": "description", "en": "Smites an enemy, inflicting Holy damage.", "hash": "20941603b5439484", "src": "db2@1.60.1.71542"}
 {"id": 1285372, "field": "name", "en": "Vanish", "hash": "33fc8f163ea666f6", "src": "db2@1.60.1.71542"}
 {"id": 1285372, "field": "description", "en": "Allows the rogue to vanish from sight, entering an improved stealth mode for $11329d. Also breaks movement impairing effects. More effective than Vanish (Rank 2).", "hash": "d5429bbb2d90c953", "src": "db2@1.60.1.71542"}
 {"id": 1285372, "field": "aura", "en": "Improved stealth.", "hash": "ad8eb7ec08149c5c", "src": "db2@1.60.1.71542"}
+{"id": 1285416, "field": "name", "en": "Umbral Slash", "hash": "1f5308fbd68eb8e8", "src": "db2@1.60.1.71542"}
+{"id": 1285503, "field": "name", "en": "Shadow Strike", "hash": "0cee28de835282a7", "src": "db2@1.60.1.71542"}
+{"id": 1285606, "field": "name", "en": "Avatar of Vengeance", "hash": "38dba117e75219f7", "src": "db2@1.60.1.71542"}
+{"id": 1285606, "field": "description", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
+{"id": 1285606, "field": "aura", "en": "Stunned", "hash": "a280ed130ac43b19", "src": "db2@1.60.1.71542"}
+{"id": 1285610, "field": "name", "en": "Avatar of Vengeance", "hash": "38dba117e75219f7", "src": "db2@1.60.1.71542"}
+{"id": 1285610, "field": "description", "en": "Increases the Physical damage dealt by you by $s1 for $d.", "hash": "0a37960a8008c196", "src": "db2@1.60.1.71542"}
+{"id": 1285610, "field": "aura", "en": "Physical damage dealt is increased by $s1%.", "hash": "de51ce2ffd64a0e5", "src": "db2@1.60.1.71542"}
 {"id": 1285699, "field": "name", "en": "Activate", "hash": "6fe8ceb4f8802433", "src": "db2@1.60.1.71542"}
 {"id": 1285700, "field": "name", "en": "Activate", "hash": "6fe8ceb4f8802433", "src": "db2@1.60.1.71542"}
 {"id": 1285701, "field": "name", "en": "Activate", "hash": "6fe8ceb4f8802433", "src": "db2@1.60.1.71542"}
 {"id": 1285702, "field": "name", "en": "Activate", "hash": "6fe8ceb4f8802433", "src": "db2@1.60.1.71542"}
 {"id": 1285704, "field": "name", "en": "Elbow Grease Applied", "hash": "312df5778f0ffde2", "src": "db2@1.60.1.71542"}
+{"id": 1285739, "field": "name", "en": "Come With Me", "hash": "bf9a85a682b95732", "src": "db2@1.60.1.71542"}
+{"id": 1285739, "field": "description", "en": "Teleports the target mortal to a secluded area.", "hash": "ab428993e3d9b2d6", "src": "db2@1.60.1.71542"}
+{"id": 1285795, "field": "name", "en": "Fel Corruption", "hash": "d92ad14852e01555", "src": "db2@1.60.1.71542"}
+{"id": 1285811, "field": "name", "en": "Rise!", "hash": "ad948b792f52efd7", "src": "db2@1.60.1.71542"}
 {"id": 1285824, "field": "name", "en": "Pushing the Button", "hash": "97e2bea4e0b3963d", "src": "db2@1.60.1.71542"}
 {"id": 1285835, "field": "name", "en": "Channeling Crystal", "hash": "432f76965fe445b8", "src": "db2@1.60.1.71542"}
 {"id": 1285835, "field": "description", "en": "Channeling a crystal.", "hash": "241a97d58ddf5265", "src": "db2@1.60.1.71542"}
+{"id": 1285839, "field": "name", "en": "Moonlight Lantern", "hash": "9b8d1bcf3d507791", "src": "db2@1.60.1.71542"}
+{"id": 1285845, "field": "name", "en": "Create Lantern [DNT]", "hash": "c97927b228b569ca", "src": "db2@1.60.1.71542"}
 {"id": 1285849, "field": "name", "en": "Galestrider Riding", "hash": "c31782a785bd983f", "src": "db2@1.60.1.71542"}
 {"id": 1285853, "field": "name", "en": "Galestrider Riding", "hash": "c31782a785bd983f", "src": "db2@1.60.1.71542"}
 {"id": 1285853, "field": "description", "en": "Allows the player to ride a galestrider.", "hash": "69124a9d02bef0f9", "src": "db2@1.60.1.71542"}
 {"id": 1285903, "field": "name", "en": "Being Hunted...", "hash": "97d228d5aa529cf0", "src": "db2@1.60.1.71542"}
 {"id": 1285903, "field": "description", "en": "You are being hunted... good luck.", "hash": "20b750e01395ae1b", "src": "db2@1.60.1.71542"}
 {"id": 1285903, "field": "aura", "en": "You are being hunted. You probably shouldn't be here.", "hash": "6a42debc0bf24a36", "src": "db2@1.60.1.71542"}
+{"id": 1285905, "field": "name", "en": "Call the Moon", "hash": "e031e187de83670b", "src": "db2@1.60.1.71542"}
+{"id": 1285915, "field": "name", "en": "Arcterris Appearance", "hash": "946ea1d922e5e678", "src": "db2@1.60.1.71542"}
 {"id": 1285919, "field": "name", "en": "Load Glaive", "hash": "c7c3d9827c0ca0d1", "src": "db2@1.60.1.71542"}
 {"id": 1285919, "field": "description", "en": "Loads a glaive to be fired.", "hash": "9e48aef1ef0a53c5", "src": "db2@1.60.1.71542"}
 {"id": 1285922, "field": "name", "en": "Load Glaive", "hash": "c7c3d9827c0ca0d1", "src": "db2@1.60.1.71542"}
 {"id": 1285922, "field": "description", "en": "Loads a glaive to be fired.", "hash": "9e48aef1ef0a53c5", "src": "db2@1.60.1.71542"}
+{"id": 1285956, "field": "name", "en": "Un'Goro Pylon Puzzle Incorrect", "hash": "d545d1ef5f200844", "src": "db2@1.60.1.71542"}
+{"id": 1285964, "field": "name", "en": "Resurrection Tracker", "hash": "171e94b8d1c4a0a5", "src": "db2@1.60.1.71542"}
 {"id": 1285982, "field": "name", "en": "Channeling Crystal", "hash": "432f76965fe445b8", "src": "db2@1.60.1.71542"}
 {"id": 1285983, "field": "name", "en": "Channeling Crystal", "hash": "432f76965fe445b8", "src": "db2@1.60.1.71542"}
 {"id": 1285990, "field": "name", "en": "Howling Wind", "hash": "f8180973a3df9495", "src": "db2@1.60.1.71542"}

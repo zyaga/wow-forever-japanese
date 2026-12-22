@@ -6511,6 +6511,7 @@
 {"key": "6605-completion", "speaker": 9996, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-10-06"}}
 {"key": "6605-description", "speaker": 11755, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-10-06"}}
 {"key": "6606-completion", "speaker": 10307, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-10-06"}}
+{"key": "6606-description", "speaker": 11755, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-12-22"}}
 {"key": "6607-completion", "speaker": 12919, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"key": "6607-description", "speaker": 12919, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"key": "6607-progress", "speaker": 12919, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
@@ -8572,6 +8573,7 @@
 {"key": "8389-progress", "speaker": 15350, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-12"}}
 {"key": "8390-completion", "speaker": 15350, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-08"}}
 {"key": "8390-progress", "speaker": 15350, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-08"}}
+{"key": "8391-completion", "speaker": 15351, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-12-22"}}
 {"key": "8391-progress", "speaker": 15351, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"key": "8392-completion", "speaker": 15351, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-12"}}
 {"key": "8392-progress", "speaker": 15351, "provenance": {"source": "vmangos@13b49dc", "imported": "2026-11-12"}}
@@ -9874,6 +9876,7 @@
 {"key": "9-progress", "speaker": 233, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-09"}}
 {"key": "90-completion", "speaker": 272, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-11-30"}}
 {"key": "90-description", "speaker": 272, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-11-30"}}
+{"key": "90-progress", "speaker": 272, "provenance": {"source": "collector@1.60.1.71139", "imported": "2026-12-22"}}
 {"key": "900-completion", "speaker": "narrator", "provenance": {"source": "forever-vo@025070f", "imported": "2026-10-06"}}
 {"key": "900-description", "speaker": "narrator", "provenance": {"source": "forever-vo@025070f", "imported": "2026-10-06"}}
 {"key": "900-progress", "speaker": "narrator", "provenance": {"source": "forever-vo@025070f", "imported": "2026-10-06"}}

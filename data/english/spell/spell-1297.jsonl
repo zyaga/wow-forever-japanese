@@ -51,6 +51,7 @@
 {"id": 1297378, "field": "description", "en": "When struck in combat, inflicts $s1 Nature damage to the attacker.", "hash": "a5e493101d6270ee", "src": "db2@1.60.1.71542"}
 {"id": 1297431, "field": "name", "en": "Lava Eruption", "hash": "7d93fcce09608f01", "src": "db2@1.60.1.71542"}
 {"id": 1297431, "field": "description", "en": "Lava violently erupts from the ground, dealing $S1 Fire damage. ", "hash": "ef6f24bba018f663", "src": "db2@1.60.1.71542"}
+{"id": 1297439, "field": "name", "en": "Prayer of Frost", "hash": "661550fa0d4f231a", "src": "db2@1.60.1.71542"}
 {"id": 1297442, "field": "name", "en": "Increased Fist Weapons 01", "hash": "aabbf2db7f9dcd09", "src": "db2@1.60.1.71542"}
 {"id": 1297442, "field": "description", "en": "Increased Fist Weapons +$s1.", "hash": "cffc03044977ec6c", "src": "db2@1.60.1.71542"}
 {"id": 1297448, "field": "name", "en": "Field Agent Beverage", "hash": "542dab9667f86b29", "src": "db2@1.60.1.71542"}
@@ -61,10 +62,14 @@
 {"id": 1297455, "field": "name", "en": "Resist Charm 06", "hash": "cd7a87468e18204e", "src": "db2@1.60.1.71542"}
 {"id": 1297455, "field": "description", "en": "Reduces the hit chance of Charm effects against you by $s1%.", "hash": "7e411fc29be68a2d", "src": "db2@1.60.1.71542"}
 {"id": 1297517, "field": "name", "en": "Breath", "hash": "b6d8efc4950e0225", "src": "db2@1.60.1.71542"}
+{"id": 1297524, "field": "name", "en": "Spiderling", "hash": "91661e10f20245a2", "src": "db2@1.60.1.71542"}
 {"id": 1297588, "field": "name", "en": "Breath", "hash": "b6d8efc4950e0225", "src": "db2@1.60.1.71542"}
 {"id": 1297589, "field": "name", "en": "Engulfing Flames", "hash": "7eebb422917f1f0d", "src": "db2@1.60.1.71542"}
 {"id": 1297589, "field": "aura", "en": "Dazed.", "hash": "8649cd0f13f4f4b6", "src": "db2@1.60.1.71542"}
 {"id": 1297594, "field": "name", "en": "[DNT] Emote State - Dance", "hash": "1cb9e4d6401d3897", "src": "db2@1.60.1.71542"}
+{"id": 1297597, "field": "name", "en": "Stealth", "hash": "87e718bee5e635c1", "src": "db2@1.60.1.71542"}
+{"id": 1297597, "field": "description", "en": "Enter stealth mode for $d.", "hash": "2b8d6e92eb39906a", "src": "db2@1.60.1.71542"}
+{"id": 1297597, "field": "aura", "en": "Stealthed.", "hash": "150ed46572cb7a09", "src": "db2@1.60.1.71542"}
 {"id": 1297608, "field": "name", "en": "Summon Excitable Slime", "hash": "df5f0939dcd79723", "src": "db2@1.60.1.71542"}
 {"id": 1297608, "field": "description", "en": "Right Click to summon and dismiss your slimeling.", "hash": "744e4a9c5053fa4d", "src": "db2@1.60.1.71542"}
 {"id": 1297626, "field": "name", "en": "Decharge Other", "hash": "2d61b55c300ee85c", "src": "db2@1.60.1.71542"}
@@ -101,7 +106,22 @@
 {"id": 1297813, "field": "name", "en": "Summon Imp", "hash": "e79eae9190e45da9", "src": "db2@1.60.1.71542"}
 {"id": 1297813, "field": "aura", "en": "Being summoned by a presumably very angry warlock.", "hash": "4ad7e4facb30bc62", "src": "db2@1.60.1.71542"}
 {"id": 1297817, "field": "name", "en": "Summon Imp", "hash": "e79eae9190e45da9", "src": "db2@1.60.1.71542"}
+{"id": 1297823, "field": "name", "en": "Pinky", "hash": "8a77d3145da55dba", "src": "db2@1.60.1.71542"}
+{"id": 1297823, "field": "description", "en": "Right click to summon and dismiss this companion.", "hash": "be5ca3bbe1d29d01", "src": "db2@1.60.1.71542"}
+{"id": 1297871, "field": "name", "en": "Astral Presence", "hash": "b5c34696b030c5de", "src": "db2@1.60.1.71542"}
+{"id": 1297871, "field": "description", "en": "Del'lynar's images exist in the liminal space between realities, making them immune to all damage.", "hash": "451aca63f82ceee5", "src": "db2@1.60.1.71542"}
+{"id": 1297871, "field": "aura", "en": "Immune to damage.", "hash": "f75b02dd7868b3ea", "src": "db2@1.60.1.71542"}
 {"id": 1297872, "field": "name", "en": "Cooldown", "hash": "1fda162d31b545c8", "src": "db2@1.60.1.71542"}
+{"id": 1297881, "field": "name", "en": "Arcane Orb", "hash": "7a3fd0b32ead63ab", "src": "db2@1.60.1.71542"}
+{"id": 1297881, "field": "description", "en": "$@spelldesc1295764", "hash": "ff01a149803709e9", "src": "db2@1.60.1.71542"}
+{"id": 1297893, "field": "name", "en": "Inexorable Advance", "hash": "124db0d4258482c3", "src": "db2@1.60.1.71542"}
+{"id": 1297898, "field": "name", "en": "Inexorable Advance", "hash": "124db0d4258482c3", "src": "db2@1.60.1.71542"}
+{"id": 1297898, "field": "description", "en": "Del'lynar commands each of his images to flank him before teleporting across his prison while unleashing several blasts of magical energy. Each of these blasts inflicts $s1 Arcane damage to all players within $A1 yds of an Arcane Image or Del'lynar.\r\n\r\nIn addition, the arcane reverberations leave a pool of $@spellname1297904 behind for $d.", "hash": "053817fbc252e055", "src": "db2@1.60.1.71542"}
+{"id": 1297904, "field": "name", "en": "Overflowing Mana", "hash": "1f8fc74c70c3909c", "src": "db2@1.60.1.71542"}
+{"id": 1297904, "field": "description", "en": "Del'lynar and each of his images leave an area of arcane essence behind that lasts $1297898d. Players within the area suffer $1297905s1 Arcane damage every $t1 sec while within the effect.", "hash": "8fbfe5edbb91bb9c", "src": "db2@1.60.1.71542"}
+{"id": 1297904, "field": "aura", "en": "$1297905s1 Arcane damage inflicted every $t1 sec.", "hash": "5fbeb8d0f0b1e8de", "src": "db2@1.60.1.71542"}
+{"id": 1297905, "field": "name", "en": "Overflowing Mana", "hash": "1f8fc74c70c3909c", "src": "db2@1.60.1.71542"}
+{"id": 1297905, "field": "description", "en": "$@spelldesc1297904", "hash": "ff46bf7fa2f6ba34", "src": "db2@1.60.1.71542"}
 {"id": 1297909, "field": "name", "en": "Test Spell", "hash": "2efc4a14a7d0afe5", "src": "db2@1.60.1.71542"}
 {"id": 1297910, "field": "name", "en": "Bristlecone", "hash": "5d8fcae2d202fa86", "src": "db2@1.60.1.71542"}
 {"id": 1297910, "field": "description", "en": "When struck in combat, inflicts $s1 Nature damage to the attacker.", "hash": "a5e493101d6270ee", "src": "db2@1.60.1.71542"}
@@ -109,6 +129,12 @@
 {"id": 1297921, "field": "description", "en": "Cremate the target for $s1 Fire damage.", "hash": "23318d7e1481f376", "src": "db2@1.60.1.71542"}
 {"id": 1297938, "field": "name", "en": "Portal to the Violet Chamber", "hash": "94d29abc0d3611cf", "src": "db2@1.60.1.71542"}
 {"id": 1297958, "field": "name", "en": "Transform: Dock Worker w/ Bag", "hash": "1919e68834451963", "src": "db2@1.60.1.71542"}
+{"id": 1297966, "field": "name", "en": "Time Stop", "hash": "98fb96e6bd3e7c26", "src": "db2@1.60.1.71542"}
+{"id": 1297966, "field": "description", "en": "Del'lynar manipulates the timestreams, stopping time for all players, causing them to become stunned for $d.", "hash": "29f22f30d51ea83f", "src": "db2@1.60.1.71542"}
+{"id": 1297966, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
 {"id": 1297967, "field": "name", "en": "Propellerstorm", "hash": "eb0f70d938bf6b7d", "src": "db2@1.60.1.71542"}
 {"id": 1297967, "field": "description", "en": "Deals $s1% weapon damage to nearby enemies.", "hash": "31d7dda1bae3bd94", "src": "db2@1.60.1.71542"}
+{"id": 1297971, "field": "name", "en": "Open Portal", "hash": "608d7da2a69d5edc", "src": "db2@1.60.1.71542"}
+{"id": 1297971, "field": "description", "en": "Del'lynar opens a portal to parts unknown.", "hash": "1746cb9c53d0753f", "src": "db2@1.60.1.71542"}
+{"id": 1297974, "field": "name", "en": "Teleport", "hash": "93978a5639a52dd4", "src": "db2@1.60.1.71542"}
 {"id": 1297994, "field": "name", "en": "Spirit of Wind", "hash": "f6714946ddb9bf94", "src": "db2@1.60.1.71542"}

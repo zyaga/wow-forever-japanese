@@ -75,6 +75,18 @@
 {"id": 287416, "field": "description", "en": "Cheesecake makes you happy.", "hash": "81d403b473235fb8", "src": "db2@1.60.1.71542"}
 {"id": 287505, "field": "name", "en": "Tender Strider Meat", "hash": "7e48989fc150c7a4", "src": "db2@1.60.1.71542"}
 {"id": 287505, "field": "description", "en": "Serves Kyle his lunch!\nKyle would delight in taking a bite out of this succulent treat!", "hash": "5e17d5fa76ceb2f4", "src": "db2@1.60.1.71542"}
+{"id": 287620, "field": "name", "en": "Rugged Totemic Backpack", "hash": "004473ea1b9565a8", "src": "db2@1.60.1.71542"}
+{"id": 287621, "field": "name", "en": "Gilded Blademaster's Chestpiece", "hash": "d4fc4ad4bfa34d43", "src": "db2@1.60.1.71542"}
+{"id": 287622, "field": "name", "en": "Gilded Blademaster's Belt", "hash": "3df0e7fe362f7ff6", "src": "db2@1.60.1.71542"}
+{"id": 287623, "field": "name", "en": "Gilded Blademaster's Legguards", "hash": "ea9b7b3d0fbc4cf9", "src": "db2@1.60.1.71542"}
+{"id": 287624, "field": "name", "en": "Gilded Blademaster's Boots", "hash": "b39e8931f23707e6", "src": "db2@1.60.1.71542"}
+{"id": 287625, "field": "name", "en": "Gilded Blademaster's Gloves", "hash": "9f0d0c628f346973", "src": "db2@1.60.1.71542"}
+{"id": 287626, "field": "name", "en": "Gilded Blademaster's Banner", "hash": "f43c56deb6468ad5", "src": "db2@1.60.1.71542"}
+{"id": 287627, "field": "name", "en": "Gilded Blademaster's Collar", "hash": "e53b779d15e23e75", "src": "db2@1.60.1.71542"}
+{"id": 287628, "field": "name", "en": "Gilded Blademaster's Shoulders", "hash": "f3c33b148fc16b05", "src": "db2@1.60.1.71542"}
+{"id": 287647, "field": "name", "en": "Ensemble: Gilded Blademaster's Armor", "hash": "aa37e2f82bf9fb41", "src": "db2@1.60.1.71542"}
+{"id": 287647, "field": "description", "en": "Collect the appearances of this armor set.", "hash": "3bcf52b26d5663c8", "src": "db2@1.60.1.71542"}
+{"id": 287648, "field": "name", "en": "Gilded Blademaster's Greatsword", "hash": "2eaba112c6c8aad3", "src": "db2@1.60.1.71542"}
 {"id": 287958, "field": "name", "en": "Titan Relic", "hash": "d217f2e31d435cfb", "src": "db2@1.60.1.71542"}
 {"id": 287958, "field": "description", "en": "Fragmented remnants of the construct, refracting light like a kaleidoscope.", "hash": "7b1cbbffd1478610", "src": "db2@1.60.1.71542"}
 {"id": 287959, "field": "name", "en": "Titan Relic", "hash": "d217f2e31d435cfb", "src": "db2@1.60.1.71542"}

@@ -116,6 +116,7 @@
 {"id": 1328846, "field": "name", "en": "Boiling Water", "hash": "0f53c5aa96e8169b", "src": "db2@1.60.1.71542"}
 {"id": 1328846, "field": "description", "en": "The water instantly boils, dealing $S1 Physical damage every $t1 sec to anyone inside it.", "hash": "740bde5aae5787cf", "src": "db2@1.60.1.71542"}
 {"id": 1328846, "field": "aura", "en": "Deals $S1 Physical damage every $t1 sec.", "hash": "2a246b11002356ee", "src": "db2@1.60.1.71542"}
+{"id": 1328862, "field": "name", "en": "Camping", "hash": "2059c10bb3c701a8", "src": "db2@1.60.1.71542"}
 {"id": 1328865, "field": "name", "en": "Boiling Scream", "hash": "0ca3c0cc199633c7", "src": "db2@1.60.1.71542"}
 {"id": 1328891, "field": "name", "en": "Enrage", "hash": "64ece3953c46c879", "src": "db2@1.60.1.71542"}
 {"id": 1328891, "field": "description", "en": "Increases the damage dealt by $s1 and casting speed by $s3% for the caster.", "hash": "f21fab2fd99430a6", "src": "db2@1.60.1.71542"}

@@ -4,10 +4,18 @@
 {"id": 268054, "field": "name", "en": "A Curious Blade", "hash": "2be2742892c26453", "src": "db2@1.60.1.71542"}
 {"id": 268109, "field": "name", "en": "Musical Gustjumper", "hash": "059386264e1a2e75", "src": "db2@1.60.1.71542"}
 {"id": 268109, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 268189, "field": "name", "en": "Shurome's Empty Flask", "hash": "447e17b621fcbd88", "src": "db2@1.60.1.71542"}
+{"id": 268189, "field": "description", "en": "Fill Shurome's flask with corrupted water from the moonwell in Jaedenar. This sample is for your own personal use.\nHas not contained drinking water in quite some time.", "hash": "fbbf14d555a86de4", "src": "db2@1.60.1.71542"}
 {"id": 268192, "field": "name", "en": "Bundle of Blacksmithing Materials", "hash": "a6af02b7c5bc232b", "src": "db2@1.60.1.71542"}
+{"id": 268269, "field": "name", "en": "Igthar's Plans: Anvil", "hash": "a98a583cad36d61c", "src": "db2@1.60.1.71542"}
+{"id": 268269, "field": "description", "en": "Use $s1 Dark Iron Bars to create an anvil for Igthar Forgefury.\r\n\r\nAnvils take time to construct, but old dwarves often have tales to tell.\nTeaches you how to craft an anvil to Igthar's specifications.", "hash": "919d663cce582bd2", "src": "db2@1.60.1.71542"}
 {"id": 268298, "field": "name", "en": "Concoction of Cleansing", "hash": "1a86f017d7ea5ddf", "src": "db2@1.60.1.71542"}
 {"id": 268298, "field": "description", "en": "Dispel the warding magic from a member of the Blackthorn Pact.\nThis concoction purges fel corruption from afflicted animals.", "hash": "c93530538658b195", "src": "db2@1.60.1.71542"}
+{"id": 268299, "field": "name", "en": "Igthar's Farewell to Forgewright", "hash": "a96961d685f83dde", "src": "db2@1.60.1.71542"}
+{"id": 268299, "field": "description", "en": "Read the text aloud while standing near Forgewright's Tomb.\nOut of respect, the note should remain folded until you are at the intended area.", "hash": "ec5c369bf567065a", "src": "db2@1.60.1.71542"}
 {"id": 268312, "field": "name", "en": "Monster - Mace1H, Basic Stone Hammer (Large)", "hash": "3509dcfcf7c828ec", "src": "db2@1.60.1.71542"}
+{"id": 268313, "field": "name", "en": "Igthar's Mighty Anvil", "hash": "c97755caffe5be20", "src": "db2@1.60.1.71542"}
+{"id": 268313, "field": "description", "en": "Place Igthar's Mighty Anvil beside the legend himself.", "hash": "916dbf9d000168d4", "src": "db2@1.60.1.71542"}
 {"id": 268336, "field": "name", "en": "Improved Concoction of Cleansing", "hash": "db7ccb1a732b147e", "src": "db2@1.60.1.71542"}
 {"id": 268336, "field": "description", "en": "Cure a sickly animal afflicted by fel taint.\nThis upgraded concoction purges fel corruption from afflicted animals.", "hash": "6210c6c3d1f99357", "src": "db2@1.60.1.71542"}
 {"id": 268341, "field": "name", "en": "Rot-Covered Harpoon", "hash": "5c52e9f96efd5a88", "src": "db2@1.60.1.71542"}
@@ -29,6 +37,8 @@
 {"id": 268423, "field": "description", "en": "Surprisingly long.", "hash": "d1cf375ec9637a2d", "src": "db2@1.60.1.71542"}
 {"id": 268484, "field": "name", "en": "Moonsilver Blade", "hash": "13b35ea0bb413f96", "src": "db2@1.60.1.71542"}
 {"id": 268484, "field": "description", "en": "Sear certain enchanted targets with blazing light causing them to take additional damage from Holy attacks and spells.", "hash": "2dc20edd56e7061f", "src": "db2@1.60.1.71542"}
+{"id": 268501, "field": "name", "en": "Moonlit Lantern", "hash": "9c0bc72d242b5289", "src": "db2@1.60.1.71542"}
+{"id": 268501, "field": "description", "en": "It emits a faint glow despite the absence of a candle.", "hash": "0596cba2648136d2", "src": "db2@1.60.1.71542"}
 {"id": 268502, "field": "name", "en": "Tiny Bronze Whelpling", "hash": "232e15e5c8405045", "src": "db2@1.60.1.71542"}
 {"id": 268502, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
 {"id": 268503, "field": "name", "en": "Tiny Azure Whelpling", "hash": "a54899fcd202681d", "src": "db2@1.60.1.71542"}
@@ -37,14 +47,26 @@
 {"id": 268505, "field": "description", "en": "Plant an explosive charge.", "hash": "9cd1a292e2fdced4", "src": "db2@1.60.1.71542"}
 {"id": 268506, "field": "name", "en": "Lamora's Loot", "hash": "5b5a6542d423ba47", "src": "db2@1.60.1.71542"}
 {"id": 268507, "field": "name", "en": "Broken Staff", "hash": "e00dca56c371e351", "src": "db2@1.60.1.71542"}
+{"id": 268515, "field": "name", "en": "Moonlit Lantern", "hash": "9c0bc72d242b5289", "src": "db2@1.60.1.71542"}
+{"id": 268515, "field": "description", "en": "Light the lantern, revealing secrets within the Hidden Grove.\nIt emits a faint glow despite the absence of a candle.", "hash": "8f279bb0d020fc8b", "src": "db2@1.60.1.71542"}
 {"id": 268516, "field": "name", "en": "Twilight Scouting Report", "hash": "39bd1852aa71bdb1", "src": "db2@1.60.1.71542"}
+{"id": 268517, "field": "name", "en": "Mooncandle Lantern", "hash": "44d1c37a6a730f9f", "src": "db2@1.60.1.71542"}
+{"id": 268517, "field": "description", "en": "Light the lantern with $s4 Illusion Dust, revealing secrets within the Hidden Grove.\nWhen sparked with magic, the candle within will draw away light that would reveal you.", "hash": "ec38bf8781550e00", "src": "db2@1.60.1.71542"}
 {"id": 268518, "field": "name", "en": "Head of the Baron", "hash": "ec83a6208856525d", "src": "db2@1.60.1.71542"}
 {"id": 268520, "field": "name", "en": "Lamora's Key", "hash": "e16dd7e839c0eb33", "src": "db2@1.60.1.71542"}
 {"id": 268521, "field": "name", "en": "Swineherd's Staff", "hash": "d83c4b8b3a5076ec", "src": "db2@1.60.1.71542"}
 {"id": 268521, "field": "description", "en": "Swat a Young Paletusk, sending them back to Bolder'ok.", "hash": "72f4ff649ccdff21", "src": "db2@1.60.1.71542"}
+{"id": 268525, "field": "name", "en": "Kaylaena's Triangulation Device", "hash": "3d8989713b0cbd3d", "src": "db2@1.60.1.71542"}
+{"id": 268525, "field": "description", "en": "Attempt to triangulate the device. Triangulation points are near the entrance to Hyjal, Nordrassil, and in the Tainted Foothills.", "hash": "a80711d11c6461f0", "src": "db2@1.60.1.71542"}
 {"id": 268535, "field": "name", "en": "Bloodied Insignia", "hash": "fb70dfc526276e6a", "src": "db2@1.60.1.71542"}
 {"id": 268536, "field": "name", "en": "Bundle of Hay", "hash": "af7b610c3efcb9c6", "src": "db2@1.60.1.71542"}
+{"id": 268538, "field": "name", "en": "Radiant Power Crystal", "hash": "60917be4f21c102b", "src": "db2@1.60.1.71542"}
+{"id": 268538, "field": "description", "en": "Suspected to interact with the pylons of Un'Goro Crater in yet undiscovered ways.", "hash": "c24af2e3493b80ec", "src": "db2@1.60.1.71542"}
 {"id": 268540, "field": "name", "en": "Bloodied Insignia", "hash": "fb70dfc526276e6a", "src": "db2@1.60.1.71542"}
+{"id": 268546, "field": "name", "en": "Kaylaena's Teleportation Device", "hash": "cdcb246c7fc123bf", "src": "db2@1.60.1.71542"}
+{"id": 268546, "field": "description", "en": "Teleports the user to J.D. Collie's location. Should only be used with Kaylaena's supervision.\nCalibrated to a signal labeled 'BFF'.", "hash": "16daf78947ea8446", "src": "db2@1.60.1.71542"}
+{"id": 268547, "field": "name", "en": "Kaylaena's Teleportation Device", "hash": "cdcb246c7fc123bf", "src": "db2@1.60.1.71542"}
+{"id": 268547, "field": "description", "en": "Hopefully teleports the user to Kaylaena's location. Should only be used with J.D. Collie's supervision.\nCalibrated to a signal labeled 'Triangulation Attempt #4'.", "hash": "cf53ee3f7835f3a9", "src": "db2@1.60.1.71542"}
 {"id": 268548, "field": "name", "en": "Empty Powder Keg", "hash": "99dc6d1abdf7d961", "src": "db2@1.60.1.71542"}
 {"id": 268549, "field": "name", "en": "Bundle of Boar Meat", "hash": "7cdc2c85e809741e", "src": "db2@1.60.1.71542"}
 {"id": 268558, "field": "name", "en": "Trogg's Lucky Rock", "hash": "7928a8ac849515ca", "src": "db2@1.60.1.71542"}
@@ -57,6 +79,12 @@
 {"id": 268582, "field": "name", "en": "Corrupted Totems", "hash": "281f642a17cddd19", "src": "db2@1.60.1.71542"}
 {"id": 268582, "field": "description", "en": "Begins the final ritual summoning.", "hash": "b0389a163fa78426", "src": "db2@1.60.1.71542"}
 {"id": 268586, "field": "name", "en": "Trapclaw's Pincer", "hash": "d2fbee94e0231649", "src": "db2@1.60.1.71542"}
+{"id": 268605, "field": "name", "en": "Letter of Recommendation: Alchemy", "hash": "4fbb1a5a636168fe", "src": "db2@1.60.1.71542"}
+{"id": 268606, "field": "name", "en": "Letter of Recommendation: Blacksmithing", "hash": "7b1c2212be93092e", "src": "db2@1.60.1.71542"}
+{"id": 268607, "field": "name", "en": "Letter of Recommendation: Enchanting", "hash": "0f50c707f818d438", "src": "db2@1.60.1.71542"}
+{"id": 268608, "field": "name", "en": "Letter of Recommendation: Engineering", "hash": "19712be178eb262e", "src": "db2@1.60.1.71542"}
+{"id": 268609, "field": "name", "en": "Letter of Recommendation: Leatherworking", "hash": "b09f9c02db5b93b9", "src": "db2@1.60.1.71542"}
+{"id": 268610, "field": "name", "en": "Letter of Recommendation: Tailoring", "hash": "ccab99c1f5908536", "src": "db2@1.60.1.71542"}
 {"id": 268632, "field": "name", "en": "Beast Entrails", "hash": "adff21b6bd3560d7", "src": "db2@1.60.1.71542"}
 {"id": 268633, "field": "name", "en": "Sea Monster's Head", "hash": "c2eef3c839ba0ac1", "src": "db2@1.60.1.71542"}
 {"id": 268646, "field": "name", "en": "Amberhall's Soulstone", "hash": "34f9f68bb800692f", "src": "db2@1.60.1.71542"}
@@ -85,9 +113,17 @@
 {"id": 268816, "field": "name", "en": "Surplus Crops", "hash": "5679f62f3f04a926", "src": "db2@1.60.1.71542"}
 {"id": 268824, "field": "name", "en": "The Friz Special", "hash": "89f48632dc4252b0", "src": "db2@1.60.1.71542"}
 {"id": 268825, "field": "name", "en": "Bottle of Whispers", "hash": "001eba2af6bfdf89", "src": "db2@1.60.1.71542"}
+{"id": 268828, "field": "name", "en": "Grubbub's Grub", "hash": "007c4c9285aee244", "src": "db2@1.60.1.71542"}
+{"id": 268828, "field": "description", "en": "Who knew ogres could cook?", "hash": "b335b5bff7c26d20", "src": "db2@1.60.1.71542"}
 {"id": 268829, "field": "name", "en": "Chef's Hat", "hash": "be3ec0755bb1fe72", "src": "db2@1.60.1.71542"}
+{"id": 268870, "field": "name", "en": "The Beast's Hide", "hash": "a05543f2a49ee148", "src": "db2@1.60.1.71542"}
+{"id": 268870, "field": "description", "en": "Not to be confused with just any beast's hide.", "hash": "d5aeeab89979e4c9", "src": "db2@1.60.1.71542"}
+{"id": 268872, "field": "name", "en": "Bundle of Steppe Lumber", "hash": "df5dad5ca1bc7d03", "src": "db2@1.60.1.71542"}
+{"id": 268872, "field": "description", "en": "Scorched but salvageable.", "hash": "7501c0c6ded1cba1", "src": "db2@1.60.1.71542"}
 {"id": 268873, "field": "name", "en": "Defender of the Barkskin", "hash": "2bf8b62e5faa22f8", "src": "db2@1.60.1.71542"}
 {"id": 268873, "field": "description", "en": "Calls forth a Barkskin Ancestor to fight at your side and heal you for $d.", "hash": "21118d4442f51011", "src": "db2@1.60.1.71542"}
+{"id": 268874, "field": "name", "en": "Crate of Drums", "hash": "a481bcad3e8e0536", "src": "db2@1.60.1.71542"}
+{"id": 268874, "field": "description", "en": "A heavy package, containing three drums! A note with the name, \"Or'kug\" sticks out the side.", "hash": "84ae454243643081", "src": "db2@1.60.1.71542"}
 {"id": 268879, "field": "name", "en": "Uber Diablo Stone", "hash": "7da47b1c9e52a2bb", "src": "db2@1.60.1.71542"}
 {"id": 268879, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
 {"id": 268880, "field": "name", "en": "\"Secret\" Bait", "hash": "707eca2705758967", "src": "db2@1.60.1.71542"}
@@ -102,8 +138,21 @@
 {"id": 268912, "field": "description", "en": "$@spelldesc434 If you spend at least 10 sec eating, you will become well fed and gain $s2 Stamina for $1248406d. $@spelldesc1243969", "hash": "e5a4e500add7a0f0", "src": "db2@1.60.1.71542"}
 {"id": 268913, "field": "name", "en": "Expiring Crocolisk Steak", "hash": "53228e3ed9f99299", "src": "db2@1.60.1.71542"}
 {"id": 268913, "field": "description", "en": "$@spelldesc434 If you spend at least 10 sec eating, you will become well fed and gain $s2 Stamina for $1248406d. $@spelldesc1243969", "hash": "e5a4e500add7a0f0", "src": "db2@1.60.1.71542"}
+{"id": 268927, "field": "name", "en": "Collie's Scraps", "hash": "84a5cb5df3fa0b27", "src": "db2@1.60.1.71542"}
+{"id": 268927, "field": "description", "en": "Create a Crystal Detonation Device with $s2 Fused Wiring, $s3 Thorium Tubes, and $s4 Dense Blasting Powder.\nAll of the parts necessary to make an explosive, except for those needed to cause it to explode.", "hash": "1b89e870b146a191", "src": "db2@1.60.1.71542"}
+{"id": 268928, "field": "name", "en": "Crystal Detonation Device", "hash": "75b7f04702706abf", "src": "db2@1.60.1.71542"}
+{"id": 268928, "field": "description", "en": "Throw the makeshift bomb to destroy the partially harvested crystal. It is recommended to keep your distance.\nHandle with care!", "hash": "bd26914fdec193a8", "src": "db2@1.60.1.71542"}
 {"id": 268967, "field": "name", "en": "Token of the Wild King", "hash": "a4d801d85ec48827", "src": "db2@1.60.1.71542"}
 {"id": 268967, "field": "description", "en": "This crude necklace bears a passing resemblance to a... bear? Stag? Eagle? Steaglebear?", "hash": "f638d03788f99ecd", "src": "db2@1.60.1.71542"}
+{"id": 268980, "field": "name", "en": "Geenia's Enchanted Sewing Needle", "hash": "5b4d1b3952c9a24f", "src": "db2@1.60.1.71542"}
+{"id": 268980, "field": "description", "en": "Combine $s2 Linen Moonthread, Woolen Moonthread, Silk Moonthread, Mageweave Moonthread, and Runecloth Moonthread into a Spool of Moonthread.\nCraft bolts of cloth near a moonwell to manifest moonthread.", "hash": "0a196677ce6de935", "src": "db2@1.60.1.71542"}
+{"id": 268984, "field": "name", "en": "Spool of Moonthread", "hash": "64da1172e5144304", "src": "db2@1.60.1.71542"}
+{"id": 268984, "field": "description", "en": "It twinkles as light and perspective shifts.", "hash": "ad5722351741cccb", "src": "db2@1.60.1.71542"}
+{"id": 268985, "field": "name", "en": "Linen Moonthread", "hash": "98ff4c726e792f70", "src": "db2@1.60.1.71542"}
+{"id": 268986, "field": "name", "en": "Woolen Moonthread", "hash": "c33fa4f9af713d52", "src": "db2@1.60.1.71542"}
+{"id": 268987, "field": "name", "en": "Silk Moonthread", "hash": "77c03e73b31c39e8", "src": "db2@1.60.1.71542"}
+{"id": 268988, "field": "name", "en": "Mageweave Moonthread", "hash": "ee2c3943cbf2ff1a", "src": "db2@1.60.1.71542"}
+{"id": 268989, "field": "name", "en": "Runecloth Moonthread", "hash": "5322d6d9f51cdd72", "src": "db2@1.60.1.71542"}
 {"id": 268990, "field": "name", "en": "Pristine Fel-Slime Crystal", "hash": "c89a31f736bbc87d", "src": "db2@1.60.1.71542"}
 {"id": 268990, "field": "description", "en": "This flawless crystal hums softly in your hands and emits a faint light. An ashen hue seems to cover its dull surface and fel ash veins create an intricate pattern within.", "hash": "7a499b0dc6d9d72a", "src": "db2@1.60.1.71542"}
 {"id": 268997, "field": "name", "en": "Wormwing Pinfeather", "hash": "57c4f4f08111e2cf", "src": "db2@1.60.1.71542"}

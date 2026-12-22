@@ -1,9 +1,24 @@
+{"id": 1282032, "field": "name", "en": "Create Anvil", "hash": "58b86b9977661037", "src": "db2@1.60.1.71542"}
+{"id": 1282032, "field": "description", "en": "Use $s1 Dark Iron Bars to create an anvil for Igthar Forgefury.\r\n\r\nAnvils take time to construct, but old dwarves often have tales to tell.", "hash": "883ce16af5898cad", "src": "db2@1.60.1.71542"}
+{"id": 1282071, "field": "name", "en": "Frightening Howl", "hash": "879f4846d2be442c", "src": "db2@1.60.1.71542"}
+{"id": 1282071, "field": "description", "en": "The caster releases a fearsome howl, sending all enemies within $A1 yds fleeing in fear for $d.", "hash": "75159addb185f5fe", "src": "db2@1.60.1.71542"}
+{"id": 1282071, "field": "aura", "en": "Fleeing in fear!", "hash": "fa67e49b461af324", "src": "db2@1.60.1.71542"}
+{"id": 1282076, "field": "name", "en": "Command: Kill!", "hash": "7fa8b08062d17985", "src": "db2@1.60.1.71542"}
+{"id": 1282076, "field": "description", "en": "$@spelldesc1282082", "hash": "ed0b2decdd4b13c8", "src": "db2@1.60.1.71542"}
 {"id": 1282082, "field": "name", "en": "Command: Kill!", "hash": "7fa8b08062d17985", "src": "db2@1.60.1.71542"}
 {"id": 1282082, "field": "description", "en": "Commands Snarlfang and Terrorhowl to attack a random enemy for $d.", "hash": "56cc0cd4583ecd76", "src": "db2@1.60.1.71542"}
 {"id": 1282082, "field": "aura", "en": "A wolf is directing its attacks at you!", "hash": "589669886b30f9c9", "src": "db2@1.60.1.71542"}
+{"id": 1282149, "field": "name", "en": "Reading Aloud", "hash": "094689126c6142fc", "src": "db2@1.60.1.71542"}
+{"id": 1282149, "field": "description", "en": "Read the text aloud while standing near Forgewright's Tomb.", "hash": "a35b3fc6df03fbd9", "src": "db2@1.60.1.71542"}
+{"id": 1282149, "field": "aura", "en": "Reading Igthar's Farewell to Forgewright.", "hash": "2cb5721002d37374", "src": "db2@1.60.1.71542"}
 {"id": 1282185, "field": "name", "en": "DNT Kill Credit", "hash": "c2ff79355f5256a4", "src": "db2@1.60.1.71542"}
 {"id": 1282189, "field": "name", "en": "Renalard's Tuft", "hash": "c2bd79b19b3ff68e", "src": "db2@1.60.1.71542"}
 {"id": 1282189, "field": "description", "en": "Take a tuft of fur from Renalard's tail.", "hash": "7f610cd980ee4a2e", "src": "db2@1.60.1.71542"}
+{"id": 1282204, "field": "name", "en": "Igthar's Mighty Anvil", "hash": "c97755caffe5be20", "src": "db2@1.60.1.71542"}
+{"id": 1282204, "field": "description", "en": "Reduces your movement speed by $s1%. ", "hash": "4dffc690e93e486c", "src": "db2@1.60.1.71542"}
+{"id": 1282204, "field": "aura", "en": "Movement speed reduced by $s1%$?pc4102[ (while alive).][.]", "hash": "530ff174caed57cf", "src": "db2@1.60.1.71542"}
+{"id": 1282217, "field": "name", "en": "Place Anvil", "hash": "5894acb1d4e95613", "src": "db2@1.60.1.71542"}
+{"id": 1282217, "field": "description", "en": "Place Igthar's Mighty Anvil beside the legend himself.", "hash": "916dbf9d000168d4", "src": "db2@1.60.1.71542"}
 {"id": 1282264, "field": "name", "en": "DNT", "hash": "0011f6a20dfbb637", "src": "db2@1.60.1.71542"}
 {"id": 1282264, "field": "description", "en": "Smites an enemy, inflicting Holy damage.", "hash": "20941603b5439484", "src": "db2@1.60.1.71542"}
 {"id": 1282380, "field": "name", "en": "Rain of Fire", "hash": "10bf9d846ae16c50", "src": "db2@1.60.1.71542"}
@@ -23,6 +38,8 @@
 {"id": 1282394, "field": "name", "en": "Set of Mauls", "hash": "0f7689771a3ffd58", "src": "db2@1.60.1.71542"}
 {"id": 1282394, "field": "description", "en": "Mugg equips a set of two 2-handed mauls, increasing his melee damage done by $s1%.", "hash": "e62e14433209b0e0", "src": "db2@1.60.1.71542"}
 {"id": 1282394, "field": "aura", "en": "Melee attack damage increased by $s1%.", "hash": "62bcb889e6366083", "src": "db2@1.60.1.71542"}
+{"id": 1282396, "field": "name", "en": "Crushing Slam", "hash": "64e0384b624070ba", "src": "db2@1.60.1.71542"}
+{"id": 1282397, "field": "name", "en": "Crushing Slam", "hash": "64e0384b624070ba", "src": "db2@1.60.1.71542"}
 {"id": 1282398, "field": "name", "en": "Plant Seeds", "hash": "4bab6698549797ec", "src": "db2@1.60.1.71542"}
 {"id": 1282398, "field": "description", "en": "Plant the seed in a Greenhouse to grow it over time.", "hash": "30332618603fa496", "src": "db2@1.60.1.71542"}
 {"id": 1282422, "field": "name", "en": "Set Health to 50%", "hash": "28f848621b289f4c", "src": "db2@1.60.1.71542"}
@@ -38,22 +55,49 @@
 {"id": 1282495, "field": "aura", "en": "Nearly impervious to incoming damage.", "hash": "f64cae066fbd0d13", "src": "db2@1.60.1.71542"}
 {"id": 1282503, "field": "name", "en": "Blazewind Blast", "hash": "6b6393d4225b50b3", "src": "db2@1.60.1.71542"}
 {"id": 1282503, "field": "description", "en": "Sear the target with a vortex of blazing wind, dealing $s1 Holystorm damage. Deals $s2 times as much damage to Wolves and Worgen.", "hash": "eb0f77c30bb30b93", "src": "db2@1.60.1.71542"}
+{"id": 1282504, "field": "name", "en": "Monstrous Slam", "hash": "d1f5402653e792b1", "src": "db2@1.60.1.71542"}
+{"id": 1282504, "field": "description", "en": "Inflicts $S1 Physical damage to all nearby players, stunning them for $t1 sec.", "hash": "0401976c170ee281", "src": "db2@1.60.1.71542"}
+{"id": 1282504, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
 {"id": 1282510, "field": "name", "en": "Ping Farholde Trainee", "hash": "3634a191a19aa690", "src": "db2@1.60.1.71542"}
+{"id": 1282511, "field": "name", "en": "Undying Oath", "hash": "0098c793b7d8a81e", "src": "db2@1.60.1.71542"}
+{"id": 1282511, "field": "description", "en": "Increases attack speed by $S2% and heals the caster for $S1% of maximum health every $t1 sec.", "hash": "87391babcc0ca94c", "src": "db2@1.60.1.71542"}
+{"id": 1282511, "field": "aura", "en": "Attack speed increased by $S2% and healed for $S1% of maximum health every $t1 sec.", "hash": "fd1d8772b7f6ba53", "src": "db2@1.60.1.71542"}
+{"id": 1282517, "field": "name", "en": "Rotted Strike", "hash": "14cf7bc5a3970f0f", "src": "db2@1.60.1.71542"}
+{"id": 1282519, "field": "name", "en": "Rotted Strike", "hash": "14cf7bc5a3970f0f", "src": "db2@1.60.1.71542"}
+{"id": 1282519, "field": "description", "en": "Inflicts $s1 Physical damage to nearby enemies, increasing the time between their attacks by $s3% and slowing their movement by $s2% for $d.", "hash": "5a515d2083459ca8", "src": "db2@1.60.1.71542"}
+{"id": 1282519, "field": "aura", "en": "Time between attacks increased by $s3%.\r\nMovement speed reduced by $s2%.", "hash": "51978cac935f9d1f", "src": "db2@1.60.1.71542"}
 {"id": 1282571, "field": "name", "en": "Swim", "hash": "0b3e8898b128b139", "src": "db2@1.60.1.71542"}
 {"id": 1282576, "field": "name", "en": "Plant Charge", "hash": "349457d13aba1119", "src": "db2@1.60.1.71542"}
 {"id": 1282576, "field": "description", "en": "Plant an explosive charge.", "hash": "9cd1a292e2fdced4", "src": "db2@1.60.1.71542"}
 {"id": 1282590, "field": "name", "en": "Immolate", "hash": "c1cd0d857455f570", "src": "db2@1.60.1.71542"}
+{"id": 1282595, "field": "name", "en": "Enter Archimonde's Fall", "hash": "a24d315ea2ef7028", "src": "db2@1.60.1.71542"}
+{"id": 1282598, "field": "name", "en": "Exit Archimonde's Fall", "hash": "d9fd42570332b339", "src": "db2@1.60.1.71542"}
+{"id": 1282611, "field": "name", "en": "Healing Wave", "hash": "be19486873d819cb", "src": "db2@1.60.1.71542"}
+{"id": 1282611, "field": "description", "en": "Calls upon Nature magic to heal an ally.", "hash": "a861c49b618fd296", "src": "db2@1.60.1.71542"}
 {"id": 1282612, "field": "name", "en": "Legacy System - Create Trait Config", "hash": "778e436ba5cb06f9", "src": "db2@1.60.1.71542"}
+{"id": 1282615, "field": "name", "en": "Harpoon", "hash": "ff9d6184d21e1f3d", "src": "db2@1.60.1.71542"}
+{"id": 1282615, "field": "description", "en": "Var'taka throws his harpoon at a random player, inflicting $S2 Physical damage and pulling them to his location.", "hash": "073998458d071ef7", "src": "db2@1.60.1.71542"}
 {"id": 1282617, "field": "name", "en": "Hybridize Seeds", "hash": "99474c2919237253", "src": "db2@1.60.1.71542"}
 {"id": 1282618, "field": "name", "en": "Hybridize Seeds", "hash": "99474c2919237253", "src": "db2@1.60.1.71542"}
 {"id": 1282619, "field": "name", "en": "Hybridize Seeds", "hash": "99474c2919237253", "src": "db2@1.60.1.71542"}
 {"id": 1282620, "field": "name", "en": "Hybridize Seeds", "hash": "99474c2919237253", "src": "db2@1.60.1.71542"}
 {"id": 1282621, "field": "name", "en": "Hybridize Seeds", "hash": "99474c2919237253", "src": "db2@1.60.1.71542"}
+{"id": 1282623, "field": "name", "en": "Moonlit Lantern", "hash": "9c0bc72d242b5289", "src": "db2@1.60.1.71542"}
+{"id": 1282623, "field": "description", "en": "Light the lantern, revealing secrets within the Hidden Grove.", "hash": "186fa9f6a6c6fed6", "src": "db2@1.60.1.71542"}
+{"id": 1282623, "field": "aura", "en": "Revealing secrets within the Hidden Grove.", "hash": "70bd0096832cd622", "src": "db2@1.60.1.71542"}
+{"id": 1282626, "field": "name", "en": "Mooncandle Lantern", "hash": "44d1c37a6a730f9f", "src": "db2@1.60.1.71542"}
+{"id": 1282626, "field": "description", "en": "Light the lantern with $s4 Illusion Dust, revealing secrets within the Hidden Grove.", "hash": "99388d4b94a1bd11", "src": "db2@1.60.1.71542"}
+{"id": 1282626, "field": "aura", "en": "Revealing secrets within the Hidden Grove.", "hash": "70bd0096832cd622", "src": "db2@1.60.1.71542"}
 {"id": 1282628, "field": "name", "en": "Hybridize Seeds", "hash": "99474c2919237253", "src": "db2@1.60.1.71542"}
+{"id": 1282631, "field": "name", "en": "Illusion", "hash": "7bda89f9044dddfb", "src": "db2@1.60.1.71542"}
 {"id": 1282634, "field": "name", "en": "Hybridize Seeds", "hash": "99474c2919237253", "src": "db2@1.60.1.71542"}
 {"id": 1282635, "field": "name", "en": "Hybridize Seeds", "hash": "99474c2919237253", "src": "db2@1.60.1.71542"}
 {"id": 1282636, "field": "name", "en": "Hybridize Seeds", "hash": "99474c2919237253", "src": "db2@1.60.1.71542"}
 {"id": 1282638, "field": "name", "en": "Hybridize Seeds", "hash": "99474c2919237253", "src": "db2@1.60.1.71542"}
+{"id": 1282639, "field": "name", "en": "Frightened", "hash": "37a2f7f5bceda046", "src": "db2@1.60.1.71542"}
+{"id": 1282639, "field": "aura", "en": "Frightened by the presence of imposing creatures, such as you.", "hash": "22fad00b871cc1c0", "src": "db2@1.60.1.71542"}
+{"id": 1282659, "field": "name", "en": "Harpoon", "hash": "ff9d6184d21e1f3d", "src": "db2@1.60.1.71542"}
+{"id": 1282659, "field": "description", "en": "$@spelldesc<1282615>", "hash": "ecaa55a74c835750", "src": "db2@1.60.1.71542"}
 {"id": 1282662, "field": "name", "en": "Unlock Chest", "hash": "c8b7a9997af1ea6f", "src": "db2@1.60.1.71542"}
 {"id": 1282666, "field": "name", "en": "[DNT] Recruit Ogre Miner", "hash": "bc3948a72910a678", "src": "db2@1.60.1.71542"}
 {"id": 1282668, "field": "name", "en": "Growing Herb", "hash": "2c825c2b01241113", "src": "db2@1.60.1.71542"}
@@ -95,6 +139,8 @@
 {"id": 1282715, "field": "name", "en": "Growing Herb", "hash": "2c825c2b01241113", "src": "db2@1.60.1.71542"}
 {"id": 1282717, "field": "name", "en": "Growing Herb", "hash": "2c825c2b01241113", "src": "db2@1.60.1.71542"}
 {"id": 1282718, "field": "name", "en": "Growing Herb", "hash": "2c825c2b01241113", "src": "db2@1.60.1.71542"}
+{"id": 1282725, "field": "name", "en": "Triangulate", "hash": "cf0cdd7e626821ce", "src": "db2@1.60.1.71542"}
+{"id": 1282725, "field": "description", "en": "Attempt to triangulate the device. Triangulation points are near the entrance to Hyjal, Nordrassil, and in the Tainted Foothills.", "hash": "a80711d11c6461f0", "src": "db2@1.60.1.71542"}
 {"id": 1282731, "field": "name", "en": "Plant Seeds", "hash": "4bab6698549797ec", "src": "db2@1.60.1.71542"}
 {"id": 1282732, "field": "name", "en": "Plant Seeds", "hash": "4bab6698549797ec", "src": "db2@1.60.1.71542"}
 {"id": 1282733, "field": "name", "en": "Overpower", "hash": "ae7e28e7ca49b0c3", "src": "db2@1.60.1.71542"}
@@ -106,8 +152,26 @@
 {"id": 1282737, "field": "description", "en": "Plant the seed in a Greenhouse to grow it over time.", "hash": "30332618603fa496", "src": "db2@1.60.1.71542"}
 {"id": 1282738, "field": "name", "en": "Plant Seeds", "hash": "4bab6698549797ec", "src": "db2@1.60.1.71542"}
 {"id": 1282738, "field": "description", "en": "Plant the seed in a Greenhouse to grow it over time.", "hash": "30332618603fa496", "src": "db2@1.60.1.71542"}
+{"id": 1282746, "field": "name", "en": "Harpoon", "hash": "ff9d6184d21e1f3d", "src": "db2@1.60.1.71542"}
+{"id": 1282746, "field": "description", "en": "$@spelldesc<1282615>", "hash": "ecaa55a74c835750", "src": "db2@1.60.1.71542"}
+{"id": 1282753, "field": "name", "en": "Harpoon", "hash": "ff9d6184d21e1f3d", "src": "db2@1.60.1.71542"}
+{"id": 1282753, "field": "description", "en": "$@spelldesc<1282615>", "hash": "ecaa55a74c835750", "src": "db2@1.60.1.71542"}
+{"id": 1282771, "field": "name", "en": "Kaylaena's Teleportation Device", "hash": "cdcb246c7fc123bf", "src": "db2@1.60.1.71542"}
+{"id": 1282771, "field": "description", "en": "Teleports the user to J.D. Collie's location. Should only be used with Kaylaena's supervision.", "hash": "876592b88554ea55", "src": "db2@1.60.1.71542"}
+{"id": 1282773, "field": "name", "en": "Kaylaena's Teleportation Device", "hash": "cdcb246c7fc123bf", "src": "db2@1.60.1.71542"}
+{"id": 1282773, "field": "description", "en": "Hopefully teleports the user to Kaylaena's location. Should only be used with J.D. Collie's supervision.", "hash": "699944e0611c0fea", "src": "db2@1.60.1.71542"}
 {"id": 1282775, "field": "name", "en": "Serving Meat", "hash": "32689249385e9de7", "src": "db2@1.60.1.71542"}
+{"id": 1282777, "field": "name", "en": "Un'Goro Pylon Puzzle Solved", "hash": "9d1d076ad9efa486", "src": "db2@1.60.1.71542"}
 {"id": 1282793, "field": "name", "en": "Retrieve Heirloom", "hash": "a5787e44a76e229d", "src": "db2@1.60.1.71542"}
+{"id": 1282842, "field": "name", "en": "Embrine", "hash": "932077e6b82492a8", "src": "db2@1.60.1.71542"}
+{"id": 1282842, "field": "description", "en": "Conjures a bubble of water around a random nearby target, stunning them and causing them to drown over time.", "hash": "145b9234759e0160", "src": "db2@1.60.1.71542"}
+{"id": 1282843, "field": "name", "en": "Embrine", "hash": "932077e6b82492a8", "src": "db2@1.60.1.71542"}
+{"id": 1282843, "field": "aura", "en": "Caught in a magical bubble of seawater. Unable to move or act.", "hash": "45f8c97e0736c798", "src": "db2@1.60.1.71542"}
+{"id": 1282844, "field": "name", "en": "Embrine", "hash": "932077e6b82492a8", "src": "db2@1.60.1.71542"}
+{"id": 1282845, "field": "name", "en": "Embrine", "hash": "932077e6b82492a8", "src": "db2@1.60.1.71542"}
+{"id": 1282860, "field": "name", "en": "Waterbolt Volley", "hash": "e7412d4346911206", "src": "db2@1.60.1.71542"}
+{"id": 1282860, "field": "description", "en": "Inflicts Frost damage to nearby enemies.", "hash": "4053a3ef54df32fa", "src": "db2@1.60.1.71542"}
+{"id": 1282921, "field": "name", "en": "Blood Rite", "hash": "9b6755f144f364b5", "src": "db2@1.60.1.71542"}
 {"id": 1282951, "field": "name", "en": "Placing", "hash": "47b99905ec11855e", "src": "db2@1.60.1.71542"}
 {"id": 1282951, "field": "description", "en": "Plant the makeshift banner to lure out the alliance scoutmaster.", "hash": "e55b0b662e8e1661", "src": "db2@1.60.1.71542"}
 {"id": 1282953, "field": "name", "en": "Cleansing Ritual", "hash": "1fbd7b39103ac0a6", "src": "db2@1.60.1.71542"}

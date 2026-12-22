@@ -34,7 +34,20 @@
 {"id": 1250228, "field": "name", "en": "[DNT] Stage Spawn", "hash": "76f3bb5f17e85180", "src": "db2@1.60.1.71542"}
 {"id": 1250266, "field": "name", "en": "Shoot", "hash": "befeed7c70f5ab5b", "src": "db2@1.60.1.71542"}
 {"id": 1250266, "field": "description", "en": "Shoots at an enemy, inflicting Physical damage.", "hash": "75634826c9339361", "src": "db2@1.60.1.71542"}
+{"id": 1250289, "field": "name", "en": "(DNT) Bandalar Spawn Visuals Aura", "hash": "3b64c767085c2397", "src": "db2@1.60.1.71542"}
 {"id": 1250313, "field": "name", "en": "(DNT) Frozen Treant Visuals", "hash": "7bac769832dafc51", "src": "db2@1.60.1.71542"}
+{"id": 1250316, "field": "name", "en": "Force of Nature", "hash": "76b661984cc42adc", "src": "db2@1.60.1.71542"}
+{"id": 1250316, "field": "aura", "en": "Periodically summoning inactive Treants.", "hash": "18f6925494348dca", "src": "db2@1.60.1.71542"}
+{"id": 1250320, "field": "name", "en": "Force of Nature", "hash": "76b661984cc42adc", "src": "db2@1.60.1.71542"}
+{"id": 1250350, "field": "name", "en": "Force of Nature", "hash": "76b661984cc42adc", "src": "db2@1.60.1.71542"}
+{"id": 1250357, "field": "name", "en": "Force of Nature", "hash": "76b661984cc42adc", "src": "db2@1.60.1.71542"}
+{"id": 1250381, "field": "name", "en": "Entangling Roots", "hash": "2c0883989bcc14e2", "src": "db2@1.60.1.71542"}
+{"id": 1250381, "field": "aura", "en": "Entangled in powerful roots and unable to move.", "hash": "d3044ab35aefa9cc", "src": "db2@1.60.1.71542"}
+{"id": 1250387, "field": "name", "en": "Heaven's Wrath", "hash": "f163380b76d56ab2", "src": "db2@1.60.1.71542"}
+{"id": 1250387, "field": "description", "en": "Primal magic primes the target to explode, dealing $1250396S1 damage to the target and their nearby allies after $t1 sec.", "hash": "635a47e9f0ba4d9d", "src": "db2@1.60.1.71542"}
+{"id": 1250387, "field": "aura", "en": "Primed to explode, dealing $1250396S1 Nature damage to yourself and nearby allies.", "hash": "66f58469e9275dbb", "src": "db2@1.60.1.71542"}
+{"id": 1250396, "field": "name", "en": "Heaven's Wrath", "hash": "f163380b76d56ab2", "src": "db2@1.60.1.71542"}
+{"id": 1250396, "field": "description", "en": "Deals $S1 Nature damage to the target and all allies within $r1 yds.", "hash": "1f3144da2ec88a59", "src": "db2@1.60.1.71542"}
 {"id": 1250418, "field": "name", "en": "Quest Invisibility", "hash": "b7eb6cac426334a3", "src": "db2@1.60.1.71542"}
 {"id": 1250419, "field": "name", "en": "Nether Grip", "hash": "435ab95865aeb5dd", "src": "db2@1.60.1.71542"}
 {"id": 1250421, "field": "name", "en": "Withering Link", "hash": "48ce2ffe787109e9", "src": "db2@1.60.1.71542"}
@@ -48,6 +61,13 @@
 {"id": 1250462, "field": "name", "en": "Thorns Aura", "hash": "5664420de6b87ced", "src": "db2@1.60.1.71542"}
 {"id": 1250462, "field": "description", "en": "Magical thorns deal $S1 Nature damage to anyone who attacks in melee.", "hash": "82c58d13e0050243", "src": "db2@1.60.1.71542"}
 {"id": 1250462, "field": "aura", "en": "Surrounded by magical thorns, dealing $S1 Nature damage when attacked in melee.", "hash": "27611b2fcc9f37c7", "src": "db2@1.60.1.71542"}
+{"id": 1250467, "field": "name", "en": "Barkskin", "hash": "a9a3711f5cf7157f", "src": "db2@1.60.1.71542"}
+{"id": 1250467, "field": "aura", "en": "Absorbs $s1 damage before breaking.", "hash": "891791441a694ddd", "src": "db2@1.60.1.71542"}
+{"id": 1250468, "field": "name", "en": "Tranquility", "hash": "f3d301a233979744", "src": "db2@1.60.1.71542"}
+{"id": 1250468, "field": "description", "en": "Regenerates all nearby group members for $s1 every $t1 sec for $d. Druid must channel to maintain the spell.", "hash": "d7ef7bcd249ddcb8", "src": "db2@1.60.1.71542"}
+{"id": 1250468, "field": "aura", "en": "Heals self and nearby creatures for $s1 every $t1 sec.", "hash": "7f3f084b01d5f4c8", "src": "db2@1.60.1.71542"}
+{"id": 1250494, "field": "name", "en": "Wild Slash", "hash": "d42684874c235fc1", "src": "db2@1.60.1.71542"}
+{"id": 1250494, "field": "description", "en": "Swings at the target, dealing $S1 Nature damage to all targets in a cone.", "hash": "56e78eb13c04cb67", "src": "db2@1.60.1.71542"}
 {"id": 1250535, "field": "name", "en": "Eclipse Landing", "hash": "8043b29257feed08", "src": "db2@1.60.1.71542"}
 {"id": 1250617, "field": "name", "en": "The Allfur", "hash": "dbc1cf5af7bc4022", "src": "db2@1.60.1.71542"}
 {"id": 1250618, "field": "name", "en": "The Allfur", "hash": "dbc1cf5af7bc4022", "src": "db2@1.60.1.71542"}

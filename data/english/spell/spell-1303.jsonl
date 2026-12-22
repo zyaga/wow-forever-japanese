@@ -25,6 +25,9 @@
 {"id": 1303140, "field": "name", "en": "Print Threat Per Target Periodic", "hash": "b970f8ec9a6a13f2", "src": "db2@1.60.1.71542"}
 {"id": 1303140, "field": "description", "en": "Broadcast threat of all nearby NPCs within $1303135A1 yds every $t1 sec.\r\n", "hash": "7ff51452be5fbed2", "src": "db2@1.60.1.71542"}
 {"id": 1303140, "field": "aura", "en": "Broadcast threat of all nearby NPCs within $1303135A1 yds every $t1 sec.", "hash": "7ff51452be5fbed2", "src": "db2@1.60.1.71542"}
+{"id": 1303199, "field": "name", "en": "Drain Mana", "hash": "346f2d0ad31676a2", "src": "db2@1.60.1.71542"}
+{"id": 1303199, "field": "description", "en": "Drains mana from the target.", "hash": "490a8d1296024f80", "src": "db2@1.60.1.71542"}
+{"id": 1303201, "field": "name", "en": "Drain Mana", "hash": "346f2d0ad31676a2", "src": "db2@1.60.1.71542"}
 {"id": 1303209, "field": "name", "en": "Plague Mind", "hash": "047a60b5d3d5e200", "src": "db2@1.60.1.71542"}
 {"id": 1303209, "field": "description", "en": "Diseases an enemy for $d, draining $s1 mana every $t1 sec. and transferring it to you.", "hash": "8aafd777ad88cac0", "src": "db2@1.60.1.71542"}
 {"id": 1303209, "field": "aura", "en": "$s1 mana leeched every $t1 sec.", "hash": "7f81e2e093a219d3", "src": "db2@1.60.1.71542"}
@@ -32,6 +35,7 @@
 {"id": 1303215, "field": "description", "en": "Summons and dismisses a rideable caravan kodo.", "hash": "4c609ee31b70e9ea", "src": "db2@1.60.1.71542"}
 {"id": 1303215, "field": "aura", "en": "$?j1g[Increases ground speed by $j1g%. ][]", "hash": "2195529a9fc68c06", "src": "db2@1.60.1.71542"}
 {"id": 1303218, "field": "name", "en": "Portal", "hash": "452ed066e787debf", "src": "db2@1.60.1.71542"}
+{"id": 1303224, "field": "name", "en": "[DNT] Reset Pylon Puzzle Tracking", "hash": "3f724f019de9e930", "src": "db2@1.60.1.71542"}
 {"id": 1303226, "field": "name", "en": "Frostbolt", "hash": "07e909249a76c75c", "src": "db2@1.60.1.71542"}
 {"id": 1303226, "field": "description", "en": "Inflicts Frost damage to an enemy and reduces its movement speed for $d.", "hash": "025dbef14d3459ab", "src": "db2@1.60.1.71542"}
 {"id": 1303226, "field": "aura", "en": "Reduced movement speed.", "hash": "eadcb05af3f29532", "src": "db2@1.60.1.71542"}
@@ -102,6 +106,15 @@
 {"id": 1303634, "field": "name", "en": "Barkskin Blessing", "hash": "e32e1474b13a9582", "src": "db2@1.60.1.71542"}
 {"id": 1303634, "field": "description", "en": "Cures the target of ailments.", "hash": "b7bf7abb72392e62", "src": "db2@1.60.1.71542"}
 {"id": 1303634, "field": "aura", "en": "Curing ailments.", "hash": "8be991aa634213da", "src": "db2@1.60.1.71542"}
+{"id": 1303669, "field": "name", "en": "Amethyst Cleave", "hash": "105832a1716cb42a", "src": "db2@1.60.1.71542"}
+{"id": 1303669, "field": "description", "en": "$s1 Physical damage divided evenly among all affected targets.", "hash": "4f1170f76bff0dc0", "src": "db2@1.60.1.71542"}
+{"id": 1303670, "field": "name", "en": "Amethyst Cleave", "hash": "105832a1716cb42a", "src": "db2@1.60.1.71542"}
+{"id": 1303672, "field": "name", "en": "Amethyst Cleave", "hash": "105832a1716cb42a", "src": "db2@1.60.1.71542"}
+{"id": 1303673, "field": "name", "en": "Jagged Wounds", "hash": "d7cc85ce91c737bc", "src": "db2@1.60.1.71542"}
+{"id": 1303673, "field": "description", "en": "Increases damage taken from $@spellname1322304 by $s1%.", "hash": "85990391f0f61745", "src": "db2@1.60.1.71542"}
+{"id": 1303673, "field": "aura", "en": "Increases damage taken from $@spellname1322304 by $s1%.", "hash": "85990391f0f61745", "src": "db2@1.60.1.71542"}
+{"id": 1303674, "field": "name", "en": "Amethyst Cleave", "hash": "105832a1716cb42a", "src": "db2@1.60.1.71542"}
+{"id": 1303677, "field": "name", "en": "Resonant Pulse", "hash": "47655b26e54bb392", "src": "db2@1.60.1.71542"}
 {"id": 1303755, "field": "name", "en": "Toss Hearthstone", "hash": "e4e7c1a812176a2e", "src": "db2@1.60.1.71542"}
 {"id": 1303755, "field": "description", "en": "Toss a Hearthstone to a wounded Slave Worker.", "hash": "234cc09d32a28a52", "src": "db2@1.60.1.71542"}
 {"id": 1303755, "field": "aura", "en": "Attempting a daring escape!", "hash": "105909c3446fb8bf", "src": "db2@1.60.1.71542"}

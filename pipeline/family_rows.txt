@@ -54,7 +54,62 @@ AchievementTitle:64156  curated  3e797bdc5a17714c  # Hidden: BETA Survey - Level
 AchievementTitle:64157  curated  9b367fa462b18eb7  # Hidden: BETA Survey - Level 30 - Rogue
 AchievementTitle:64158  curated  aac4506e1350fdca  # Hidden: BETA Survey - Level 30 - Priest
 AchievementTitle:64159  curated  e2c81e2a8a58b9f6  # Hidden: BETA Survey - Level 30 - Paladin
+AchievementTitle:64195  developer  dff6d98bc942eda5  # Hidden: Flight Path Tracker - EK - Westfall
+AchievementTitle:64196  developer  d29ed73c75aa9908  # Hidden: Flight Path Tracker - EK - Stormwind
+AchievementTitle:64197  developer  a886692f36e39f20  # Hidden: Flight Path Tracker - EK - Arathi
+AchievementTitle:64198  developer  4e655200940b4999  # Hidden: Flight Path Tracker - EK - Wetlands
+AchievementTitle:64199  developer  f70612d08378d6f6  # Hidden: Flight Path Tracker - EK - Badlands
+AchievementTitle:64200  developer  f6d573c4c22b83cb  # Hidden: Flight Path Tracker - EK - Riverglades
+AchievementTitle:64201  developer  ab4b201aad6fe1e3  # Hidden: Flight Path Tracker - EK - Redridge
+AchievementTitle:64202  developer  be1f954b40916b30  # Hidden: Flight Path Tracker - EK - Hillsbrad
+AchievementTitle:64203  developer  b204bce9311d9cb1  # Hidden: Flight Path Tracker - EK - Duskwood
 AchievementTitle:64208  curated  ede437bf39a504f8  # <Hidden> Completed New Player Experience (Account)
+AchievementTitle:64236  developer  3d537111fd111f19  # Hidden: Flight Path Tracker - EK - Blasted Lands
+AchievementTitle:64237  developer  b2ea413732dd8d85  # Hidden: Flight Path Tracker - EK - Burning Steppes
+AchievementTitle:64238  developer  5f14b0301321dc26  # Hidden: Flight Path Tracker - EK - Eastern Plaguelands
+AchievementTitle:64239  developer  42df7896ca7ffff7  # Hidden: Flight Path Tracker - EK - Ironforge
+AchievementTitle:64240  developer  a2d2a6ce770ef684  # Hidden: Flight Path Tracker - EK - Loch Modan
+AchievementTitle:64241  developer  ece94097480153f0  # Hidden: Flight Path Tracker - EK - Searing Gorge
+AchievementTitle:64242  developer  39a56462e378a81e  # Hidden: Flight Path Tracker - EK - Silverpine Forest
+AchievementTitle:64243  developer  ec32c6a3e2e46349  # Hidden: Flight Path Tracker - EK - Stranglethorn (H)
+AchievementTitle:64244  developer  24dda746e05fd3af  # Hidden: Flight Path Tracker - EK - Swamp of Sorrows
+AchievementTitle:64245  developer  3697a7c26f535988  # Hidden: Flight Path Tracker - EK - The Hinterlands
+AchievementTitle:64246  developer  0fd294f60441d7fd  # Hidden: Flight Path Tracker - EK - Undercity
+AchievementTitle:64247  developer  59e044eb685f6a38  # Hidden: Flight Path Tracker - EK - Western Plaguelands
+AchievementTitle:64248  developer  b3a8180f4eacc164  # Hidden: Flight Path Tracker - K - Ashenvale (A)
+AchievementTitle:64249  developer  7f21c69308ad3202  # Hidden: Flight Path Tracker - K - Azshara
+AchievementTitle:64250  developer  7ad2ef7599cad2ba  # Hidden: Flight Path Tracker - K - Darkshore
+AchievementTitle:64251  developer  1e495b07dc8cd28f  # Hidden: Flight Path Tracker - K - Desolace
+AchievementTitle:64252  developer  adeacce9a8df85ff  # Hidden: Flight Path Tracker - K - Dustwallow Marsh
+AchievementTitle:64253  developer  ebeb496d6c944d7b  # Hidden: Flight Path Tracker - K - Felwood
+AchievementTitle:64254  developer  8da0ce9c8ff8169e  # Hidden: Flight Path Tracker - K - Feralas (A)
+AchievementTitle:64255  developer  1d2309c3b5aa722e  # Hidden: Flight Path Tracker - K - Moonglade
+AchievementTitle:64256  developer  ba14aee86a4ae99f  # Hidden: Flight Path Tracker - K - Mount Hyjal
+AchievementTitle:64257  developer  2d5fd8edfc4485a6  # Hidden: Flight Path Tracker - K - Orgrimmar
+AchievementTitle:64258  developer  a7dec3be26d79595  # Hidden: Flight Path Tracker - K - Silithus
+AchievementTitle:64259  developer  85c71443627a54b9  # Hidden: Flight Path Tracker - K - Stonetalon Mountains
+AchievementTitle:64260  developer  ffc969f57777dfb4  # Hidden: Flight Path Tracker - K - Tanaris
+AchievementTitle:64261  developer  a6448f25dc4d8e7c  # Hidden: Flight Path Tracker - K - Teldrassil
+AchievementTitle:64262  developer  2884f67cecb9e8e0  # Hidden: Flight Path Tracker - K - The Barrens (A)
+AchievementTitle:64263  developer  8196bff5256e3e40  # Hidden: Flight Path Tracker - K - Thousand Needles
+AchievementTitle:64264  developer  1a325f7606ab37a4  # Hidden: Flight Path Tracker - K - Thunder Bluff
+AchievementTitle:64265  developer  2bb2c2569949da91  # Hidden: Flight Path Tracker - K - Un'Goro Crater
+AchievementTitle:64266  developer  a14ca90b14b04187  # Hidden: Flight Path Tracker - K - Winterspring
+AchievementTitle:64267  developer  4ea97c3e0cc55e58  # Hidden: Flight Path Tracker - K - Feralas, Feathermoon
+AchievementTitle:64268  developer  fce05760e46b7f5c  # Hidden: Flight Path Tracker - K - Feralas, Thalanaar
+AchievementTitle:64269  developer  dc4b980a69a5fd8f  # Hidden: Flight Path Tracker - K - Mount Hyjal, Tainted Foothills
+AchievementTitle:64270  developer  cbd5365d897d18b2  # Hidden: Flight Path Tracker - K - Mount Hyjal, Summit of Eternity
+AchievementTitle:64271  developer  d81e2cafc482c4d1  # Hidden: Flight Path Tracker - EK - Stranglethorn, Booty Bay
+AchievementTitle:64272  developer  a4e961edccfe6a2d  # Hidden: Flight Path Tracker - EK - Stranglethorn, Grom'gol
+AchievementTitle:64273  developer  8ec7dce9f85280d2  # Hidden: Flight Path Tracker - K - The Barrens, Crossroads
+AchievementTitle:64274  developer  af9367e4238576b9  # Hidden: Flight Path Tracker - K - The Barrens, Ratchet
+AchievementTitle:64275  developer  cfa80786b5798022  # Hidden: Flight Path Tracker - K - The Barrens, Camp Taurajo
+AchievementTitle:64276  developer  28873fda8b5b8ec2  # Hidden: Flight Path Tracker - K - Ashenvale, Splintertree Post
+AchievementTitle:64277  developer  808b371f1cabc9b6  # Hidden: Flight Path Tracker - K - Ashenvale, Zoram'gar Outpost
+AchievementTitle:64278  developer  5f200d130b98460d  # Hidden: Flight Path Tracker - EK - Stranglethorn, Booty Bay (A)
+AchievementTitle:64279  developer  8da0d2318ff8f5c5  # Hidden: Flight Path Tracker - K - Feralas (H)
+AchievementTitle:64280  developer  b3a81ba44eada08b  # Hidden: Flight Path Tracker - K - Ashenvale (H)
+AchievementTitle:64281  developer  2884fa11ecbac807  # Hidden: Flight Path Tracker - K - The Barrens (H)
 AreaPoiDescription:1696  curated  46dbdab94f83f463  # Winterspring
 AreaPoiDescription:1697  curated  af1d80cbad893110  # Azshara
 AreaPoiDescription:1698  curated  03a79f46dc154161  # Blasted Lands
@@ -2335,6 +2390,7 @@ FactionDescription:931  curated  e9d26080fbada80e  # This faction only exists to
 FactionDescription:2721  curated  cfce61c4bd9bb96d  # Used for Naxxramas NPCs
 FactionDescription:2807  curated  465c1365d21ab162  # Will it break? Let's find out!
 ItemNameDescription:13921  curated  e1294fcb3ac123bf  # Raid Unique (3)
+ItemNameDescription:13965  not-shown  0015acf54592480c  # Red (no item names it)
 ItemNameDescription:14184  curated  51d41df2a27ba7e3  # Molten
 ItemNameDescription:14193  curated  197c885e346f5653  # Core Forged
 ItemNameDescription:14201  curated  bef8026940742a61  # Bloodied
@@ -2489,10 +2545,17 @@ LfgActivity:1610  curated  00a795c31017fa87  # Nightmare Grove
 LfgActivity:1611  curated  90b24d0cb0f9ce97  # The Crystal Vale
 LfgActivity:1693  curated  763560290a88052c  # Karazhan Crypts
 LfgActivity:1710  curated  45278811c8ef1297  # Scarlet Enclave
+LfgActivity:1978  name  b6be2350734d2a4a  # The Shaper's Terrace
+LfgActivity:1979  name  78345b212a528547  # Blackmaw Hold
+LfgActivity:1980  name  7c9df834171b2cfe  # Alcaz Prison
 LfgActivity:1981  curated  9c472115229a9634  # Excavation Site: Wetlands
 LfgActivity:1982  curated  1461bc89df144a7d  # Ruins of Lordaeron
 LfgActivity:1983  curated  16c3b89656468d6f  # City of Dalaran
 LfgActivity:1984  curated  e0a52944ab86dc0a  # Hall of Thanes
+LfgActivity:1985  name  7b66254a98a0511f  # The Drowned City
+LfgActivity:1986  name  ff0544773cea5058  # Krol'dok Stronghold
+LfgActivity:1987  name  a5483b91796ec760  # Hyjal Summit
+LfgActivity:1988  name  b0755a49625bb3b6  # The Barrow Deeps
 LfgActivity:1989  curated  a2e781e38056160b  # Riverglades
 LfgActivity:1990  curated  ed81168bcb8ffc14  # Zephras Isle
 LfgActivity:1991  curated  3869ce90a020e787  # Mount Hyjal

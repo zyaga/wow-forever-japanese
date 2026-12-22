@@ -57,6 +57,8 @@
 {"id": 1327754, "field": "name", "en": "Scroll of Endless Fortitude", "hash": "ee81354fa3b2c567", "src": "db2@1.60.1.71542"}
 {"id": 1327754, "field": "description", "en": "Increases Stamina of nearby allies by $s1% for $d.", "hash": "0249c11597839ec3", "src": "db2@1.60.1.71542"}
 {"id": 1327754, "field": "aura", "en": "Stamina increased by $s1%.", "hash": "0852e08c4fc5aea7", "src": "db2@1.60.1.71542"}
+{"id": 1327836, "field": "name", "en": "Denial of the Call", "hash": "444f5867fc157225", "src": "db2@1.60.1.71542"}
+{"id": 1327836, "field": "aura", "en": "You have chosen not to ride with the Spectral Wolf Pack.", "hash": "a1ee8a1f507f6356", "src": "db2@1.60.1.71542"}
 {"id": 1327906, "field": "name", "en": "Camping", "hash": "2059c10bb3c701a8", "src": "db2@1.60.1.71542"}
 {"id": 1327926, "field": "name", "en": "Ultra Hogger", "hash": "31db9d8e1c84244d", "src": "db2@1.60.1.71542"}
 {"id": 1327926, "field": "description", "en": "Super Hogger has transformed into Ultra Hogger!", "hash": "953648c034269a8e", "src": "db2@1.60.1.71542"}

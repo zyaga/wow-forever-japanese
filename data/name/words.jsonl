@@ -417,6 +417,7 @@
 {"en": "Alonso", "ja": "アロンソ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Alonsus", "ja": "アロンサス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names2-043@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Alor'lormah", "ja": "アロールローマ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
+{"en": "aloud", "ja": "アラウド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Alowicious", "ja": "アロウィシャス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Alpha", "ja": "アルファ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-senses-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "alphamage", "ja": "アルファメイジ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
@@ -1060,6 +1061,7 @@
 {"en": "asset", "ja": "アセット", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-repull-70938@2026-11-16", "imported": "2026-11-16"}}
 {"en": "Assignment", "ja": "アサインメント", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "assignplayer", "ja": "アサインプレイヤー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-interface-sg12@2026-11-23", "imported": "2026-11-23"}}
+{"en": "assimilate", "ja": "アシミレート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "assimilation", "ja": "アシミレーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "assist", "ja": "アシスト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "assistance", "ja": "アシスタンス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
@@ -1695,6 +1697,7 @@
 {"en": "beautiful", "ja": "ビューティフル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Beazel", "ja": "ビーゼル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "bebe", "ja": "ベベ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
+{"en": "beckon", "ja": "ベコン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Beckoned", "ja": "ベコンド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Beckoning", "ja": "ベコニング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "becomes", "ja": "ビカムズ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
@@ -1866,6 +1869,7 @@
 {"en": "beyaa", "ja": "ベヤー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
 {"en": "beyond", "ja": "ビヨンド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "bfd", "ja": "ビーエフディー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
+{"en": "bff", "ja": "ビーエフエフ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "bg", "ja": "ビージー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Bhag'thera", "ja": "バグセラ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Bhaldaran", "ja": "バルダラン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
@@ -2108,6 +2112,7 @@
 {"en": "Blimo", "ja": "ブリモ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Blimp", "ja": "ブリンプ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Blind", "ja": "ブラインド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
+{"en": "blinded", "ja": "ブラインデッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Blindfold", "ja": "ブラインドフォールド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Blinding", "ja": "ブラインディング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Blindlight", "ja": "ブラインドライト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
@@ -2152,6 +2157,7 @@
 {"en": "Bloodbark", "ja": "ブラッドバーク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Bloodbelly", "ja": "ブラッドベリー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "bloodblade", "ja": "ブラッドブレード", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
+{"en": "bloodbolt", "ja": "ブラッドボルト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Bloodbonded", "ja": "ブラッドボンデッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Bloodbone", "ja": "ブラッドボーン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "bloodbreaker", "ja": "ブラッドブレイカー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
@@ -2361,6 +2367,7 @@
 {"en": "Bombus", "ja": "ボンバス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Bombwagon", "ja": "ボムワゴン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "bond", "ja": "ボンド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
+{"en": "bondage", "ja": "ボンデージ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Bonds", "ja": "ボンズ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names2-006@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Bone", "ja": "ボーン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Boneaxe", "ja": "ボーンアックス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
@@ -2513,6 +2520,7 @@
 {"en": "Boulderslide", "ja": "ボルダースライド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Bouldertoe", "ja": "ボルダートゥ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "boulupulo", "ja": "ブルプロ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
+{"en": "bounce", "ja": "バウンス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "bouncing", "ja": "バウンシング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Bound", "ja": "バウンド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "bounding", "ja": "バウンディング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-000@2026-11-11", "imported": "2026-11-11"}}
@@ -3102,6 +3110,7 @@
 {"en": "Calor", "ja": "カロール", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Calvin", "ja": "カルヴィン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Calyx", "ja": "カリクス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
+{"en": "camelot", "ja": "キャメロット", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Camera", "ja": "カメラ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Camerick", "ja": "カメリック", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Cameron", "ja": "キャメロン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
@@ -3557,6 +3566,7 @@
 {"en": "Chomper", "ja": "チョンパー", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "Chong", "ja": "チョン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "choose", "ja": "チューズ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
+{"en": "chooser", "ja": "チューザー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "chop", "ja": "チョップ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Chophouse", "ja": "チョップハウス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Chopper", "ja": "チョッパー", "check": false, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-vocabulary-000@2026-11-10", "imported": "2026-11-10"}}
@@ -3926,6 +3936,7 @@
 {"en": "Combust", "ja": "コンバスト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "combustible", "ja": "コンバスティブル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "combustion", "ja": "コンバスチョン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
+{"en": "come", "ja": "カム", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "comes", "ja": "カムズ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Comet", "ja": "コメット", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Cometcaller", "ja": "コメットコーラー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-002@2026-11-10", "imported": "2026-11-10"}}
@@ -3946,6 +3957,7 @@
 {"en": "Common", "ja": "コモン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Commoner", "ja": "コモナー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "commonplace", "ja": "コモンプレイス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
+{"en": "commune", "ja": "コミューン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "communication", "ja": "コミュニケーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "communion", "ja": "コミュニオン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Communique", "ja": "コミュニケ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
@@ -3960,6 +3972,7 @@
 {"en": "Comphrehension", "ja": "コンプリヘンション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Complete", "ja": "コンプリート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "completed", "ja": "コンプリーテッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
+{"en": "compliance", "ja": "コンプライアンス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "complicated", "ja": "コンプリケイテッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "complimentary", "ja": "コンプリメンタリー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "component", "ja": "コンポーネント", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
@@ -4983,6 +4996,7 @@
 {"en": "deepburn", "ja": "ディープバーン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Deepcut", "ja": "ディープカット", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-002@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Deepdive", "ja": "ディープダイブ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
+{"en": "deepening", "ja": "ディープニング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "deeper", "ja": "ディーパー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "deepflood", "ja": "ディープフラッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Deepforge", "ja": "ディープフォージ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-002@2026-11-10", "imported": "2026-11-10"}}
@@ -5075,6 +5089,7 @@
 {"en": "delmar", "ja": "デルマー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Delor", "ja": "デロー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-002@2026-11-10", "imported": "2026-11-10"}}
 {"en": "delta", "ja": "デルタ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
+{"en": "deluge", "ja": "デリュージ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Delusion", "ja": "デリュージョン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "delusions", "ja": "デリュージョン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Deluxe", "ja": "デラックス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-002@2026-11-10", "imported": "2026-11-10"}}
@@ -5135,6 +5150,7 @@
 {"en": "Deneb", "ja": "デネブ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-002@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Denelan", "ja": "デネラン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-002@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Deni", "ja": "デニ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-002@2026-11-10", "imported": "2026-11-10"}}
+{"en": "denial", "ja": "ディナイアル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "denizen", "ja": "デニズン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Denmother", "ja": "デンマザー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Denmul", "ja": "デンマル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-002@2026-11-10", "imported": "2026-11-10"}}
@@ -5182,6 +5198,7 @@
 {"en": "Deryl", "ja": "ダリル", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "Des", "ja": "デス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-002@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Des'Altek", "ja": "デスアルテック", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-002@2026-11-10", "imported": "2026-11-10"}}
+{"en": "desaturate", "ja": "ディサチュレート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Desc", "ja": "デスク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "description", "ja": "ディスクリプション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Desecrated", "ja": "デセクレーテッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
@@ -5207,6 +5224,7 @@
 {"en": "desperate", "ja": "デスパレート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Dessecus", "ja": "デセカス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-002@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Dessicated", "ja": "デシケーテッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
+{"en": "dest", "ja": "デスト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "destin", "ja": "デスティン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Destination", "ja": "デスティネーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "destiny", "ja": "デスティニー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
@@ -5558,6 +5576,7 @@
 {"en": "Doomcaller", "ja": "ドゥームコーラー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-010@2026-11-10", "imported": "2026-11-10"}}
 {"en": "doomed", "ja": "ドゥームド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Doomerang", "ja": "ドゥーメラン", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
+{"en": "doomfire", "ja": "ドゥームファイア", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Doomforge", "ja": "ドゥームフォージ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
 {"en": "doomforged", "ja": "ドゥームフォージド", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-names-respell-70888@2026-11-12", "imported": "2026-11-12"}}
 {"en": "Doomgrip", "ja": "ドゥームグリップ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
@@ -5832,6 +5851,8 @@
 {"en": "Drek'Thar", "ja": "ドレクサー", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "Drek'thar", "ja": "ドレクサー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names2-025@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Dreka'Sur", "ja": "ドレカサー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
+{"en": "drench", "ja": "ドレンチ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
+{"en": "drenched", "ja": "ドレンチト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Drenn", "ja": "ドレン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Dress", "ja": "ドレス", "check": false, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-vocabulary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "dresser", "ja": "ドレッサー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
@@ -6281,6 +6302,7 @@
 {"en": "Electropeller", "ja": "エレクトロペラー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
 {"en": "electropellers", "ja": "エレクトロペラー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names2-034@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Electroshock", "ja": "エレクトロショック", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
+{"en": "electroshocks", "ja": "エレクトロショック", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Electrostatic", "ja": "エレクトロスタティック", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Elegael", "ja": "エレガエル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Elegant", "ja": "エレガント", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
@@ -6404,6 +6426,7 @@
 {"en": "Embrace", "ja": "エンブレイス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "embraced", "ja": "エンブレイスド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "embreeze", "ja": "エンブリーズ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
+{"en": "embrine", "ja": "エンブライン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Embroidered", "ja": "エンブロイダード", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "emeline", "ja": "エメリン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Emerald", "ja": "エメラルド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-senses-001@2026-11-10", "imported": "2026-11-10"}}
@@ -7046,6 +7069,7 @@
 {"en": "fatigued", "ja": "ファティーグド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-003@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Faulder", "ja": "フォルダー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Faulk", "ja": "フォーク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
+{"en": "fault", "ja": "フォールト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Faulty", "ja": "フォールティー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-003@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Faustin", "ja": "フォースティン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Faustron", "ja": "フォーストロン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
@@ -7178,6 +7202,7 @@
 {"en": "Felsworns", "ja": "フェルスウォーン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
 {"en": "felt", "ja": "フェルト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-003@2026-11-11", "imported": "2026-11-11"}}
 {"en": "feltail", "ja": "フェルテイル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-interface-sg12@2026-11-23", "imported": "2026-11-23"}}
+{"en": "feltouched", "ja": "フェルタッチド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Felvine", "ja": "フェルヴァイン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Felweave", "ja": "フェルウィーヴ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Felweaver", "ja": "フェルウィーヴァー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
@@ -8309,6 +8334,7 @@
 {"en": "Gerenzo", "ja": "ジェレンゾ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Gerik", "ja": "ゲリク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Germaine", "ja": "ジャーメイン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
+{"en": "germinate", "ja": "ジャーミネート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "germinating", "ja": "ジャーミネイティング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-interface-sg12@2026-11-23", "imported": "2026-11-23"}}
 {"en": "germinator", "ja": "ジャーミネイター", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Gerogg", "ja": "ゲログ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
@@ -8402,6 +8428,7 @@
 {"en": "gildfizz", "ja": "ギルドフィズ", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-names-respell-70888@2026-11-12", "imported": "2026-11-12"}}
 {"en": "Giles", "ja": "ジャイルズ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Gill", "ja": "ギル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-review@2026-11-11", "imported": "2026-11-11"}}
+{"en": "gill'el", "ja": "ギルエル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "gillgar", "ja": "ギルガー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Gillian", "ja": "ジリアン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Gillijim", "ja": "ギリジム", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
@@ -8527,6 +8554,7 @@
 {"en": "Gloria", "ja": "グロリア", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Glorin", "ja": "グロリン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Glorious", "ja": "グロリアス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-003@2026-11-11", "imported": "2026-11-11"}}
+{"en": "glorp", "ja": "グロープ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Glory", "ja": "グローリー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-003@2026-11-11", "imported": "2026-11-11"}}
 {"en": "glossgleam", "ja": "グロスグリーム", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Glossy", "ja": "グロッシー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-003@2026-11-11", "imported": "2026-11-11"}}
@@ -8951,6 +8979,7 @@
 {"en": "Gri'lek", "ja": "グリレク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Grid", "ja": "グリッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-003@2026-11-11", "imported": "2026-11-11"}}
 {"en": "grief", "ja": "グリーフ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-003@2026-11-11", "imported": "2026-11-11"}}
+{"en": "grievous", "ja": "グリーバス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Grif", "ja": "グリフ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
 {"en": "griffin", "ja": "グリフィン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Griffith", "ja": "グリフィス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
@@ -9629,6 +9658,7 @@
 {"en": "Heart", "ja": "ハート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "heart", "ja": "ハート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Heartblossom", "ja": "ハートブロッサム", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
+{"en": "heartbreak", "ja": "ハートブレイク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Heartbreaker", "ja": "ハートブレイカー", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "heartbroken", "ja": "ハートブロークン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "hearted", "ja": "ハーテッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
@@ -10101,6 +10131,7 @@
 {"en": "hunger", "ja": "ハンガー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Hungerer", "ja": "ハンガラー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Hungering", "ja": "ハンガリング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
+{"en": "hungers", "ja": "ハンガー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "hungry", "ja": "ハングリー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "hunk", "ja": "ハンク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "hunt", "ja": "ハント", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
@@ -10387,6 +10418,7 @@
 {"en": "Inconspicuous", "ja": "インコンスピキュアス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "incorporated", "ja": "インコーポレイテッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "incorporeal", "ja": "インコーポリアル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
+{"en": "incorrect", "ja": "インコレクト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Increase", "ja": "インクリース", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Increased", "ja": "インクリースド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "incubus", "ja": "インキュバス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
@@ -10495,6 +10527,7 @@
 {"en": "inscription", "ja": "インスクリプション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Insect", "ja": "インセクト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "insects", "ja": "インセクト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
+{"en": "insert", "ja": "インサート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Insight", "ja": "インサイト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "insightful", "ja": "インサイトフル", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-names-respell-70888@2026-11-12", "imported": "2026-11-12"}}
 {"en": "insights", "ja": "インサイト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
@@ -10575,6 +10608,7 @@
 {"en": "Intro", "ja": "イントロ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "introduction", "ja": "イントロダクション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "intruder", "ja": "イントルーダー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
+{"en": "intruders", "ja": "イントルーダー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Intuition", "ja": "イントゥイション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Invader", "ja": "インベーダー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "invading", "ja": "インベーディング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
@@ -11303,6 +11337,7 @@
 {"en": "Keeg", "ja": "キーグ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-006@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Keel", "ja": "キール", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Keelhaul", "ja": "キールハウル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names2-017@2026-11-10", "imported": "2026-11-10"}}
+{"en": "keelhauler", "ja": "キールホーラー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Keen", "ja": "キーン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-004@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Keena", "ja": "キーナ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-006@2026-11-10", "imported": "2026-11-10"}}
 {"en": "keenan", "ja": "キーナン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-001@2026-11-24", "imported": "2026-11-24"}}
@@ -12023,6 +12058,7 @@
 {"en": "ledgers", "ja": "レジャー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-005@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Lee", "ja": "リー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-006@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Leech", "ja": "リーチ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-review@2026-11-11", "imported": "2026-11-11"}}
+{"en": "leeching", "ja": "リーチング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Leeka", "ja": "リーカ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-006@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Leeroy", "ja": "リロイ", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "Leeward", "ja": "リーワード", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-006@2026-11-10", "imported": "2026-11-10"}}
@@ -12956,6 +12992,7 @@
 {"en": "manipulation", "ja": "マニピュレーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-005@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Mankrik", "ja": "マンクリック", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "Manna", "ja": "マンナ", "check": false, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-vocabulary-001@2026-11-10", "imported": "2026-11-10"}}
+{"en": "manners", "ja": "マナー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Mannoroc", "ja": "マンノロク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-007@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Mannoroth", "ja": "マノロス", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "mannoroth's", "ja": "マノロスズ", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-possessive-su@2026-11-12", "imported": "2026-11-12"}}
@@ -14192,6 +14229,7 @@
 {"en": "my", "ja": "マイ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-005@2026-11-11", "imported": "2026-11-11"}}
 {"en": "My'lanna", "ja": "マイランナ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-007@2026-11-10", "imported": "2026-11-10"}}
 {"en": "mycologist", "ja": "マイコロジスト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-001@2026-11-24", "imported": "2026-11-24"}}
+{"en": "mycosis", "ja": "マイコーシス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Mydrannul", "ja": "マイドラヌル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-007@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Myielea", "ja": "マイエリア", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-007@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Myizz", "ja": "マイズ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-007@2026-11-10", "imported": "2026-11-10"}}
@@ -14309,6 +14347,7 @@
 {"en": "Narg", "ja": "ナーグ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-007@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Nargal", "ja": "ナーガル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-007@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Nargatt", "ja": "ナーガット", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-007@2026-11-10", "imported": "2026-11-10"}}
+{"en": "nargurk", "ja": "ナーガーク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "naria", "ja": "ナリア", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-001@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Narianna", "ja": "ナリアンナ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-007@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Narillasanz", "ja": "ナリラサンズ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-007@2026-11-10", "imported": "2026-11-10"}}
@@ -14346,6 +14385,7 @@
 {"en": "nauseous", "ja": "ノーシャス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-005@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Nautical", "ja": "ノーティカル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-005@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Navi", "ja": "ナヴィ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-008@2026-11-10", "imported": "2026-11-10"}}
+{"en": "navis", "ja": "ナヴィス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "navy", "ja": "ネイビー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-005@2026-11-11", "imported": "2026-11-11"}}
 {"en": "nawka", "ja": "ナウカ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-001@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Nax", "ja": "ナクスラーマス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-008@2026-11-10", "imported": "2026-11-10"}}
@@ -15326,6 +15366,7 @@
 {"en": "Parried", "ja": "パリード", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Parries", "ja": "パリー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Parrot", "ja": "パロット", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-review@2026-11-11", "imported": "2026-11-11"}}
+{"en": "parrotmorph", "ja": "パロットモーフ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Parrrley", "ja": "パァァァレイ", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "Parry", "ja": "パリー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "part", "ja": "パート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
@@ -15339,6 +15380,7 @@
 {"en": "Pass", "ja": "パス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "passage", "ja": "パッセージ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "passengers", "ja": "パッセンジャー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
+{"en": "passion", "ja": "パッション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Passive", "ja": "パッシブ", "check": false, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-vocabulary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "password", "ja": "パスワード", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-interface-sg12@2026-11-23", "imported": "2026-11-23"}}
 {"en": "past", "ja": "パスト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
@@ -15485,6 +15527,7 @@
 {"en": "perfection", "ja": "パーフェクション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "performance", "ja": "パフォーマンス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Performer", "ja": "パフォーマー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
+{"en": "performing", "ja": "パフォーミング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "perfume", "ja": "パフューム", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Peria", "ja": "ペリア", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-008@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Peridot", "ja": "ペリドット", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-008@2026-11-10", "imported": "2026-11-10"}}
@@ -15541,6 +15584,7 @@
 {"en": "Phantomspeaker", "ja": "ファントムスピーカー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Phase", "ja": "フェーズ", "check": false, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-vocabulary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "phasewalkers", "ja": "フェーズウォーカー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542@2026-12-22", "imported": "2026-12-22"}}
+{"en": "phasic", "ja": "フェイジック", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Phasing", "ja": "フェイジング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "phat", "ja": "ファット", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "PhD", "ja": "ピーエイチディー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
@@ -15787,6 +15831,7 @@
 {"en": "Poisonous", "ja": "ポイズナス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "poisons", "ja": "ポイズン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Poivre", "ja": "ポワヴル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-008@2026-11-10", "imported": "2026-11-10"}}
+{"en": "poke", "ja": "ポーク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Poker", "ja": "ポーカー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Pokey", "ja": "ポーキー", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "poking", "ja": "ポーキング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
@@ -15900,6 +15945,7 @@
 {"en": "power", "ja": "パワー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Powered", "ja": "パワード", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Powerful", "ja": "パワフル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
+{"en": "powering", "ja": "パワリング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "powerless", "ja": "パワーレス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Powers", "ja": "パワー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Powerseam", "ja": "パワーシーム", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-008@2026-11-10", "imported": "2026-11-10"}}
@@ -16014,6 +16060,7 @@
 {"en": "Prismstone", "ja": "プリズムストーン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-008@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Prison", "ja": "プリズン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "prisoner", "ja": "プリズナー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
+{"en": "prisoners", "ja": "プリズナー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Pristine", "ja": "プリスティン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "privacy", "ja": "プライバシー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-interface-sg12@2026-11-23", "imported": "2026-11-23"}}
 {"en": "Private", "ja": "プライベート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
@@ -16380,6 +16427,7 @@
 {"en": "RADAR", "ja": "レーダー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-008@2026-11-10", "imported": "2026-11-10"}}
 {"en": "radiance", "ja": "ラディアンス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Radiant", "ja": "ラディアント", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
+{"en": "radiating", "ja": "レディエイティング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Radiation", "ja": "ラジエーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "radical", "ja": "ラジカル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Radii", "ja": "ラジアイ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
@@ -16589,6 +16637,7 @@
 {"en": "ravenwing", "ja": "レイヴンウィング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-001@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Ravenwood", "ja": "レイヴンウッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-009@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Ravine", "ja": "ラヴィーン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
+{"en": "ravish", "ja": "ラヴィッシュ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "ravus", "ja": "ラヴァス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-interface-sg12@2026-11-23", "imported": "2026-11-23"}}
 {"en": "Raw", "ja": "ロー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Rawhide", "ja": "ローハイド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
@@ -16715,6 +16764,7 @@
 {"en": "Recombobulate", "ja": "リコンボビュレート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Recombobulation", "ja": "リコンボビュレーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Recombobulator", "ja": "リコンボビュレーター", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-008@2026-11-10", "imported": "2026-11-10"}}
+{"en": "recommendation", "ja": "レコメンデーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Recomposed", "ja": "リコンポーズド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
 {"en": "recon", "ja": "リコン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542b@2026-12-22", "imported": "2026-12-22"}}
 {"en": "reconnaissance", "ja": "リコネサンス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-006@2026-11-11", "imported": "2026-11-11"}}
@@ -16807,6 +16857,7 @@
 {"en": "Regen", "ja": "リジェン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
 {"en": "regenerating", "ja": "リジェネレイティング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Regeneration", "ja": "リジェネレーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
+{"en": "regenesis", "ja": "リジェネシス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "regent", "ja": "リージェント", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
 {"en": "regenthor", "ja": "レゲンソー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-repull-70938@2026-11-16", "imported": "2026-11-16"}}
 {"en": "Reggifuz", "ja": "レギファズ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-009@2026-11-10", "imported": "2026-11-10"}}
@@ -17059,6 +17110,7 @@
 {"en": "Reverberation", "ja": "リバーバレーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
 {"en": "revered", "ja": "リビアード", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
 {"en": "reverence", "ja": "レベレンス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
+{"en": "reverer", "ja": "リヴィアラー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "reverie", "ja": "レヴェリー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542@2026-12-22", "imported": "2026-12-22"}}
 {"en": "reverse", "ja": "リバース", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
 {"en": "reversed", "ja": "リバースド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
@@ -18089,6 +18141,7 @@
 {"en": "Searscale", "ja": "シアスケイル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-009@2026-11-10", "imported": "2026-11-10"}}
 {"en": "searshrike", "ja": "シアシュライク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-001@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Seas", "ja": "シー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
+{"en": "seasalt", "ja": "シーソルト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Seascale", "ja": "シースケイル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-009@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Seashell", "ja": "シーシェル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
 {"en": "season", "ja": "シーズン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
@@ -18122,6 +18175,7 @@
 {"en": "Sedgeweed", "ja": "セッジウィード", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-009@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Sedgewick", "ja": "セジウィック", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-009@2026-11-10", "imported": "2026-11-10"}}
 {"en": "sedorax", "ja": "セドラクス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-001@2026-11-24", "imported": "2026-11-24"}}
+{"en": "seduced", "ja": "セデュースト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Seduction", "ja": "セダクション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Seductress", "ja": "セダクトレス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
 {"en": "see", "ja": "シー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
@@ -18733,6 +18787,7 @@
 {"en": "Shrub", "ja": "シュラブ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Shrubbagazzor", "ja": "シュラッバガッザー", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "shrubbery", "ja": "シュラバリー", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-names-respell-70888@2026-11-12", "imported": "2026-11-12"}}
+{"en": "shrunk", "ja": "シュランク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Shrunken", "ja": "シュランケン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-007@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Shrye", "ja": "シュライ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-010@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Shu'halo", "ja": "シュハロ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-010@2026-11-10", "imported": "2026-11-10"}}
@@ -19381,6 +19436,7 @@
 {"en": "Solstice", "ja": "ソルスティス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "solus", "ja": "ソーラス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-001@2026-11-24", "imported": "2026-11-24"}}
 {"en": "solution", "ja": "ソリューション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
+{"en": "solved", "ja": "ソルヴド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "solvents", "ja": "ソルベント", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-interface-sg12@2026-11-23", "imported": "2026-11-23"}}
 {"en": "somatic", "ja": "ソマティック", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "some", "ja": "サム", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
@@ -19460,6 +19516,7 @@
 {"en": "Soulclaimer", "ja": "ソウルクレイマー", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "Soulcrusher", "ja": "ソウルクラッシャー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Souldarite", "ja": "ソウルダライト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-010@2026-11-10", "imported": "2026-11-10"}}
+{"en": "souldrained", "ja": "ソウルドレインド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Soulfire", "ja": "ソウルファイア", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-words2-000@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Soulflayer", "ja": "ソウルフレイヤー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-senses-003@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Soulforge", "ja": "ソウルフォージ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-010@2026-11-10", "imported": "2026-11-10"}}
@@ -20309,6 +20366,7 @@
 {"en": "Stranglethorn", "ja": "ストラングルソーン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-008@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Stranglevine", "ja": "ストラングルヴァイン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names2-009@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Strangulate", "ja": "ストラングレート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
+{"en": "strangulated", "ja": "ストラングレイテッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Strap", "ja": "ストラップ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Strapped", "ja": "ストラップト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "strashasz", "ja": "ストラシャズ", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-names-respell-70888@2026-11-12", "imported": "2026-11-12"}}
@@ -20318,6 +20376,7 @@
 {"en": "Strathholme", "ja": "ストラトホルム", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-010@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Stratholme", "ja": "ストラトホルム", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-011@2026-11-10", "imported": "2026-11-10"}}
 {"en": "strawberry", "ja": "ストロベリー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
+{"en": "strawhat", "ja": "ストローハット", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "stray", "ja": "ストレイ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Streak", "ja": "ストリーク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "streaks", "ja": "ストリーク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
@@ -20407,6 +20466,7 @@
 {"en": "Subchief", "ja": "サブチーフ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Subchiefs", "ja": "サブチーフ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "subdued", "ja": "サブデュード", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
+{"en": "subjects", "ja": "サブジェクト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "subjugate", "ja": "サブジュゲート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "subjugated", "ja": "サブジュゲーテッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Subjugator", "ja": "サブジュゲーター", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
@@ -20681,6 +20741,7 @@
 {"en": "swing", "ja": "スイング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "swings", "ja": "スイング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Swipe", "ja": "スワイプ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
+{"en": "swipes", "ja": "スワイプ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "swirling", "ja": "スワーリング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Swiss", "ja": "スイス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-011@2026-11-10", "imported": "2026-11-10"}}
 {"en": "switch", "ja": "スイッチ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
@@ -20809,6 +20870,7 @@
 {"en": "Talbar", "ja": "タルバー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-011@2026-11-10", "imported": "2026-11-10"}}
 {"en": "talbuk", "ja": "タルブク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-interface-sg12@2026-11-23", "imported": "2026-11-23"}}
 {"en": "Taldan", "ja": "タルダン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-011@2026-11-10", "imported": "2026-11-10"}}
+{"en": "taldramir", "ja": "タルドラミア", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "tale", "ja": "テイル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-008@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Taleen", "ja": "タリーン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-011@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Talegon", "ja": "タレゴン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-011@2026-11-10", "imported": "2026-11-10"}}
@@ -21887,6 +21949,7 @@
 {"en": "translated", "ja": "トランスレーテッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "translation", "ja": "トランスレーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "translations", "ja": "トランスレーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
+{"en": "translocate", "ja": "トランスロケート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Translocation", "ja": "トランスロケーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Transmog", "ja": "トランスモグ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Transmogrifications", "ja": "トランスモグリフィケーション", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
@@ -21997,6 +22060,7 @@
 {"en": "Trigger", "ja": "トリガー", "check": false, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-vocabulary-002@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Triggers", "ja": "トリガー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Trigore", "ja": "トリゴア", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-011@2026-11-10", "imported": "2026-11-10"}}
+{"en": "trihorn", "ja": "トライホーン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Trim", "ja": "トリム", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "trindlehaven", "ja": "トリンドルヘイヴン", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-names-respell-70888@2026-11-12", "imported": "2026-11-12"}}
 {"en": "Trinket", "ja": "トリンケット", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
@@ -22123,6 +22187,7 @@
 {"en": "turlethion", "ja": "タールシオン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-001@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Turn", "ja": "ターン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "turncoat", "ja": "ターンコート", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
+{"en": "turned", "ja": "ターンド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Turner", "ja": "ターナー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-011@2026-11-10", "imported": "2026-11-10"}}
 {"en": "turnin", "ja": "ターンイン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Turquoise", "ja": "ターコイズ", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
@@ -22407,6 +22472,7 @@
 {"en": "Unsigned", "ja": "アンサインド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "unsophisticated", "ja": "アンソフィスティケイテッド", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-names-respell-70888@2026-11-12", "imported": "2026-11-12"}}
 {"en": "Unspoken", "ja": "アンスポークン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
+{"en": "unsprouted", "ja": "アンスプラウテッド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Unstable", "ja": "アンステイブル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Unstoppable", "ja": "アンストッパブル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Unstudied", "ja": "アンスタディード", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
@@ -23622,6 +23688,9 @@
 {"en": "Wishrunner", "ja": "ウィッシュランナー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-012@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Wisp", "ja": "ウィスプ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-005@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Wispers", "ja": "ウィスパー", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
+{"en": "wispflight", "ja": "ウィスプフライト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
+{"en": "wisplight", "ja": "ウィスプライト", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
+{"en": "wisps", "ja": "ウィスプ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "wispy", "ja": "ウィスピー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "wit", "ja": "ウィット", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Witch", "ja": "ウィッチ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
@@ -24008,6 +24077,7 @@
 {"en": "Ylva", "ja": "イルヴァ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-012@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Yngwe", "ja": "イングヴェ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-012@2026-11-10", "imported": "2026-11-10"}}
 {"en": "yo", "ja": "ヨー", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-respell-010@2026-11-11", "imported": "2026-11-11"}}
+{"en": "yoa", "ja": "ヨア", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542-locked@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Yohwa", "ja": "ヨーワ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-012@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Yojamba", "ja": "ヨジャンバ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-012@2026-11-10", "imported": "2026-11-10"}}
 {"en": "yoke", "ja": "ヨーク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}

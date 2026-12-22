@@ -80,6 +80,9 @@
 {"id": 1298630, "field": "description", "en": "Inflicts $S1 Nature damage to the player and all players within $r yds.", "hash": "6ce483c5f3a380a3", "src": "db2@1.60.1.71542"}
 {"id": 1298671, "field": "name", "en": "Reeking Miasma", "hash": "80f509d1a2bd49a4", "src": "db2@1.60.1.71542"}
 {"id": 1298672, "field": "name", "en": "Reeking Miasma", "hash": "80f509d1a2bd49a4", "src": "db2@1.60.1.71542"}
+{"id": 1298674, "field": "name", "en": "Arcane Vulnerability", "hash": "374469821104c34f", "src": "db2@1.60.1.71542"}
+{"id": 1298674, "field": "description", "en": "Increases the damage taken from $@spellname1295764 by $s1% for $d.", "hash": "f8000fd61ca61a62", "src": "db2@1.60.1.71542"}
+{"id": 1298674, "field": "aura", "en": "$s1% increased damage taken from $@spellname1295764", "hash": "a98982077734aad9", "src": "db2@1.60.1.71542"}
 {"id": 1298707, "field": "name", "en": "Explosive Runeshard", "hash": "eba7a083af8040c6", "src": "db2@1.60.1.71542"}
 {"id": 1298707, "field": "description", "en": "Sling the Explosive Runeshard at a target location to signal Maerion to attack.", "hash": "f4e4982b5b0ec433", "src": "db2@1.60.1.71542"}
 {"id": 1298722, "field": "name", "en": "Increase Spell Dam Undead 11", "hash": "ca9da780e6521ea3", "src": "db2@1.60.1.71542"}
@@ -91,6 +94,16 @@
 {"id": 1298776, "field": "name", "en": "Craft From Bank", "hash": "bc0bfff3a838a580", "src": "db2@1.60.1.71542"}
 {"id": 1298776, "field": "description", "en": "Allows you to magically use reagents stored in your bank while crafting.", "hash": "378ecc611083d187", "src": "db2@1.60.1.71542"}
 {"id": 1298776, "field": "aura", "en": "You may use reagents stored in your bank while crafting.", "hash": "1ae14158b436f993", "src": "db2@1.60.1.71542"}
+{"id": 1298785, "field": "name", "en": "Summon Earth Totem", "hash": "680137bd58699b72", "src": "db2@1.60.1.71542"}
+{"id": 1298785, "field": "description", "en": "Elder Tangleclaw summons forth an earth totem that periodically casts $@spelldesc1299020.", "hash": "311433b6eea03813", "src": "db2@1.60.1.71542"}
+{"id": 1298794, "field": "name", "en": "Summon Fire Totem", "hash": "3bd30b0c315cfa82", "src": "db2@1.60.1.71542"}
+{"id": 1298794, "field": "description", "en": "Elder Tangleclaw summons forth a fire totem that periodically casts $@spellname1298920.", "hash": "fa66471eab8c7b17", "src": "db2@1.60.1.71542"}
+{"id": 1298797, "field": "name", "en": "Summon Water Totem", "hash": "98b2d3c75c742511", "src": "db2@1.60.1.71542"}
+{"id": 1298797, "field": "description", "en": "Elder Tangleclaw summons forth a water totem that periodically encases a player in $@spellname1301177.", "hash": "ac8625ee4352b0a2", "src": "db2@1.60.1.71542"}
+{"id": 1298799, "field": "name", "en": "Summon Wind Totem", "hash": "14f3a0e567d0ae38", "src": "db2@1.60.1.71542"}
+{"id": 1298799, "field": "description", "en": "Elder Tangleclaw summons forth a wind totem that grants him $@spellname1298962.", "hash": "b7902be034db2296", "src": "db2@1.60.1.71542"}
+{"id": 1298801, "field": "name", "en": "Summon Totem", "hash": "6da1f64d9c691852", "src": "db2@1.60.1.71542"}
+{"id": 1298801, "field": "description", "en": "Elder Tangleclaw summons forth $s1 totems to assist him.", "hash": "38588a5b39ce42c7", "src": "db2@1.60.1.71542"}
 {"id": 1298802, "field": "name", "en": "Begin Ritual", "hash": "663de63f952a2182", "src": "db2@1.60.1.71542"}
 {"id": 1298827, "field": "name", "en": "Ghost Visual", "hash": "d1aba3d3da714c83", "src": "db2@1.60.1.71542"}
 {"id": 1298841, "field": "name", "en": "Decaying Spirit", "hash": "ea0ca304c2fa8261", "src": "db2@1.60.1.71542"}
@@ -110,4 +123,12 @@
 {"id": 1298896, "field": "name", "en": "Burning", "hash": "697ceb14fcb64b22", "src": "db2@1.60.1.71542"}
 {"id": 1298896, "field": "description", "en": "Burning!", "hash": "faec4c662f533dfb", "src": "db2@1.60.1.71542"}
 {"id": 1298896, "field": "aura", "en": "Burning!", "hash": "faec4c662f533dfb", "src": "db2@1.60.1.71542"}
+{"id": 1298919, "field": "name", "en": "Flame Nova", "hash": "45a23a89d319cc26", "src": "db2@1.60.1.71542"}
+{"id": 1298920, "field": "name", "en": "Flame Nova", "hash": "45a23a89d319cc26", "src": "db2@1.60.1.71542"}
+{"id": 1298920, "field": "description", "en": "The totem bursts into flame, inflicting $s1 Fire damage to all players. In addition, the totem gains $@spellname1298921.", "hash": "4708bbc3e74f4a0f", "src": "db2@1.60.1.71542"}
+{"id": 1298921, "field": "name", "en": "Kindling Flame", "hash": "e441a1cfe3efcca5", "src": "db2@1.60.1.71542"}
+{"id": 1298921, "field": "description", "en": "The flame within the totem burns brighter, increasing the damage done by $@spellname1298920 by $s1% for $d. This effect stacks.", "hash": "1bcb5ace764bce9e", "src": "db2@1.60.1.71542"}
+{"id": 1298921, "field": "aura", "en": "Increases the damage done by $@spellname1298920 by $s1%.", "hash": "32e9ac7bcf25442a", "src": "db2@1.60.1.71542"}
 {"id": 1298956, "field": "name", "en": "Quest Invisibility", "hash": "b7eb6cac426334a3", "src": "db2@1.60.1.71542"}
+{"id": 1298962, "field": "name", "en": "Furious Assault", "hash": "5f9be85b46ef92b1", "src": "db2@1.60.1.71542"}
+{"id": 1298962, "field": "description", "en": "$@spelldesc1299004", "hash": "ff88ff649a0c407a", "src": "db2@1.60.1.71542"}

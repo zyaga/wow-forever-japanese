@@ -82,14 +82,22 @@
 {"id": 1286513, "field": "description", "en": "Teleports the target mortal to a secluded area.", "hash": "ab428993e3d9b2d6", "src": "db2@1.60.1.71542"}
 {"id": 1286514, "field": "name", "en": "Teleport", "hash": "93978a5639a52dd4", "src": "db2@1.60.1.71542"}
 {"id": 1286514, "field": "description", "en": "Teleports the target mortal to a secluded area.", "hash": "ab428993e3d9b2d6", "src": "db2@1.60.1.71542"}
+{"id": 1286515, "field": "name", "en": "Place Vessel", "hash": "578edd16bc091947", "src": "db2@1.60.1.71542"}
 {"id": 1286580, "field": "name", "en": "Lots of Love", "hash": "2578f77d8c852c2f", "src": "db2@1.60.1.71542"}
 {"id": 1286582, "field": "name", "en": "Emote State - Dance", "hash": "6e2fe4882dfa4e0f", "src": "db2@1.60.1.71542"}
 {"id": 1286599, "field": "name", "en": "Greeting Bark", "hash": "1e0513baff076dfe", "src": "db2@1.60.1.71542"}
 {"id": 1286629, "field": "name", "en": "Summon Snowy Wolf Pup", "hash": "70be96fc0bb09b97", "src": "db2@1.60.1.71542"}
 {"id": 1286629, "field": "description", "en": "Right Click to summon and dismiss your snowy wolf pup.", "hash": "f535b1a7c11cae21", "src": "db2@1.60.1.71542"}
+{"id": 1286670, "field": "name", "en": "Steelbark Skin", "hash": "eb006162d044db1c", "src": "db2@1.60.1.71542"}
+{"id": 1286670, "field": "aura", "en": "Incoming damage reduced by $S1%.\r\n\r\nFire damage inflicted reduces this effect.", "hash": "9598a6cee6cd5459", "src": "db2@1.60.1.71542"}
+{"id": 1286680, "field": "name", "en": "(DNT) Steelbark Cosmetic Burn Aura", "hash": "abd9873ae99785f6", "src": "db2@1.60.1.71542"}
+{"id": 1286683, "field": "name", "en": "(DNT) Steelbark Cosmetic Burn Aura", "hash": "abd9873ae99785f6", "src": "db2@1.60.1.71542"}
+{"id": 1286689, "field": "name", "en": "(DNT) Steelbark Cosmetic Burn Aura", "hash": "abd9873ae99785f6", "src": "db2@1.60.1.71542"}
 {"id": 1286699, "field": "name", "en": "Twilight Empowerment", "hash": "be942d151b144e76", "src": "db2@1.60.1.71542"}
 {"id": 1286699, "field": "description", "en": "$@spelldesc1322318", "hash": "7f3df932013dad36", "src": "db2@1.60.1.71542"}
 {"id": 1286699, "field": "aura", "en": "Melee attacks have a chance to inflict additional Shadow damage.", "hash": "98405c2ee33f20a8", "src": "db2@1.60.1.71542"}
+{"id": 1286702, "field": "name", "en": "Smash", "hash": "bfa6c905fc6a3a62", "src": "db2@1.60.1.71542"}
+{"id": 1286702, "field": "description", "en": "Smashes the ground, inflicting $s1 damage to nearby enemies.", "hash": "5f3f516bb94830de", "src": "db2@1.60.1.71542"}
 {"id": 1286792, "field": "name", "en": "Centaur Banner Deployment Device", "hash": "273a2c0dc1eea404", "src": "db2@1.60.1.71542"}
 {"id": 1286796, "field": "name", "en": "Hoof-Shaped Foot Pedal", "hash": "e81023e1175c6bf8", "src": "db2@1.60.1.71542"}
 {"id": 1286800, "field": "name", "en": "Deploy Centaur Banner", "hash": "287189021601991e", "src": "db2@1.60.1.71542"}

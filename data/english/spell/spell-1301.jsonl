@@ -1,7 +1,11 @@
+{"id": 1301001, "field": "name", "en": "Arcane Fury", "hash": "8d73e42018b9e69b", "src": "db2@1.60.1.71542"}
+{"id": 1301001, "field": "description", "en": "Increases nearby targets' attack speed and attack power by $s2% for $t sec.", "hash": "72d03dfb8edd7658", "src": "db2@1.60.1.71542"}
+{"id": 1301001, "field": "aura", "en": "Attack speed and power increased by $s2%.", "hash": "c3dcd1d6a1ef3b08", "src": "db2@1.60.1.71542"}
 {"id": 1301005, "field": "name", "en": "1.60.0 - Item - Tier 1 - Druid - Guardian 3P Bonus - Challenging Roar", "hash": "5408f620d228c66b", "src": "db2@1.60.1.71542"}
 {"id": 1301005, "field": "description", "en": "Reduces the cooldown on your Challenging Roar ability by ${$m1/-1000} sec.", "hash": "b4c23bcd34e1952a", "src": "db2@1.60.1.71542"}
 {"id": 1301006, "field": "name", "en": "1.60.0 - Item - Tier 1 - Druid - Restoration 3P Bonus - Rebirth", "hash": "c97342eef9df5f01", "src": "db2@1.60.1.71542"}
 {"id": 1301006, "field": "description", "en": "Increases the range of your Rebirth spell by $s1 yards and reduces its Mana cost by $s2%.", "hash": "d6f10e3f292caa8c", "src": "db2@1.60.1.71542"}
+{"id": 1301011, "field": "name", "en": "Summon Arcane Wraith", "hash": "899334614ae8f6e4", "src": "db2@1.60.1.71542"}
 {"id": 1301012, "field": "name", "en": "1.60.0 - Item - Tier 1 - Hunter 3P Bonus - Traps", "hash": "4d92bad997c124b8", "src": "db2@1.60.1.71542"}
 {"id": 1301012, "field": "description", "en": "Reduces the cooldown of your Trap abilities by ${$m1/-1000} sec.", "hash": "b1a347d98c139f07", "src": "db2@1.60.1.71542"}
 {"id": 1301013, "field": "name", "en": "1.60.0 - Item - Tier 1 - Mage 3P Bonus - Counterspell", "hash": "c14528b6457c3890", "src": "db2@1.60.1.71542"}
@@ -10,6 +14,16 @@
 {"id": 1301014, "field": "description", "en": "Reduces the cooldown of your Blessing of Protection spell by ${$m1/-1000} sec.", "hash": "ce55d7ecc7648833", "src": "db2@1.60.1.71542"}
 {"id": 1301015, "field": "name", "en": "1.60.0 - Item - Tier 1 - Paladin - Protection 3P Bonus - Turn Undead", "hash": "26019785fc4e8217", "src": "db2@1.60.1.71542"}
 {"id": 1301015, "field": "description", "en": "Reduces the cast time on your Turn Undead spell by ${$m1/-1000}.1 sec.", "hash": "47714f7fde84c728", "src": "db2@1.60.1.71542"}
+{"id": 1301016, "field": "name", "en": "Frost Nova", "hash": "814b760c7d985bff", "src": "db2@1.60.1.71542"}
+{"id": 1301016, "field": "description", "en": "Inflicts Frost damage to nearby enemies, immobilizing them for up to $d.\r\n", "hash": "1eb0ef79be5f0091", "src": "db2@1.60.1.71542"}
+{"id": 1301016, "field": "aura", "en": "Immobilized.", "hash": "18deeb81fd599789", "src": "db2@1.60.1.71542"}
+{"id": 1301017, "field": "name", "en": "Arcane Idiocy", "hash": "14b4c0218feabb63", "src": "db2@1.60.1.71542"}
+{"id": 1301017, "field": "description", "en": "Reduces the target's Intellect by $s1 for $d.\r\n", "hash": "e1ad74c9ad4de650", "src": "db2@1.60.1.71542"}
+{"id": 1301017, "field": "aura", "en": "Decreases Intellect by $s1.", "hash": "7701cb796070b662", "src": "db2@1.60.1.71542"}
+{"id": 1301019, "field": "name", "en": "Shrunk", "hash": "bcdc00b9c7b542d5", "src": "db2@1.60.1.71542"}
+{"id": 1301019, "field": "aura", "en": "Attack speed and power decreased by $s2%.", "hash": "f1bcacebd6f7fca6", "src": "db2@1.60.1.71542"}
+{"id": 1301023, "field": "name", "en": "Keelhauler's Curse", "hash": "d17fbddca327abbf", "src": "db2@1.60.1.71542"}
+{"id": 1301023, "field": "aura", "en": "Movement speed slowed by $s1%.", "hash": "79a1e3dfb76d79bd", "src": "db2@1.60.1.71542"}
 {"id": 1301036, "field": "name", "en": "1.60.0 - Item - Tier 1 - Paladin - Retribution 3P Bonus - Hammer of Justice", "hash": "e22e6c3bd4fcc9ba", "src": "db2@1.60.1.71542"}
 {"id": 1301036, "field": "description", "en": "Reduces the cooldown of your Hammer of Justice spell by ${$m1/-1000} sec.", "hash": "9942fc67000e8595", "src": "db2@1.60.1.71542"}
 {"id": 1301041, "field": "name", "en": "1.60.0 - Item - Tier 1 - Priest - Discipline/Holy 3P Bonus - Fear Ward", "hash": "05b769cfab46934e", "src": "db2@1.60.1.71542"}
@@ -89,10 +103,17 @@
 {"id": 1301168, "field": "name", "en": "Transformative Cocoon", "hash": "2fdfe48d0e37035d", "src": "db2@1.60.1.71542"}
 {"id": 1301168, "field": "description", "en": "$@spelldesc1301167", "hash": "5bffbb71ae10d212", "src": "db2@1.60.1.71542"}
 {"id": 1301168, "field": "aura", "en": "Movement speed increased by $s1%.", "hash": "d5c3ac7c81779613", "src": "db2@1.60.1.71542"}
+{"id": 1301174, "field": "name", "en": "Crushing Waters", "hash": "6a225db77d42af48", "src": "db2@1.60.1.71542"}
+{"id": 1301177, "field": "name", "en": "Crushing Waters", "hash": "6a225db77d42af48", "src": "db2@1.60.1.71542"}
+{"id": 1301177, "field": "description", "en": "The totem encases the target in water, incapacitating them until the bubble is destroyed. While encased, the bubble inflicts $s1 Nature damage every $t1 sec.", "hash": "043d075829116a86", "src": "db2@1.60.1.71542"}
+{"id": 1301177, "field": "aura", "en": "Incapacitated.\r\n$s1 Nature damage inflicted every $t1 sec.", "hash": "f67ae89eedf9d3c7", "src": "db2@1.60.1.71542"}
 {"id": 1301181, "field": "name", "en": "Crushing Waters", "hash": "6a225db77d42af48", "src": "db2@1.60.1.71542"}
+{"id": 1301183, "field": "name", "en": "Teleport Self", "hash": "7a99d58f7dc5a090", "src": "db2@1.60.1.71542"}
 {"id": 1301195, "field": "name", "en": "Everlasting Silvermoon Shimmerwine", "hash": "6324bfa5db2cd914", "src": "db2@1.60.1.71542"}
 {"id": 1301195, "field": "description", "en": "Pour a glass of Silvermoon Shimmerwine.", "hash": "40582d15373dc73e", "src": "db2@1.60.1.71542"}
 {"id": 1301195, "field": "aura", "en": "Enjoying a glass of Silvermoon Shimmerwine.", "hash": "f294aedebec6e664", "src": "db2@1.60.1.71542"}
+{"id": 1301218, "field": "name", "en": "(DNT) Summon Crystal", "hash": "fbba32a4602b744d", "src": "db2@1.60.1.71542"}
+{"id": 1301223, "field": "name", "en": "(DNT) Mount Vehicle", "hash": "097b98d0cc7b9829", "src": "db2@1.60.1.71542"}
 {"id": 1301234, "field": "name", "en": "Corrupted Cat Figurine", "hash": "77b93d8a0c74476a", "src": "db2@1.60.1.71542"}
 {"id": 1301242, "field": "name", "en": "1.60.0 - Item - Tier 1 - Druid - Balance 5P Bonus - Insect Swarm", "hash": "701f837fc3fcb122", "src": "db2@1.60.1.71542"}
 {"id": 1301242, "field": "description", "en": "Increases the duration of your Insect Swarm spell by ${$m1/1000} sec.", "hash": "d8cbc54d7a932f6f", "src": "db2@1.60.1.71542"}
@@ -104,8 +125,15 @@
 {"id": 1301250, "field": "description", "en": "Reduces the cooldown of your Swiftmend spell by ${$m1/-1000}.1 sec.", "hash": "e67cf17226b90b91", "src": "db2@1.60.1.71542"}
 {"id": 1301252, "field": "name", "en": "1.60.0 - Item - Tier 1 - Hunter 5P Bonus - Aimed/Multi-Shot/Strider Kick", "hash": "f8841b7054806db7", "src": "db2@1.60.1.71542"}
 {"id": 1301252, "field": "description", "en": "Reduces the cooldown of your Aimed Shot, Multi-Shot, and Strider Kick abilities by ${$m1/-1000} sec.", "hash": "d0ba07be67e883c1", "src": "db2@1.60.1.71542"}
+{"id": 1301264, "field": "name", "en": "(DNT) Cosmetic Aura", "hash": "d10e3663398a63b6", "src": "db2@1.60.1.71542"}
+{"id": 1301265, "field": "name", "en": "Restorative Essence", "hash": "9ea4dfa595efbb9e", "src": "db2@1.60.1.71542"}
+{"id": 1301265, "field": "description", "en": "Restores $s1% of mana every $t1 sec for nearby players.", "hash": "bc30fd4f22da12cd", "src": "db2@1.60.1.71542"}
+{"id": 1301265, "field": "aura", "en": "Restoring $s1% of mana every $t1 sec.", "hash": "aba3a73839d0f232", "src": "db2@1.60.1.71542"}
+{"id": 1301299, "field": "name", "en": "Blood Ritual", "hash": "8225468daeefd7d9", "src": "db2@1.60.1.71542"}
+{"id": 1301343, "field": "name", "en": "(DNT) Deathless Marrow Intro Missiles", "hash": "7d3100f4b94ba6af", "src": "db2@1.60.1.71542"}
 {"id": 1301404, "field": "name", "en": "Lightning Cloud", "hash": "761366a485681c4b", "src": "db2@1.60.1.71542"}
 {"id": 1301404, "field": "aura", "en": "$s1 Nature damage every $t1 sec.", "hash": "c85cbfd4b28e1f68", "src": "db2@1.60.1.71542"}
+{"id": 1301411, "field": "name", "en": "(DNT) Deathless Marrow Intro Orb", "hash": "54cccf5a64091704", "src": "db2@1.60.1.71542"}
 {"id": 1301421, "field": "name", "en": "Cloudy Skyforged Chainmail", "hash": "45584089ab2af097", "src": "db2@1.60.1.71542"}
 {"id": 1301422, "field": "name", "en": "Cloudy Skyforged Wristguards", "hash": "7dfb9285b77b7f1c", "src": "db2@1.60.1.71542"}
 {"id": 1301423, "field": "name", "en": "Cloudy Skyforged Gauntlets", "hash": "ee51cdca1cd3bb67", "src": "db2@1.60.1.71542"}
@@ -154,6 +182,7 @@
 {"id": 1301466, "field": "name", "en": "Azure Stormsewn Cord", "hash": "a3702743bad8204c", "src": "db2@1.60.1.71542"}
 {"id": 1301468, "field": "name", "en": "Azure Stormsewn Leggings", "hash": "5581004069d869aa", "src": "db2@1.60.1.71542"}
 {"id": 1301469, "field": "name", "en": "Azure Stormsewn Shoes", "hash": "ba4e969b68c6c2b2", "src": "db2@1.60.1.71542"}
+{"id": 1301471, "field": "name", "en": "(DNT) Deathless Marrow Intro Orb", "hash": "54cccf5a64091704", "src": "db2@1.60.1.71542"}
 {"id": 1301488, "field": "name", "en": "1.60.0 - Item - Tier 1 - Mage 5P Bonus - Arcane Power, Combustion, Fingers of Frost", "hash": "74a80ead4e2273e5", "src": "db2@1.60.1.71542"}
 {"id": 1301488, "field": "description", "en": "Reduces the cooldown on Arcane Power by ${$m1/-1000} sec, causes Combustion to last until you have dealt ${3+$m2} critical strikes, and increases your chance to trigger Fingers of Frost by $s3%.", "hash": "53e9f8dcb0f6b6aa", "src": "db2@1.60.1.71542"}
 {"id": 1301526, "field": "name", "en": "Cloudy Skyforged Helm", "hash": "80e6b8c3a9b8872f", "src": "db2@1.60.1.71542"}
@@ -213,6 +242,10 @@
 {"id": 1301721, "field": "description", "en": "Reduces the cooldown of your Bloodrage ability by ${$m1/-1000} sec.", "hash": "eabdb19599616306", "src": "db2@1.60.1.71542"}
 {"id": 1301722, "field": "name", "en": "1.60.0 - Item - Tier 1 - Warrior - Protection 5P Bonus - Last Stand", "hash": "d85aa16a30322406", "src": "db2@1.60.1.71542"}
 {"id": 1301722, "field": "description", "en": "Reduces the cooldown of your Last Stand ability by ${$m1/-1000} sec.", "hash": "43578c6800486520", "src": "db2@1.60.1.71542"}
+{"id": 1301741, "field": "name", "en": "Nether Tear", "hash": "45153eac6059aa74", "src": "db2@1.60.1.71542"}
+{"id": 1301741, "field": "description", "en": "Umbrinoth summons a Nether Portal at a nearby location that periodically summons Fel Imps to assault enemies.", "hash": "276df20360cd7857", "src": "db2@1.60.1.71542"}
+{"id": 1301752, "field": "name", "en": "Combining Shards", "hash": "143fc50cd653d9ed", "src": "db2@1.60.1.71542"}
+{"id": 1301752, "field": "description", "en": "Combine all shards found within the Barrow Deeps into something new.", "hash": "cffee2ca3c3f5990", "src": "db2@1.60.1.71542"}
 {"id": 1301784, "field": "name", "en": "Gatehouse Shipment Placed", "hash": "9e24c00b3debdbda", "src": "db2@1.60.1.71542"}
 {"id": 1301784, "field": "description", "en": "Place outside the door on the second floor of Trias' Cheese.", "hash": "0ae35f9101f5fe81", "src": "db2@1.60.1.71542"}
 {"id": 1301805, "field": "name", "en": "Crafting Rings", "hash": "ba75c30828ec125a", "src": "db2@1.60.1.71542"}

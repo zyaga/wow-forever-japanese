@@ -147,6 +147,10 @@
 {"id": 271778, "field": "name", "en": "Intact Tallstrider Beak", "hash": "c094c57c05182e47", "src": "db2@1.60.1.71542"}
 {"id": 271779, "field": "name", "en": "Tallstrider Call", "hash": "2bffd4137807a8b0", "src": "db2@1.60.1.71542"}
 {"id": 271779, "field": "description", "en": "Mimic the sound of a wounded tallstrider.", "hash": "6d060b2d7f42584b", "src": "db2@1.60.1.71542"}
+{"id": 271789, "field": "name", "en": "Nordrassil's Hope", "hash": "390315a770492ff5", "src": "db2@1.60.1.71542"}
+{"id": 271789, "field": "description", "en": "A beautiful but fragile representation of all your efforts thus far. Will be used in the ritual to defeat the Wild King and awaken the Bough of the World Tree.", "hash": "20cd466fe78ab552", "src": "db2@1.60.1.71542"}
+{"id": 271790, "field": "name", "en": "Nordrassil's Hope", "hash": "390315a770492ff5", "src": "db2@1.60.1.71542"}
+{"id": 271790, "field": "description", "en": "A beautiful but fragile representation of all your efforts thus far. Will be used in the ritual to defeat the Wild King and awaken the Bough of the World Tree.", "hash": "20cd466fe78ab552", "src": "db2@1.60.1.71542"}
 {"id": 271793, "field": "name", "en": "Plains Buzzard Feather", "hash": "d6a1f09ab781054d", "src": "db2@1.60.1.71542"}
 {"id": 271794, "field": "name", "en": "Centaur Spear", "hash": "51aa09fbace043be", "src": "db2@1.60.1.71542"}
 {"id": 271795, "field": "name", "en": "Wanderer's Broadsword", "hash": "204c8a90d0b58c75", "src": "db2@1.60.1.71542"}

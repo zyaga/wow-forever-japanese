@@ -123,6 +123,7 @@
 {"id": 1307399, "field": "name", "en": "Shader", "hash": "ba90614120506f9a", "src": "db2@1.60.1.71542"}
 {"id": 1307400, "field": "name", "en": "Idol of the Wild Court", "hash": "e77c612de143674f", "src": "db2@1.60.1.71542"}
 {"id": 1307400, "field": "description", "en": "Wrath critical strikes extend the duration of your Insect Swarm on the target by ${$s1/1000} sec. Against Beasts, this duration is extended by an additional ${$s2/1000} sec.", "hash": "7161a38a26312555", "src": "db2@1.60.1.71542"}
+{"id": 1307404, "field": "name", "en": "[DNT] Teleport to The Drowned City", "hash": "a02613e49bc03c04", "src": "db2@1.60.1.71542"}
 {"id": 1307411, "field": "name", "en": "Lightheaded", "hash": "2a9746c889ba2074", "src": "db2@1.60.1.71542"}
 {"id": 1307411, "field": "description", "en": "Drink me. I'm delicious!", "hash": "d0f4ad455c342dcf", "src": "db2@1.60.1.71542"}
 {"id": 1307411, "field": "aura", "en": "You feel light as a feather... and your voice sounds very high pitched!", "hash": "c36d2ff6feff8282", "src": "db2@1.60.1.71542"}

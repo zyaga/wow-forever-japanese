@@ -1,3 +1,6 @@
+{"id": 1293002, "field": "name", "en": "Deepening Shadows", "hash": "bc3407ec6a510bcd", "src": "db2@1.60.1.71542"}
+{"id": 1293002, "field": "description", "en": "$@spelldesc1292989", "hash": "fe9b3f95dfeff513", "src": "db2@1.60.1.71542"}
+{"id": 1293002, "field": "aura", "en": "Cloaked in shadow. $s2 Shadow damage inflicted every $t2 sec.", "hash": "47c709b1931709c6", "src": "db2@1.60.1.71542"}
 {"id": 1293003, "field": "name", "en": "Petrolspill", "hash": "759081fbb8f9d4da", "src": "db2@1.60.1.71542"}
 {"id": 1293003, "field": "description", "en": "Fire damage taken increased by $s1%.", "hash": "729d44b26b18006b", "src": "db2@1.60.1.71542"}
 {"id": 1293003, "field": "aura", "en": "Increases Fire damage taken by $s1%.", "hash": "5e40573e20891684", "src": "db2@1.60.1.71542"}
@@ -6,6 +9,12 @@
 {"id": 1293005, "field": "aura", "en": "Armor decreased by $s1.", "hash": "57b604c7daf54be2", "src": "db2@1.60.1.71542"}
 {"id": 1293020, "field": "name", "en": "Hydra Shot", "hash": "aa95f6094e5d7307", "src": "db2@1.60.1.71542"}
 {"id": 1293020, "field": "description", "en": "Fires an instant Shot that divides multiple times to strike up to $x1 targets. Your initial target takes weapon damage plus $s1 and each subsequent target takes 35% less damage. Hydra Shot shares its cooldown with Arcane Shot.", "hash": "0f4002d4f964d3bf", "src": "db2@1.60.1.71542"}
+{"id": 1293030, "field": "name", "en": "Subjects", "hash": "ea6e572305bee973", "src": "db2@1.60.1.71542"}
+{"id": 1293030, "field": "description", "en": "Ravus is empowered by the number of his reverers. When he reaches 7 subjects, he enrages.", "hash": "9d17a625404a6a61", "src": "db2@1.60.1.71542"}
+{"id": 1293030, "field": "aura", "en": "When Ravus has 7 subjects, he enrages.", "hash": "10a8bd7999bbe4c0", "src": "db2@1.60.1.71542"}
+{"id": 1293031, "field": "name", "en": "Subjects", "hash": "ea6e572305bee973", "src": "db2@1.60.1.71542"}
+{"id": 1293031, "field": "description", "en": "Darlissa is empowered by the number of her devotees. When she reaches 7 subjects, she enrages.", "hash": "7d925be6fc1fa4ca", "src": "db2@1.60.1.71542"}
+{"id": 1293031, "field": "aura", "en": "When Darlissa has 7 subjects, she enrages.", "hash": "3183570119078b83", "src": "db2@1.60.1.71542"}
 {"id": 1293068, "field": "name", "en": "Stealth 05", "hash": "14fca86360dabd46", "src": "db2@1.60.1.71542"}
 {"id": 1293068, "field": "description", "en": "Increases your effective stealth level by ${$s1/5}.", "hash": "01a7b84cec031551", "src": "db2@1.60.1.71542"}
 {"id": 1293069, "field": "name", "en": "Stealth 10", "hash": "14fca8e160dadd22", "src": "db2@1.60.1.71542"}
@@ -14,13 +23,28 @@
 {"id": 1293070, "field": "description", "en": "Increases your effective stealth level by ${$s1/5}.", "hash": "01a7b84cec031551", "src": "db2@1.60.1.71542"}
 {"id": 1293071, "field": "name", "en": "Increase Nature Dam 14", "hash": "91a3cd0af2a1d8fa", "src": "db2@1.60.1.71542"}
 {"id": 1293071, "field": "description", "en": "Increases damage done by Nature spells and effects by up to $s1.", "hash": "679f95b352a617b7", "src": "db2@1.60.1.71542"}
+{"id": 1293084, "field": "name", "en": "Love Overwhelming", "hash": "3a9fd44b52acbc2f", "src": "db2@1.60.1.71542"}
+{"id": 1293084, "field": "description", "en": "Empowered by love eternal. Increases Physical damage by $s1 and attack speed by $s2%.", "hash": "e2b1c5a56ddb6d6c", "src": "db2@1.60.1.71542"}
+{"id": 1293084, "field": "aura", "en": "Physical damage increased by $s1.\r\nAttack speed increased by $s2%.", "hash": "5c0ca9c15506f919", "src": "db2@1.60.1.71542"}
 {"id": 1293085, "field": "name", "en": "9-60 Battery Pack", "hash": "f4f5a8e0aeeff50f", "src": "db2@1.60.1.71542"}
 {"id": 1293085, "field": "description", "en": "Restore $s1 charges to a Manual Crowd Pummeler device in your possession.", "hash": "aac732e36c7464f8", "src": "db2@1.60.1.71542"}
 {"id": 1293088, "field": "name", "en": "9-60 Battery Pack", "hash": "f4f5a8e0aeeff50f", "src": "db2@1.60.1.71542"}
+{"id": 1293092, "field": "name", "en": "Shadow Sphere", "hash": "c55f3ef871b8cc93", "src": "db2@1.60.1.71542"}
 {"id": 1293107, "field": "name", "en": "Legacy Reputation Reward", "hash": "f0fd52b43c3d3b2d", "src": "db2@1.60.1.71542"}
 {"id": 1293107, "field": "description", "en": "Increases your Legacy reputation by $s1.\r\n", "hash": "d1cc2c2bea4b7d21", "src": "db2@1.60.1.71542"}
+{"id": 1293128, "field": "name", "en": "(DNT) Subjects Check", "hash": "1245ed7e5902f6b7", "src": "db2@1.60.1.71542"}
+{"id": 1293130, "field": "name", "en": "Shadow Trap", "hash": "ec8f8d7007dbf8c5", "src": "db2@1.60.1.71542"}
+{"id": 1293140, "field": "name", "en": "(DNT) Remove Subjects Stack", "hash": "934dddf5d81b6272", "src": "db2@1.60.1.71542"}
+{"id": 1293145, "field": "name", "en": "(DNT) Remove Subjects Stack", "hash": "934dddf5d81b6272", "src": "db2@1.60.1.71542"}
+{"id": 1293150, "field": "name", "en": "Enveloping Shadows", "hash": "55e4d557bb0a8688", "src": "db2@1.60.1.71542"}
 {"id": 1293168, "field": "name", "en": "Leggings", "hash": "10a0fee9d2b05c26", "src": "db2@1.60.1.71542"}
 {"id": 1293168, "field": "description", "en": "Gain the ability to purchase and craft Class Tier 1 Legging recipes from Aisarra Nightmeadow.", "hash": "c03b3728c801d459", "src": "db2@1.60.1.71542"}
+{"id": 1293180, "field": "name", "en": "Passion Nova", "hash": "f8d6e2d5352a8c48", "src": "db2@1.60.1.71542"}
+{"id": 1293180, "field": "description", "en": "Deals $s1 Shadow damage to all players within $r yds.", "hash": "9363f9a5f7177876", "src": "db2@1.60.1.71542"}
+{"id": 1293181, "field": "name", "en": "Shadowstep", "hash": "090d407791fba601", "src": "db2@1.60.1.71542"}
+{"id": 1293181, "field": "description", "en": "The Warden envelops herself and all enemies in shadow, cloaking her movements. Affected targets take $1293002s2 Shadow damage every $1293002t2s. The Warden appears next to a player and sends a wave of shadow toward their location, inflicting $1293254s1 Shadow damage.", "hash": "211cbad8507834c8", "src": "db2@1.60.1.71542"}
+{"id": 1293182, "field": "name", "en": "Shadowstep", "hash": "090d407791fba601", "src": "db2@1.60.1.71542"}
+{"id": 1293182, "field": "description", "en": "$@spelldesc1293181\r\n", "hash": "febb74e04d95cb13", "src": "db2@1.60.1.71542"}
 {"id": 1293183, "field": "name", "en": "Thornspike", "hash": "191974b0a7360097", "src": "db2@1.60.1.71542"}
 {"id": 1293183, "field": "description", "en": "Hurl spikes at the target, dealing $s1 Physical damage and jumping to ${$x1-1} additional nearby enemy. Each jump reduces the damage by ${$f*100}%.", "hash": "85d6e1ab0140caca", "src": "db2@1.60.1.71542"}
 {"id": 1293184, "field": "name", "en": "Gloves, Shoulders, or Boots", "hash": "bd511ba547880be4", "src": "db2@1.60.1.71542"}
@@ -42,6 +66,10 @@
 {"id": 1293242, "field": "description", "en": "Smash the target item into scrap to recover a small quantity of usable crafting materials. All camping features share a cooldown of $1308027d.", "hash": "6a1b03271e3b8e27", "src": "db2@1.60.1.71542"}
 {"id": 1293248, "field": "name", "en": "Summon Hawk", "hash": "860de87a4304b9ba", "src": "db2@1.60.1.71542"}
 {"id": 1293248, "field": "description", "en": "Summons a hawk.", "hash": "69b2fb24573cc1a6", "src": "db2@1.60.1.71542"}
+{"id": 1293251, "field": "name", "en": "Shadow Wave", "hash": "ecf20d5c6c99f26c", "src": "db2@1.60.1.71542"}
+{"id": 1293251, "field": "description", "en": "The Warden channels shadow\r\n", "hash": "7a6726b0299da840", "src": "db2@1.60.1.71542"}
+{"id": 1293254, "field": "name", "en": "Stalking Shadows", "hash": "e69dc5f4edadb58b", "src": "db2@1.60.1.71542"}
+{"id": 1293254, "field": "description", "en": "$@spelldesc1293181", "hash": "febb74e04d95cb13", "src": "db2@1.60.1.71542"}
 {"id": 1293306, "field": "name", "en": "Grim Fetish", "hash": "159099dffe4100d7", "src": "db2@1.60.1.71542"}
 {"id": 1293306, "field": "description", "en": "Raise the severed head of Roogug, Horrifying and Silencing all Swine within $r yds for $d.", "hash": "e5a7fae27d5b0bcd", "src": "db2@1.60.1.71542"}
 {"id": 1293306, "field": "aura", "en": "Horrified.\r\nDamage may break this effect.", "hash": "2f4c15ea60fa722c", "src": "db2@1.60.1.71542"}
@@ -52,6 +80,8 @@
 {"id": 1293327, "field": "aura", "en": "Slowed.", "hash": "5e3ea89619e50021", "src": "db2@1.60.1.71542"}
 {"id": 1293329, "field": "name", "en": "Ghansurok Bait", "hash": "4c52521c4c73fa16", "src": "db2@1.60.1.71542"}
 {"id": 1293329, "field": "description", "en": "Place on the hills along the north-western ridge of the summit.", "hash": "2077dc4bcbfd1988", "src": "db2@1.60.1.71542"}
+{"id": 1293330, "field": "name", "en": "Stalk", "hash": "c096e4b0da41077b", "src": "db2@1.60.1.71542"}
+{"id": 1293330, "field": "description", "en": "Vanished.", "hash": "721dbaba23c1cdd4", "src": "db2@1.60.1.71542"}
 {"id": 1293331, "field": "name", "en": "Thorncurse - Add Nature Dam - Weap 02", "hash": "406bfaa8f76785d5", "src": "db2@1.60.1.71542"}
 {"id": 1293331, "field": "description", "en": "Your melee weapon attacks deal $1293333s1 Nature damage to both you and your target.\r\n", "hash": "ccaa519be3780358", "src": "db2@1.60.1.71542"}
 {"id": 1293333, "field": "name", "en": "Thorncurse", "hash": "00ebf30b9f512e08", "src": "db2@1.60.1.71542"}
@@ -69,20 +99,48 @@
 {"id": 1293359, "field": "description", "en": "Dunk the venomous heart in the Well of Eternity. Wait a second...", "hash": "537c9fc5515f9d28", "src": "db2@1.60.1.71542"}
 {"id": 1293361, "field": "name", "en": "Set Sentinel", "hash": "9a4fee950a4ce524", "src": "db2@1.60.1.71542"}
 {"id": 1293361, "field": "description", "en": "Victory!", "hash": "84cae0122b39c1e4", "src": "db2@1.60.1.71542"}
+{"id": 1293381, "field": "name", "en": "Power Overwhelming", "hash": "311e78b11052d20f", "src": "db2@1.60.1.71542"}
+{"id": 1293381, "field": "description", "en": "Afflicts any nearby player with Power Overwhelming, unless they're afflicted with Fel-Drenched.", "hash": "928506b6e5c3dc13", "src": "db2@1.60.1.71542"}
+{"id": 1293383, "field": "name", "en": "Fel Drenched", "hash": "bf08afdaf83f3d10", "src": "db2@1.60.1.71542"}
+{"id": 1293383, "field": "description", "en": "Drenched in fel energies. Unable to be affected by Power Overwhelming for $d.", "hash": "06d2ad6223136bf8", "src": "db2@1.60.1.71542"}
+{"id": 1293383, "field": "aura", "en": "Cannot be affected by Power Overwhelming.", "hash": "3838ae64aeb8a3ad", "src": "db2@1.60.1.71542"}
 {"id": 1293393, "field": "name", "en": "Specialize in Bracers", "hash": "a4da92db09a50ef9", "src": "db2@1.60.1.71542"}
 {"id": 1293394, "field": "name", "en": "Specialize in Gloves", "hash": "1fc090a804b06a18", "src": "db2@1.60.1.71542"}
 {"id": 1293395, "field": "name", "en": "Specialize in Belts", "hash": "41ea49a9ca10e3cf", "src": "db2@1.60.1.71542"}
 {"id": 1293396, "field": "name", "en": "Specialize in Boots", "hash": "43421ad25c09376e", "src": "db2@1.60.1.71542"}
+{"id": 1293400, "field": "name", "en": "Summon Tears", "hash": "6c45fb41caee2716", "src": "db2@1.60.1.71542"}
+{"id": 1293400, "field": "description", "en": "$@spelldesc<1293401>", "hash": "f977774d5e2ed583", "src": "db2@1.60.1.71542"}
+{"id": 1293401, "field": "name", "en": "Summon Corrupted Tear", "hash": "247bf5b1fd2a30a0", "src": "db2@1.60.1.71542"}
+{"id": 1293401, "field": "description", "en": "Summons a Corrupted Tear.", "hash": "91a8d2f59f90b170", "src": "db2@1.60.1.71542"}
+{"id": 1293402, "field": "name", "en": "Summon Corrupted Tear", "hash": "247bf5b1fd2a30a0", "src": "db2@1.60.1.71542"}
+{"id": 1293402, "field": "description", "en": "Summons a Corrupted Tear.", "hash": "91a8d2f59f90b170", "src": "db2@1.60.1.71542"}
+{"id": 1293403, "field": "name", "en": "Summon Tears", "hash": "6c45fb41caee2716", "src": "db2@1.60.1.71542"}
+{"id": 1293403, "field": "description", "en": "$@spelldesc<1293402>", "hash": "f97777d05e2ef564", "src": "db2@1.60.1.71542"}
 {"id": 1293407, "field": "name", "en": "Shadow Bolt", "hash": "ea2555140aa56399", "src": "db2@1.60.1.71542"}
 {"id": 1293407, "field": "description", "en": "Sends a shadowy bolt at the enemy causing $s1 Shadow damage.", "hash": "eeaaaf002d0d6463", "src": "db2@1.60.1.71542"}
 {"id": 1293421, "field": "name", "en": "Shadow Bolt", "hash": "ea2555140aa56399", "src": "db2@1.60.1.71542"}
 {"id": 1293421, "field": "description", "en": "Sends a shadowy bolt at the enemy causing $s1 Shadow damage.", "hash": "eeaaaf002d0d6463", "src": "db2@1.60.1.71542"}
 {"id": 1293424, "field": "name", "en": "Humanoid Slaying 24", "hash": "1a2475cad1f9d49e", "src": "db2@1.60.1.71542"}
 {"id": 1293424, "field": "description", "en": "+$s1 Attack Power against Humanoids.", "hash": "f6a10ee80ea10520", "src": "db2@1.60.1.71542"}
+{"id": 1293425, "field": "name", "en": "(DNT) Corrupted Tear Cosmetic Spawn Spell", "hash": "c38f0c6c5b603bc8", "src": "db2@1.60.1.71542"}
+{"id": 1293426, "field": "name", "en": "(DNT) Pure Tear Cosmetic Spawn Spell", "hash": "c263c59348a52044", "src": "db2@1.60.1.71542"}
 {"id": 1293429, "field": "name", "en": "Torture", "hash": "39c4b05f98263060", "src": "db2@1.60.1.71542"}
 {"id": 1293429, "field": "description", "en": "Deal $s1 Fire damage and increase the target's damage taken from this effect by $s1. Stacks up to $1293451s2 times.", "hash": "1b73a9d0b420d722", "src": "db2@1.60.1.71542"}
+{"id": 1293432, "field": "name", "en": "Spell Mantle", "hash": "8fba8b66a5d7b604", "src": "db2@1.60.1.71542"}
+{"id": 1293432, "field": "description", "en": "The Avatar of Vengeance shields itself from magical harm, reflecting harmful spells.", "hash": "c2c3cb176d75dd66", "src": "db2@1.60.1.71542"}
+{"id": 1293432, "field": "aura", "en": "Hostile spells are reflected.", "hash": "402b81aa67aa7e97", "src": "db2@1.60.1.71542"}
 {"id": 1293433, "field": "name", "en": "Torture", "hash": "39c4b05f98263060", "src": "db2@1.60.1.71542"}
 {"id": 1293433, "field": "description", "en": "Melee attacks with this weapon torture the target, dealing $1293429s1 Fire damage and increasing your damage dealt to that target with this effect by $1293429s1, stacking up to $1293451u times.", "hash": "612a2c0fae4ecb06", "src": "db2@1.60.1.71542"}
+{"id": 1293440, "field": "name", "en": "Guardian Effigy", "hash": "503cf3bfd14cc5c7", "src": "db2@1.60.1.71542"}
+{"id": 1293445, "field": "name", "en": "Shadow Trap", "hash": "ec8f8d7007dbf8c5", "src": "db2@1.60.1.71542"}
+{"id": 1293445, "field": "description", "en": "$@spelldesc1293440", "hash": "febc3bee597e16d1", "src": "db2@1.60.1.71542"}
+{"id": 1293446, "field": "name", "en": "Shadow Trap", "hash": "ec8f8d7007dbf8c5", "src": "db2@1.60.1.71542"}
+{"id": 1293446, "field": "description", "en": "$@spelldesc1293440\r\n", "hash": "febc3bee597e16d1", "src": "db2@1.60.1.71542"}
+{"id": 1293447, "field": "name", "en": "Shadow Trap", "hash": "ec8f8d7007dbf8c5", "src": "db2@1.60.1.71542"}
+{"id": 1293447, "field": "description", "en": "$@spelldesc1293440", "hash": "febc3bee597e16d1", "src": "db2@1.60.1.71542"}
+{"id": 1293447, "field": "aura", "en": "Rooted. $s1 Shadow damage every $t1 sec.", "hash": "4fc3e279dea49655", "src": "db2@1.60.1.71542"}
+{"id": 1293449, "field": "name", "en": "Shadow Trap", "hash": "ec8f8d7007dbf8c5", "src": "db2@1.60.1.71542"}
+{"id": 1293449, "field": "aura", "en": "$s1 Shadow damage every $t1 sec.", "hash": "b42367aef52ef947", "src": "db2@1.60.1.71542"}
 {"id": 1293451, "field": "name", "en": "Tortured", "hash": "8fa64192596d66d6", "src": "db2@1.60.1.71542"}
 {"id": 1293451, "field": "aura", "en": "Damage taken from Torture increased by $s1.", "hash": "22dcc1bba182843b", "src": "db2@1.60.1.71542"}
 {"id": 1293455, "field": "name", "en": "Undead Slayer 27", "hash": "7cdd75cb71ee4fbf", "src": "db2@1.60.1.71542"}

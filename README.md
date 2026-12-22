@@ -33,9 +33,9 @@ or Japanese)
 | NPC dialogue lines | 12,361 |
 | Book pages | 923 |
 | Letter pages | 209 |
-| Item tooltips | 11,348 |
-| Spell tooltips | 20,432 |
-| UI | 16,339 |
+| Item tooltips | 11,413 |
+| Spell tooltips | 20,911 |
+| UI | 16,340 |
 
 ## Install
 
@@ -344,9 +344,9 @@ Discord: [foreverjapanese.com/discord](https://foreverjapanese.com/discord)（�
 | NPC の会話 | 12,361 行 |
 | 本 | 923 ページ |
 | 手紙 | 209 ページ |
-| アイテムのツールチップ | 11,348 |
-| 呪文のツールチップ | 20,432 |
-| UI | 16,339 |
+| アイテムのツールチップ | 11,413 |
+| 呪文のツールチップ | 20,911 |
+| UI | 16,340 |
 
 ### インストール
 

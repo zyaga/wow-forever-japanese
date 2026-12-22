@@ -87,6 +87,17 @@
 {"id": 1317740, "field": "name", "en": "Smotts' Compass", "hash": "d7c65d54a58db964", "src": "db2@1.60.1.71542"}
 {"id": 1317740, "field": "description", "en": "Finds the nearest treasure chest, if one is nearby. Only outdoors.", "hash": "4c47d05a8dfa1f1e", "src": "db2@1.60.1.71542"}
 {"id": 1317755, "field": "name", "en": "Reading", "hash": "d0a33ae7e9e2fd3e", "src": "db2@1.60.1.71542"}
+{"id": 1317810, "field": "name", "en": "Quel'Shalla Hungers", "hash": "9109c03beeb60647", "src": "db2@1.60.1.71542"}
+{"id": 1317810, "field": "description", "en": "The source of Quel'Shalla's corruption is near...", "hash": "ad4108b163f2afbb", "src": "db2@1.60.1.71542"}
+{"id": 1317810, "field": "aura", "en": "The source of Quel'Shalla's corruption is near...", "hash": "ad4108b163f2afbb", "src": "db2@1.60.1.71542"}
+{"id": 1317819, "field": "name", "en": "Felguard Siphoned", "hash": "c0d51de6d069e880", "src": "db2@1.60.1.71542"}
+{"id": 1317819, "field": "aura", "en": "Siphoned the Fel Energy from a Felguard.", "hash": "032157f34dcc43fa", "src": "db2@1.60.1.71542"}
+{"id": 1317820, "field": "name", "en": "Fel Imp Siphoned", "hash": "b2e5c178a1c44499", "src": "db2@1.60.1.71542"}
+{"id": 1317820, "field": "aura", "en": "Siphoned the Fel Energy from a Fel Imp.", "hash": "5a5f253309d9544c", "src": "db2@1.60.1.71542"}
+{"id": 1317821, "field": "name", "en": "Felhunter Siphoned", "hash": "142f63c20ad5de61", "src": "db2@1.60.1.71542"}
+{"id": 1317821, "field": "aura", "en": "Siphoned the Fel Energy from a Felhunter.", "hash": "3339f78fe3135b6c", "src": "db2@1.60.1.71542"}
+{"id": 1317826, "field": "name", "en": "Pit Lord Siphoned", "hash": "be6909aea9781f06", "src": "db2@1.60.1.71542"}
+{"id": 1317826, "field": "aura", "en": "Siphoned the Fel Energy from Umbrinoth.", "hash": "7aa33dc70d0450c9", "src": "db2@1.60.1.71542"}
 {"id": 1317830, "field": "name", "en": "[DNT] Shadow Infusion", "hash": "d6f979332d385384", "src": "db2@1.60.1.71542"}
 {"id": 1317849, "field": "name", "en": "Smotts' Compass", "hash": "d7c65d54a58db964", "src": "db2@1.60.1.71542"}
 {"id": 1317958, "field": "name", "en": "Satchel of Copper Bombs", "hash": "76aee1a6a847aa1b", "src": "db2@1.60.1.71542"}

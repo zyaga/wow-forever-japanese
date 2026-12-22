@@ -876,6 +876,7 @@
 {"id": "SPELL_FAILED_CUSTOM_ERROR_2714", "field": "text", "en": "You have not been deemed worthy to challenge Kindo'jan. All chambers must be completed.", "hash": "80d9cb1354d01c40", "src": "db2@1.60.1.71542"}
 {"id": "SPELL_FAILED_CUSTOM_ERROR_2715", "field": "text", "en": "One or more party members have not been deemed worthy to challenge Kindo'jan. All chambers must be completed.", "hash": "b75f8ddca7cc80a8", "src": "db2@1.60.1.71542"}
 {"id": "SPELL_FAILED_CUSTOM_ERROR_2716", "field": "text", "en": "Requires Overcharged Manacell", "hash": "f820ea6e001e2f39", "src": "db2@1.60.1.71542"}
+{"id": "SPELL_FAILED_CUSTOM_ERROR_2717", "field": "text", "en": "Requires an ancient masterwork", "hash": "666eac81aeb731c4", "src": "db2@1.60.1.71542"}
 {"id": "SPELL_FAILED_CUSTOM_ERROR_272", "field": "text", "en": "You must be a Mercenary to use this trinket.", "hash": "33e9ce7fa8865a31", "src": "db2@1.60.1.71542"}
 {"id": "SPELL_FAILED_CUSTOM_ERROR_2725", "field": "text", "en": "One may only enter De Empire's Rest and challenge Kindo'jan on Tiers 8 or above.", "hash": "0c3f220841a96911", "src": "db2@1.60.1.71542"}
 {"id": "SPELL_FAILED_CUSTOM_ERROR_273", "field": "text", "en": "You must be in combat.", "hash": "491d87acb74fb19a", "src": "db2@1.60.1.71542"}
