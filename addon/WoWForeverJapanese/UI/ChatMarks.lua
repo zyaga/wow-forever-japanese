@@ -15,6 +15,11 @@ ChatMarks.BUDGET_MS = 2 -- how long one look may go on starting lines; the lines
 
 local overlays = setmetatable({}, { __mode = "k" }) -- chat line → its overlay frame
 
+-- What the marks were drawn from, as one number: it moves when a word's status or one of the player's own words does.
+local function version()
+  return WFJ.WordStatus.version() + WFJ.ChatWords.version()
+end
+
 local function on()
   local S = WFJ.State
   -- only while the direction's own language shows, as the chat cards
@@ -69,7 +74,7 @@ local function draw(line, text, width)
   end
   overlay:ClearAllPoints()
   overlay:SetAllPoints(line)
-  overlay.text, overlay.width, overlay.version = text, width, WFJ.WordStatus.version()
+  overlay.text, overlay.width, overlay.version = text, width, version()
   local english = WFJ.State.direction == "en"
   local words, list = {}, {}
   for _, w in ipairs(ChatMarks.words(text, english)) do
@@ -100,7 +105,7 @@ function ChatMarks.look()
     for _, overlay in pairs(overlays) do if overlay.text then clear(overlay) end end
     return 0
   end
-  local version = WFJ.WordStatus.version()
+  local now = version()
   local clock = Compat.resolve("debugprofilestop")
   local stop = clock and clock() + ChatMarks.BUDGET_MS
   local left = false
@@ -118,7 +123,7 @@ function ChatMarks.look()
           live[line] = true
           local overlay = overlays[line]
           -- drawn again for other text, and for the same text laid out at another width
-          if not overlay or overlay.text ~= text or overlay.width ~= width or overlay.version ~= version then
+          if not overlay or overlay.text ~= text or overlay.width ~= width or overlay.version ~= now then
             if drawn > 0 and stop and clock() >= stop then
               left = true
               if overlay then clear(overlay) end

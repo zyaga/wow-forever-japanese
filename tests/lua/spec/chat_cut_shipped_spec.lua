@@ -16,7 +16,9 @@ local function load()
   end
   for _, f in ipairs(Loader.tocFiles(H.WORDS_DIR .. "/" .. H.WORDS_ADDON .. ".toc")) do
     -- the meanings too: a word's dictionary form says whether it takes a verb's endings
-    if f:find("^Data/Reading/") or f:find("^Data/Chat/") or f:find("^Data/Gloss/") then H.loadChunk(f, H.WORDS_ADDON, ns) end
+    if f:find("^Data/Reading/") or f:find("^Data/Chat/") or f:find("^Data/Gloss/") then
+      H.loadChunk(f, H.WORDS_ADDON, ns)
+    end
   end
   ns.ChatWords.load(nil)
   return ns
@@ -61,6 +63,28 @@ describe("chat lines cut with the shipped word lists", function()
     end
   end)
 
+  it("keeps what players type whole: a verb with its endings, のに and ので", function()
+    for line, word in pairs({
+      ["一緒に狩りましょう"] = "狩りましょう", ["ダンジョンで遊びませんか"] = "遊びませんか",
+      ["頑張りましょう"] = "頑張りましょう", ["戦いましょう"] = "戦いましょう", ["動きました"] = "動きました",
+      ["助けました"] = "助けました", ["帰りました"] = "帰りました", ["集まりましたか"] = "集まりましたか",
+      ["手伝いましょうか"] = "手伝いましょうか", ["行きませんから"] = "行きません",
+      ["手伝ってくださいませんか"] = "手伝ってくださいませんか", ["くださいませんか"] = "くださいませんか",
+      ["だれかいませんか"] = "いませんか", ["勝てるのに"] = "のに", ["寒いので帰ります"] = "ので",
+      ["今から行きます"] = "今から", ["私たちはあなたを待っています"] = "私たち",
+    }) do
+      local found = false
+      for _, w in ipairs(cut(line)) do found = found or w == word end
+      assert.is_true(found, line .. " gave " .. table.concat(cut(line), " | "))
+    end
+  end)
+
+  it("finds every word of the hand-written chat list when it stands alone", function()
+    for word in pairs(ns.Data.chatword) do
+      if word:find("^[\224-\239]") then assert.same({ word }, cut(word)) end
+    end
+  end)
+
   it("cuts across a listed word's edge in no more than one stretch of Japanese in a hundred", function()
     local stretches, wrong, sample = 0, 0, {}
     for key, fields in pairs(ns.Data.reading) do
@@ -68,8 +92,7 @@ describe("chat lines cut with the shipped word lists", function()
       for field in pairs(fields) do
         local text, kind = lineOf(ns, type_, id, field)
         text = text or "" -- a line kept in parts: nothing to cut here
-        local lookup = type_ ~= "gossip" and type_ ~= "ui" and type_ ~= "book" and tonumber(id) or id
-        local words = ns.Readings.words(kind, lookup)
+        local words = ns.Readings.words(kind, id)
         local listed = words and ns.Readings.locate(words, text) or {}
         local at = 1
         while true do

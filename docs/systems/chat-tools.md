@@ -58,20 +58,20 @@ An English word found in none of them falls back to the common word list (`Engli
 |---|---|
 | a word of the general list, up to 12 characters | the last number of its row: the natural logarithm of how rare it is in the shipped lines, 1 to about 14 |
 | a joining word: a particle such as は, or a short run such as での | its row's number too, but the row has no reading, so it never takes a card |
-| a word of the player's own | 6 |
-| a chat list word that the shipped lines never use | 12 |
+| a word of the player's own | 4 |
+| a word of the hand-written chat list | its row's number, 8 at most |
 | a word of an older word data folder, whose rows have no number | 10 |
-| a verb or adjective ending joined to the word before it | 3 |
+| a verb or adjective ending joined to the word before it | 3, and 3 more when the word is listed as a noun |
 | a character of no listed word | 16, and 8 for each further hiragana of the same run |
 | punctuation | nothing |
 
 So はあなたに感謝した is は, あなた, に and 感謝した, with cards on あなた and 感謝した, and のささやき is の and ささやき.
 
-A listed word that ends in hiragana (a stem: 行き, 食べ, 倒し) may take a run of verb and adjective endings right after it into the same target (ます, ません, ませんか, ました, ましょう, たい, ない, て, た, ている, …), so 行きませんか is one word with 行き's card. The endings are joined only when that makes the cheapest cut, and only to a stem: a word whose dictionary form is another word (行き: 行く), or one of the player's own words. か, よ and ね may follow any word that ends in hiragana. So だれかいませんか gives いませんか, and never かい with ませんか after it. A word that ends in a kanji or katakana takes none.
+A listed word that ends in hiragana (a stem: 行き, 食べ, 倒し) may take a run of verb and adjective endings right after it into the same target (ます, ません, ませんか, ました, ましょう, たい, ない, て, た, ている, …), so 行きませんか is one word with 行き's card. The endings are joined only when that makes the cheapest cut, and only to a stem: a word whose dictionary form is another word (行き: 行く), a word with a kanji (狩り is listed as a noun, and 狩りましょう is one word), ください, or one of the player's own words. か, よ and ね may follow any word that ends in hiragana. So だれかいませんか gives いませんか, and never かい with ませんか after it, and 行きませんから gives 行きません and から. A word that ends in a kanji or katakana takes none.
 
 A line's cut is kept, for up to 300 lines at a time, because the mouse and the marks ask about the same lines over and over. The kept cuts are thrown away when the player's own words change or word data arrives.
 
-Cut this way, 782 of the 107,616 distinct stretches of Japanese in the shipped lines whose words are listed (0.73%) still hold a cut across a listed word's edge. `tests/lua/spec/chat_cut_shipped_spec.lua` fails above 1%.
+Cut this way, 812 of the 107,616 distinct stretches of Japanese in the shipped lines whose words are listed (0.75%) still hold a cut across a listed word's edge. `tests/lua/spec/chat_cut_shipped_spec.lua` fails above 1%.
 
 **An English word's Japanese** is the dictionary form of the Japanese word used for it most in the shipped lines (kill is 倒す, not the 倒し of one sentence). A chat card shows a word's most used meaning in the game text, not a meaning picked for the chat sentence.
 
@@ -143,7 +143,7 @@ WFJ_ChatWords = {
 ### The pipeline
 `make generate` writes the three chat files beside the reading data ([Pipeline → Generate + validate](pipeline.md#generate--validate)):
 
-- **`Chat_ja_NN.lua`** (12 files): every Japanese word of the shipped reading rows with the reading and meaning number it carries most, a pair with a meaning before a pair without one, and how rare the word is. Left out: a single kana, a word with anything but Japanese characters, a word longer than 12 characters, and a kana word with no meaning (its card would show nothing). A row is `reading=n=rarity`, with `n` empty for a word with no meaning. `chat_words.uses` counts each listed word and each run of hiragana between two of them over the shipped lines, and `rarity` is the natural logarithm of all uses over the word's own, a whole number from 1. A run of hiragana that no list holds and that is used 100 times or more ships as a joining row, `==rarity`.
+- **`Chat_ja_NN.lua`** (12 files): every Japanese word of the shipped reading rows with the reading and meaning number it carries most, a pair with a meaning before a pair without one, and how rare the word is. Left out: a single kana, a word with anything but Japanese characters, a word longer than 12 characters, and a kana word with no meaning (its card would show nothing). A row is `reading=n=rarity`, with `n` empty for a word with no meaning. `chat_words.uses` counts each listed word and each run of hiragana around them over the shipped lines, and `rarity` is the natural logarithm of all uses over the word's own, a whole number from 1. A run of hiragana that no list holds and that is used 100 times or more ships as a joining row, `==rarity`. `keep_whole` then makes no listed word rarer than the joining words it can be split into, so のに is not lost to の and に.
 - **`Chat_en_NN.lua`** (4 files): every English word of the shipped English word card rows with the dictionary form of the Japanese word used for it most. A row with no meaning is skipped.
 - **`Chat_list.lua`**: `data/chat/` as it is.
 
@@ -187,7 +187,7 @@ The in-game window test reads the chat tools after the names read and before the
 - `addon/WoWForeverJapanese/UI/Readings.lua`: `View.chatSpanAreas`, `View.showHover`, `View.clearHover`, `View.poll` (the save click)
 - `addon/WoWForeverJapanese/Core/Data.lua`: the `chatja`, `chaten`, `chatword`, `chatwordEn` and `phrase` kinds
 - `addon/WoWForeverJapanese/Core/Settings.lua`, `UI/Options.lua`, `UI/OptionsText.lua`, `UI/Slash.lua`, `Main.lua`; `WoWForeverJapanese.toc`: `WFJ_ChatWords` in `## SavedVariables`
-- `pipeline/wfj/core/chat_words.py`: `uses`, `rarity`, `japanese_rows`, `joining_rows`, `english_rows`, `shards`, `load` (the `data/chat/` checks), `game_english_clashes`
+- `pipeline/wfj/core/chat_words.py`: `uses`, `rarity`, `japanese_rows`, `joining_rows`, `keep_whole`, `english_rows`, `shards`, `load` (the `data/chat/` checks), `game_english_clashes`
 - `pipeline/wfj/cmd/generate.py` (`_plan_chat`), `pipeline/wfj/emit/lua_writer.py` (`chat_list_text`), `pipeline/wfj/emit/schema.py` (`CHAT_LIST`, `chat_relpath`)
 - `data/chat/words-ja.jsonl`, `data/chat/words-en.jsonl`, `data/chat/phrases.jsonl`
 - `pipeline/wfj/dev/client_surface.py`: `WFJScanChatRead`, `read_chat`, `chat_problems`
@@ -208,6 +208,7 @@ The in-game window test reads the chat tools after the names read and before the
 - **A phrase typed without the dot**: left as typed, so a sentence that happens to match a phrase is never changed.
 - **A reload**: the kept messages are gone, so a phrase line from before it stays as it was drawn and no longer switches on the reveal key.
 - **A Japanese word inside a link's label** (a player named in Japanese, a linked item): no card.
+- **A listed word that starts with another common word** can lose to it: ところで gives ところ.
 - **A hiragana word in no list** gets no card (ねむい). When a listed word sits inside it, that part can take a card of its own (あぶない gives ない).
 - **A word saved from chat twice**: a chat word is kept once for its dictionary form, with the sentence of the first save.
 - **Two lines showing the same phrase**: the reveal key shows the longest kept message that fits the line, and of equals the one that arrived last, so a line sent as `· Hello!` can show `・こんにちは！` when both were received.

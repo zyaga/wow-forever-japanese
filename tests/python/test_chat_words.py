@@ -67,6 +67,14 @@ def test_joining_words_ship_with_no_reading_and_only_the_often_used_ones():
     assert rows == {"は": "==1", "のは": "==4"}
 
 
+def test_a_word_made_of_joining_words_is_no_rarer_than_they_are():
+    joining = {"の": "==2", "に": "==3", "のに": "==9"}
+    rows = {"のに": "のに=4=7", "のには": "のには=5=11", "あなた": "あなた=6=6", "に": "に=7=1"}
+    assert cw.keep_whole(rows, joining) == {
+        "のに": "のに=4=5", "のには": "のには=5=11", "あなた": "あなた=6=6", "に": "に=7=1",
+    }
+
+
 def test_an_english_word_gets_the_dictionary_form_of_the_japanese_word_used_for_it_most():
     records = [
         rec([["倒し", "たおし", *KILL]], "kill=1"),

@@ -782,18 +782,19 @@ def _plan_chat(
 ) -> set[str]:
     """The chat word lists (docs/systems/chat-tools.md): the two general lists made from the readings that
     ship, and the hand-written chat list of `data/chat/`. `cut_lines`: each shipped line's words with its
-    Japanese, which say how common each word and each particle is. → every English word a chat card can show, for the
-    pronunciation table."""
+    Japanese, which say how common each word and each particle is. → every English word a chat card can show,
+    for the pronunciation table."""
     records = [rec for recs in current.values() for rec in recs]
     uses = chat_words.uses(cut_lines)
     japanese = chat_words.japanese_rows(records, meanings, uses)
-    japanese |= chat_words.joining_rows(uses, japanese)
+    joining = chat_words.joining_rows(uses, japanese)
+    japanese = chat_words.keep_whole(japanese, joining) | joining
     english = chat_words.english_rows(records, meanings)
     for shard, rows in sorted(chat_words.shards(japanese, chat_words.JA_SHARDS).items()):
         out[schema.chat_relpath("ja", shard)] = lua_writer.word_table_text(
             "chatja", rows,
-            "Japanese words of the game text, each with the reading and meaning it is used with most and how rare "
-            "it is; a word with no reading only joins others",
+            "Japanese words of the game text, each with the reading and meaning it is used with most and how "
+            "rare it is; a word with no reading only joins others",
         )
     for shard, rows in sorted(chat_words.shards(english, chat_words.EN_SHARDS).items()):
         out[schema.chat_relpath("en", shard)] = lua_writer.word_table_text(

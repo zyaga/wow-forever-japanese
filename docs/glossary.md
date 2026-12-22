@@ -729,7 +729,7 @@ _Avoid_: chat dictionary, chat glossary, chat reading rows (a typed line has non
 → [Chat tools → The word lists](systems/chat-tools.md#the-word-lists) · [ADR-109](adr/109-chat-tools.md) · [ADR-120](adr/120-chat-lines-are-cut-the-most-likely-way.md)
 
 **Joining word**:
-A particle (は, の, に) or a short run of hiragana (での, のは) that stands between the listed words of the shipped lines. It is a row of the [[Chat word list]] with no reading, only how rare it is (`==3`), so a chat line can be cut before and after it. It never takes a [[Word card]] or a status mark. `make generate` ships one for each such run used 100 times or more that is not a listed word itself.
+A particle (は, の, に) or a short run of hiragana (での, のを) that stands around the listed words of the shipped lines. It is a row of the [[Chat word list]] with no reading, only how rare it is (`==3`), so a chat line can be cut before and after it. It never takes a [[Word card]] or a status mark. `make generate` ships one for each such run used 100 times or more that is not a listed word itself.
 _Avoid_: particle on its own (some joining words are runs of several), stop word, filler
 → [Chat tools → The word lists](systems/chat-tools.md#the-word-lists) · [ADR-120](adr/120-chat-lines-are-cut-the-most-likely-way.md)
 

@@ -52,6 +52,13 @@ describe("word status marks on chat", function()
     assert.equals(SAID, line:GetText()) -- the chat line is left as it is
   end)
 
+  it("follows a change of the player's own words", function()
+    ChatMarks.look()
+    WFJ.ChatWords.add("ja", "ダンジョン", "ダンジョン", "dungeon")
+    assert.equals(1, ChatMarks.look())
+    assert.equals(0, ChatMarks.look())
+  end)
+
   it("follows a status change, and draws nothing again while nothing changed", function()
     ChatMarks.look()
     assert.equals(0, ChatMarks.look())

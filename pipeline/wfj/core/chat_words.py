@@ -34,8 +34,8 @@ _ENGLISH = re.compile(r"^[a-z][a-z']*$")
 
 def uses(lines: Iterable[tuple[list[list[Any]], str]]) -> Counter[str]:
     """How often the shipped lines use each string they are cut into: every listed word, and every run of
-    hiragana between two of them (the particles, which no word list holds). `lines`: (a reading record's words,
-    its line's Japanese). A line that does not hold its words in order is skipped."""
+    hiragana around them (mostly particles). `lines`: (a reading record's words, its line's Japanese). A line
+    that does not hold its words in order is skipped."""
     out: Counter[str] = Counter()
     for words, ja in lines:
         found: list[str] = []
@@ -54,8 +54,8 @@ def uses(lines: Iterable[tuple[list[list[Any]], str]]) -> Counter[str]:
 
 
 def rarity(uses_: Counter[str], word: str, total: int) -> int:
-    """How rare a word is, as the addon adds it up over a cut (Core/ChatWords `segment`): the natural logarithm
-    of all uses over the word's, a whole number from 1."""
+    """How rare a word is, as the addon adds it up over a cut (Core/ChatWords `segment`): the natural
+    logarithm of all uses over the word's, a whole number from 1."""
     return max(1, round(math.log(total / max(1, uses_[word]))))
 
 
@@ -63,9 +63,10 @@ def japanese_rows(
     records: Iterable[dict[str, Any]], meanings: dict[Meaning, int], uses_: Counter[str]
 ) -> dict[str, str]:
     """{Japanese word: "reading=n=rarity"} (n empty for a word with no meaning): for each word of the reading
-    records, the reading and meaning number it carries most often, a pair with a meaning before any pair without
-    one, and how rare the word is. A single kana, a word with anything but Japanese characters, a word longer
-    than the addon looks for, and a kana word with no meaning (its card would show nothing) are left out."""
+    records, the reading and meaning number it carries most often, a pair with a meaning before any pair
+    without one, and how rare the word is. A single kana, a word with anything but Japanese characters, a
+    word longer than the addon looks for, and a kana word with no meaning (its card would show nothing) are
+    left out."""
     seen: dict[str, Counter[tuple[str, int | None]]] = {}
     for rec in records:
         for entry in rec["words"]:
@@ -88,14 +89,33 @@ def japanese_rows(
 
 
 def joining_rows(uses_: Counter[str], listed: Iterable[str]) -> dict[str, str]:
-    """{string: "==rarity"}: the particles and the short runs of them (は, のは, には) that join the listed words
-    of the shipped lines. No reading, so the addon shows no card for one: a row only lets a cut end there."""
+    """{string: "==rarity"}: the particles and the short runs of them (は, での, のを) that join the listed
+    words of the shipped lines. No reading, so the addon shows no card for one: a row only lets a cut end
+    there."""
     total, taken = uses_.total(), set(listed)
     return {
         word: f"=={rarity(uses_, word, total)}"
         for word, count in uses_.items()
-        if count >= JOINING_USES and word not in taken and len(word) <= MAX_CHARS and _HIRAGANA.fullmatch(word)
+        if count >= JOINING_USES
+        and word not in taken
+        and len(word) <= MAX_CHARS
+        and _HIRAGANA.fullmatch(word)
     }
+
+
+def keep_whole(rows: dict[str, str], joining: dict[str, str]) -> dict[str, str]:
+    """`rows` with no word rarer than the joining words it can be split into (のに: の + に). Particles are so
+    common that such a word would lose to its own parts everywhere; at the same number the addon keeps the
+    longer piece."""
+    cost = {word: int(row.rsplit("=", 1)[1]) for word, row in joining.items()}
+    out = {}
+    for word, row in rows.items():
+        best: list[float] = [0] + [math.inf] * len(word)
+        for end in range(1, len(word) + 1):
+            best[end] = min(best[start] + cost.get(word[start:end], math.inf) for start in range(end))
+        head, own = row.rsplit("=", 1)
+        out[word] = f"{head}={min(int(own), best[-1])}"
+    return out
 
 
 def english_rows(records: Iterable[dict[str, Any]], meanings: dict[Meaning, int]) -> dict[str, str]:
