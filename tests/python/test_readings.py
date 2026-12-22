@@ -992,6 +992,12 @@ def test_a_repeat_inside_another_card_needs_no_card_of_its_own():
     assert readings.fill_repeats(ja, words) == words
 
 
+def test_a_repeated_long_word_is_filled_before_a_short_word_inside_it():
+    ja = "木を材木にする。建造に使う材木を守る。"
+    tree, timber = ["木", "き", "木", "き", "tree"], ["材木", "ざいもく", "材木", "ざいもく", "timber"]
+    assert readings.fill_repeats(ja, [tree, timber]) == [tree, timber, timber]
+
+
 def test_check_reports_a_reading_that_misses_a_repeat():
     """`validate` fails on it: a build cannot ship a word whose second place has no card."""
     result = _check([_rec(ja=JOKE, words=[JOKE_CARD])], japanese={(456, "description"): JOKE})
