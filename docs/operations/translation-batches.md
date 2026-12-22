@@ -511,8 +511,11 @@ Four hand-written lines carry a new reject ruling, none of which had shipped: 17
 woman's line in a man's speech) and gave five Collector lines both forms of the word for the player (`$Glad:lass;`): a
 send records only the form its player saw.
 
-Names: 193 words spelled. A game typo is kept as the game's ("fromRime Slam", "snowlder") and the Japanese says what is
+Names: 263 words spelled. A game typo is kept as the game's ("fromRime Slam", "snowlder") and the Japanese says what is
 meant.
+
+Voice: 259 files (226 new, 33 changed) read from 235 lines, 22,852 characters, and timed last, none failed. Every line
+with a known speaker is voiced.
 
 ### 1.60.1.71139 → 1.60.1.71346, with thirty-nine players' sends (2026-12-09)
 

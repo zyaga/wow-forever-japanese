@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Japanese
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-22 at commit `c56b2459e`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-22 at commit `0682f0cde`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -404,10 +404,10 @@ outnumber lines.
 
 | Kind | Lines | Files | In step | Stale | Not made | Read by the narrator |
 |---|---|---|---|---|---|---|
-| Quest offer | 4,720 | 4,801 | 4,770 | 9 | 22 | 504 |
-| Quest progress | 3,630 | 3,682 | 3,601 | 7 | 74 | 143 |
-| Quest turn-in | 4,955 | 5,016 | 4,911 | 17 | 88 | 231 |
-| NPC talk (greetings, gossip, quest text keyed by its English) | 2,681 | 3,292 | 3,250 | 0 | 42 | 3 |
+| Quest offer | 4,720 | 4,801 | 4,801 | 0 | 0 | 504 |
+| Quest progress | 3,630 | 3,682 | 3,682 | 0 | 0 | 143 |
+| Quest turn-in | 4,955 | 5,016 | 5,016 | 0 | 0 | 231 |
+| NPC talk (greetings, gossip, quest text keyed by its English) | 2,681 | 3,292 | 3,292 | 0 | 0 | 3 |
 | Book and letter pages | 1,102 | 1,102 | 1,102 | 0 | 0 | 1,039 |
 | The character's error lines (one file per race and sex, and per NPC voice) | 50 | 3,600 | 3,600 | 0 | 0 | 0 |
 
