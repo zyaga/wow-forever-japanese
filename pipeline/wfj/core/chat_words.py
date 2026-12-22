@@ -9,6 +9,7 @@ dictionary form of the Japanese word used for it most. A third list is written b
 from __future__ import annotations
 
 import json
+import math
 import re
 import zlib
 from collections import Counter
@@ -26,14 +27,45 @@ EN_SHARDS = 4
 
 _JAPANESE = re.compile(r"^[々〆぀-ヿ㐀-鿿０-ｚ]+$")
 _ONE_KANA = re.compile(r"^[぀-ヿ]$")
+_HIRAGANA = re.compile(r"[ぁ-ゖ]+")
+JOINING_USES = 100  # a run of hiragana no word list holds ships as a joining word from this many uses
 _ENGLISH = re.compile(r"^[a-z][a-z']*$")
 
 
-def japanese_rows(records: Iterable[dict[str, Any]], meanings: dict[Meaning, int]) -> dict[str, str]:
-    """{Japanese word: "reading" or "reading=n"}: for each word of the reading records, the reading and
-    meaning number it carries most often, a pair with a meaning before any pair without one. A single kana,
-    a word with anything but Japanese characters, a word longer than the addon looks for, and a kana word
-    with no meaning (its card would show nothing) are left out."""
+def uses(lines: Iterable[tuple[list[list[Any]], str]]) -> Counter[str]:
+    """How often the shipped lines use each string they are cut into: every listed word, and every run of
+    hiragana between two of them (the particles, which no word list holds). `lines`: (a reading record's words,
+    its line's Japanese). A line that does not hold its words in order is skipped."""
+    out: Counter[str] = Counter()
+    for words, ja in lines:
+        found: list[str] = []
+        at = 0
+        for entry in words:
+            start = ja.find(entry[0], at)
+            if start < 0:
+                break
+            found += _HIRAGANA.findall(ja[at:start])
+            found.append(entry[0])
+            at = start + len(entry[0])
+        else:
+            if words:
+                out.update(found + _HIRAGANA.findall(ja[at:]))
+    return out
+
+
+def rarity(uses_: Counter[str], word: str, total: int) -> int:
+    """How rare a word is, as the addon adds it up over a cut (Core/ChatWords `segment`): the natural logarithm
+    of all uses over the word's, a whole number from 1."""
+    return max(1, round(math.log(total / max(1, uses_[word]))))
+
+
+def japanese_rows(
+    records: Iterable[dict[str, Any]], meanings: dict[Meaning, int], uses_: Counter[str]
+) -> dict[str, str]:
+    """{Japanese word: "reading=n=rarity"} (n empty for a word with no meaning): for each word of the reading
+    records, the reading and meaning number it carries most often, a pair with a meaning before any pair without
+    one, and how rare the word is. A single kana, a word with anything but Japanese characters, a word longer
+    than the addon looks for, and a kana word with no meaning (its card would show nothing) are left out."""
     seen: dict[str, Counter[tuple[str, int | None]]] = {}
     for rec in records:
         for entry in rec["words"]:
@@ -42,6 +74,7 @@ def japanese_rows(records: Iterable[dict[str, Any]], meanings: dict[Meaning, int
                 continue
             n = meanings.get((entry[2], entry[3], entry[4])) if len(entry) == 5 else None
             seen.setdefault(word, Counter())[(reading, n)] += 1
+    total = uses_.total()
     out: dict[str, str] = {}
     for word, pairs in seen.items():
         # most used first; equal counts in a fixed order, so the file never depends on the order of the data
@@ -50,8 +83,19 @@ def japanese_rows(records: Iterable[dict[str, Any]], meanings: dict[Meaning, int
         reading, n = with_meaning[0] if with_meaning else ranked[0][0]
         if n is None and reading == word:
             continue
-        out[word] = reading if n is None else f"{reading}={n}"
+        out[word] = f"{reading}={'' if n is None else n}={rarity(uses_, word, total)}"
     return out
+
+
+def joining_rows(uses_: Counter[str], listed: Iterable[str]) -> dict[str, str]:
+    """{string: "==rarity"}: the particles and the short runs of them (は, のは, には) that join the listed words
+    of the shipped lines. No reading, so the addon shows no card for one: a row only lets a cut end there."""
+    total, taken = uses_.total(), set(listed)
+    return {
+        word: f"=={rarity(uses_, word, total)}"
+        for word, count in uses_.items()
+        if count >= JOINING_USES and word not in taken and len(word) <= MAX_CHARS and _HIRAGANA.fullmatch(word)
+    }
 
 
 def english_rows(records: Iterable[dict[str, Any]], meanings: dict[Meaning, int]) -> dict[str, str]:

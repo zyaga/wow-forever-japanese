@@ -3,6 +3,7 @@
 -- given to load), the chat list written for chat (Data chatword / chatwordEn), and the general lists generated
 -- from the shipped readings (Data chatja / chaten). Pure: no globals, no frames. The display is UI/ChatCards.
 --   ChatWords.japaneseAt(text, i) → { first, last, word, reading, card } | nil
+--   ChatWords.japaneseIn(text, first, last) → every such word of one stretch of Japanese
 --   ChatWords.englishAt(text, i)  → { first, last, word, reading, card } | nil
 --   ChatWords.plain(text)         → the line without escape sequences (a link keeps its label)
 --   ChatWords.typedPart(text)     → what a player typed, out of a typed chat line | nil
@@ -19,6 +20,15 @@ local MAX_CHARS = 12 -- the longest Japanese word tried, in characters
 -- ── The player's own words ────────────────────────────────────────────────────
 local own = { ja = {}, en = {} }
 
+-- The cuts of the lines last asked about (japaneseIn, below): text → { [place] = words }. Thrown away whenever a
+-- list they were made from changes.
+local cuts, cutsCount, cutsRows = {}, 0, 0
+
+local function changed()
+  cuts, cutsCount = {}, 0
+  if ChatWords.onChange then ChatWords.onChange() end
+end
+
 -- `saved`: the account's own table, or nil before it exists. → the table now in use (to be saved)
 function ChatWords.load(saved)
   if type(saved) ~= "table" then saved = {} end
@@ -32,6 +42,7 @@ function ChatWords.load(saved)
     if not (type(word) == "string" and type(e) == "table" and type(e.ja) == "string") then saved.en[word] = nil end
   end
   own = saved
+  cuts, cutsCount = {}, 0
   return saved
 end
 
@@ -54,7 +65,7 @@ function ChatWords.add(lang, word, a, b)
   else
     own.ja[word] = { reading = a, meaning = type(b) == "string" and b or "" }
   end
-  if ChatWords.onChange then ChatWords.onChange() end
+  changed()
   return true
 end
 
@@ -64,7 +75,7 @@ function ChatWords.remove(word)
   local lower = word:lower()
   local had = own.ja[word] ~= nil or own.en[lower] ~= nil
   own.ja[word], own.en[lower] = nil, nil
-  if had and ChatWords.onChange then ChatWords.onChange() end
+  if had then changed() end
   return had
 end
 
@@ -173,17 +184,35 @@ local function japanese(word)
   end
   local row = WFJ.Data.chatja[word]
   if type(row) == "string" then
-    local reading, n = row:match("^([^=]+)=?(%d*)$")
+    local reading, n = row:match("^([^=]+)=?(%d*)=?%d*$") -- a row with no reading takes no card
     if reading then return reading, meaningCard(word, reading, tonumber(n)) end
   end
   return nil
 end
 
 -- The endings a verb or an adjective takes in chat, longest first. A run of them right after a listed word that
--- ends in hiragana (a stem: 行き, 食べ, 倒し) is part of that word: 行きませんか is one word with 行き's card. A word
--- that ends in a kanji or katakana takes none (私たち stays 私 and たち).
+-- ends in hiragana (a stem: 行き, 食べ, 倒し) may be part of that word: 行きませんか is one word with 行き's card. A
+-- word that ends in a kanji or katakana takes none.
 local ENDINGS = { "ませんでした", "ましょうか", "ませんか", "ましょう", "ている", "ていた", "てます", "ました",
   "ません", "なかった", "たかった", "ください", "ます", "たい", "ない", "てる", "て", "た", "か", "よ", "ね" }
+
+-- What each step of a cut costs. A word's own cost is the last number of its row: the natural logarithm of how
+-- rare it is in the shipped lines (1 to about 14). The rest are on that scale, and were set by cutting every
+-- shipped line whose words are known (docs/adr/120-chat-lines-are-cut-the-most-likely-way.md).
+-- A character of no listed word costs more than any word. Hiragana after hiragana costs less: a word nobody listed
+-- (あぶない) is then passed over whole, and not lent to the particle before it (はあ).
+local UNLISTED, UNLISTED_NEXT = 16, 8
+local ENDING = 3 -- one ending joined to the word before it
+local OWN = 6 -- a word of the player's own: as likely as a common one
+local CHAT = 12 -- a word of the chat list the shipped lines never use
+local OLD_ROW = 10 -- a row of an older word data folder, which does not say
+
+-- → what a listed string costs as one piece of a cut, and whether it only joins words (a particle: it takes no card)
+local function costOf(mine, row, chat)
+  if mine then return OWN, false end
+  local rare = type(row) == "string" and (tonumber(row:match("=%d*=(%d+)$")) or OLD_ROW) or CHAT
+  return rare, not chat and row:byte(1) == 61 -- "="
+end
 
 local function isHiragana(text, charStart)
   local a, b, c = text:byte(charStart, charStart + 2)
@@ -191,53 +220,98 @@ local function isHiragana(text, charStart)
   return (b == 0x81 and c >= 0x81) or (b == 0x82 and c <= 0x9F)
 end
 
--- the byte after the endings that follow a word ending at `last` (the word's last character starts at `lastChar`)
-local function withEndings(text, lastChar, last, limit)
-  if not isHiragana(text, lastChar) then return last end
-  local joined = true
-  while joined do
-    joined = false
-    for _, ending in ipairs(ENDINGS) do
-      if last + #ending <= limit and text:sub(last + 1, last + #ending) == ending then
-        last, joined = last + #ending, true
-        break
-      end
-    end
-  end
-  return last
+-- Whether the character is one words are written with: kana, a kanji, 々, ー. Anything else (a full stop, a bracket,
+-- a middle dot, a wide letter) costs nothing to pass over.
+local function isWritten(text, charStart)
+  local a, b, c = text:byte(charStart, charStart + 2)
+  if not b or not c then return false end
+  if a == 0xE3 then return (b > 0x80 and not (b == 0x83 and c == 0xBB)) or (b == 0x80 and c == 0x85) end
+  return a >= 0xE4 and a <= 0xE9
 end
 
--- The Japanese stretch first..last of `text` cut into words: the longest listed word at each place (with its
--- endings), else one character. → { { first, last, word, reading, card } … }, unlisted characters left out
+-- The Japanese stretch first..last of `text` cut into words. Many cuts are possible (はあなた is は + あなた, or はあ
+-- and two characters left over): each piece has a cost, common ones the least, and the cheapest whole cut is taken.
+-- It is found from left to right, keeping for each character the cheapest way to reach it.
+-- → { { first, last, word, reading, card } … }: the listed words. Joining words and unlisted characters are left out.
 local function segment(text, first, last)
-  local starts, i = {}, first
+  local starts, placeOf, hiragana, count, i = {}, {}, {}, 0, first
   while i <= last do
     local c = text:byte(i)
-    starts[#starts + 1] = i
+    count = count + 1
+    starts[count], placeOf[i], hiragana[count] = i, count, isHiragana(text, i)
     i = i + ((c >= 0xF0 and 4) or (c >= 0xE0 and 3) or (c >= 0xC0 and 2) or 1)
   end
-  starts[#starts + 1] = last + 1
-  local out, k, count = {}, 1, #starts - 1
-  while k <= count do
-    local taken = 1
-    for len = math.min(MAX_CHARS, count - k + 1), 1, -1 do
-      local s, e = starts[k], starts[k + len] - 1
-      local reading, card = japanese(text:sub(s, e))
-      if reading then
-        local wordEnd = withEndings(text, starts[k + len - 1], e, last)
-        out[#out + 1] = { first = s, last = wordEnd, word = text:sub(s, wordEnd), reading = reading, card = card }
-        taken = len
-        while k + taken <= count and starts[k + taken] <= wordEnd do taken = taken + 1 end
-        break
+  starts[count + 1], placeOf[last + 1] = last + 1, count + 1
+
+  local best = { 0 } -- place → the cost of the cheapest way there
+  local from, listed = {}, {} -- place → where its last piece starts, and that piece's listed word (false: none)
+  local function reach(place, cost, start, word)
+    if not best[place] or cost < best[place] then best[place], from[place], listed[place] = cost, start, word end
+  end
+  local mine, rows, chat = own.ja, WFJ.Data.chatja, WFJ.Data.chatword
+
+  for k = 1, count do
+    local base, s = best[k], starts[k]
+    reach(k + 1, base + (isWritten(text, s) and UNLISTED or 0), k, false)
+    local passed = hiragana[k] and base + UNLISTED -- passing over the hiragana so far; false once it ends
+    for len = 1, math.min(MAX_CHARS, count - k + 1) do
+      local e = starts[k + len] - 1
+      if passed and len > 1 then
+        passed = hiragana[k + len - 1] and passed + UNLISTED_NEXT
+        if passed then reach(k + len, passed, k, false) end
+      end
+      local word = text:sub(s, e)
+      if rows[word] or mine[word] or chat[word] then
+        local cost, joins = costOf(mine[word], rows[word], chat[word])
+        cost = base + cost
+        reach(k + len, cost, k, not joins and word)
+        local more = not joins and hiragana[k + len - 1]
+        while more do
+          more = false
+          for _, ending in ipairs(ENDINGS) do
+            if e + #ending <= last and text:sub(e + 1, e + #ending) == ending then
+              e, cost, more = e + #ending, cost + ENDING, true
+              reach(placeOf[e + 1], cost, k, word)
+              break
+            end
+          end
+        end
       end
     end
-    k = k + taken
   end
+
+  local out, place = {}, count + 1
+  while place > 1 do
+    local start, word = from[place], listed[place]
+    if word then
+      local s, e = starts[start], starts[place] - 1
+      local reading, card = japanese(word)
+      out[#out + 1] = { first = s, last = e, word = text:sub(s, e), reading = reading, card = card }
+    end
+    place = start
+  end
+  for a = 1, math.floor(#out / 2) do out[a], out[#out + 1 - a] = out[#out + 1 - a], out[a] end
   return out
 end
 
--- Every word of the Japanese stretch first..last of a chat line, found in one pass (UI/ChatMarks marks them all).
-ChatWords.japaneseIn = segment
+-- Every word of the Japanese stretch first..last of a chat line (UI/ChatMarks marks them all). A stretch is cut once
+-- and kept: the marks and the mouse ask about the same lines over and over. The list is shared: never write to it.
+function ChatWords.japaneseIn(text, first, last)
+  local rows = WFJ.Data.count("chatja")
+  if rows ~= cutsRows or cutsCount >= KEPT then cuts, cutsCount, cutsRows = {}, 0, rows end
+  local line = cuts[text]
+  if not line then
+    line, cutsCount = {}, cutsCount + 1
+    cuts[text] = line
+  end
+  local place = first .. ":" .. last
+  local words = line[place]
+  if not words then
+    words = segment(text, first, last)
+    line[place] = words
+  end
+  return words
+end
 
 function ChatWords.japaneseAt(text, i)
   if type(text) ~= "string" or type(i) ~= "number" then return nil end
@@ -250,7 +324,7 @@ function ChatWords.japaneseAt(text, i)
   while last < r.last and text:byte(last + 1) >= 0x80 do last = last + 1 end
   -- never start inside a character
   while first <= last and text:byte(first) < 0xC0 do first = first + 1 end
-  for _, w in ipairs(segment(text, first, last)) do
+  for _, w in ipairs(ChatWords.japaneseIn(text, first, last)) do
     if i >= w.first and i <= w.last then return w end
   end
   return nil

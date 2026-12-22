@@ -685,6 +685,7 @@ def _plan_readings(
     # out and reported by `validate`; a malformed one stops generate like any invalid line.
     counts["reading"] = 0
     current: dict[str, list[dict[str, Any]]] = {}
+    cut_lines: list[tuple[list[list[Any]], str]] = []  # each line's words with its Japanese, once a line
     for type_ in readings.TYPES:
         english_lines = (english_store or Store(store.root, english=True)).load(type_)
         japanese = readings.japanese_of(type_, store.load(type_), english_lines)
@@ -692,6 +693,7 @@ def _plan_readings(
         if result["problems"]:
             first = "; ".join(result["problems"][:5])
             raise ValueError(f"invalid data/reading/ records (first shown): {first}")
+        cut_lines += [(rec["words"], japanese[(rec["id"], rec["field"])]) for rec in result["current"]]
         current[type_] = readings.addon_keyed(type_, result["current"], store.load(type_))
         if english_store is not None and type_ not in readings.TOOLTIP_TYPES:
             # before the alias copies below, so a copy carries its line's row: an alias has none of its own
@@ -730,7 +732,7 @@ def _plan_readings(
         out[schema.gloss_relpath(gshard)] = lua_writer.gloss_text(gshard, rows)
     counts["gloss"] = len(meanings)
     if english_store is not None:
-        chat_english = _plan_chat(store.root, current, meanings, out, counts, english_store)
+        chat_english = _plan_chat(store.root, current, cut_lines, meanings, out, counts, english_store)
         _plan_english(english_store.root, current, out, counts, chat_english)
         _plan_frequency(store.root, english_store.root, current, out, counts)
 
@@ -772,21 +774,26 @@ def _plan_frequency(
 def _plan_chat(
     root: Path,
     current: dict[str, list[dict[str, Any]]],
+    cut_lines: list[tuple[list[list[Any]], str]],
     meanings: dict[glosses.Meaning, int],
     out: dict[str, str],
     counts: dict[str, int],
     english_store: Store,
 ) -> set[str]:
     """The chat word lists (docs/systems/chat-tools.md): the two general lists made from the readings that
-    ship, and the hand-written chat list of `data/chat/`. → every English word a chat card can show, for the
+    ship, and the hand-written chat list of `data/chat/`. `cut_lines`: each shipped line's words with its
+    Japanese, which say how common each word and each particle is. → every English word a chat card can show, for the
     pronunciation table."""
     records = [rec for recs in current.values() for rec in recs]
-    japanese = chat_words.japanese_rows(records, meanings)
+    uses = chat_words.uses(cut_lines)
+    japanese = chat_words.japanese_rows(records, meanings, uses)
+    japanese |= chat_words.joining_rows(uses, japanese)
     english = chat_words.english_rows(records, meanings)
     for shard, rows in sorted(chat_words.shards(japanese, chat_words.JA_SHARDS).items()):
         out[schema.chat_relpath("ja", shard)] = lua_writer.word_table_text(
             "chatja", rows,
-            "Japanese words of the game text, each with the reading and meaning it is used with most",
+            "Japanese words of the game text, each with the reading and meaning it is used with most and how rare "
+            "it is; a word with no reading only joins others",
         )
     for shard, rows in sorted(chat_words.shards(english, chat_words.EN_SHARDS).items()):
         out[schema.chat_relpath("en", shard)] = lua_writer.word_table_text(
