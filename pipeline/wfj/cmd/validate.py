@@ -202,6 +202,59 @@ def rule_referential(store: Store, english: Store) -> list[str]:
     return problems
 
 
+HELD_FILE = "held_lines.tsv"
+RULED_OUT = "ruled_reject"
+
+
+def read_held(path: Path) -> dict[tuple[str, str, str], str]:
+    """`held_lines.tsv`: (type, id, field) → why the finished line does not ship. {} without the file."""
+    if not path.is_file():
+        return {}
+    out: dict[tuple[str, str, str], str] = {}
+    for n, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not raw.strip() or raw.startswith("#"):
+            continue
+        parts = raw.split("\t")
+        if len(parts) != 4 or not all(p.strip() for p in parts):
+            raise ValueError(f"{path.name}:{n}: expected <type> <id> <field> <reason>, tab separated")
+        out[(parts[0], parts[1], parts[2])] = parts[3]
+    return out
+
+
+def rule_held(store: Store, english: Store, path: Path) -> list[str]:
+    """A finished translation that does not ship is a line the player reads in English for no stated reason.
+    Every one of an id this build has text for is either ruled out (the ruling says why) or listed in
+    `held_lines.tsv` with its reason; a listed line that ships, or is gone, has to leave the list. An id
+    the build has no text for at all has nothing to translate: those lines are counted, not listed."""
+    try:
+        reasons = read_held(path)
+    except ValueError as exc:
+        return [f"held: {exc}"]
+    problems: list[str] = []
+    waiting = 0
+    seen: set[tuple[str, str, str]] = set()
+    for type_ in check.TYPES:
+        known = {ln["id"] for ln in english.load(type_)}
+        for ln in store.load(type_):
+            if ln["status"] in SHIPPED_STATUS or RULED_OUT in ln["reasons"]:
+                continue
+            key = (type_, str(ln["id"]), ln["field"])
+            if key in reasons:
+                seen.add(key)
+            elif ln["id"] in known:
+                problems.append(
+                    f"held: {type_} {ln['id']}/{ln['field']} is translated and does not ship "
+                    f"({', '.join(ln['reasons'])}): fix it, or give its reason in {path.name}"
+                )
+            else:
+                waiting += 1
+    for key in sorted(set(reasons) - seen):
+        problems.append(f"held: {key[0]} {key[1]}/{key[2]} is in {path.name} but is not a held line")
+    if waiting:
+        print(f"validate: held: {waiting} finished line(s) belong to ids this build has no text for")
+    return problems
+
+
 def rule_placeholders(store: Store, english: Store | None = None) -> list[str]:
     problems = []
     ui_en = {ln["id"]: ln.get("en") or "" for ln in english.load("ui")} if english is not None else {}
@@ -574,6 +627,7 @@ def validate(root: Path, addon_dir: Path, base: str | None) -> list[str]:
         problems += rule_provenance(root, store, base)
         problems += rule_collisions(english)
         problems += rule_referential(store, english)
+        problems += rule_held(store, english, root.parent / "pipeline" / HELD_FILE)
         ours = rule_placeholders(store, english)
         ours += rule_ui(
             store, english, ui_arg_kinds(addon_dir), ui_chat_families(addon_dir), ui_own(addon_dir)

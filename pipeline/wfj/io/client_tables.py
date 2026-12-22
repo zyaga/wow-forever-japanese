@@ -794,6 +794,38 @@ def _hotfix_row(table: Table, rid: int, data: bytes) -> list[str | int]:
     return row
 
 
+def locked_count(ex: Extracted) -> int:
+    """How many of the table's rows the install holds encrypted (a copy of an encrypted row included)."""
+    return sum(s.records for s in ex.skipped) + ex.copies_hidden
+
+
+def fill_locked(ex: Extracted, theirs: Path) -> list[str]:
+    """Add wago.tools' row (same build) for every key ours lacks, and return those keys. Only for a table with
+    encrypted rows; a row a hotfix removed stays removed. A relation column wago leaves out is 0, as
+    `extract` writes it."""
+    table = ex.table
+    skip = set(skipped_columns(table, theirs))
+    # through the comparison's parser first: a missing column, a bad number or a doubled key stops here
+    read_parsed(table, theirs, skip)
+    have = {_row_key(table, row) for row in ex.rows} | set(ex.prehotfix)
+    added = []
+    with Path(theirs).open(encoding="utf-8", newline="") as f:
+        for raw in csv.DictReader(f):
+            key = _key(table, raw)
+            if key in have:
+                continue
+            ex.rows.append([
+                0 if c.name in skip
+                else raw[c.name].replace("\\n", "\n") if c.text
+                else int(raw[c.name])
+                for c in table.columns
+            ])
+            added.append(":".join(str(k) for k in key))
+    if table.columns[0].source == ID:
+        ex.rows.sort(key=lambda row: row[0])
+    return added
+
+
 def _named(table: Table, row: list[str | int]) -> dict[str, str | int]:
     """A written row as the comparison reads it (parsed values)."""
     return {

@@ -1,0 +1,26 @@
+# Finished translations that do not ship although this build has the quest, item, spell or line they belong to, each
+# with the reason. `<type>\t<id>\t<field>\t<reason>` per line. `make validate` fails on such a line that is not here,
+# and on a line here that ships again or is gone. Not listed: a line of an id the build has no text for at all
+# (`make validate` prints how many), and a line a ruling rejects (the ruling is on the line and says why).
+gossip	c1a86a86e48d65fb	text	a place name alone: names stay English unless the player picks Japanese names, and then data/name shows it
+item	18382	description	the build has no text for this item; the line is the Classic item's stat text
+item	18535	description	the build has no text for this item; the line is the Classic item's stat text
+quest	1958	description	the build's record of this quest has a title and no other text; the line is the Classic quest's
+quest	1958	objectives	the build's record of this quest has a title and no other text; the line is the Classic quest's
+quest	5639	description	the build's record of this quest has a title and no other text; the line is the Classic quest's
+quest	5639	objectives	the build's record of this quest has a title and no other text; the line is the Classic quest's
+quest	5659	description	the build's server does not answer for this quest; the line is the Classic quest's
+quest	5659	objectives	the build's server does not answer for this quest; the line is the Classic quest's
+quest	5659	title	the build's server does not answer for this quest; the line is the Classic quest's
+quest	7795	objectives	the build's record of this quest has a title and no other text; the line is the Classic quest's
+quest	7800	objectives	the build's record of this quest has a title and no other text; the line is the Classic quest's
+quest	7805	objectives	the build's record of this quest has a title and no other text; the line is the Classic quest's
+quest	7811	objectives	the build's record of this quest has a title and no other text; the line is the Classic quest's
+quest	7818	objectives	the build's record of this quest has a title and no other text; the line is the Classic quest's
+quest	7823	objectives	the build's record of this quest has a title and no other text; the line is the Classic quest's
+quest	7824	objectives	the build's record of this quest has a title and no other text; the line is the Classic quest's
+quest	7836	objectives	the build's record of this quest has a title and no other text; the line is the Classic quest's
+quest	8122	completion	nobody has seen a turn-in text for this quest on Forever; the line is the Classic quest's
+quest	8741	completion	nobody has seen a turn-in text for this quest on Forever; the line is the Classic quest's
+quest	8830	description	the build uses this id for another quest (One Commendation Signet); the line is the old quest's
+quest	8830	objectives	the build uses this id for another quest (One Commendation Signet); the line is the old quest's

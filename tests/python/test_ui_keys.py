@@ -96,6 +96,10 @@ KNOWN_NAME_COLLISIONS = {
     # restricted client-table rows (LockType, SpellFlyout), matched only where a widget names their family: a lock
     # action or a spellbook flyout, never a spell or item name line
     "Beast Tracking", "Comprehend Scroll", "Disarm", "Disarm Trap", "Pick Lock", "Portal", "Stances", "Teleport", "Trap",
+    # Spell names from the rows the install holds encrypted. "Binding" and "Harpoon" are barber shop choices
+    # (CustomizationChoice, restricted), "Kneel" a gamepad radial emote (UI/Gamepad's KEYS) and "Convert" a popup's
+    # button (CONVERT, gamedialogdefs.lua): none is ever an item or spell name line
+    "Binding", "Convert", "Harpoon", "Kneel",
 }
 
 
@@ -140,6 +144,7 @@ DRAFT_SOURCES = {"draft-ui", "draft-r70685-ui", "draft-r70707-ui", "draft-r70755
                  "draft-r71346-ui-sg12",  # the spell failure line new on 1.60.1.71346
                  "draft-r71346-chat-sg12", "draft-r71346-ui-words-sg12",  # more chat lines players' Collectors found (/chathelp, duels, icons)
                  "draft-r71542-ui-sg12",  # the PvP flag lines, two in-game mails and the Health tooltips of 1.60.1.71542
+                 "draft-r71542-locked-sg12",  # a cast error whose row the install holds encrypted
                  "draft-ui-drunk-sg12",  # how drunk the character or a player nearby is, in chat
                  "draft-ui-friends-window-sg12",  # the friends window the client shows with its social system on
                  "draft-ui-tooltip-words-sg12",  # "Enemy" before a range, "Crafting Reagent"

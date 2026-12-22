@@ -217,6 +217,15 @@ def test_tables_extract_needs_a_client_folder(root):
     assert r.returncode == 2 and "usage: make tables-extract WOW_DIR=" in r.stdout
 
 
+def test_the_encrypted_rows_are_fetched_between_two_extracts(makefile):
+    """The first extract finds the tables with encrypted rows, wago.tools gives those tables, the second extract
+    adds the rows; and no table import starts while somebody's rows are unread."""
+    recipe = "\n".join(_recipe(makefile, "tables-locked"))
+    assert re.search(r"tables-extract.*tables_stamp unread.*wago-fetch.*tables-extract.*locked_rows\.tsv", recipe, re.S)
+    assert '--fill "$(WAGO_CHECK)"' in "\n".join(_recipe(makefile, "tables-extract"))
+    assert "wfj.dev.tables_stamp check" in _recipe(makefile, "import-tables")[0]
+
+
 def test_client_text_follows_the_names_under_one_label(makefile):
     """Names, then tooltip text, then UI strings, all with --src $(TABLES_SRC)."""
     lines = _recipe(makefile, "import-tables")
