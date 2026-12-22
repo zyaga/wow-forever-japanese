@@ -59,7 +59,7 @@ An English word found in none of them falls back to the common word list (`Engli
 | a word of the general list, up to 12 characters | the last number of its row: the natural logarithm of how rare it is in the shipped lines, 1 to about 14 |
 | a joining word: a particle such as は, or a short run such as での | its row's number too, but the row has no reading, so it never takes a card |
 | a word of the player's own | 4 |
-| a word of the hand-written chat list | its row's number, 8 at most |
+| a word of the hand-written chat list | its row's number, 10 at most |
 | a word of an older word data folder, whose rows have no number | 10 |
 | a verb or adjective ending joined to the word before it | 3, and 3 more when the word is listed as a noun |
 | a character of no listed word | 16, and 8 for each further hiragana of the same run |
@@ -67,11 +67,11 @@ An English word found in none of them falls back to the common word list (`Engli
 
 So はあなたに感謝した is は, あなた, に and 感謝した, with cards on あなた and 感謝した, and のささやき is の and ささやき.
 
-A listed word that ends in hiragana (a stem: 行き, 食べ, 倒し) may take a run of verb and adjective endings right after it into the same target (ます, ません, ませんか, ました, ましょう, たい, ない, て, た, ている, …), so 行きませんか is one word with 行き's card. The endings are joined only when that makes the cheapest cut, and only to a stem: a word whose dictionary form is another word (行き: 行く), a word with a kanji (狩り is listed as a noun, and 狩りましょう is one word), ください, or one of the player's own words. か, よ and ね may follow any word that ends in hiragana. So だれかいませんか gives いませんか, and never かい with ませんか after it, and 行きませんから gives 行きません and から. A word that ends in a kanji or katakana takes none.
+A listed word that ends in hiragana (a stem: 行き, 食べ, 倒し) may take a run of verb and adjective endings right after it into the same target (ます, ません, ませんか, ました, ましょう, たい, ない, て, た, ている, …), so 行きませんか is one word with 行き's card. The endings are joined only when that makes the cheapest cut, and only to a stem: a word whose dictionary form is another word (行き: 行く), or one of the player's own words. A word with a kanji that is listed as a noun, and ください, take only ます, たい and their forms: 狩りましょう is one word, and 何かない is 何か and ない. A noun that ends like the stem or the て form of a verb (答え, 始め, 誘って) takes every ending. か, よ and ね may follow any word that ends in hiragana. So だれかいませんか gives いませんか, and never かい with ませんか after it, and 行きませんから gives 行きません and から. A word that ends in a kanji or katakana takes none.
 
 A line's cut is kept, for up to 300 lines at a time, because the mouse and the marks ask about the same lines over and over. The kept cuts are thrown away when the player's own words change or word data arrives.
 
-Cut this way, 812 of the 107,616 distinct stretches of Japanese in the shipped lines whose words are listed (0.75%) still hold a cut across a listed word's edge. `tests/lua/spec/chat_cut_shipped_spec.lua` fails above 1%.
+Cut this way, 794 of the 107,616 distinct stretches of Japanese in the shipped lines whose words are listed (0.74%) still hold a cut across a listed word's edge. `tests/lua/spec/chat_cut_shipped_spec.lua` fails above 1%.
 
 **An English word's Japanese** is the dictionary form of the Japanese word used for it most in the shipped lines (kill is 倒す, not the 倒し of one sentence). A chat card shows a word's most used meaning in the game text, not a meaning picked for the chat sentence.
 

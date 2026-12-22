@@ -199,9 +199,15 @@ end
 -- word that ends in a kanji or katakana takes none, and a word that is no stem takes only か, よ and ね: かい is not a
 -- verb, so だれかいませんか never gives かいませんか. か is an ending of its own and never the end of another: in
 -- 行きませんから it belongs to から.
-local ENDINGS = { "ませんでした", "ましょう", "ている", "ていた", "てます", "ました", "ません", "なかった",
-  "たかった", "ください", "ます", "たい", "ない", "てる", "て", "た", "か", "よ", "ね" }
+local ENDINGS = { "たくなかった", "たくない", "ませんでした", "ましょう", "ている", "ていた", "てます", "ました",
+  "ません", "なかった", "たかった", "ください", "ます", "たい", "ない", "てる", "て", "た", "か", "よ", "ね" }
 local AFTER_ANY = { ["か"] = true, ["よ"] = true, ["ね"] = true }
+-- the ones a word listed as a noun takes: ない, た and ください after one are words of their own, or start one (何かない)
+local AFTER_NOUN = { ["たくなかった"] = true, ["たくない"] = true, ["ませんでした"] = true, ["ましょう"] = true,
+  ["ました"] = true, ["ません"] = true, ["たかった"] = true, ["ます"] = true, ["たい"] = true }
+-- unless it ends in one of these: a verb whose stem or て form does takes them all (答え, 始め, 誘って)
+local VERB_LIKE = { ["え"] = true, ["け"] = true, ["げ"] = true, ["せ"] = true, ["ぜ"] = true, ["て"] = true,
+  ["で"] = true, ["ね"] = true, ["べ"] = true, ["め"] = true, ["れ"] = true }
 
 -- What each step of a cut costs. A word's own cost is the last number of its row: the natural logarithm of how
 -- rare it is in the shipped lines (1 to about 14). The rest are on that scale, and were set by cutting every
@@ -212,7 +218,7 @@ local UNLISTED, UNLISTED_NEXT = 16, 8
 local ENDING = 3 -- one ending joined to the word before it
 local NOUN_ENDING = 3 -- and this much more after a word listed as a noun
 local OWN = 4 -- a word of the player's own: no more than two particles
-local CHAT = 8 -- the most a word of the chat list costs: the shipped lines seldom use one, players do
+local CHAT = 10 -- the most a word of the chat list costs: the shipped lines seldom use one, players do
 local OLD_ROW = 10 -- a row of an older word data folder, which does not say
 
 -- → what a listed string costs as one piece of a cut, and whether it only joins words (a particle: it takes no card)
@@ -223,15 +229,16 @@ local function costOf(mine, row, chat)
   return rare, row:byte(1) == 61 -- "="
 end
 
--- → what a verb ending costs on top after a listed word that may be a stem | nil for a word that is none.
--- A stem's dictionary form is another word (行き: 行く). Many stems are nouns too, and are listed as the noun (狩り,
--- 遊び, 戦い): any word with a kanji may be one, at a cost, so 手伝い + ましょう gives way to 手伝いましょう when that
--- is listed. The player's own words have no dictionary form, so any of them may be one.
+-- → what a verb ending costs on top after a listed word that may be a stem (nil for a word that is none), and
+-- whether it takes every ending. A stem's dictionary form is another word (行き: 行く). Many stems are nouns too, and
+-- are listed as the noun (狩り, 遊び, 戦い): any word with a kanji may be one, at a cost, so 手伝い + ましょう gives way
+-- to 手伝いましょう when that is listed. The player's own words have no dictionary form, so any of them may be one.
 local function stemCost(word)
-  if own.ja[word] then return 0 end
+  if own.ja[word] then return 0, true end
   local _, card = japanese(word)
-  if card and card.lemma ~= word then return 0 end
-  return (word == "ください" or word:find("[\228-\233]")) and NOUN_ENDING or nil
+  if card and card.lemma ~= word then return 0, true end
+  if word ~= "ください" and not word:find("[\228-\233]") then return nil, false end
+  return NOUN_ENDING, VERB_LIKE[word:sub(-3)] == true
 end
 
 local function isHiragana(text, charStart)
@@ -285,13 +292,16 @@ local function segment(text, first, last)
         local cost, joins = costOf(mine[word], rows[word], chat[word])
         cost = base + cost
         reach(k + len, cost, k, not joins and word)
-        local more, extra = not joins and hiragana[k + len - 1], nil
+        local more, extra, every = not joins and hiragana[k + len - 1], nil, false
         while more do
           more = false
           for _, ending in ipairs(ENDINGS) do
             if e + #ending <= last and text:sub(e + 1, e + #ending) == ending then
-              if extra == nil then extra = stemCost(word) or false end
-              if extra or AFTER_ANY[ending] then
+              if extra == nil then
+                extra, every = stemCost(word)
+                extra = extra or false
+              end
+              if AFTER_ANY[ending] or (extra and (every or AFTER_NOUN[ending])) then
                 e, more = e + #ending, true
                 cost = cost + ENDING + (AFTER_ANY[ending] and 0 or extra)
                 reach(placeOf[e + 1], cost, k, word)

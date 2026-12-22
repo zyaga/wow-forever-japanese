@@ -130,8 +130,14 @@ describe("Core/ChatWords", function()
     local WFJ = cutGame()
     local W = WFJ.ChatWords
     WFJ.Data.add("gloss", { [6] = "狩り\tかり\ta hunt", [7] = "手伝い\tてつだい\thelp", [8] = "手伝う\tてつだう\tto help" })
+    WFJ.Data.add("gloss", { [9] = "答え\tこたえ\tan answer" })
+    WFJ.Data.add("chatja", { ["答え"] = "こたえ=9=9", ["したくない"] = "したくない=3=9",
+      ["倒し"] = "たおし=3=9" })
     WFJ.Data.add("chatja", { ["狩り"] = "かり=6=8", ["手伝い"] = "てつだい=7=8", ["手伝いましょう"] = "てつだいましょう=8=13" })
     assert.same({ "狩りましょう" }, cut(W, "狩りましょう"))
+    assert.same({ "狩り" }, cut(W, "狩りた")) -- た starts the next word
+    assert.same({ "答えてください" }, cut(W, "答えてください"))
+    assert.same({ "倒したくない" }, cut(W, "倒したくない"))
     assert.equals("to help", W.japaneseAt("手伝いましょうか", 1).card.meaning)
   end)
 
