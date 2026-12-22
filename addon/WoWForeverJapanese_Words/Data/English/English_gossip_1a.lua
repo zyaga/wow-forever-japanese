@@ -46,6 +46,7 @@ WFJ.Data.add("english", {
   ["gossip:1ac14b301de111a1"] = { text = "bow=1 care=9 friend=4 great=2" },
   ["gossip:1ac3cb82ed0f3fa5"] = { text = "antiquity=1 armor=6 carrying=10 items=2 knows=11 look=7 war=3 weapons=4 week=8 what=9" },
   ["gossip:1ac4da0437169428"] = { text = "beam=2 go=5 invitation=7 send=4 this=1 when=6 you=3" },
+  ["gossip:1ac7ccb7c39117ef"] = { text = "aid=8 central=3 goblin=9 horns=1 lowest=5 will=11" },
   ["gossip:1ad33873d7be38d8"] = { text = "card=7 delta=4 detected=8 level=3 terminal=5" },
   ["gossip:1adb7b39c6dcd269"] = { text = "but=14 corrupt=11 enough=20 folly=30 great=6 guide=2 i=3 land=12 lesser=26 matters=16 may=19 me=17 mission=8 only=24 send=28 sisters=4 speak=18 such=15 this=10 those=23 with=5" },
   ["gossip:1adc51f31f493cac"] = { text = "checked=2 missing=5 piece=4 top=3 yes=1" },

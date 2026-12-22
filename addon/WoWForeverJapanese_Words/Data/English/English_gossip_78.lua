@@ -51,6 +51,7 @@ WFJ.Data.add("english", {
   ["gossip:78c26d654b23318f"] = { text = "me=1 something=2" },
   ["gossip:78c4f1a1139c585c"] = { text = "camp=3 everyone=7 hunting=2 now=6 set=10 shop=9 shoulder=12 shrugs=13 small=1 started=5" },
   ["gossip:78c8940e16a5f96d"] = { text = "blood=2 guile=4 stir=3" },
+  ["gossip:78db5b69bebd6f40"] = { text = "ah=1 below=46 blood=50 caught=41 cliff=11 climbed=12 darkness=54 distracted=14 escape=7 freedom=17 got=40 hard=28 he=5 helped=8 hit=25 i=6 jumped=19 king=30 man=4 my=3 no=37 slipped=45 tell=34 that=10 them=33 then=15 wait=49 way=31 went=32 while=13 yes=2" },
   ["gossip:78ddc793e7280802"] = { text = "entrance=1 southwest=2" },
   ["gossip:78e678eb738b9156"] = { text = "ahead=5 another=2 glorious=3 movin'=7" },
   ["gossip:78e67edd8ea6a360"] = { text = "where=6" },

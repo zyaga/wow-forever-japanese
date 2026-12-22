@@ -29,6 +29,7 @@ WFJ.Data.add("english", {
   ["gossip:799e91d2d1d4c595"] = { text = "bomb=10 disguised=9 find=13 ho=1 lost=11 miss=2 mouse=8 step=5 watch=6 would=7" },
   ["gossip:79a6fcdf3c4599f3"] = { text = "action=13 appoint=12 barriers=7 behind=8 deaths=2 decided=14 guardian=16 i=19 impenetrable=5 magic=6 nods=1 seal=10 staff=9 that=17 watcher=11" },
   ["gossip:79a8b471d790490e"] = { text = "amongst=20 built=38 city=39 complete=18 construction=17 corruption=1 driven=16 efforts=34 entrance=40 evil=15 hearts=4 here=42 hero=28 honor=35 honorable=11 i=7 live=21 madness=14 minds=5 my=33 nation=2 new=26 once=10 passed=30 people=3 placed=43 planned=37 race=13 seep=6 this=12 tomb=32 watched=9 way=24 will=23" },
+  ["gossip:79b3a8376d570f8e"] = { text = "dampers=28 elongated=23 friendly=26 gas=11 glimmer=5 hear=19 recalibrate=16 release=12 seems=17 settings=15 slightly=9 strider=2 tag=20 tailpipe=4 tailpipes=4 this=1 walk=3 whirring=18 you=13" },
   ["gossip:79b700cb9b7574e0"] = { text = "something=2 want=3 what=1" },
   ["gossip:79b87837d71c1c9e"] = { text = "oops=1" },
   ["gossip:79c21860ab30bca2"] = { text = "best=3 deserve=10 getting=8 here=7 pathetic=1 that=2 training=9 two=6 you=5" },

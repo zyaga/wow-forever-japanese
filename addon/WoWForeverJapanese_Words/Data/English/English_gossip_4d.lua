@@ -4,6 +4,7 @@ WFJ.Data.add("english", {
   ["gossip:4d007232c5f0188c"] = { text = "allowed=8 communication=6 direct=5 gem=2 herself=4 once=3 this=1" },
   ["gossip:4d04fa60ba627775"] = { text = "better=1 see=2" },
   ["gossip:4d071067108bba79"] = { text = "aaaaahhh=3 whoa=1" },
+  ["gossip:4d0ac9e1dbace983"] = { text = "champion=47 clearly=28 gentle=42 happily=49 here=35 impressed=40 journey=39 long=38 moist=4 natured=43 notice=9 parted=23 perhaps=17 rider=48 seen=26 since=24 soft=20 soil=5 strider=2 surmounted=32 talons=6 tapping=7 things=27 this=1 warble=21 will=52 you=15" },
   ["gossip:4d0d539fb7727b37"] = { text = "lands=4 our=3 servant=2 suffer=5" },
   ["gossip:4d107654a72ab679"] = { text = "detail=9 exact=10 flaw=5 greetings=1 i=2 memory=4 minor=8 my=3 without=6" },
   ["gossip:4d112de1b68c70b8"] = { text = "almost=2 way=3 work=1" },

@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Japanese
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-22 at commit `9e059b494`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-22 at commit `4fd3560a6`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -10,17 +10,17 @@
 | Surface | English lines | Ship Japanese | Nothing to translate | Done | Not yet |
 |---|---|---|---|---|---|
 | Quest text | 25,328 | 25,307 | 17 | 100.0% | 4 |
-| NPC dialogue (gossip, speech) | 12,338 | 12,332 | 5 | 100.0% | 1 |
+| NPC dialogue (gossip, speech) | 12,365 | 12,359 | 5 | 100.0% | 1 |
 | Book / letter pages | 1,257 | 1,205 | 52 | 100.0% | 0 |
 | Quest objective lines | 743 | 623 | 120 | 100.0% | 0 |
 | Exploration / event objectives | 249 | 247 | 2 | 100.0% | 0 |
 | Item descriptions | 10,809 | 10,806 | 0 | 100.0% | 3 |
 | Spell tooltips + auras | 26,052 | 26,000 | 1 | 99.8% | 51 |
 | Interface strings | 16,339 | 16,339 | 0 | 100.0% | 0 |
-| **All** | **93,115** | | | **99.9%** | **59** |
+| **All** | **93,142** | | | **99.9%** | **59** |
 
 Lines shipped as their English under a maintainer ruling (`ruling: accept`, for names, classes,
-professions, internal strings): quest 340, gossip 94, item 926, spell 439, ui 313.
+professions, internal strings): quest 340, gossip 94, item 927, spell 439, ui 313.
 
 ### Nothing to translate (counted as done)
 
@@ -366,10 +366,10 @@ Lines are non-empty values; a server cache counts the records this install holds
 | Type | Lines that can carry a word list | With one | Done | Stale | Words | With a meaning |
 |---|---|---|---|---|---|---|
 | quest | 23,783 | 23,783 | 100.0% | 205 | 376,493 | 100.0% |
-| gossip | 12,192 | 12,192 | 100.0% | 0 | 120,279 | 100.0% |
-| ui | 15,511 | 15,511 | 100.0% | 0 | 48,448 | 100.0% |
+| gossip | 12,219 | 12,219 | 100.0% | 0 | 121,017 | 100.0% |
+| ui | 15,511 | 15,511 | 100.0% | 0 | 48,449 | 100.0% |
 | book | 1,167 | 1,167 | 100.0% | 0 | 39,629 | 100.0% |
-| item | 11,250 | 11,250 | 100.0% | 34 | 61,707 | 100.0% |
+| item | 11,250 | 11,250 | 100.0% | 34 | 61,703 | 100.0% |
 | spell | 26,202 | 26,202 | 100.0% | 1 | 169,823 | 100.0% |
 
 Item and spell text shows its word cards on a frozen tooltip. Objective and area text
@@ -382,11 +382,11 @@ translation uses for it. The pairs are read off the meanings the readings alread
 
 | Type | Lines with English and a word list | Words that can take a card | With one | Done |
 |---|---|---|---|---|
-| quest | 23,767 | 486,584 | 442,231 | 90.9% |
-| gossip | 12,186 | 159,077 | 145,772 | 91.6% |
+| quest | 23,767 | 486,579 | 442,229 | 90.9% |
+| gossip | 12,213 | 160,073 | 146,593 | 91.6% |
 | ui | 14,532 | 49,585 | 44,519 | 89.8% |
 | book | 1,102 | 44,735 | 40,920 | 91.5% |
-| **All** | | **739,981** | **673,442** | **91.0%** |
+| **All** | | **740,972** | **674,261** | **91.0%** |
 
 A word is counted each time it occurs. Names (a capitalised word inside a sentence) and codes
 the client fills in are not counted, and neither are the words that take no card by design: the
@@ -403,7 +403,7 @@ outnumber lines.
 
 | Kind | Lines | Files | In step | Stale | Not made | Read by the narrator |
 |---|---|---|---|---|---|---|
-| Quest offer | 4,719 | 4,800 | 4,771 | 8 | 21 | 504 |
+| Quest offer | 4,719 | 4,800 | 4,770 | 9 | 21 | 504 |
 | Quest progress | 3,629 | 3,681 | 3,601 | 7 | 73 | 143 |
 | Quest turn-in | 4,954 | 5,015 | 4,911 | 17 | 87 | 231 |
 | NPC talk (greetings, gossip, quest text keyed by its English) | 2,681 | 3,292 | 3,250 | 0 | 42 | 3 |
@@ -422,5 +422,5 @@ Shipped Japanese the voice does not read, by reason.
 | Collected in game with no known speaker | 769 |
 | No speaker found for the quest | 742 |
 | HTML book page (keeps the client's layout) | 38 |
+| NPC text with no known speaker | 29 |
 | A quest log line (the completion text the tracker shows) | 26 |
-| NPC text with no known speaker | 2 |

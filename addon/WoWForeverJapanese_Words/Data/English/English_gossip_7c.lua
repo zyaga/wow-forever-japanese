@@ -32,6 +32,7 @@ WFJ.Data.add("english", {
   ["gossip:7c9378c63c02bb28"] = { text = "here=1 port=2" },
   ["gossip:7c961f7154360fb2"] = { text = "stables=1 taken=2" },
   ["gossip:7ca1d6a8ed27330a"] = { text = "come=9 get=5 incursion=3 insolence=12 me=8 pay=13 surely=1 they=7 think=6 this=2 you=10 your=11" },
+  ["gossip:7cad52ed57daedb3"] = { text = "gaze=6 helm=1 its=5 visor=2 you=3" },
   ["gossip:7cae4799db8e41ff"] = { text = "bandit=19 became=20 care=18 desperation=1 doing=6 god=16 head=12 home=8 hunger=2 imaginary=14 like=3 lost=9 murdering=5 obvious=22 rest=21 robbing=4 shave=13 wind=15 worship=17" },
   ["gossip:7caf7f53ce2f076b"] = { text = "adventurer=1 bridge=6 here=9 leading=4 may=15 me=10 need=13 other=2 returns=8 spire=3 unstable=7 wait=12 wind=5 with=11" },
   ["gossip:7cb1aa2cfba5c3dc"] = { text = "courtesy=1 flight=2 like=3" },

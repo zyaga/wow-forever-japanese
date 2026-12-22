@@ -30,7 +30,7 @@ or Japanese)
 | | In Japanese |
 |---|---|
 | Quests | 5,998 |
-| NPC dialogue lines | 12,334 |
+| NPC dialogue lines | 12,361 |
 | Book pages | 923 |
 | Letter pages | 209 |
 | Item tooltips | 11,348 |
@@ -341,7 +341,7 @@ Discord: [foreverjapanese.com/discord](https://foreverjapanese.com/discord)（�
 | | 日本語化済み |
 |---|---|
 | クエスト | 5,998 |
-| NPC の会話 | 12,334 行 |
+| NPC の会話 | 12,361 行 |
 | 本 | 923 ページ |
 | 手紙 | 209 ページ |
 | アイテムのツールチップ | 11,348 |

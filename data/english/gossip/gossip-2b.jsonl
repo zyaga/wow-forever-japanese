@@ -21,6 +21,7 @@
 {"id": "2b96c239b7151025", "field": "text", "en": "Where is Elder Skygleam?", "hash": "2b96c239b7151025", "src": "vmangos@13b49dc"}
 {"id": "2b974602ba2ec117", "field": "text", "en": "I have a rock in my nose.", "hash": "2b974602ba2ec117", "src": "vmangos@13b49dc"}
 {"id": "2b9c6b4e1cb0ea44", "field": "text", "en": "%s falls to one knee. He looks exhausted.", "hash": "2b9c6b4e1cb0ea44", "src": "vmangos@13b49dc"}
+{"id": "2b9dc84be050d2b7", "field": "text", "en": "They are going to see somethin' really scary!", "hash": "2b9dc84be050d2b7", "src": "db2@1.60.1.71542"}
 {"id": "2b9f46faa4a992f1", "field": "text", "en": "Fiend! Face the might of Cenarius!", "hash": "2b9f46faa4a992f1", "src": "vmangos@13b49dc"}
 {"id": "2ba3e61c321e2b71", "field": "text", "en": "Bye!  Better luck next time!", "hash": "2ba3e61c321e2b71", "src": "vmangos@13b49dc"}
 {"id": "2bab0db6023d14c1", "field": "text", "en": "It's done $n, and I think you'll be satisfied with the results.", "hash": "2bab0db6023d14c1", "src": "vmangos@13b49dc"}

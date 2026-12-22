@@ -293,7 +293,7 @@
 {"id": 98323, "field": "title", "en": "Secure the Mountain", "hash": "e669cbf4566430b5", "src": "wdb@1.60.1.71542"}
 {"id": 98323, "field": "objectives", "en": "Deliver Mountaineer Gretchen's Report back to Senir Whitebeard in Kharanos.", "hash": "2405aa8a88b94d0f", "src": "wdb@1.60.1.71542"}
 {"id": 98323, "field": "description", "en": "Hopefully ye put down a fair number of the mongrels while you were in there. Shame about Cornelius, though.\r\n\r\nFrom what you described, there's not much to report other than the cave is a lost cause. Whitebeard's not gonna like that answer, but I'm not darin' sendin' anybody else into that death trap.\r\n\r\nFeel free tae pass along the message, $n. I'm not leavin' this spot till the mountain's secure.", "hash": "d096a62519a12523", "src": "wdb@1.60.1.71542"}
-{"id": 98323, "field": "progress", "en": "Ah, you're back just in time.$B$BWhat's the matter, lad? You look like you've seen a ghost.", "hash": "547dd283aa1c2e09", "src": "collector@1.60.1.71309"}
+{"id": 98323, "field": "progress", "en": "Ah, you're back just in time.$B$BWhat's the matter, $Glad:lass;? You look like you've seen a ghost.", "hash": "547dd283aa1c2e09", "src": "collector@1.60.1.71309"}
 {"id": 98323, "field": "completion", "en": "Completely overrun? Why am I not surprised.\r\n\r\nWell, that's going in the report too.\r\n\r\n<Senir folds Gretchen's letter into his pile of notes>", "hash": "0cf43582767a71d8", "src": "forever-vo@025070f"}
 {"id": 98325, "field": "title", "en": "Blood and Thunder", "hash": "27bc6718dcc3867e", "src": "wdb@1.60.1.71542"}
 {"id": 98325, "field": "objectives", "en": "Speak to Warlord Goretooth to serve the Kargath Expeditionary Force.", "hash": "17bca7e5d5e00b37", "src": "wdb@1.60.1.71542"}

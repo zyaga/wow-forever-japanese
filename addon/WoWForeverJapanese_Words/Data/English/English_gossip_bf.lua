@@ -28,6 +28,7 @@ WFJ.Data.add("english", {
   ["gossip:bfabfbed29263b86"] = { text = "fight=2 good=1 see=6" },
   ["gossip:bfc977cb257ffc0b"] = { text = "escape=13 fear=14 frog=11 happy=3 hope=7 my=9 once=12 or=8 pet=10 returned=1 run=5 so=2" },
   ["gossip:bfcdaf2031f031ac"] = { text = "decaying=1 flesh=3 hands=5 his=2 looks=4 tremble=6" },
+  ["gossip:bfd010a18092c7a0"] = { text = "apart=27 both=54 brave=16 bravery=45 challenging=17 champion=53 clear=35 eyes=11 feats=51 foe=29 foes=29 helmet=8 horn=22 impressed=52 its=15 journey=47 keen=10 long=23 neck=4 overcome=49 powerful=3 proud=59 relaxes=43 rider=55 run=26 scars=25 sizes=36 staring=13 swivels=5 temper=18 thick=24 this=1 under=9 would=60 you=6" },
   ["gossip:bfd414cc85015100"] = { text = "collected=4 far=1 skins=2" },
   ["gossip:bfd65a32da795e95"] = { text = "job=3 now=1" },
   ["gossip:bfd88187610a05c0"] = { text = "i=1" },

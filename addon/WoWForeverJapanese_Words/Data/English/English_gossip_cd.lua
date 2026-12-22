@@ -32,6 +32,7 @@ WFJ.Data.add("english", {
   ["gossip:cd959e19166337ad"] = { text = "before=6 come=1 continue=3 done=7 much=9 nightmare=4 pull=5" },
   ["gossip:cd9cf2c7771a17c4"] = { text = "intoxicating=6 panicked=1 runs=4 skunk=3 stench=7 tail=5 whirls=8" },
   ["gossip:cdb10c9006d2d06d"] = { text = "appears=8 awaiting=7 body=2 head=5 incomplete=3 looks=4" },
+  ["gossip:cdba630f635eff31"] = { text = "animosity=24 corruption=17 guard=9 home=4 if=8 journeying=7 kin=15 many=16 returned=27 strangers=12 stronghold=3 them=22 this=2 tribe=1 wary=14 we=21" },
   ["gossip:cdbb99b39d980e5b"] = { text = "get=3 replace=5 this=4" },
   ["gossip:cdbd32f8b0e6e40d"] = { text = "city=12 defeated=2 destroyed=16 he=1 held=6 it=5 memories=7 nothing=4 now=8 own=10 relic=3 this=11 world=13 your=9" },
   ["gossip:cdd0bb3ffd6b2a39"] = { text = "ale=2 give=3 more=1" },

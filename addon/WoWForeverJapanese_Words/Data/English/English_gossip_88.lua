@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:8803591ac52acfac"] = { text = "desire=14 find=17 her=16 if=15 mastered=6 now=7 numerous=4 others=10 their=8 through=3 train=12 training=12 use=9 weapons=5" },
   ["gossip:8807e3472e9cbbbf"] = { text = "against=5 blood=2 might=4 none=8 soldiers=1 spill=3" },
+  ["gossip:880f15bb3c79ae66"] = { text = "below=16 brine=3 escaped=23 fell=20 incoherent=28 liege=12 man=25 oh=11 pain=10 rocks=17 rot=4 smelled=5 so=13 turns=26 witch=2" },
   ["gossip:8819a603dca34569"] = { text = "there=1" },
   ["gossip:882d57c56c75f582"] = { text = "aligned=2 another=8 charged=5 collide=7 don't=11 energies=3 negate=9 negatively=4 positively=1" },
   ["gossip:883ac3a716604c7e"] = { text = "area=12 battle=7 body=2 clear=9 died=8 female=3 orc=4 probably=10 warrior=5" },

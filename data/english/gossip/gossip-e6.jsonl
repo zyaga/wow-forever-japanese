@@ -1,6 +1,7 @@
 {"id": "e600d32c88bbea26", "field": "text", "en": "Elder Bloodhoof can be found at Bloodhoof Village in Mulgore.", "hash": "e600d32c88bbea26", "src": "vmangos@13b49dc"}
 {"id": "e6013d42cce7163b", "field": "text", "en": "Whiplash", "hash": "e6013d42cce7163b", "src": "vmangos@13b49dc"}
 {"id": "e60a96bc671f7dbb", "field": "text", "en": "Can you help me get down?", "hash": "e60a96bc671f7dbb", "src": "vmangos@13b49dc"}
+{"id": "e60c4252b7b0eaa2", "field": "text", "en": "<This strider swivels its head to regard you. A small light on its tailpipe lights up and blinks as you near, then the vents on its neck and legs open to emit a faint mist. The tag on the mechanostrider reads:$B$BH4z4rd Flashdasher 3X 4000. Now with new radiation sensors, and decontamination misters!>", "hash": "e60c4252b7b0eaa2", "src": "db2@1.60.1.71542"}
 {"id": "e60e9b9999bb49b0", "field": "text", "en": "There are many establishments where you can get a drink in Stormwind, but only one will let you spend the night. Head over to the Gilded Rose in the Trade District. I've heard the cost of a room is reasonable and the sheets are clean. ", "hash": "e60e9b9999bb49b0", "src": "vmangos@13b49dc"}
 {"id": "e61bfef12c52f424", "field": "text", "en": "Hamhock in trouble! Hamhock need help!", "hash": "e61bfef12c52f424", "src": "vmangos@13b49dc"}
 {"id": "e61c65437310ea10", "field": "text", "en": "Bale can teach you the ways of survival.  Look for him on the Hunter Rise.", "hash": "e61c65437310ea10", "src": "vmangos@13b49dc"}

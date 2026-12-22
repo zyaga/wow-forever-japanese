@@ -5,6 +5,7 @@
 {"id": "da1e1948081dfb25", "field": "text", "en": "Oh, my love! No! Don't let me die without you...", "hash": "da1e1948081dfb25", "src": "vmangos@13b49dc"}
 {"id": "da1e3d483e2cd962", "field": "text", "en": "No, $n, you did not. I do not fault you, however, as yours is a mind much like mine was as a youth: Impetuous, rebellious, and often without a single coherent thought! Traits I can no longer afford to express.$B$BEnough lamenting. $R, I have a task for you; one that you may not survive. ", "hash": "da1e3d483e2cd962", "src": "vmangos@13b49dc"}
 {"id": "da25b36e5fcb6918", "field": "text", "en": "Tell me the phrase to Tirth's lockbox.", "hash": "da25b36e5fcb6918", "src": "vmangos@13b49dc"}
+{"id": "da41ae4facc817ca", "field": "text", "en": "<The wolf stands tall and strong, even with the added weight of the armor.>", "hash": "da41ae4facc817ca", "src": "db2@1.60.1.71542"}
 {"id": "da4353a616c89967", "field": "text", "en": "Ah, a worldly explorer!$B$BCan you smell that fresh, ocean air? Just don't inhale too deeply. Sometimes it smells a bit fishy.", "hash": "da4353a616c89967", "src": "collector@1.60.1.71037", "npcs": [255894]}
 {"id": "da455ea7e731f858", "field": "text", "en": "Speak with Lawrence Shneider at Duncan's Textiles around the corner to the left. He is adept at dealing with beginners.", "hash": "da455ea7e731f858", "src": "vmangos@13b49dc"}
 {"id": "da4b47ca6596fd86", "field": "text", "en": "OH NO YOU DIDN'! ITS ON NOW! <PH>", "hash": "da4b47ca6596fd86", "src": "vmangos@13b49dc"}

@@ -31,6 +31,7 @@ WFJ.Data.add("english", {
   ["gossip:e8738bbe6b7606b2"] = { text = "chamber=4 clear=6 desire=7 final=3 slain=1 there=8 transport=9 way=5" },
   ["gossip:e87462a1214079b9"] = { text = "ah=1 bears=10 before=13 corruptive=8 deep=7 force=9 it=14 lucidity=2 orb=6 purify=15 restoring=11 returning=4 use=12" },
   ["gossip:e877f3e7f5c00ea3"] = { text = "area=3 fear=10 free=5 influence=4 return=8 that=2 they=7 time=1" },
+  ["gossip:e87c218e350fd407"] = { text = "accept=42 all=8 bedrock=10 can=25 done=1 even=21 its=26 learn=28 most=29 never=37 now=39 only=19 path=44 proper=15 proven=6 ready=3 respect=16 secrets=36 shares=35 shield=12 shift=23 show=17 slighted=22 stone=20 things=9 true=43 walk=45 ways=27 wiser=31" },
   ["gossip:e88413e700a0b553"] = { text = "alchemical=11 ancient=4 beyond=16 diagrams=5 dire=7 hold=10 markings=3 power=8 recipe=12 skill=15 tablet=2 this=1 words=9 your=14" },
   ["gossip:e8880c7c3ce83a37"] = { text = "become=5 my=1 once=3 scepter=2 whole=4" },
   ["gossip:e88872178af0481d"] = { text = "it=2 make=6 named=3 they=1 what=5 wonder=7" },

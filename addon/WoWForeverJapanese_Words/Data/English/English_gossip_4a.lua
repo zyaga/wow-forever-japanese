@@ -27,6 +27,7 @@ WFJ.Data.add("english", {
   ["gossip:4a74aefe9356e2dc"] = { text = "delivery=1 help=2 ready=5" },
   ["gossip:4a8050c2b12837c9"] = { text = "master=1" },
   ["gossip:4a8a5cfc4ddde639"] = { text = "but=4 darkness=2 eternal=5 invisible=6 shadows=3 we=1" },
+  ["gossip:4a912cfec56ee48a"] = { text = "all=35 beak=44 before=6 champion=56 clacks=46 clearly=39 coloration=19 determination=54 eyes=25 far=32 gently=30 golden=24 hatchling=17 impressed=40 lets=5 letting=5 moment=11 more=47 movements=22 path=33 rider=57 soft=49 strider=2 this=1 time=18 unusual=16 warble=4 warbles=4 will=60 you=8" },
   ["gossip:4a914b73873abb05"] = { text = "accustomed=17 admit=3 bear=42 chargers=18 choice=51 comparison=19 encourage=27 examine=46 faithfully=39 finest=32 greetings=1 here=13 holy=35 horses=29 issue=40 land=31 liking=47 looking=12 may=21 me=52 mount=11 one=6 order=5 our=24 ours=28 paladin=2 pale=20 peruse=26 place=14 power=36 radiate=37 regardless=22 return=54 see=9 should=43 stables=8 steeds=25 still=38 surprised=10 though=15 undead=44 you=16 your=4" },
   ["gossip:4a944102668c1ffc"] = { text = "boy=4 bread=1 more=2" },
   ["gossip:4a9a6b16c51c737d"] = { text = "absolutely=1 beacon=2 give=3" },

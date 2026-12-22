@@ -32,6 +32,7 @@ WFJ.Data.add("english", {
   ["gossip:639b7cec4bd16ffb"] = { text = "free=4 last=1 my=2 soul=3" },
   ["gossip:639d63717491bf0b"] = { text = "mine=1 taken=2" },
   ["gossip:63a2eed0217e73f1"] = { text = "after=12 all=1 efforts=15 gates=10 gathered=2 get=6 gong=8 here=13 hope=22 impact=16 lives=18 many=17 only=21 opened=11 our=14 rung=9 save=19 sent=3 should=7 within=5" },
+  ["gossip:63a303363a2481a4"] = { text = "auctioneers=4 if=3 lower=7 mane=1 opposite=5" },
   ["gossip:63a40695969f59fa"] = { text = "ready=2 way=3" },
   ["gossip:63a6917701c38b69"] = { text = "time=1 wasting=2" },
   ["gossip:63aed17fed8b0ec8"] = { text = "crumbles=11 defiler=1 flame=7 incursion=3 punished=5 radiates=9 relic=6 symbol=8 this=2" },

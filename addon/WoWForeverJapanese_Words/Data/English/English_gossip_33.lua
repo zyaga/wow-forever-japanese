@@ -44,6 +44,7 @@ WFJ.Data.add("english", {
   ["gossip:33ab2c82af0f9a56"] = { text = "sleep=2 tosses=4 troubled=1" },
   ["gossip:33ab9997b3092ae3"] = { text = "browse=8 dresses=6 fine=5 my=4 selection=7 traveler=2 welcome=3" },
   ["gossip:33aca3db81161a47"] = { text = "ask=20 elevator=15 exercise=2 first=1 further=21 get=6 go=10 heh=5 mine=7 nevermind=9 one=19 rear=13 south=11 take=16 there=17" },
+  ["gossip:33aed3c872056750"] = { text = "accept=55 approves=51 armored=26 battles=39 challenging=12 champion=54 dents=43 determination=49 fierce=46 gazes=6 gleam=44 head=8 horns=10 interest=4 last=33 long=19 lowering=9 met=34 moment=15 new=41 pointing=11 ram=2 rider=53 sense=50 shakes=30 snort=14 snorts=14 snow=29 steadily=16 then=7 thick=31 this=1 walk=3 will=56 won=37 you=5" },
   ["gossip:33b2019434d59be4"] = { text = "bash=1 time=2" },
   ["gossip:33b2ccf80a4f2820"] = { text = "battle=2 beat=5 new=1 start=3 time=4" },
   ["gossip:33b6e488e6278ce7"] = { text = "adventures=19 caves=5 exploring=10 following=26 garnish=28 glory=11 heart=24 life=13 many=6 perhaps=21 perilous=4 region=2 riches=29 risk=14 seek=30 soul=25 these=8 this=1 those=17 willing=15 you=22 your=23" },

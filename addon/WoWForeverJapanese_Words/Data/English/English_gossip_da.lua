@@ -9,6 +9,7 @@ WFJ.Data.add("english", {
   ["gossip:da1e3d483e2cd962"] = { text = "fault=5 however=4 i=24 impetuous=15 lamenting=29 like=13 longer=23 may=37 mind=7 mine=7 much=12 no=1 often=22 one=19 rebellious=16 task=33 thought=18 traits=28 without=20 you=2 youth=9" },
   ["gossip:da25b36e5fcb6918"] = { text = "lockbox=1 phrase=2 tell=3" },
   ["gossip:da40c86c2f7f8712"] = { text = "aid=35 and=14 arrival=38 awaits=39 before=12 blessings=2 darkness=17 demand=27 great=31 guided=20 healed=21 matter=33 now=29 our=5 peerless=26 people=19 pillar=9 require=36 society=8 stood=11 such=22 through=15 we=16 years=6 you=1 your=34" },
+  ["gossip:da41ae4facc817ca"] = { text = "added=3 armor=1 strong=8 tall=6 weight=2 wolf=5" },
   ["gossip:da4353a616c89967"] = { text = "air=5 bit=9 deeply=7 explorer=2 fishy=10 fresh=3 inhale=8 ocean=4 smell=6 smells=6 worldly=1" },
   ["gossip:da449a9a289aae96"] = { text = "all=8 dedication=9 extra=12 going=18 hard=6 i=16 little=11 promised=1 recipe=3 these=14 throw=13 what=17 work=7" },
   ["gossip:da455ea7e731f858"] = { text = "adept=10 beginners=8 corner=1 dealing=9 he=7 left=2 speak=6" },

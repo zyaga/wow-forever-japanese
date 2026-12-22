@@ -4,6 +4,7 @@ WFJ.Data.add("english", {
   ["gossip:db0173c7ed122435"] = { text = "anyone=5 asset=8 before=15 blink=14 bow=1 dead=16 great=7 hunter=3 prey=13 silently=11 skill=2 strike=12 swiftly=10" },
   ["gossip:db07de6f48f76f40"] = { text = "brave=8 dependable=7 i=3 know=6 name=11 one=2 that=1 trustworthy=9" },
   ["gossip:db08e469c674849a"] = { text = "arcana=37 bastion=38 bonds=32 demon=31 destroy=10 destroyed=10 directly=26 divided=15 feeding=29 few=21 funnels=20 great=35 immortal=3 imprisoned=24 left=39 life=4 limitless=6 little=40 near=5 now=17 once=11 order=9 people=1 power=7 powers=7 preserve=8 pylons=27 remaining=22 surely=42 survivors=23 this=36 thousands=12 what=13 zealots=19" },
+  ["gossip:db090f608c126336"] = { text = "aren't=8 cell=12 course=4 dare=1 doors=13 fealty=15 good=35 he=11 i=2 king=7 man=10 my=9 pledged=19 swore=16 time=17 very=34 wait=29 well=3 yes=5" },
   ["gossip:db09ac455dce5596"] = { text = "submits=1" },
   ["gossip:db0f2fc16062d3e1"] = { text = "appear=17 between=13 bobber=20 catch=30 choose=8 coast=15 contest=1 fare=25 finest=5 fisherman=7 fishing=18 normal=24 pm=10 rather=26 school=14 schools=14 week=4 welcome=2 while=19" },
   ["gossip:db125e891bb6460c"] = { text = "all=6 already=24 arrive=11 assembled=15 collections=5 complete=7 days=10 going=30 gong=28 happen=31 heard=2 heroes=20 hope=37 last=8 long=33 materiel=9 our=4 outside=27 readied=18 ring=29 someone=22 that=36 there=13 told=12 too=32 troops=16 true=3 within=21 yes=1 you=19" },

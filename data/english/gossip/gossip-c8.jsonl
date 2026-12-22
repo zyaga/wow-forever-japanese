@@ -7,6 +7,7 @@
 {"id": "c81e765f6b63a379", "field": "text", "en": "If a bank is what you desire, then your travels take you to the heart of Darnassus.  There you will find storage for your treasures.", "hash": "c81e765f6b63a379", "src": "vmangos@13b49dc"}
 {"id": "c822c4966e26cffc", "field": "text", "en": "Athrikus' research was useful indeed.$B$BYou must seek out a member of the Shen'dralar with sufficient arcane knowledge to assist you further. Who you seek, I do not know--that burden is yours to bear, I'm afraid.$B$BFor now, that is as far as I can aid you.$B$BGood luck.", "hash": "c822c4966e26cffc", "src": "collector@1.60.1.70938", "npcs": [273642]}
 {"id": "c824892fa09c0607", "field": "text", "en": "Here they come! Defend yourselves!", "hash": "c824892fa09c0607", "src": "vmangos@13b49dc"}
+{"id": "c82507a0fce5217d", "field": "text", "en": "Huh? What...? Yes... Yes... escaped. I have escaped. Yes... I... I am the King of Stormwind! Varian Wrynn!", "hash": "c82507a0fce5217d", "src": "db2@1.60.1.71542"}
 {"id": "c82650503c79b173", "field": "text", "en": "You must save us!", "hash": "c82650503c79b173", "src": "vmangos@13b49dc"}
 {"id": "c831ef185946328b", "field": "text", "en": "Halt! The city is on lockdown until order has been restored.", "hash": "c831ef185946328b", "src": "collector@1.60.1.70938"}
 {"id": "c8341f87bd1a7647", "field": "text", "en": "Who dares summon the power of the void?", "hash": "c8341f87bd1a7647", "src": "vmangos@13b49dc"}

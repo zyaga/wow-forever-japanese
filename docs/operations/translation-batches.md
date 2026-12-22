@@ -457,8 +457,8 @@ their displays, races and sexes come from the client's creature cache.
 
 ### 1.60.1.71346 → 1.60.1.71542, with fifty-two players' sends (2026-12-22)
 
-The sends (#299 to #307, #310 to #319, #321 to #326, #329, #330, #333 to #349 and #351 to #358) carry lines from three
-builds: 1.60.1.71346, 1.60.1.71427 and 1.60.1.71542. They were imported first, none refused. Two lines were put right
+The sends (#299 to #307, #310 to #319, #321 to #326, #329, #330, #333 to #349 and #351 to #358) carry lines from six
+builds, 1.60.1.71091 to 1.60.1.71542, most of them from 71346, 71427 and 71542. They were imported first, none refused. Two lines were put right
 by hand. A send recorded an item line before the client had filled it in, so its whole text was `Use:`; the intake now
 refuses such a line (`label_only`). And a second key for one greeting ("forest $R population", recorded by a troll
 beside the "forest troll population" that already ships) was dropped. Quest 7790's turn-in, recorded by a Skyborne
@@ -470,8 +470,10 @@ keep it. Client tables: the wago.tools cross-check finds no value that differs; 
 encrypted sections again (ItemSparse 89, Spell and SpellName 930, ItemEffect 55, QuestV2 92, GlobalStrings 1,
 SpellItemEnchantment 1); QuestV2's highest id is 100,489. The UI extract: 3 files differ from 71346 (the language list,
 the shared XML's file list and a new shop file); none is a window the addon hooks. Served text: no new column.
-Client-table rows: 49 new NPC lines, listed as `gossip`. Eight of them no send has carried yet, so they show in English
-until one does (304779, 306277, 311269, 324570, 328596, 328598, 328600, 328602).
+Client-table rows: 49 new NPC lines, listed as `gossip`. Eight of them no send had carried, and 19 older rows were in the
+same state, although the table holds their whole English and an NPC line's key is only the hash of that English. The
+tables import now adds such a row itself (`--gossip-rows`), so the 27 ship from this round on. The table names no
+speaker, so they get no voice until a send shows who says them.
 
 The import order of 70888: no line fell back to an older source. The maintainer's Collector file added 2 quest texts and
 3 quest NPC records. The build empties 24 old placeholder quests, whose stand-in English (48 lines) is gone; only one of
@@ -479,14 +481,24 @@ them shipped Japanese (5659, three lines).
 
 | Type | Reworded and drafted again | Stays as it was, listed | Drafted |
 |---|---|---|---|
-| quest | 14 turn-ins, 5 progress | the descriptions of 7795, 7800, 7805, 7811, 7818, 7823, 7824 and 7836 stay stale: the build serves no English for them; three hand-written turn-ins (5922, 5928, 5930) were read again and kept | 121 titles, 109 objectives, 109 descriptions, 49 progress, 62 turn-ins |
-| gossip | none | one line in an in-game language | 94 |
-| item | 22 lines | 279976 (too many forms of one line); 18204, 18205 and 18813 have no description on this build, so theirs is gone | 103 that ship; 266147 and 266153 are drafted but have no item row in the build, so they wait |
+| quest | 14 turn-ins, 5 progress (five came out as they were) | the descriptions of 7795, 7800, 7805, 7811, 7818, 7823, 7824 and 7836 stay stale: the build serves no English for them; three hand-written turn-ins (5922, 5928, 5930) were read again and kept | 121 titles, 109 objectives, 109 descriptions, 49 progress, 62 turn-ins |
+| gossip | none | one line in an in-game language | 94 from the sends, 27 from the tables |
+| item | 22 lines | 279976 (too many forms of one line); 20221's only English was the bare label `Use:`, so it stopped shipping | 104 that ship; 266147 and 266153 are drafted but have no item row in the build, so they wait |
 | spell | 47 descriptions and auras | 1454, hand-written, kept; 40 descriptions and 10 auras the client's own data leaves incomplete | 43 descriptions, 24 auras |
 | ui | 3 (the Health tooltips) | none | 5 (three PvP flag lines, two in-game mails) |
 | objective, area, book | none | 11 book pages (pictures, or a name) | 22 objectives |
 
-Names: 192 words spelled. A game typo is kept as the game's ("fromRime Slam", "snowlder") and the Japanese says what is
+Item 17067 has a row again on this build. Its hand-written line, held back until now because the item had no English,
+wrote the duration and a cooldown as numbers, so it was ruled out (a baked number) and ships the Japanese of item 13353,
+which has the same English. Two quest objectives with the same English (478948 and 478949) must share one Japanese
+text; the new one takes the shipped one's.
+
+Four hand-written lines carry a new reject ruling, none of which had shipped: 17064 (another item's set bonus) and 18204,
+18205 and 18813 (no English on this build). A review of the drafts then changed 20 quest and NPC lines (a wrong noun, a
+woman's line in a man's speech) and gave five Collector lines both forms of the word for the player (`$Glad:lass;`): a
+send records only the form its player saw.
+
+Names: 193 words spelled. A game typo is kept as the game's ("fromRime Slam", "snowlder") and the Japanese says what is
 meant.
 
 ### 1.60.1.71139 → 1.60.1.71346, with thirty-nine players' sends (2026-12-09)

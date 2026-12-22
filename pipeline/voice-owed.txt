@@ -71,6 +71,7 @@
 8250-completion
 8253-completion
 83934-completion
+83934-description
 84149-completion
 84149-description
 84149-progress

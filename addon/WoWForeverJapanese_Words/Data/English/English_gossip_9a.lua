@@ -49,6 +49,7 @@ WFJ.Data.add("english", {
   ["gossip:9aeb3f33b35c3b1a"] = { text = "defeated=2 forces=5 general=1 rebuild=6 scrambles=7 victor=3 weakened=4" },
   ["gossip:9aec5a50e1f2ba36"] = { text = "head=3 holds=5 mistletoe=4" },
   ["gossip:9af20e90f2d2ee8d"] = { text = "all=5 assembled=14 begins=17 day=9 finally=15 last=7 longer=18 materiel=4 now=1 scepter=13 transported=6 war=3" },
+  ["gossip:9af43997b3d5fcc7"] = { text = "battle=1" },
   ["gossip:9af7eb5d3a3d00e8"] = { text = "barracks=2 controls=6 currently=5 outside=4 right=3" },
   ["gossip:9af915dfc93f4262"] = { text = "among=6 done=3 inspecting=2 relieved=4 skulls=1 them=5" },
   ["gossip:9aff0430a5aa1656"] = { text = "all=5 black=6 cursed=11 evil=7 forest=2 hic=13 looking=8 place=10 tell=9 terrible=1 there's=4 wraith=3" },

@@ -4,6 +4,7 @@ WFJ.Data.add("gossip", {
   ["e600d32c88bbea26"] = { "Elder Bloodhoofは、MulgoreのBloodhoof Villageにいる。", "." },
   ["e6013d42cce7163b"] = { "Whiplash", "." },
   ["e60a96bc671f7dbb"] = { "降りるのを手伝ってくれないか?", "." },
+  ["e60c4252b7b0eaa2"] = { "<このストライダーは首を回してあなたを見る。近づくと排気管の小さなライトが灯って点滅し、首と脚の通気口が開いて、うっすらと霧を吹き出す。mechanostriderのタグにはこう書かれている：\n\nH4z4rd Flashdasher 3X 4000。新型の放射線センサーと、除染用の噴霧器を搭載！>", "." },
   ["e60e9b9999bb49b0"] = { "Stormwindには酒を飲める店がたくさんあるが、泊まれるのは1軒だけだ。Trade DistrictにあるGilded Roseへ行くといい。部屋代は手頃で、シーツも清潔だと聞いている。", "." },
   ["e61bfef12c52f424"] = { "Hamhock困ってる！Hamhock助けいる！", "." },
   ["e61c65437310ea10"] = { "Baleなら生き抜く術を教えてくれる。Hunter Riseで探すといい。", "." },

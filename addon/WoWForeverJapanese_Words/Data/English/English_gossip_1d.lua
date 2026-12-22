@@ -59,5 +59,6 @@ WFJ.Data.add("english", {
   ["gossip:1de08fdd54d62f1e"] = { text = "come=5 i=1 land=4 men=8 plague=7 sunder=9 women=6" },
   ["gossip:1de2dddb582ecc7b"] = { text = "this=1" },
   ["gossip:1deec6dc64282f28"] = { text = "ancestors=17 create=21 creation=8 difficult=3 dish=7 dwindling=10 enjoy=9 every=6 eye=2 fun=22 home=12 hope=34 i=5 ingredients=14 lacking=16 many=15 new=19 our=11 recipes=18 remind=32 seem=4 take=28 these=29 traditional=13 untrained=1 variations=20 where=27 winds=25 you=26" },
+  ["gossip:1dfa08aafc105a6b"] = { text = "back=4 guidance=10 help=17 name=22 oh=1 probably=16 shamans=13 spiritual=9 tavern=3 visitor=7 whatever=11" },
   ["gossip:1dfbf58477bed65e"] = { text = "accept=14 acting=4 adventurers=7 assist=8 behalf=3 beneficial=17 deeds=27 different=12 duty=10 enter=29 greetings=1 hand=22 i=2 most=16 my=9 once=21 quantities=13 received=6 recognition=36 records=28 result=31 service=35 set=20 signets=11 you=15 your=26" },
 })
