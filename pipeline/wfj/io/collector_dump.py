@@ -132,8 +132,8 @@ def _npcs(n: Any) -> tuple[int, ...] | None:
     return tuple(sorted({i for i in ids if i is not None}))
 
 
-# An effect line the client had not filled in yet: the label with nothing after it. Taken, it would replace the
-# item's own English with a bare label.
+# An effect line the client had not filled in yet: the label with nothing after it. Taken, it would replace
+# the item's own English with a bare label.
 _LABEL_ONLY = re.compile(r"\s*(?:Use|Equip|Chance on hit):\s*$")
 
 
