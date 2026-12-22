@@ -192,15 +192,25 @@ end
 
 -- The endings a verb or an adjective takes in chat, longest first. A run of them right after a listed word that
 -- ends in hiragana (a stem: 行き, 食べ, 倒し) may be part of that word: 行きませんか is one word with 行き's card. A
--- word that ends in a kanji or katakana takes none.
+-- word that ends in a kanji or katakana takes none, and a word that is no stem takes only か, よ and ね: かい is not a
+-- verb, so だれかいませんか never gives かいませんか.
 local ENDINGS = { "ませんでした", "ましょうか", "ませんか", "ましょう", "ている", "ていた", "てます", "ました",
   "ません", "なかった", "たかった", "ください", "ます", "たい", "ない", "てる", "て", "た", "か", "よ", "ね" }
+local AFTER_ANY = { ["か"] = true, ["よ"] = true, ["ね"] = true }
+
+-- Whether a listed word may be a stem: its dictionary form is another word (行き: 行く). The player's own words have
+-- no dictionary form, so any of them may be one.
+local function maybeStem(word)
+  if own.ja[word] then return true end
+  local _, card = japanese(word)
+  return card ~= nil and card.lemma ~= word
+end
 
 -- What each step of a cut costs. A word's own cost is the last number of its row: the natural logarithm of how
 -- rare it is in the shipped lines (1 to about 14). The rest are on that scale, and were set by cutting every
 -- shipped line whose words are known (docs/adr/120-chat-lines-are-cut-the-most-likely-way.md).
 -- A character of no listed word costs more than any word. Hiragana after hiragana costs less: a word nobody listed
--- (あぶない) is then passed over whole, and not lent to the particle before it (はあ).
+-- (ねむい) is then passed over whole, and its start is not lent to the particle before it (はね).
 local UNLISTED, UNLISTED_NEXT = 16, 8
 local ENDING = 3 -- one ending joined to the word before it
 local OWN = 6 -- a word of the player's own: as likely as a common one
@@ -265,14 +275,17 @@ local function segment(text, first, last)
         local cost, joins = costOf(mine[word], rows[word], chat[word])
         cost = base + cost
         reach(k + len, cost, k, not joins and word)
-        local more = not joins and hiragana[k + len - 1]
+        local more, stem = not joins and hiragana[k + len - 1], nil
         while more do
           more = false
           for _, ending in ipairs(ENDINGS) do
             if e + #ending <= last and text:sub(e + 1, e + #ending) == ending then
-              e, cost, more = e + #ending, cost + ENDING, true
-              reach(placeOf[e + 1], cost, k, word)
-              break
+              if stem == nil then stem = maybeStem(word) end
+              if stem or AFTER_ANY[ending] then
+                e, cost, more = e + #ending, cost + ENDING, true
+                reach(placeOf[e + 1], cost, k, word)
+                break
+              end
             end
           end
         end

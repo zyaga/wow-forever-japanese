@@ -169,7 +169,7 @@ defeat  /diˈfiːt/            the English word as the line writes it, and how i
 - **Saving.** The save click on an English word saves an English entry ([Word list](word-list.md#english-entries)).
 
 ### Chat lines
-Chat is a word-card surface with no cover and no reading rows ([Chat tools](chat-tools.md), [ADR-109](../adr/109-chat-tools.md)). What players type has no shipped line behind it, so `UI/ChatCards` finds the word itself: a timer asks the visible chat line's own FontString which byte is under the mouse (`FindCharacterIndexAtCoordinate`), `Core/ChatWords` cuts the Japanese or English around it into a word from the chat word lists, and `View.chatSpanAreas` gives its rectangles for the gold tint. The card is the word card (`UI/ReadingPopup`), or the reading-only box with `readings.glosses` off, as on every word-card surface. `readings.enabled` off hides it, and `chat.cards` turns chat alone off.
+Chat is a word-card surface with no cover, and it reads no reading rows ([Chat tools](chat-tools.md), [ADR-109](../adr/109-chat-tools.md)). What players type has no shipped line behind it, so `UI/ChatCards` finds the word itself: a timer asks the visible chat line's own FontString which byte is under the mouse (`FindCharacterIndexAtCoordinate`), `Core/ChatWords` cuts the Japanese or English around it into a word from the chat word lists, and `View.chatSpanAreas` gives its rectangles for the gold tint. The card is the word card (`UI/ReadingPopup`), or the reading-only box with `readings.glosses` off, as on every word-card surface. `readings.enabled` off hides it, and `chat.cards` turns chat alone off.
 
 - **Japanese first** shows Japanese words; **English first** shows English words, with the English word card's lines.
 - No card while the reveal key is held, with translation off, on a faded line or on a line the client keeps secret. A link's label never takes one.
@@ -233,7 +233,7 @@ The client cannot unload an addon: turning all three features off frees the rows
 - `addon/WoWForeverJapanese/UI/Readings.lua`: cover frame, box, `attachEnglish`, the guard, the window-label rule (`NON_WINDOW`, `nonWindow`, `inWindow`), the save click's poll (`poll`, `buttonDown`, `hint`), the view hooks `flash`, `hideCard`, `reshow`, and `measure` (shared with `UI/WordMarks`)
 - `addon/WoWForeverJapanese/UI/WordMarks.lua`: the word status marks on a cover, the score tag, the status clicks and the card's status line ([Word status](word-status.md))
 - `addon/WoWForeverJapanese/UI/StudyWindow.lua`: the study card's attach / detach calls, its `rec.spans`, and the mark it measures through `View.spanAreas` ([Study](study.md))
-- `addon/WoWForeverJapanese/UI/ChatLines.lua`, `UI/ChatCards.lua`, `Core/ChatWords.lua`: word cards on chat lines, the one caller of `View.chatSpanAreas` ([Chat tools](chat-tools.md))
+- `addon/WoWForeverJapanese/UI/ChatLines.lua`, `UI/ChatCards.lua`, `Core/ChatWords.lua`: word cards on chat lines ([Chat tools](chat-tools.md)); `UI/ChatCards.lua` and `UI/ChatMarks.lua` (the word status marks on chat) are the callers of `View.chatSpanAreas`
 - `addon/WoWForeverJapanese/UI/WordSave.lua`: the save itself: the modifiers, the entry, the screenshot, the chat lines
 - `addon/WoWForeverJapanese/Core/Words.lua`: the word list the save click writes ([Word list](word-list.md))
 - `addon/WoWForeverJapanese/UI/TooltipLines.lua`: `follow` marks its surface non-window

@@ -114,6 +114,18 @@ describe("Core/ChatWords", function()
     assert.same({ "あなた" }, cut(W, "は。あなた"))
   end)
 
+  it("joins a verb's endings to a stem only, and か, よ and ね to any word", function()
+    local WFJ = cutGame()
+    local W = WFJ.ChatWords
+    WFJ.Data.add("gloss", { [5] = "かい\tかい\t(question)" })
+    WFJ.Data.add("chatja", { ["かい"] = "かい=5=8", ["いません"] = "いません=3=10" })
+    assert.same({ "いませんか" }, cut(W, "だれかいませんか"))
+    assert.same({ "かいよ" }, cut(W, "かいよ"))
+    assert.same({ "行きました" }, cut(W, "行きました"))
+    assert.is_true(W.add("ja", "ばふり", "ばふり", "to buff")) -- an own word may be a stem
+    assert.same({ "ばふります" }, cut(W, "ばふります"))
+  end)
+
   it("cuts an own word out of a line whatever the lists hold", function()
     local W = cutGame().ChatWords
     assert.is_true(W.add("ja", "なたに", "なたに", "mine"))

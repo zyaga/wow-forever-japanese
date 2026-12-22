@@ -15,7 +15,8 @@ local function load()
     end
   end
   for _, f in ipairs(Loader.tocFiles(H.WORDS_DIR .. "/" .. H.WORDS_ADDON .. ".toc")) do
-    if f:find("^Data/Reading/") or f:find("^Data/Chat/") then H.loadChunk(f, H.WORDS_ADDON, ns) end
+    -- the meanings too: a word's dictionary form says whether it takes a verb's endings
+    if f:find("^Data/Reading/") or f:find("^Data/Chat/") or f:find("^Data/Gloss/") then H.loadChunk(f, H.WORDS_ADDON, ns) end
   end
   ns.ChatWords.load(nil)
   return ns

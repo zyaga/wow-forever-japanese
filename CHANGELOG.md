@@ -15,6 +15,9 @@ an old setting stops working). A release moves those lines under its version num
 ### Changed
 - The spell and item tooltips the game reworded on 1.60.1.71542 follow the new wording, Mortal Strike, Power Infusion and Infusion of Light among them, and so do the character window's Health tooltips. 14 quest texts the game or a player's send corrected are written again from the new English, and two quest offers by women no longer read as a man's.
 
+### Fixed
+- Word cards and word status marks in chat find the right Japanese words. A particle could take the first characters of the next word, so はあなたに感謝した showed はあ ("huh") and never あなた, and のささやき showed のさ and さや. The addon now compares the ways a line can be cut and takes the most likely one. Cutting the game's own Japanese the same way, about 1 line in 140 has a wrong cut, where it was 1 in 9. A word that is in none of the lists still has no card.
+
 ## 0.18.1 - 2026-12-20
 
 ### Fixed

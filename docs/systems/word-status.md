@@ -151,7 +151,7 @@ Nothing ever moves a status down. The saved entry's key is its dictionary form a
 In English first the same statuses, clicks, marks, highlight choices, scores and import work on English words, against the English frequency list and in a list of their own. Marks show where English word cards show (the client's quest, NPC talk and book windows) and on chat. Dialogue UI's windows, the voice panel and the frozen tooltip have no English word cards, so they take no English marks.
 
 ### Chat
-With `marks.chat` on, `UI/ChatMarks` looks at the visible chat lines every 0.25 seconds, only while translation is on, word cards are on and the direction's own language shows (not while the reveal key is held). Nothing is hooked and no chat line is changed. Each line that shows new text gets an overlay of its own, the size of the line, and `Core/ChatWords` finds its words (Japanese in Japanese first, English in English first), placed through `View.chatSpanAreas` ([Chat tools](chat-tools.md)). The overlay takes the same plan and the same textures as a cover. An overlay is drawn again when its line's text changes or a status changes, and taken down when its line leaves the screen.
+With `marks.chat` on, `UI/ChatMarks` looks at the visible chat lines every 0.25 seconds, only while translation is on, word cards are on and the direction's own language shows (not while the reveal key is held). Nothing is hooked and no chat line is changed. Each line that shows new text gets an overlay of its own, the size of the line, and `Core/ChatWords` finds its words (Japanese in Japanese first, English in English first), placed through `View.chatSpanAreas` ([Chat tools](chat-tools.md)). The overlay takes the same plan and the same textures as a cover. An overlay is drawn again when its line's text changes or a status changes, and taken down when its line leaves the screen. A look stops starting lines after 2 ms (`ChatMarks.BUDGET_MS`): a line left over shows no marks, and the next frame goes on with it.
 
 A line that has faded out, a line whose text the client keeps secret, a link's label and an escape sequence take no marks. Chat lines take no score tag. The chat word card (`UI/ChatCards`) takes the status line and the status clicks while `marks.chat` is on.
 
@@ -202,7 +202,7 @@ It clicks nothing and imports nothing. A run with no marked text on screen is no
 - `addon/WoWForeverJapanese/Core/WordMarks.lua`: `sentences`, `plan` (pure; `WFJ.WordMarksPlan`)
 - `addon/WoWForeverJapanese/Core/WordImport.lua`: `match`, `apply`, `export` (pure)
 - `addon/WoWForeverJapanese/UI/WordMarks.lua`: `PLACE`, `active`, `gap`, `line`, `paint`, `laid`, `clear`, `entered`, `moved`, `redraw`, `report`, `statusLine`, `click`, `pollRight`, `arrived`
-- `addon/WoWForeverJapanese/UI/ChatMarks.lua`: `words`, `look`, `init`; `EVERY`
+- `addon/WoWForeverJapanese/UI/ChatMarks.lua`: `words`, `look`, `init`; `EVERY`, `BUDGET_MS`
 - `addon/WoWForeverJapanese/UI/KnownWordsWindow.lua`: `open`, `import`, `export`, `studied`, `countsText`, `scoreText`
 - `addon/WoWForeverJapanese/UI/Readings.lua`: `View.measure`, `View.poll` (the status clicks), the calls into `UI/WordMarks` in `lay`, `View.detach`, `onEnter`, `showHover` and `View.setEnabled`
 - `addon/WoWForeverJapanese/Core/Readings.lua`: `Readings.englishWords` (an English line's words, for its score)
