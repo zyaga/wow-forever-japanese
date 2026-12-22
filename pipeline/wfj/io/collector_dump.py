@@ -132,9 +132,9 @@ def _npcs(n: Any) -> tuple[int, ...] | None:
     return tuple(sorted({i for i in ids if i is not None}))
 
 
-# An effect line the client had not filled in yet: the label with nothing after it. Taken, it would replace
-# the item's own English with a bare label.
-_LABEL_ONLY = re.compile(r"\s*(?:Use|Equip|Chance on hit):\s*$")
+# An effect line the client had not filled in yet: a label with nothing after it, alone or beside the item's
+# other lines. Taken, it would replace the item's own English with text that lacks an effect.
+_LABEL_ONLY = re.compile(r"(?:^|\$B|\n)\s*(?:Use|Equip|Chance on hit):\s*(?:$|\$B|\n)")
 
 
 def check_entry(key: Any, raw: Any, builds: list[Any]) -> tuple[Entry | None, str | None]:
@@ -157,7 +157,7 @@ def check_entry(key: Any, raw: Any, builds: list[Any]) -> tuple[Entry | None, st
     reason = _text_problem(e.get("e"), e.get("h"))
     if reason:
         return None, reason
-    if kind == "item" and _LABEL_ONLY.match(e["e"]):
+    if kind == "item" and _LABEL_ONLY.search(e["e"]):
         return None, "label_only"
     b = _int(e.get("b"))
     if b is None or not 1 <= b <= len(builds) or not isinstance(builds[b - 1], str):

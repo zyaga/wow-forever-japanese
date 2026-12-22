@@ -173,6 +173,11 @@ def _add_client_tables(esub: Any) -> None:
         help="a client folder holding the text-family tables (Faction.csv, Achievement.csv, …): every "
         "io/wago.TEXT_FAMILIES family",
     )
+    wu.add_argument(
+        "--gossip-rows",
+        help="family_rows.txt: with --families, each row it gives the reason `gossip` is NPC dialogue; one "
+        "whose English no other source brought is added to data/english/gossip",
+    )
     wu.add_argument("--build", required=True)
     wu.add_argument("--src", choices=CLIENT_TABLE_SOURCES, default="wago", help=SRC_HELP)
     wu.add_argument(

@@ -20,6 +20,7 @@ from typing import Any
 from wfj.core.hashing import key as hash_key
 from wfj.core.model import english_line, validate_line
 from wfj.core.normalize import female_variant, normalize_for, normalize_v1
+from wfj.dev import family_rows
 from wfj.io import forever_vo, tables_stamp, ui_keys_seen, vmangos, wago, wdb
 from wfj.io.collector_dump import Dump, QuestNpc, read_dump
 from wfj.io.jsonl_store import Store, dumps, read_jsonl
@@ -196,7 +197,25 @@ def run_wago_ui(a: argparse.Namespace) -> int:
         _merge_fields("ui", store.load("ui"), lines, ("text",), getattr(a, "merge", "replace") == "union"),
     )
     print(f"english ui: {len(lines)} keys ({src})")
+    if families and getattr(a, "gossip_rows", None):
+        spoken = _table_gossip_lines(table, Path(a.gossip_rows), src)
+        merged, added = _add_keyed(store.load("gossip"), spoken)
+        store.save("gossip", merged, allow_empty=True)
+        print(f"english gossip ({src}): {len(spoken)} NPC lines in the client's tables, {added} new")
     return 0
+
+
+def _table_gossip_lines(table: dict[str, str], rows_path: Path, src: str) -> list[dict[str, Any]]:
+    """The NPC dialogue the client's own tables hold: the rows `family_rows.txt` gives the reason `gossip`,
+    keyed like any NPC line by the hash of the English (ADR-005). No row names a speaker, so a line has no
+    `npcs` until a Collector send brings one. A row whose English is not the one the list was reviewed with is
+    left out: `make family-rows` asks about it first."""
+    out: dict[str, dict[str, Any]] = {}
+    for k, (reason, reviewed, _) in family_rows.read(rows_path)[1].items():
+        en = re.sub(r"\r?\n", "$B", table.get(k, ""))
+        if reason == "gossip" and en and hash_key(normalize_v1(en)) == reviewed:
+            out.setdefault(reviewed, english_line(reviewed, "text", en, reviewed, src))
+    return [out[k] for k in sorted(out)]
 
 
 # ItemEffect.TriggerType values whose spell text the item tooltip prints (ADR-021): 0 "Use:", 1 "Equip:",
@@ -1003,7 +1022,7 @@ def _add_keyed(existing: list[dict[str, Any]], new: list[dict[str, Any]]) -> tup
         if cur is None:
             added.append(ln)
         elif normalize_v1(cur["en"]) != normalize_v1(ln["en"]):
-            raise ValueError(f"wdb: gossip hash {ln['id']} names two texts: {cur['en']!r} and {ln['en']!r}")
+            raise ValueError(f"gossip hash {ln['id']} names two texts: {cur['en']!r} and {ln['en']!r}")
     return existing + added, len(added)
 
 
