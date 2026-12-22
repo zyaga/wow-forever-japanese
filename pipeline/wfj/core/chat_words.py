@@ -91,15 +91,19 @@ def japanese_rows(
 def joining_rows(uses_: Counter[str], listed: Iterable[str]) -> dict[str, str]:
     """{string: "==rarity"}: the particles and the short runs of them (は, での, のを) that join the listed
     words of the shipped lines. No reading, so the addon shows no card for one: a row only lets a cut end
-    there."""
+    there. A run that holds a listed word (のところへ) is left out: it would take that word's card away."""
     total, taken = uses_.total(), set(listed)
+
+    def holds_a_word(run: str) -> bool:
+        return any(run[a:b] in taken for a in range(len(run)) for b in range(a + 1, len(run) + 1))
+
     return {
         word: f"=={rarity(uses_, word, total)}"
         for word, count in uses_.items()
         if count >= JOINING_USES
-        and word not in taken
         and len(word) <= MAX_CHARS
         and _HIRAGANA.fullmatch(word)
+        and not holds_a_word(word)
     }
 
 

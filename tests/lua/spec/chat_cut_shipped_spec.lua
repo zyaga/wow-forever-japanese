@@ -2,11 +2,13 @@
 -- walks the whole data set, so under coverage it runs without the line hook (tests/lua/whole-data-specs.txt).
 local H = require("tests.lua.spec.helpers")
 local Loader = require("tests.lua.spec.loader")
+local Stub = require("tests.lua.spec.wow_stub")
 
 -- the most stretches, in a hundred, that may hold a wrong cut
 local ALLOWED = 1
 
 local function load()
+  Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
   local ns = H.loadChunks({ "Core/Const.lua", "Core/Compat.lua", "Core/Data.lua", "Core/Lookup.lua",
     "Core/Glosses.lua", "Core/Readings.lua", "Core/ChatWords.lua" })
   for _, f in ipairs(Loader.tocFiles(H.ADDON_DIR .. "/WoWForeverJapanese.toc")) do
@@ -74,7 +76,7 @@ describe("chat lines cut with the shipped word lists", function()
       ["これ使いたくない"] = "使いたくない", ["まだ倒したくない"] = "倒したくない", ["戦いたくない"] = "戦いたくない",
       ["答えてください"] = "答えてください", ["ギルドに誘ってください"] = "誘ってください", ["まだ始めないで"] = "始めない",
       ["歌いますか"] = "歌いますか",
-      ["今すぐください"] = "今すぐ", ["何かない"] = "ない", ["必ずたおす"] = "必ず", ["遊びたかった"] = "遊びたかった",
+      ["彼のところへ戻って"] = "ところ", ["今すぐください"] = "今すぐ", ["何かない"] = "ない", ["必ずたおす"] = "必ず", ["遊びたかった"] = "遊びたかった",
       ["今から行きます"] = "今から", ["私たちはあなたを待っています"] = "私たち",
     }) do
       local found = false
