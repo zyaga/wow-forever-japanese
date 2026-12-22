@@ -23,7 +23,7 @@ The shipped lines can say how often this happens. Each has a reading row that li
 - 794 of the same 107,616 stretches (0.74%) now hold a wrong cut. Counted from nine tenths of the lines and tried on the other tenth, the share falls from 11.8% to 0.8%, so the counts hold for lines they were not made from.
 - Most of what is left is a choice between two fair readings, such as 必要がある as one word or two.
 - The numbers are not delicate. Whole numbers do as well as exact ones, and the share hardly moves when joining words ship from 5 uses or from 150, or an unlisted character costs 12 or 22.
-- The Japanese chat list grows by about 0.2 MB on disk, 4.7 MB for all chat files. A long line takes about as long to cut as before.
+- The Japanese chat list grows by about 0.2 MB on disk, 4.7 MB for all chat files. A long line takes about a third longer to cut (0.19 ms against 0.14 ms in LuaJIT with its compiler off), which is why cuts are kept and the marks have a limit per frame.
 - A word that starts with a listed word and a particle can still lose: ところで is cut as ところ and で, because ところ is common. A limit like the one in point 5 over every listed word was tried, and about 300 more words such as これは then took their particle in.
 - A word in no list still has no card. That is a gap in the lists, not in the cut.
 - An older addon cannot read the new rows, so with a newer word data folder it shows no Japanese chat cards until both folders are the same version. Every release ships both.
