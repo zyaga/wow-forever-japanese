@@ -90,6 +90,9 @@ def test_keyed_builds_array_is_accepted():
         (entry("quest", 2, "title", "T", b=2), "no_build"),
         (entry("quest", 2, "title", "$B$B"), "not_english"),
         (entry("quest", 2, "title", "Say 「hi」"), "not_english"),
+        (entry("item", 2, "description", "Use:"), "label_only"),
+        (entry("item", 2, "description", "Equip: "), "label_only"),
+        (entry("item", 2, "description", "Chance on hit:"), "label_only"),
     ],
 )
 def test_each_rejection_reason_is_counted(line, reason):

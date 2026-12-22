@@ -42,6 +42,7 @@ REASONS = (
     "not_english",
     "unknown_placeholder",
     "hash_mismatch",
+    "label_only",
     "no_build",
 )
 _HEX16 = re.compile(r"^[0-9a-f]{16}$")
@@ -131,6 +132,11 @@ def _npcs(n: Any) -> tuple[int, ...] | None:
     return tuple(sorted({i for i in ids if i is not None}))
 
 
+# An effect line the client had not filled in yet: the label with nothing after it. Taken, it would replace the
+# item's own English with a bare label.
+_LABEL_ONLY = re.compile(r"\s*(?:Use|Equip|Chance on hit):\s*$")
+
+
 def check_entry(key: Any, raw: Any, builds: list[Any]) -> tuple[Entry | None, str | None]:
     """→ (entry, None) or (None, reason). Reasons in the order they are checked (REASONS)."""
     if not isinstance(key, str) or not isinstance(raw, Table):
@@ -151,6 +157,8 @@ def check_entry(key: Any, raw: Any, builds: list[Any]) -> tuple[Entry | None, st
     reason = _text_problem(e.get("e"), e.get("h"))
     if reason:
         return None, reason
+    if kind == "item" and _LABEL_ONLY.match(e["e"]):
+        return None, "label_only"
     b = _int(e.get("b"))
     if b is None or not 1 <= b <= len(builds) or not isinstance(builds[b - 1], str):
         return None, "no_build"
