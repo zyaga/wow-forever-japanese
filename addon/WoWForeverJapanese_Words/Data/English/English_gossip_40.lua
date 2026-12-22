@@ -54,6 +54,7 @@ WFJ.Data.add("english", {
   ["gossip:40dabaa98ee8b9c5"] = { text = "celebrated=3 literacy=1 shared=4 should=5" },
   ["gossip:40db37fef6c5353d"] = { text = "against=4 blind=6 followers=1 might=3 our=2 think=5" },
   ["gossip:40e08812d761a445"] = { text = "challenge=2 thought=4" },
+  ["gossip:40e111229d92e68c"] = { text = "absorb=5 amount=7 bit=14 but=13 camp=49 coalition=37 contrary=44 craftsmen=31 find=32 growing=35 heard=39 information=8 job=28 known=41 last=45 merchants=36 my=21 name=40 near=48 need=33 notes=22 plan=17 set=50 should=26 started=23 such=2 sufficient=25 surprisingly=10 think=19 time=4 vague=11" },
   ["gossip:40e67aab67730207"] = { text = "go=3 huh=6 mom=1 play=2 please=4" },
   ["gossip:40e7c74070a7c3b8"] = { text = "access=9 brzzzzt=1 card=11 delta=5 functions=8 level=4 red=10 terminal=6" },
   ["gossip:40e9d8dbf46811fa"] = { text = "invasion=1 last=3 long=2" },

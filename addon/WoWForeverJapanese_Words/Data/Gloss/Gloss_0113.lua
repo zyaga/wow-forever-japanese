@@ -729,6 +729,7 @@ WFJ.Data.add("gloss", {
   [113730] = "自分以外\tじぶんいがい\tbut oneself (other than oneself)",
   [113731] = "自分専用\tじぶんせんよう\tof your own",
   [113732] = "自分用\tじぶんよう\tfor yourself",
+  [113733] = "自分用\tじぶんよう\tyour own",
   [113734] = "自分自身\tじぶんじしん\thimself",
   [113735] = "自分自身\tじぶんじしん\this own (himself)",
   [113736] = "自分自身\tじぶんじしん\tmyself",

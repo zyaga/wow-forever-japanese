@@ -10,4 +10,6 @@ WFJ.Data.add("objective", {
   [480572] = { "出来事を見届ける", 0x669061c9, "." },
   [480575] = { "Blackthorne Pactの構成員を倒す", 0x03f4a4b0, "." },
   [480576] = { "Staff of the Mountainを試す", 0x04972f0f, "." },
+  [480578] = { "Rootspireを探索する", 0xf2deb131, "." },
+  [480579] = { "Wild Kingを倒す", 0xaebcd1d7, "." },
 })

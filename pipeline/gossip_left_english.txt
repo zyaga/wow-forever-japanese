@@ -5,3 +5,4 @@
 860053110ec7b695  # a line said in a game language the recording character does not speak: the client shows made-up words, never the same sentence a speaker sees
 473bc6b3c4692b41  # a line said in a game language the recording character does not speak: the client shows made-up words, never the same sentence a speaker sees
 c06fcdac0a597da0  # a line said in a game language the recording character does not speak: the client shows made-up words, never the same sentence a speaker sees
+90f71fe77e2100a4  # a line said in a game language the recording character does not speak: the client shows made-up words, never the same sentence a speaker sees

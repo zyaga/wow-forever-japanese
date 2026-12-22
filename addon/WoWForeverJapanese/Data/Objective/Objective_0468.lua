@@ -5,6 +5,7 @@ WFJ.Data.add("objective", {
   [468023] = { "宿屋の主人と話す", 0xb77d53d4, "." },
   [468024] = { "宿屋の主人と話す", 0xb77d53d4, "." },
   [468449] = { "Talaanis Shadowsongと話す", 0x86fdd1d2, "." },
+  [468507] = { "Stegodonを倒す", 0x43375541, "." },
   [468519] = { "High Order Apprenticeを倒す", 0x4a0b9854, "." },
   [468521] = { "Windshaper Novice Seerを倒す", 0xa29a5781, "." },
   [468541] = { "Anchor Pylonを見る", 0xc9fec2d6, "." },

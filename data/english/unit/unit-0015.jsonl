@@ -1,7 +1,19 @@
 {"id": 15021, "field": "name", "en": "Deathmaster Dwire", "hash": "b165606fa7d73c02", "src": "collector@1.60.1.70938"}
 {"id": 15077, "field": "name", "en": "Riggle Bassbait", "hash": "99b106537d48dc6b", "src": "collector@1.60.1.71139"}
 {"id": 15079, "field": "name", "en": "Fishbot 5000", "hash": "642b828a2bc48026", "src": "collector@1.60.1.71139"}
+{"id": 15119, "field": "name", "en": "Barrus", "hash": "8e323964393f8f54", "src": "collector@1.60.1.71309"}
 {"id": 15165, "field": "name", "en": "Haughty Modiste", "hash": "b717752c0f2e2248", "src": "collector@1.60.1.70938"}
+{"id": 15170, "field": "name", "en": "Rutgar Glyphshaper", "hash": "237b0ecbee092d00", "src": "collector@1.60.1.71542"}
+{"id": 15174, "field": "name", "en": "Calandrath", "hash": "66a932ddc26faf8f", "src": "collector@1.60.1.71427"}
+{"id": 15181, "field": "name", "en": "Commander Mar'alith", "hash": "beff8a73a5510b10", "src": "collector@1.60.1.71542"}
+{"id": 15183, "field": "name", "en": "Geologist Larksbane", "hash": "88cea8b6b6909a15", "src": "collector@1.60.1.71427"}
+{"id": 15187, "field": "name", "en": "Cenarion Emissary Jademoon", "hash": "b03a0c38c6b8132f", "src": "collector@1.60.1.71346"}
+{"id": 15189, "field": "name", "en": "Beetix Ficklespragg", "hash": "b2b7e7de55a56808", "src": "collector@1.60.1.71427"}
+{"id": 15190, "field": "name", "en": "Noggle Ficklespragg", "hash": "23e72304a47fbce8", "src": "collector@1.60.1.71542"}
+{"id": 15191, "field": "name", "en": "Windcaller Proudhorn", "hash": "172875d64aaa05c9", "src": "collector@1.60.1.71542"}
+{"id": 15194, "field": "name", "en": "Hermit Ortell", "hash": "f778fcc64a4caa20", "src": "collector@1.60.1.71542"}
+{"id": 15270, "field": "name", "en": "Huum Wildmane", "hash": "ac1833399e6af3a4", "src": "collector@1.60.1.71542"}
+{"id": 15306, "field": "name", "en": "Bor Wildmane", "hash": "c71f0889168beb3f", "src": "collector@1.60.1.71542"}
 {"id": 15350, "field": "name", "en": "Horde Warbringer", "hash": "5891ee71f64e47a8", "src": "collector@1.60.1.70862"}
 {"id": 15351, "field": "name", "en": "Alliance Brigadier General", "hash": "b21a01edeb2ab390", "src": "collector@1.60.1.70790"}
 {"id": 15395, "field": "name", "en": "Nafien", "hash": "56c7be1a4717b7df", "src": "collector@1.60.1.71139"}

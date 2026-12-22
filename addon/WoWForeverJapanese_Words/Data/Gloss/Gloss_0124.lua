@@ -819,6 +819,7 @@ WFJ.Data.add("gloss", {
   [124819] = "譲る\tゆずる\tpart with (hand over)",
   [124820] = "譲る\tゆずる\ttransfer (hand over, and then)",
   [124821] = "譲る\tゆずる\twilling to give up",
+  [124822] = "譲る\tゆずる\twon't give up",
   [124823] = "譲る\tゆずる\twould like to offer (you)",
   [124824] = "譲る\tゆずる\twould love to provide",
   [124825] = "譲渡\tじょうと\ttransfer",

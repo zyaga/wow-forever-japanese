@@ -774,7 +774,6 @@ WFJ.Data.add("gloss", {
   [70773] = "強い\tつよい\tstrength (strong)",
   [70774] = "強い\tつよい\tstrong",
   [70775] = "強い\tつよい\tstrong (much)",
-  [70776] = "強い\tつよい\tstrong (potent)",
   [70777] = "強い\tつよい\tstrong (strength)",
   [70778] = "強い\tつよい\tstrong (stronger)",
   [70779] = "強い\tつよい\tstrong (venomous)",

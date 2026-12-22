@@ -21,6 +21,7 @@ WFJ.Data.add("english", {
   ["gossip:f368e4e1b5a7a3df"] = { text = "around=3 don't=11 him=6 hunting=1 known=5 skill=2 talk=7 teach=9 well=4 what=8" },
   ["gossip:f370ee3391f58125"] = { text = "assistant=4 dis=5 free=16 help=14 him=13 i=3 volunteer=6 way=10 work=7 ya=1 you=12" },
   ["gossip:f3713dc093b71ec3"] = { text = "alone=4 better=13 her=8 hope=14 hunting=1 i=5 lost=9 luck=11 men=6 theirs=12 week=3 your=10" },
+  ["gossip:f371a81590943c86"] = { text = "see=1 something=4" },
   ["gossip:f375c096f3e33762"] = { text = "armorsmith=3 hammer=6 i=1 once=2 retake=7 teach=10 way=9" },
   ["gossip:f37ee302e85b452b"] = { text = "lost=1" },
   ["gossip:f3809052cab95974"] = { text = "dead=3 hail=7 king=2 new=5 oh=1 uh=4 yeah=8" },

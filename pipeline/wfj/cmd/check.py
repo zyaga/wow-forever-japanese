@@ -23,13 +23,6 @@ TYPES = ("quest", "item", "spell", "ui", "gossip", "book", "objective", "area")
 # A gossip line is keyed by the hash of its English (ADR-005): the key is its English hash and the only
 # English `check` consults (ADR-017). Changed English is a different key: never stale.
 GOSSIP_SRC = "gossip-key@normalize_v1"
-# What the Forever client shows is the English, so collector English for server-written text (quest,
-# gossip) is consulted like any source. Item and spell lines are recorded with their numbers filled in,
-# while the client's tables hold the templates, so for those types it stays unconsulted (ADR-013).
-UNCONSULTED_SOURCES = ("collector",)
-CONSULTED_COLLECTOR_TYPES = ("quest", "gossip")
-
-
 # pfQuest never provides (ADR-019) these fields, so a baseline recorded from a pfQuest line on one of
 # them is the description's hash, not this field's English. The first check against the field's own English
 # re-baselines it instead of calling it stale.
@@ -38,13 +31,13 @@ OWN_ENGLISH_LATER = ("progress", "completion")
 
 def build_scopes(english: Store, type_: str) -> dict[int | str, Scope]:
     """Scopes hold normalize_v1 English (markup and `$B` gone), so a count after a `$B` is still a
-    number to the checks; the per-field hash comes from the store and is never recomputed. Lines from
-    UNCONSULTED_SOURCES are skipped, except for CONSULTED_COLLECTOR_TYPES."""
+    number to the checks; the per-field hash comes from the store and is never recomputed.
+
+    A line a player recorded counts like any other (ADR-053). For an item or a spell it is in the store only
+    where the client's tables hold no text (the import never puts one over a template), and there it is the
+    only English there is. Its numbers are one player's, but the Japanese takes its own from the live line."""
     scopes: dict[int | str, Scope] = {}
-    skip = () if type_ in CONSULTED_COLLECTOR_TYPES else UNCONSULTED_SOURCES
     for ln in english.load(type_):
-        if str(ln["src"]).split("@", 1)[0] in skip:
-            continue
         sc = scopes.setdefault(ln["id"], Scope(kind=type_, src=ln["src"]))
         sc.fields[ln["field"]] = normalize_for(type_, ln["en"])
         sc.raw[ln["field"]] = ln["en"]

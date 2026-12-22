@@ -1,9 +1,21 @@
 {"id": 13018, "field": "name", "en": "Nipsy", "hash": "675cf09ca7c1e54e", "src": "collector@1.60.1.70862"}
 {"id": 13085, "field": "name", "en": "Myrokos Silentform", "hash": "fef8dbcd76729e2a", "src": "collector@1.60.1.70862"}
 {"id": 13155, "field": "name", "en": "Deathstalker Agent", "hash": "052d16d1f832d4ff", "src": "collector@1.60.1.70938"}
+{"id": 13220, "field": "name", "en": "Layo Starstrike", "hash": "771169e936e5d342", "src": "collector@1.60.1.71427"}
+{"id": 13417, "field": "name", "en": "Sagorne Creststrider", "hash": "80d2e6fbca394414", "src": "collector@1.60.1.71427"}
+{"id": 13418, "field": "name", "en": "Kaymard Copperpinch", "hash": "833d7ad3f73d7507", "src": "collector@1.60.1.71427"}
+{"id": 13431, "field": "name", "en": "Whulwert Copperpinch", "hash": "5ac68301cddf142a", "src": "collector@1.60.1.71427"}
+{"id": 13433, "field": "name", "en": "Wulmort Jinglepocket", "hash": "2e317e8953aad4bc", "src": "collector@1.60.1.71427"}
+{"id": 13435, "field": "name", "en": "Khole Jinglepocket", "hash": "2b9f466d52300c8c", "src": "collector@1.60.1.71427"}
+{"id": 13444, "field": "name", "en": "Greatfather Winter", "hash": "32bc311368b41427", "src": "collector@1.60.1.71427"}
+{"id": 13445, "field": "name", "en": "Great-father Winter", "hash": "e7aae80eecc3dcd6", "src": "collector@1.60.1.71427"}
+{"id": 13636, "field": "name", "en": "Strange Snowman", "hash": "12ddc782577c5e9d", "src": "collector@1.60.1.71542"}
 {"id": 13656, "field": "name", "en": "Willow", "hash": "bbaab926789c7088", "src": "collector@1.60.1.70888"}
 {"id": 13697, "field": "name", "en": "Cavindra", "hash": "eb5d61047be1452d", "src": "collector@1.60.1.70888"}
 {"id": 13698, "field": "name", "en": "Keeper Marandis", "hash": "f8ec70d1e0deedf2", "src": "collector@1.60.1.70888"}
+{"id": 13699, "field": "name", "en": "Selendra", "hash": "1bde8aeb7dc1566b", "src": "collector@1.60.1.71309"}
 {"id": 13717, "field": "name", "en": "Centaur Pariah", "hash": "d1e88b7662fde896", "src": "collector@1.60.1.70888"}
+{"id": 13777, "field": "name", "en": "Sergeant Durgen Stormpike", "hash": "23763452b0990e3a", "src": "collector@1.60.1.71309"}
+{"id": 13816, "field": "name", "en": "Prospector Stonehewer", "hash": "44f87eab96f1eba1", "src": "collector@1.60.1.71542"}
 {"id": 13841, "field": "name", "en": "Lieutenant Haggerdin", "hash": "1b6a463b9e4af1a3", "src": "collector@1.60.1.71139"}
 {"id": 13843, "field": "name", "en": "Lieutenant Rotimer", "hash": "26232295ac4d751c", "src": "collector@1.60.1.71139"}

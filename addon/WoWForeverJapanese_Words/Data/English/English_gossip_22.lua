@@ -8,6 +8,7 @@ WFJ.Data.add("english", {
   ["gossip:2213664152c6b268"] = { text = "train=2 you=1" },
   ["gossip:2213d6446a5f348a"] = { text = "oh=1" },
   ["gossip:221732b87fd9d720"] = { text = "spin=2 they=1" },
+  ["gossip:221fb770ff876dfd"] = { text = "adventurers=19 changed=69 city=22 deny=41 encountered=13 expect=15 extensive=31 few=18 grandeur=38 grounds=59 history=32 i=16 insulting=27 knowledge=10 level=7 longer=36 most=20 name=4 or=9 place=2 proud=30 respect=8 simply=23 temple=57 this=1 times=44" },
   ["gossip:22202e910ce155eb"] = { text = "explains=6 man=2 poor=1 this=3" },
   ["gossip:2220363f7f4c4b87"] = { text = "knowingly=1 winks=2" },
   ["gossip:22225356bdac8333"] = { text = "i=4 novices=5 orc=2 small=11 talk=1 talking=1 train=6 use=13 words=12 wrong=3 young=9" },

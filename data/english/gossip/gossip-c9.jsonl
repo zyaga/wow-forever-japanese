@@ -7,6 +7,7 @@
 {"id": "c912b44905c1920b", "field": "text", "en": "Arise, my champion!", "hash": "c912b44905c1920b", "src": "vmangos@13b49dc"}
 {"id": "c917e996f9f43c00", "field": "text", "en": "There aren't any enchanters out here in Dun Morogh that I know of.  Ye're going to have to visit Ironforge if ye want to learn the enchanter's profession.", "hash": "c917e996f9f43c00", "src": "vmangos@13b49dc"}
 {"id": "c9186156338cb3d5", "field": "text", "en": "%s lets out a pained groan.", "hash": "c9186156338cb3d5", "src": "vmangos@13b49dc"}
+{"id": "c91a8392dde5f159", "field": "text", "en": "Friend keep Jom-jom safe.", "hash": "c91a8392dde5f159", "src": "collector@1.60.1.71346"}
 {"id": "c91f79a0e4b4695e", "field": "text", "en": "%s splits open!", "hash": "c91f79a0e4b4695e", "src": "vmangos@13b49dc"}
 {"id": "c92652b31b50e2a6", "field": "text", "en": "Herbs... you need to speak to Jandi at her arboretum in The Drag.  There are some wooden steps behind Asoran's Market in the Valley of Wisdom.  Follow them to the upper level of The Drag and you'll find her.", "hash": "c92652b31b50e2a6", "src": "vmangos@13b49dc"}
 {"id": "c92cb8d6b8c02eaa", "field": "text", "en": "A Hunter is it?  Well, then you will want to speak with Thorfin Stoneshield over in the Dwarven District.  \n\nOh, and you be sure to tell him that if I step in his pet's business one more time, he's going to be training other hunters from behind bars in the Stockade!", "hash": "c92cb8d6b8c02eaa", "src": "vmangos@13b49dc"}
@@ -34,6 +35,7 @@
 {"id": "c9bd63c1d9142ff7", "field": "text", "en": "You will suffer eternally, $r.", "hash": "c9bd63c1d9142ff7", "src": "vmangos@13b49dc"}
 {"id": "c9bf695140460fa9", "field": "text", "en": "%s dies.", "hash": "c9bf695140460fa9", "src": "vmangos@13b49dc"}
 {"id": "c9c1999f519214ff", "field": "text", "en": "Why are you in a cage? Four wards and a key seem excessive.", "hash": "c9c1999f519214ff", "src": "collector@1.60.1.71139", "npcs": [263757]}
+{"id": "c9cd2aa8078e3c46", "field": "text", "en": "Escape make Jom-jom tired. Protect Jom-jom while rest.", "hash": "c9cd2aa8078e3c46", "src": "collector@1.60.1.71346"}
 {"id": "c9cdb855939ed829", "field": "text", "en": "Highlord Fordring, are you alright?", "hash": "c9cdb855939ed829", "src": "vmangos@13b49dc"}
 {"id": "c9d24e369ebe999f", "field": "text", "en": "Your fate is sealed!", "hash": "c9d24e369ebe999f", "src": "vmangos@13b49dc"}
 {"id": "c9d3709fd79ce95f", "field": "text", "en": "This war's not over, it's only just begun!  We have brave men and women fighting our enemy inside Ahn'Qiraj day and night, $n.  It won't be long before the Qiraji city falls.", "hash": "c9d3709fd79ce95f", "src": "vmangos@13b49dc"}

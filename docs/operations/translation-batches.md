@@ -54,7 +54,7 @@ One batch goes from untranslated English to imported, checked, generated `machin
    make generate
    make validate
    ```
-   `make import-draft` runs `make check`, the tooltip words and `make names`, and lists the voice files owed; it never makes audio. Readings are imported after it, since a line ships only after the check. A draft name is at most 31 characters of a-z, 0-9 and '-'. `TYPE` is `quest`, `gossip`, `book`, `objective`, `area`, `item` or `spell`. The import refuses a name whose `-sg<N>` is not the style guide's current version, and refuses to run without a style guide. It prints `added · unchanged · replaced · appended`. Provenance becomes `{class: machine, model, source: draft-<name>@<date>, imported}`. Pass `CRITIC=<model id>` only when a second model actually reviewed the draft.
+   `make import-draft` runs `make check`, the tooltip words and `make names`, and lists the voice files owed; it never makes audio. Readings are imported after it, since a line ships only after the check. A draft name is at most 31 characters of a-z, 0-9 and '-'. `TYPE` is `quest`, `gossip`, `book`, `objective`, `area`, `item` or `spell`. For quest, gossip, book, objective and area text the name must end in the style guide's current `-sg<N>`, and the import refuses to run without a style guide; an item, spell or interface name is not checked (`style.STYLED_FIELDS`), so write the version there by hand. It prints `added · unchanged · replaced · appended`. Provenance becomes `{class: machine, model, source: draft-<name>@<date>, imported}`. Pass `CRITIC=<model id>` only when a second model actually reviewed the draft.
 6. **Import the readings**, when the batch wrote `words` ([Readings for a batch](#readings-for-a-batch)), then `make generate` and `make validate` again.
 7. **Coverage.** `make coverage` rewrites [Coverage](coverage.md); a test fails while the committed file is out of date.
 8. **Voice.** The import made no audio. The voice is the round's last step, after every batch, readings and names: count the lines, characters and cost, wait for the maintainer's yes, then `make voice-generate VOICE_GO=1` ([Voice for a batch](#voice-for-a-batch)); commit the audio record and the pin with the round.
@@ -124,7 +124,7 @@ The rules catch a changed number, a missing name, a cut-off paragraph, never a w
 
 `apply_review` has three more scopes. `--scope stale` (the default) reviews stale hand-written lines after a client build moved their English: `keep` re-stamps the English baseline and leaves the Japanese alone; `correct` edits the person's Japanese as little as the new English needs, never retranslating it. `--scope templates` rewrites a hand-written tooltip line with `$N` / `$D` / `$I` placeholders (and the branch skeleton where the English has one) as a correction. `--scope stat-words` takes the rows `draft_stat_words --corrections` writes (below).
 
-An item or spell line remembers only the item's or spell's name, so a changed description or aura never makes it stale. After every import of English, list the ones whose English changed: `cd pipeline && python -m wfj.dev.tooltip_english_changed --base origin/main` prints each line with its English before and after and who wrote its Japanese. Draft a machine line again from the new English (`translate_batch cut --ids --redraft`, then import with `--reverify`); give a hand-written one the same keep, correct or reject-and-redraft review. Items whose stats come from a random roll change English with each send that shows another roll, so expect them here.
+Most item and spell lines remember only the item's or spell's name, so a changed description or aura does not make them stale. After every import of English, list the ones whose English changed: `cd pipeline && python -m wfj.dev.tooltip_english_changed --base origin/main` prints each line with its English before and after and who wrote its Japanese. Draft a machine line again from the new English (`translate_batch cut --ids --redraft`, then import with `--reverify`); give a hand-written one the same keep, correct or reject-and-redraft review. Items whose stats come from a random roll change English with each send that shows another roll, so expect them here.
 
 ## Included text and branches
 
@@ -454,6 +454,68 @@ quest line in its own NPC's voice was merged. The sends also carry, for each que
 display id. The new lines were drafted with their word lists; three turn-in texts and one objectives text that the
 merge had dropped were drafted again. A creature pass in game answered 428 of 428 NPCs the voice had no model for;
 their displays, races and sexes come from the client's creature cache.
+
+### 1.60.1.71346 → 1.60.1.71542, with fifty-two players' sends (2026-12-22)
+
+The sends (#299 to #307, #310 to #319, #321 to #326, #329, #330, #333 to #349 and #351 to #358) carry lines from six
+builds, 1.60.1.71091 to 1.60.1.71542, most of them from 71346, 71427 and 71542. They were imported first, none refused. Two lines were put right
+by hand. A send recorded an item line before the client had filled it in, so its whole text was `Use:`; the intake now
+refuses such a line (`label_only`). And a second key for one greeting ("forest $R population", recorded by a troll
+beside the "forest troll population" that already ships) was dropped. Quest 7790's turn-in, recorded by a Skyborne
+player, had `$R` where the quest speaks of two Skyborne elves; its English is back to the word. The intake can only put
+such a word back when it has an earlier line to compare with, and here there was none.
+
+Quest cache: 5,911 records, 143 of them placeholders; 202 quests with earlier English that this build did not answer
+keep it. Client tables: the wago.tools cross-check finds no value that differs. The rows wago has and ours lacks are the
+encrypted sections (ItemSparse 89, Spell and SpellName 930, ItemEffect 55, QuestV2 92, GlobalStrings 1,
+SpellItemEnchantment 1). Every round before this one listed them and went on. Players see those items and spells, so
+they are now added from wago.tools (`make tables-locked`, 18 tables; the ids are in `pipeline/locked_rows.tsv`), and the
+import stops when they are missing. QuestV2's highest id is 100,489. The UI extract: 3 files differ from 71346 (the language list,
+the shared XML's file list and a new shop file); none is a window the addon hooks. Served text: no new column.
+Client-table rows: 49 new NPC lines, listed as `gossip`. Eight of them no send had carried, and 19 older rows were in the
+same state, although the table holds their whole English and an NPC line's key is only the hash of that English. The
+tables import now adds such a row itself (`--gossip-rows`), so the 27 ship from this round on. The table names no
+speaker, so they get no voice until a send shows who says them.
+
+The import order of 70888: no line fell back to an older source. The maintainer's Collector file added 2 quest texts and
+3 quest NPC records. The build empties 24 old placeholder quests, whose stand-in English (48 lines) is gone; only one of
+them shipped Japanese (5659, three lines).
+
+| Type | Reworded and drafted again | Stays as it was, listed | Drafted |
+|---|---|---|---|
+| quest | 14 turn-ins, 5 progress (five came out as they were) | the descriptions of 7795, 7800, 7805, 7811, 7818, 7823, 7824 and 7836 stay stale: the build serves no English for them; three hand-written turn-ins (5922, 5928, 5930) were read again and kept | 121 titles, 109 objectives, 109 descriptions, 49 progress, 62 turn-ins |
+| gossip | none | one line in an in-game language | 94 from the sends, 27 from the tables |
+| item | 22 lines | 279976 (too many forms of one line); 277519 (a branch the cutter cannot place); 20221's only English was the bare label `Use:`, so it stopped shipping | 105, and 65 more from the encrypted rows, among them 266147 and 266153, which two players had sent |
+| spell | 47 descriptions and auras | 1454, hand-written, kept; 44 descriptions and 11 auras that cannot be drafted (below) | 43 descriptions, 24 auras, and 670 lines from the encrypted rows |
+| ui | 3 (the Health tooltips) | none | 6 (three PvP flag lines, two in-game mails, one cast error from the encrypted rows) |
+| objective, area, book | none | 11 book pages (pictures, or a name) | 22 objectives |
+
+57 tooltips stay English, each with its reason in [Coverage](coverage.md): 35 include a spell that
+is not in the build or has no text (Feral Charge, 1238122, among them: it includes the buff text of a spell that has
+only a description), 9 hold a code the tables cannot fill, 9 have too many forms of one line, 2 have branches the cutter
+cannot place, one counts something the tooltip does not print, and one includes itself. 63 rows of the encrypted achievement, map and group
+finder tables are names or developer rows, listed in `pipeline/family_rows.txt`.
+
+A finished translation that does not ship now needs a written reason (`pipeline/held_lines.tsv`, checked by
+`make validate`). Writing the list found four lines that only needed redrafting: the turn-in of 8391, the progress text
+of 90, and the objectives and description of 6606. The other 22 are listed: one is a place name alone, and the rest
+have no English on this build.
+
+Item 17067 has a row again on this build. Its hand-written line, held back until now because the item had no English,
+wrote the duration and a cooldown as numbers, so it was ruled out (a baked number) and ships the Japanese of item 13353,
+which has the same English. Two quest objectives with the same English (478948 and 478949) must share one Japanese
+text; the new one takes the shipped one's.
+
+Four hand-written lines carry a new reject ruling, none of which had shipped: 17064 (another item's set bonus) and 18204,
+18205 and 18813 (no English on this build). A review of the drafts then changed 20 quest and NPC lines (a wrong noun, a
+woman's line in a man's speech) and gave five Collector lines both forms of the word for the player (`$Glad:lass;`): a
+send records only the form its player saw.
+
+Names: 263 words spelled. A game typo is kept as the game's ("fromRime Slam", "snowlder") and the Japanese says what is
+meant.
+
+Voice: 259 files (226 new, 33 changed) read from 235 lines, 22,852 characters, and timed last, none failed. The 98
+speakers with no known race or gender still get no voice.
 
 ### 1.60.1.71139 → 1.60.1.71346, with thirty-nine players' sends (2026-12-09)
 

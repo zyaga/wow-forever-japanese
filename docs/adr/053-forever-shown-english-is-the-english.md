@@ -45,7 +45,7 @@ token, and the saved file is shared by every character on the account.
    in; it is listed under differs.
 5. **`check` consults collector English for quest and gossip.** `CONSULTED_COLLECTOR_TYPES = ("quest", "gossip")`
    in `pipeline/wfj/cmd/check.py`: for these types collector lines build scopes like any other source, so their
-   hashes become the lines' English. Item and spell collector English stays unconsulted: it is recorded with the
+   hashes become the lines' English. (Item and spell lines too, since the amendment below.) Item and spell collector English stays unconsulted: it is recorded with the
    numbers filled in, while the client tables hold the templates the alignment check needs.
 6. **The live check tries race-only and class-only candidates.** `candidates` in `Core/Collector.lua` adds a
    fingerprint with only the race replaced and one with only the class replaced, so a line that says one literally
@@ -62,7 +62,8 @@ token, and the saved file is shared by every character on the account.
   another dump, replaces it again; the client's own files are never replaced.
 - `_restore_literals` puts back only one-for-one or one-for-two word swaps of alphabetic words, so a token the
   stand-in has as a token, or a reworded phrase around it, stays as recorded.
-- Item and spell English still has no collector path into `check`; their reference stays the client tables.
+- Item and spell English has a collector path into `check` only since the amendment below; where the client tables
+  hold a text, their reference stays the tables.
 
 ## Alternatives considered
 
@@ -82,3 +83,11 @@ token, and the saved file is shared by every character on the account.
   [ADR-034: Forever is the only target](034-forever-is-the-only-target.md) ·
   [ADR-050: English is additive](050-english-is-additive.md)
 - [Collector](../systems/collector.md) · [Pipeline](../systems/pipeline.md) · [Data model](../architecture/data-model.md)
+
+## Amendment (2026-12-22): a player's item or spell line counts where the tables have none
+
+Decision 5 left item and spell lines from a send out of `check`, so a finished translation of one never shipped. Now
+they count like any other English. Nothing else changes for a line the tables hold: the import never puts a recorded
+line over the client's template (decisions 2 and 4). A recorded line has one player's numbers in it, so its Japanese is
+written with number slots, and the addon fills them from the tooltip on screen. The tables come first in every round,
+encrypted rows included ([ADR-021](021-client-tables-from-the-local-archive.md)), so a send is the last resort.

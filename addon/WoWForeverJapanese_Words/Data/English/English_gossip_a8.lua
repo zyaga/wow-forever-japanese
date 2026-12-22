@@ -37,6 +37,7 @@ WFJ.Data.add("english", {
   ["gossip:a8bffdba16cf16cc"] = { text = "coming=6 entrance=5 going=9 just=8 left=7 me=16 ready=19 right=10 should=4 tankard=18 tell=20 way=14" },
   ["gossip:a8cca70c71c66b52"] = { text = "forests=2 fresh=4 fruit=5 here=6 lush=1 straight=3" },
   ["gossip:a8cf7714985c8b56"] = { text = "go=3 job=1 now=2" },
+  ["gossip:a8df455563bf85d1"] = { text = "ago=10 ah=2 assumed=64 beast=71 case=75 centuries=9 challenging=50 closure=86 collar=1 disappeared=55 ended=23 eye=49 feel=60 ghost=40 i=84 kept=27 loved=15 maybe=67 memento=25 memories=30 misplaced=62 need=82 passed=12 peace=90 possessions=48 seems=8 simply=61 somehow=69 spend=42 stomach=72 surrounded=21 that=13 those=20 though=33 yesterday=34" },
   ["gossip:a8e94a16f047abf4"] = { text = "bagh=1 thank=4 work=2" },
   ["gossip:a8ebc9ebf7300421"] = { text = "battlefield=5 helping=3 settled=6 that's=1 things=7 time=8 tired=4 you=2" },
   ["gossip:a8ec40e23913e24b"] = { text = "heed=6 hold=3 i=1 my=4 summons=5 your=2" },

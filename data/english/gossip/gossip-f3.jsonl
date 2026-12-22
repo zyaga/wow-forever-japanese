@@ -19,6 +19,7 @@
 {"id": "f368e4e1b5a7a3df", "field": "text", "en": "Dazalar is well known around Dolanaar for his hunting skill.  Why don't you talk to him and see what he can teach you?", "hash": "f368e4e1b5a7a3df", "src": "vmangos@13b49dc"}
 {"id": "f370ee3391f58125", "field": "text", "en": "Ya mon, I be Gadrin's assistant.  Dis here volunteer work be my way of gettin through Witch Doctor School.  Since you help him, I help ya for free.  Whatcha need fixin?", "hash": "f370ee3391f58125", "src": "vmangos@13b49dc"}
 {"id": "f3713dc093b71ec3", "field": "text", "en": "You're hunting Deathclasp, $n?  Color me impressed.  I lost two of my men to her this week alone.  Let's hope your luck is better than theirs.", "hash": "f3713dc093b71ec3", "src": "vmangos@13b49dc"}
+{"id": "f371a81590943c86", "field": "text", "en": "I see. I'd like to ask you something else.", "hash": "f371a81590943c86", "src": "collector@1.60.1.71542", "npcs": [249235]}
 {"id": "f375c096f3e33762", "field": "text", "en": "Myolor, I was once an armorsmith and wish to retake the hammer once more! Teach me the way of the armorsmith.", "hash": "f375c096f3e33762", "src": "vmangos@13b49dc"}
 {"id": "f37ee302e85b452b", "field": "text", "en": "I have lost my Band of Veiled Shadows. Are you able to replace it for me?", "hash": "f37ee302e85b452b", "src": "vmangos@13b49dc"}
 {"id": "f3809052cab95974", "field": "text", "en": "OH NOES!  Da king is dead!  Uh... hail to da new king!  Yeah!", "hash": "f3809052cab95974", "src": "vmangos@13b49dc"}

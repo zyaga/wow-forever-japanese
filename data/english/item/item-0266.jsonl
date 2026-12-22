@@ -1,32 +1,78 @@
-{"id": 266148, "field": "name", "en": "Farmers' Mementos", "hash": "2ac651950e148924", "src": "db2@1.60.1.71346"}
-{"id": 266154, "field": "name", "en": "Lumber Tree Seed", "hash": "ba1d391627e408e9", "src": "db2@1.60.1.71346"}
-{"id": 266156, "field": "name", "en": "Fresh Manure", "hash": "adcba42692a87c02", "src": "db2@1.60.1.71346"}
-{"id": 266156, "field": "description", "en": "Handle with care.", "hash": "50bc26a86a920dda", "src": "db2@1.60.1.71346"}
-{"id": 266157, "field": "name", "en": "Jumbo Crawfish Shell", "hash": "f07423b2de34f061", "src": "db2@1.60.1.71346"}
-{"id": 266158, "field": "name", "en": "Taming Rod", "hash": "18f1f72a5c227b7a", "src": "db2@1.60.1.71346"}
-{"id": 266158, "field": "description", "en": "Begins taming a Rockhide Boar to be your companion for 10 min. If you lose the beast's attention for any reason, the taming process will fail.", "hash": "2f79cf82c4275383", "src": "db2@1.60.1.71346"}
-{"id": 266161, "field": "name", "en": "Tree Sprouting Kit", "hash": "d97002f5477fbec5", "src": "db2@1.60.1.71346"}
-{"id": 266161, "field": "description", "en": "Plant a seedling.", "hash": "312e4f4db6db0fcc", "src": "db2@1.60.1.71346"}
-{"id": 266251, "field": "name", "en": "Discarded Doll", "hash": "f975e206989ade7e", "src": "db2@1.60.1.71346"}
-{"id": 266252, "field": "name", "en": "Damaged Locket", "hash": "d52adb45cdfbbf75", "src": "db2@1.60.1.71346"}
-{"id": 266252, "field": "description", "en": "The locket is sealed shut by a broken clasp.", "hash": "c2508cfbfa4b67d7", "src": "db2@1.60.1.71346"}
-{"id": 266253, "field": "name", "en": "Taming Rod", "hash": "18f1f72a5c227b7a", "src": "db2@1.60.1.71346"}
-{"id": 266253, "field": "description", "en": "Begins taming a Gray Forest Wolf to be your companion for 10 min. If you lose the beast's attention for any reason, the taming process will fail.", "hash": "bc523dae21320006", "src": "db2@1.60.1.71346"}
-{"id": 266254, "field": "name", "en": "Taming Rod", "hash": "18f1f72a5c227b7a", "src": "db2@1.60.1.71346"}
-{"id": 266254, "field": "description", "en": "Begins taming a Young Forest Bear to be your companion for 10 min. If you lose the beast's attention for any reason, the taming process will fail.", "hash": "f0dcdeeb16431126", "src": "db2@1.60.1.71346"}
-{"id": 266424, "field": "name", "en": "Twilight Page", "hash": "f6a9e27e0c55690d", "src": "db2@1.60.1.71346"}
-{"id": 266425, "field": "name", "en": "Twilight Charm", "hash": "55ab3ae9a2e93ce9", "src": "db2@1.60.1.71346"}
-{"id": 266426, "field": "name", "en": "Filled Crystal Catalyst", "hash": "31a5bf6b707845fe", "src": "db2@1.60.1.71346"}
-{"id": 266427, "field": "name", "en": "Field Marshal's Log", "hash": "1a0c0276649fd3ce", "src": "db2@1.60.1.71346"}
-{"id": 266427, "field": "description", "en": "A log with the official Farholde seal found off a Twilight's Hammer cultist.", "hash": "82620460aff5efab", "src": "db2@1.60.1.71346"}
-{"id": 266428, "field": "name", "en": "Marshal Ryan's Crest", "hash": "3f9e974745c5e52a", "src": "db2@1.60.1.71346"}
-{"id": 266433, "field": "name", "en": "Abandoned Belongings", "hash": "40ddfe513989fc99", "src": "db2@1.60.1.71346"}
-{"id": 266433, "field": "description", "en": "Crates and baskets with half-packed belongings falling out of them. Whoever gathered this left in a hurry.", "hash": "a0a6f92e975f06ca", "src": "db2@1.60.1.71346"}
-{"id": 266434, "field": "name", "en": "Resaan's Heirloom", "hash": "669dac15426a6a03", "src": "db2@1.60.1.71346"}
-{"id": 266884, "field": "name", "en": "Robbie's Hat", "hash": "9d26d999be18cb2b", "src": "db2@1.60.1.71346"}
-{"id": 266888, "field": "name", "en": "Prized Lion Hide", "hash": "1ee57a52aa30cac5", "src": "db2@1.60.1.71346"}
-{"id": 266889, "field": "name", "en": "Komuk's Warmaul", "hash": "78b3044a599f11fb", "src": "db2@1.60.1.71346"}
-{"id": 266891, "field": "name", "en": "Shipment to Farholde Keep", "hash": "7b8621f6a4f6bc54", "src": "db2@1.60.1.71346"}
-{"id": 266895, "field": "name", "en": "Solomon's Plea to Farholde", "hash": "a3010f0265ccc447", "src": "db2@1.60.1.71346"}
-{"id": 266897, "field": "name", "en": "Saw Blade", "hash": "5ad2fdbba594052d", "src": "db2@1.60.1.71346"}
-{"id": 266997, "field": "name", "en": "Fel Ash", "hash": "10329a6f4c80b08a", "src": "db2@1.60.1.71346"}
+{"id": 266132, "field": "name", "en": "Recipe: Blessed Moonwell Water", "hash": "d94e5d0b2be3f86c", "src": "db2@1.60.1.71542"}
+{"id": 266132, "field": "description", "en": "Teaches you how to craft Blessed Moonwell Water.", "hash": "2d9908314f0b07b3", "src": "db2@1.60.1.71542"}
+{"id": 266133, "field": "name", "en": "Plans: Dark Iron Brazier", "hash": "32fd395b4b5f884e", "src": "db2@1.60.1.71542"}
+{"id": 266133, "field": "description", "en": "Teaches you how to craft Dark Iron Brazier.", "hash": "7bf262d28546c0ca", "src": "db2@1.60.1.71542"}
+{"id": 266134, "field": "name", "en": "Formula: Wisplight Lantern", "hash": "c39437472269e39e", "src": "db2@1.60.1.71542"}
+{"id": 266134, "field": "description", "en": "Teaches you how to craft a Wisplight Lantern.", "hash": "82d93c37989c5376", "src": "db2@1.60.1.71542"}
+{"id": 266135, "field": "name", "en": "Schematic: Moongazer's Lens", "hash": "2317e0cda0b4db28", "src": "db2@1.60.1.71542"}
+{"id": 266135, "field": "description", "en": "Teaches you how to craft Moongazer's Lens.", "hash": "631472b02e3560be", "src": "db2@1.60.1.71542"}
+{"id": 266136, "field": "name", "en": "Pattern: Drums of Glory", "hash": "8122c17e8dc308c6", "src": "db2@1.60.1.71542"}
+{"id": 266136, "field": "description", "en": "Teaches you how to craft Drums of Glory.", "hash": "feae6053b5c34676", "src": "db2@1.60.1.71542"}
+{"id": 266137, "field": "name", "en": "Pattern: Shroud of Stars", "hash": "ace3da93939e0555", "src": "db2@1.60.1.71542"}
+{"id": 266137, "field": "description", "en": "Teaches you how to craft Shroud of Stars.", "hash": "28f6a01a6429c599", "src": "db2@1.60.1.71542"}
+{"id": 266138, "field": "name", "en": "Peculiar Fungus", "hash": "5ed1794bc556d8ed", "src": "db2@1.60.1.71542"}
+{"id": 266138, "field": "description", "en": "Possibly edible, but let's wait for someone else to test that theory.", "hash": "a8a957464d5d01ad", "src": "db2@1.60.1.71542"}
+{"id": 266139, "field": "name", "en": "Incendius' Fury", "hash": "cd967fab7e3f8b05", "src": "db2@1.60.1.71542"}
+{"id": 266139, "field": "description", "en": "The rune is scalding to the touch.", "hash": "52a566b1a951dc60", "src": "db2@1.60.1.71542"}
+{"id": 266140, "field": "name", "en": "Scholomance Ritual Candle", "hash": "04b48fa2410e209a", "src": "db2@1.60.1.71542"}
+{"id": 266140, "field": "description", "en": "When struck with magic, the flame draws light away.", "hash": "caa5fd3573b9da8c", "src": "db2@1.60.1.71542"}
+{"id": 266141, "field": "name", "en": "Radiant Power Crystal", "hash": "60917be4f21c102b", "src": "db2@1.60.1.71542"}
+{"id": 266141, "field": "description", "en": "If its power resembles its beauty, then there's no reason to search for artifacts ever again.", "hash": "debbca533afb79f0", "src": "db2@1.60.1.71542"}
+{"id": 266142, "field": "name", "en": "Smoldering Hide of the Beast", "hash": "61c45aaddccaf269", "src": "db2@1.60.1.71542"}
+{"id": 266142, "field": "description", "en": "Though not pristine, it has use nonetheless.", "hash": "7d6bb7711a93ccd8", "src": "db2@1.60.1.71542"}
+{"id": 266143, "field": "name", "en": "Hexxed Cloth", "hash": "cac0a787ec4d27b3", "src": "db2@1.60.1.71542"}
+{"id": 266143, "field": "description", "en": "Boasts a similar aura to mooncloth, but far more devious.", "hash": "ce92949efa997dc2", "src": "db2@1.60.1.71542"}
+{"id": 266144, "field": "name", "en": "Blessed Moonwell Water", "hash": "508076ceb1458238", "src": "db2@1.60.1.71542"}
+{"id": 266144, "field": "description", "en": "The Vessel of Transmutation, one of six ritual components requested by Elaren Stargrove.", "hash": "e3ec7894109ab206", "src": "db2@1.60.1.71542"}
+{"id": 266145, "field": "name", "en": "Dark Iron Brazier", "hash": "a152daaae3e60528", "src": "db2@1.60.1.71542"}
+{"id": 266145, "field": "description", "en": "The Vessel of Binding, one of six ritual components requested by Elaren Stargrove.", "hash": "f76f1acf2a0a87d2", "src": "db2@1.60.1.71542"}
+{"id": 266146, "field": "name", "en": "Wisplight Lantern", "hash": "d4eded4c122172a3", "src": "db2@1.60.1.71542"}
+{"id": 266146, "field": "description", "en": "The Vessel of Resonance, one of six ritual components requested by Elaren Stargrove.", "hash": "4f81f7f1278c063b", "src": "db2@1.60.1.71542"}
+{"id": 266147, "field": "name", "en": "Moongazer's Lens", "hash": "3f5621f35bb8be44", "src": "db2@1.60.1.71542"}
+{"id": 266147, "field": "description", "en": "The Vessel of Convergence, one of six ritual components requested by Elaren Stargrove.", "hash": "43edc556840b417b", "src": "db2@1.60.1.71542"}
+{"id": 266148, "field": "name", "en": "Farmers' Mementos", "hash": "2ac651950e148924", "src": "db2@1.60.1.71542"}
+{"id": 266149, "field": "name", "en": "Drums of Glory", "hash": "00782715058adb08", "src": "db2@1.60.1.71542"}
+{"id": 266149, "field": "description", "en": "The Vessel of Renewal, one of six ritual components requested by Elaren Stargrove.", "hash": "383d74d66efbcbab", "src": "db2@1.60.1.71542"}
+{"id": 266150, "field": "name", "en": "Shroud of Stars", "hash": "d596d58e0cb2af01", "src": "db2@1.60.1.71542"}
+{"id": 266150, "field": "description", "en": "The Vessel of Veiling, one of six ritual components requested by Elaren Stargrove.", "hash": "c46ea37983910947", "src": "db2@1.60.1.71542"}
+{"id": 266151, "field": "name", "en": "Twisted Bough of the World Tree", "hash": "79b9d69dc64f12cc", "src": "db2@1.60.1.71542"}
+{"id": 266152, "field": "name", "en": "Bough of the World Tree", "hash": "db61cd2d6f4073e9", "src": "db2@1.60.1.71542"}
+{"id": 266153, "field": "name", "en": "Taldramir, the Whispering Wood", "hash": "493c16aa31b875a0", "src": "db2@1.60.1.71542"}
+{"id": 266153, "field": "description", "en": "Your healing spells have a chance to bestow a wisp onto your target which heals them for $1278877o1 health over $1278877d.\r\n\r\nIf brought below $1278877s2% health, it flourishes to instantly heal for its remaining potential.", "hash": "dc7fa4189ac27821", "src": "db2@1.60.1.71542"}
+{"id": 266154, "field": "name", "en": "Lumber Tree Seed", "hash": "ba1d391627e408e9", "src": "db2@1.60.1.71542"}
+{"id": 266156, "field": "name", "en": "Fresh Manure", "hash": "adcba42692a87c02", "src": "db2@1.60.1.71542"}
+{"id": 266156, "field": "description", "en": "Handle with care.", "hash": "50bc26a86a920dda", "src": "db2@1.60.1.71542"}
+{"id": 266157, "field": "name", "en": "Jumbo Crawfish Shell", "hash": "f07423b2de34f061", "src": "db2@1.60.1.71542"}
+{"id": 266158, "field": "name", "en": "Taming Rod", "hash": "18f1f72a5c227b7a", "src": "db2@1.60.1.71542"}
+{"id": 266158, "field": "description", "en": "Begins taming a Rockhide Boar to be your companion for 10 min. If you lose the beast's attention for any reason, the taming process will fail.", "hash": "2f79cf82c4275383", "src": "db2@1.60.1.71542"}
+{"id": 266161, "field": "name", "en": "Tree Sprouting Kit", "hash": "d97002f5477fbec5", "src": "db2@1.60.1.71542"}
+{"id": 266161, "field": "description", "en": "Plant a seedling.", "hash": "312e4f4db6db0fcc", "src": "db2@1.60.1.71542"}
+{"id": 266217, "field": "name", "en": "Seed of the World Tree", "hash": "dec2f313e027e4a7", "src": "db2@1.60.1.71542"}
+{"id": 266217, "field": "description", "en": "An enormous pod that was left to soak in enchanted waters for quite some time.", "hash": "d35912ce409403fd", "src": "db2@1.60.1.71542"}
+{"id": 266251, "field": "name", "en": "Discarded Doll", "hash": "f975e206989ade7e", "src": "db2@1.60.1.71542"}
+{"id": 266252, "field": "name", "en": "Damaged Locket", "hash": "d52adb45cdfbbf75", "src": "db2@1.60.1.71542"}
+{"id": 266252, "field": "description", "en": "The locket is sealed shut by a broken clasp.", "hash": "c2508cfbfa4b67d7", "src": "db2@1.60.1.71542"}
+{"id": 266253, "field": "name", "en": "Taming Rod", "hash": "18f1f72a5c227b7a", "src": "db2@1.60.1.71542"}
+{"id": 266253, "field": "description", "en": "Begins taming a Gray Forest Wolf to be your companion for 10 min. If you lose the beast's attention for any reason, the taming process will fail.", "hash": "bc523dae21320006", "src": "db2@1.60.1.71542"}
+{"id": 266254, "field": "name", "en": "Taming Rod", "hash": "18f1f72a5c227b7a", "src": "db2@1.60.1.71542"}
+{"id": 266254, "field": "description", "en": "Begins taming a Young Forest Bear to be your companion for 10 min. If you lose the beast's attention for any reason, the taming process will fail.", "hash": "f0dcdeeb16431126", "src": "db2@1.60.1.71542"}
+{"id": 266424, "field": "name", "en": "Twilight Page", "hash": "f6a9e27e0c55690d", "src": "db2@1.60.1.71542"}
+{"id": 266425, "field": "name", "en": "Twilight Charm", "hash": "55ab3ae9a2e93ce9", "src": "db2@1.60.1.71542"}
+{"id": 266426, "field": "name", "en": "Filled Crystal Catalyst", "hash": "31a5bf6b707845fe", "src": "db2@1.60.1.71542"}
+{"id": 266427, "field": "name", "en": "Field Marshal's Log", "hash": "1a0c0276649fd3ce", "src": "db2@1.60.1.71542"}
+{"id": 266427, "field": "description", "en": "A log with the official Farholde seal found off a Twilight's Hammer cultist.", "hash": "82620460aff5efab", "src": "db2@1.60.1.71542"}
+{"id": 266428, "field": "name", "en": "Marshal Ryan's Crest", "hash": "3f9e974745c5e52a", "src": "db2@1.60.1.71542"}
+{"id": 266433, "field": "name", "en": "Abandoned Belongings", "hash": "40ddfe513989fc99", "src": "db2@1.60.1.71542"}
+{"id": 266433, "field": "description", "en": "Crates and baskets with half-packed belongings falling out of them. Whoever gathered this left in a hurry.", "hash": "a0a6f92e975f06ca", "src": "db2@1.60.1.71542"}
+{"id": 266434, "field": "name", "en": "Resaan's Heirloom", "hash": "669dac15426a6a03", "src": "db2@1.60.1.71542"}
+{"id": 266436, "field": "name", "en": "Undying Leaf", "hash": "0032e12b1f7f7d5f", "src": "db2@1.60.1.71542"}
+{"id": 266436, "field": "description", "en": "A fallen leaf from Nordrassil, somehow thriving as though it were still attached to its branches.", "hash": "54fb1c884587be98", "src": "db2@1.60.1.71542"}
+{"id": 266437, "field": "name", "en": "Stray Wisp Essence", "hash": "6aa06f0fc03b8059", "src": "db2@1.60.1.71542"}
+{"id": 266437, "field": "description", "en": "All that remains of a wisp's light that has long since flickered out.", "hash": "479ff856cc643a87", "src": "db2@1.60.1.71542"}
+{"id": 266884, "field": "name", "en": "Robbie's Hat", "hash": "9d26d999be18cb2b", "src": "db2@1.60.1.71542"}
+{"id": 266888, "field": "name", "en": "Prized Lion Hide", "hash": "1ee57a52aa30cac5", "src": "db2@1.60.1.71542"}
+{"id": 266889, "field": "name", "en": "Komuk's Warmaul", "hash": "78b3044a599f11fb", "src": "db2@1.60.1.71542"}
+{"id": 266891, "field": "name", "en": "Shipment to Farholde Keep", "hash": "7b8621f6a4f6bc54", "src": "db2@1.60.1.71542"}
+{"id": 266895, "field": "name", "en": "Solomon's Plea to Farholde", "hash": "a3010f0265ccc447", "src": "db2@1.60.1.71542"}
+{"id": 266897, "field": "name", "en": "Saw Blade", "hash": "5ad2fdbba594052d", "src": "db2@1.60.1.71542"}
+{"id": 266997, "field": "name", "en": "Fel Ash", "hash": "10329a6f4c80b08a", "src": "db2@1.60.1.71542"}

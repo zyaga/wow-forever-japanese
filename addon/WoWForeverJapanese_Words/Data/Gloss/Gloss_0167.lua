@@ -297,7 +297,6 @@ WFJ.Data.add("gloss", {
   [167294] = "騎乗時\tきじょうじ\twhen mounted",
   [167295] = "騎乗時移動速度\tきじょうじいどうそくど\tmounted movement speed",
   [167296] = "騎乗状態\tきじょうじょうたい\tmounted",
-  [167297] = "騎乗状態\tきじょうじょうたい\tmounted state",
   [167298] = "騎乗生物\tきじょうせいぶつ\tmount (riding creature)",
   [167299] = "騎乗用\tきじょうよう\trideable (for riding)",
   [167300] = "騎乗者\tきじょうしゃ\trider",

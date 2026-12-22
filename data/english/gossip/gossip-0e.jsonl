@@ -43,5 +43,7 @@
 {"id": "0ee4efaa2a2e9e69", "field": "text", "en": "The good doctor saves the day! HOORAY!", "hash": "0ee4efaa2a2e9e69", "src": "vmangos@13b49dc"}
 {"id": "0ee6d6682fe61ba1", "field": "text", "en": "If tailoring is your thing, Vizzklick will most definitely have your supplies. Take a look around, $n, and let me know if you wish to purchase something!", "hash": "0ee6d6682fe61ba1", "src": "vmangos@13b49dc"}
 {"id": "0ee740c901b3eed8", "field": "text", "en": "Help me kill $n!", "hash": "0ee740c901b3eed8", "src": "vmangos@13b49dc"}
+{"id": "0ee77d5e811bcb83", "field": "text", "en": "The panel emits intense heat. The access point has a silvered bowl that is lined with soot and some blackened shards.", "hash": "0ee77d5e811bcb83", "src": "db2@1.60.1.71542"}
 {"id": "0ee8a9b28be7e2a5", "field": "text", "en": "We must move quickly. Auberdine isn't too far away, but many enemies lurk in the forest.", "hash": "0ee8a9b28be7e2a5", "src": "vmangos@13b49dc"}
+{"id": "0ef206835006fe71", "field": "text", "en": "Defias activity reported on the coastal horizon. All clear on Sentinel Hill.", "hash": "0ef206835006fe71", "src": "collector@1.60.1.71346"}
 {"id": "0efb602a50dc5880", "field": "text", "en": "Your time has come, $n. Master Kang awaits...", "hash": "0efb602a50dc5880", "src": "vmangos@13b49dc"}

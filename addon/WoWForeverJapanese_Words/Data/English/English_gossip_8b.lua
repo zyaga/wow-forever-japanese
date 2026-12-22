@@ -25,6 +25,7 @@ WFJ.Data.add("english", {
   ["gossip:8b6a21ac83e5c245"] = { text = "act=14 all=23 belongs=1 blades=30 bowed=45 bring=35 camps=40 day=29 debase=20 defiled=4 different=11 done=50 dwarves=21 earth=22 expansion=28 foot=34 hand=32 human=27 i=52 lands=19 leaders=9 lesser=2 my=37 orcish=39 our=8 over=42 pathetic=46 people=38 plunder=25 protect=49 races=3 refuse=7 same=16 see=26 them=33 think=36 those=43 torches=31 us=48 vermin=44 what=51" },
   ["gossip:8b7637dab55827b6"] = { text = "doll=3 hurray=1 my=2" },
   ["gossip:8b7f2078fedca5fb"] = { text = "above=3 camp=2 done=1" },
+  ["gossip:8b8291ee6b098de5"] = { text = "disrespectful=4 you=1" },
   ["gossip:8b884d15f2365b9b"] = { text = "brother=1 no=2" },
   ["gossip:8b8e352e7ce27002"] = { text = "elves=2 history=4 long=3 return=11 us=9 we=1" },
   ["gossip:8b922b6cf401e29c"] = { text = "dirtwalker=2 hello=1" },

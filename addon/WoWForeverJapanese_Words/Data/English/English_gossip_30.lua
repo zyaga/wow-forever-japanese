@@ -27,6 +27,7 @@ WFJ.Data.add("english", {
   ["gossip:30570c5700a68bd3"] = { text = "done=3 finish=7 restin'=11 rock=9 sista=4" },
   ["gossip:305c0adcfe46e30d"] = { text = "found=2 near=1" },
   ["gossip:305c9aaf4a310e23"] = { text = "beckoning=8 brilliant=3 explodes=1 fireworks=4 lighting=5 rogue=10 seems=9 sky=2 you=7" },
+  ["gossip:305f83f53930039f"] = { text = "continue=5 impressive=2 quite=1 training=4" },
   ["gossip:3060fa3df14a5928"] = { text = "make=3 rounds=2 time=4" },
   ["gossip:30677153be5b3e04"] = { text = "taken=1" },
   ["gossip:306a18e99cf65382"] = { text = "intruders=1 kill=2" },

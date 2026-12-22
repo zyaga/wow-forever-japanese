@@ -21,6 +21,7 @@ WFJ.Data.add("objective", {
   [472859] = { "Sergeant Ulkaと話す", 0x0de2765f, "." },
   [472860] = { "Commander Folkarを見つける", 0x02abc2a2, "." },
   [472910] = { "Mason Conneryの宝を見つける", 0x81f8c971, "." },
+  [472966] = { "学ぶ防具の部位を選ぶ", 0x7647768e, "." },
   [472986] = { "Varian Wrynnを見つける", 0xd68a9c06, "." },
   [472989] = { "Nightsaberの肉でGhansurokをおびき寄せる", 0x1115aeec, "." },
   [472990] = { "地面のメモを読む", 0xce08dc30, "." },

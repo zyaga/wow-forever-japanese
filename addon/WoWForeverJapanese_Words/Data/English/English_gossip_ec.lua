@@ -43,6 +43,7 @@ WFJ.Data.add("english", {
   ["gossip:ecd012815144b9b7"] = { text = "artifact=3 bring=5 get=4 kill=1" },
   ["gossip:ecd045df8a2fd869"] = { text = "cross=3 never=2" },
   ["gossip:ecda2a459aa04733"] = { text = "moments=5 recover=4 stymied=1 takes=7 though=2 wounds=3" },
+  ["gossip:ecdefa380d6cf6d5"] = { text = "backpack=1 buckle=3 shut=2" },
   ["gossip:ece56bfcd5437302"] = { text = "course=1" },
   ["gossip:ece653c6a9f4b26e"] = { text = "need=2 what=1" },
   ["gossip:ecea746010c6e6ad"] = { text = "feast=1" },

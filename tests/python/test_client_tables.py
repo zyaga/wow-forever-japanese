@@ -10,7 +10,7 @@ from casc_fixture import PRODUCT, VERSION, blte_chunks, build
 from db2_fixture import wdc5
 
 from wfj.dev import client_tables as cli
-from wfj.io import casc, client_tables, tables_stamp, wago
+from wfj.io import casc, client_tables, locked_rows, tables_stamp, wago
 
 HEADERS = {
     "ItemSparse": ["ID", "Description_lang", "Display_lang"],
@@ -202,6 +202,67 @@ def test_encrypted_section_is_reported_and_other_rows_written(root: Path, tmp_pa
     assert cli.main(["--wow", str(wow), "--product", PRODUCT, "--out", str(out), "--tables", "QuestV2"]) == 0
     assert "encrypted: section 1, 1 records skipped (key 0123456789abcdef)" in capsys.readouterr().out
     assert (out / "QuestV2.csv").read_text() == "ID,UniqueBitFlag\n1,5\n"
+
+
+def _locked_install(tmp_path: Path) -> list[str]:
+    """An install whose QuestV2 holds row 2 in an encrypted section. → the extractor's arguments"""
+    buf, spans = wdc5([[(1, [5])], [(2, [6])]], field_count=1, layout_hash=0xC6FAA9AA)
+    path = "DBFilesClient\\QuestV2.db2"
+    wow = build(tmp_path / "wow", {path: buf}, blobs={path: blte_chunks(buf, [spans[1][0]], encrypted={1})})
+    return ["--wow", str(wow), "--product", PRODUCT, "--out", str(tmp_path / "out"), "--tables", "QuestV2"]
+
+
+def _wago_copy(tmp_path: Path, build_: str = VERSION) -> str:
+    folder = tmp_path / "wago"
+    folder.mkdir()
+    (folder / "QuestV2.csv").write_text("ID,UniqueBitFlag,UiQuestDetailsTheme\n1,5,0\n2,6,0\n")
+    tables_stamp.write(folder, ["QuestV2"], f"wago@{build_}")
+    return str(folder)
+
+
+def test_encrypted_rows_nobody_read_stop_the_import(tmp_path: Path, capsys):
+    from wfj.dev import tables_stamp as stamp_cli
+
+    assert cli.main(_locked_install(tmp_path)) == 0
+    out = tmp_path / "out"
+    assert locked_rows.read(out) == {"QuestV2": (1, None)}
+    capsys.readouterr()
+    assert stamp_cli.main(["unread", "--dir", str(out)]) == 0
+    assert capsys.readouterr().out == "QuestV2\n"
+    assert stamp_cli.main(["check", "--src", "db2", "--build", VERSION, str(out / "QuestV2.csv")]) == 1
+    assert "rows of QuestV2 are encrypted and were not read" in capsys.readouterr().err
+
+
+def test_fill_adds_the_encrypted_rows_from_the_same_builds_wago_copy(tmp_path: Path, capsys):
+    from wfj.dev import tables_stamp as stamp_cli
+
+    wago_dir = _wago_copy(tmp_path)
+    args = _locked_install(tmp_path)
+    assert cli.main([*args, "--fill", wago_dir, "--against", wago_dir]) == 0
+    printed = capsys.readouterr().out
+    assert "QuestV2: 1 rows" in printed and "encrypted: 1 rows added from wago.tools" in printed
+    assert "2 rows ours · 2 rows wago · 0 rows differ" in printed
+    out = tmp_path / "out"
+    assert (out / "QuestV2.csv").read_text() == "ID,UniqueBitFlag\n1,5\n2,6\n"
+    assert locked_rows.read(out) == {"QuestV2": (1, ["2"])}
+    assert stamp_cli.main(["check", "--src", "db2", "--build", VERSION, str(out / "QuestV2.csv")]) == 0
+
+
+def test_fill_never_takes_another_builds_copy(tmp_path: Path):
+    args = _locked_install(tmp_path)
+    assert cli.main([*args, "--fill", _wago_copy(tmp_path, "1.0.0.1")]) == 0
+    assert (tmp_path / "out" / "QuestV2.csv").read_text() == "ID,UniqueBitFlag\n1,5\n"
+    assert locked_rows.unread(tmp_path / "out") == ["QuestV2"]
+
+
+def test_fill_leaves_a_row_a_hotfix_removed_and_keeps_text_as_extracted(tmp_path: Path):
+    table = client_tables.TABLES["SpellName"]
+    ex = client_tables.Extracted(table, ["ID", "Name_lang"], [[1, "One"], [4, "Four"]], [], copies_hidden=1)
+    ex.prehotfix = {(2,): {"ID": 2, "Name_lang": "Gone"}}
+    theirs = tmp_path / "SpellName.csv"
+    theirs.write_text('ID,Name_lang\n1,Other\n2,Gone\n3,"Three\\nlines "\n4,Four\n', encoding="utf-8")
+    assert client_tables.fill_locked(ex, theirs) == ["3"]
+    assert ex.rows == [[1, "One"], [3, "Three\nlines "], [4, "Four"]]
 
 
 def test_unknown_table_and_missing_product_exit_1(root: Path, tmp_path: Path, capsys):

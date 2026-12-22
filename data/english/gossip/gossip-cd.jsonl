@@ -28,6 +28,7 @@
 {"id": "cd959e19166337ad", "field": "text", "en": "Come. We must continue. There is much to be done before we can pull Naralex from his nightmare.", "hash": "cd959e19166337ad", "src": "vmangos@13b49dc"}
 {"id": "cd9cf2c7771a17c4", "field": "text", "en": "Panicked, the skunk whirls an intoxicating stench with its tail as it runs away.", "hash": "cd9cf2c7771a17c4", "src": "collector@1.60.1.71139"}
 {"id": "cdb10c9006d2d06d", "field": "text", "en": "<The body looks incomplete and appears to be awaiting a head.>", "hash": "cdb10c9006d2d06d", "src": "collector@1.60.1.70862", "npcs": [271613]}
+{"id": "cdba630f635eff31", "field": "text", "en": "The Blackmaw tribe holds this stronghold as their home. If you are journeying into northern Azshara, be on your guard, as the Blackmaw tribe is wary of all strangers as many of their kin have fallen to corruption and the animosity that we show them is returned by the Blackmaw as a measure of safety.", "hash": "cdba630f635eff31", "src": "db2@1.60.1.71542"}
 {"id": "cdbb99b39d980e5b", "field": "text", "en": "It's GO TIME! Come get sum! <replace this>", "hash": "cdbb99b39d980e5b", "src": "vmangos@13b49dc"}
 {"id": "cdbd32f8b0e6e40d", "field": "text", "en": "He cannot be defeated. <The relic burns to nothing. The memories it held are now your own. This city was destroyed by a being not of this world.>", "hash": "cdbd32f8b0e6e40d", "src": "vmangos@13b49dc"}
 {"id": "cdcb588860b67600", "field": "text", "en": "Trick or Treat!", "hash": "cdcb588860b67600", "src": "vmangos@13b49dc"}

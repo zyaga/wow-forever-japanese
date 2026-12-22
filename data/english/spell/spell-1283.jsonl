@@ -1,38 +1,191 @@
-{"id": 1283082, "field": "name", "en": "Well Fed", "hash": "6a090b3cdf0900df", "src": "db2@1.60.1.71346"}
-{"id": 1283082, "field": "aura", "en": "Full of boar meat.", "hash": "024a1c6e37f7292a", "src": "db2@1.60.1.71346"}
-{"id": 1283098, "field": "name", "en": "Meat Tracking", "hash": "c07716c1e7c7c1d1", "src": "db2@1.60.1.71346"}
-{"id": 1283101, "field": "name", "en": "Scolded", "hash": "851e67fd249e657d", "src": "db2@1.60.1.71346"}
-{"id": 1283101, "field": "aura", "en": "Scolded for eating too much boar meat.", "hash": "05d5834247168f3f", "src": "db2@1.60.1.71346"}
-{"id": 1283133, "field": "name", "en": "Capture Twilight Thrall", "hash": "450ee10e20435a96", "src": "db2@1.60.1.71346"}
-{"id": 1283133, "field": "description", "en": "Captures a subdued Twilight's Thrall. Only works on weakened enemies.", "hash": "a33005e4429f6a1b", "src": "db2@1.60.1.71346"}
-{"id": 1283137, "field": "name", "en": "Set Bait", "hash": "36e89fb69b126fda", "src": "db2@1.60.1.71346"}
-{"id": 1283137, "field": "description", "en": "Place bait to attract the sea monster.", "hash": "c2f265f5b4ae0aba", "src": "db2@1.60.1.71346"}
-{"id": 1283375, "field": "name", "en": "Clear Transmog Outfit", "hash": "c39c477b4c54f433", "src": "db2@1.60.1.71346"}
-{"id": 1283376, "field": "name", "en": "Equip Transmog Outfit", "hash": "fc32132a6c7f99a7", "src": "db2@1.60.1.71346"}
-{"id": 1283391, "field": "name", "en": "Campfire Nearby", "hash": "4d121caa1e5da82e", "src": "db2@1.60.1.71346"}
-{"id": 1283391, "field": "aura", "en": "The pleasant smoke of a campfire drifts in the air from somewhere nearby.", "hash": "9f6c6ac92155f27a", "src": "db2@1.60.1.71346"}
-{"id": 1283400, "field": "name", "en": "Journeyman Campfire", "hash": "b36a498adc5d9ec8", "src": "db2@1.60.1.71346"}
-{"id": 1283400, "field": "description", "en": "Craft a Journeyman Campfire.", "hash": "d3ced4e90e1b3ec5", "src": "db2@1.60.1.71346"}
-{"id": 1283523, "field": "name", "en": "Destroy", "hash": "2cfb7a99e25d8dc8", "src": "db2@1.60.1.71346"}
-{"id": 1283583, "field": "name", "en": "Destroy", "hash": "2cfb7a99e25d8dc8", "src": "db2@1.60.1.71346"}
-{"id": 1283593, "field": "name", "en": "Destroy", "hash": "2cfb7a99e25d8dc8", "src": "db2@1.60.1.71346"}
-{"id": 1283601, "field": "name", "en": "Destroy", "hash": "2cfb7a99e25d8dc8", "src": "db2@1.60.1.71346"}
-{"id": 1283620, "field": "name", "en": "DEBUG - Projected Texture", "hash": "1a3dee625dfdb933", "src": "db2@1.60.1.71346"}
-{"id": 1283620, "field": "description", "en": "Create an Area Trigger with a Projected Texture at the targeted location. Lasts forever or until you leave the world, whichever is sooner.", "hash": "1cbd6e8dcf1480be", "src": "db2@1.60.1.71346"}
-{"id": 1283701, "field": "name", "en": "Boosted Disenchanting", "hash": "cb14401dabb0e783", "src": "db2@1.60.1.71346"}
-{"id": 1283701, "field": "aura", "en": "Disenchanting boosted from time spent near Arcane Salvager. While near Arcane Salvager, chance of bonus disenchanting output is increased.", "hash": "df677a13a109d92b", "src": "db2@1.60.1.71346"}
-{"id": 1283792, "field": "name", "en": "Dark Binding", "hash": "8b7d8346ba0c62fc", "src": "db2@1.60.1.71346"}
-{"id": 1283793, "field": "name", "en": "Fel Smoke", "hash": "0b5d9c978af884c3", "src": "db2@1.60.1.71346"}
-{"id": 1283822, "field": "name", "en": "Chef's Hat", "hash": "be3ec0755bb1fe72", "src": "db2@1.60.1.71346"}
-{"id": 1283825, "field": "name", "en": "Chef's Hat", "hash": "be3ec0755bb1fe72", "src": "db2@1.60.1.71346"}
-{"id": 1283884, "field": "name", "en": "[DNT] Cooldown Always Secret Test Spell", "hash": "8d46308d16854893", "src": "db2@1.60.1.71346"}
-{"id": 1283885, "field": "name", "en": "[DNT] Cooldown Never Secret Test Spell", "hash": "c8ae1adddcc9bacb", "src": "db2@1.60.1.71346"}
-{"id": 1283888, "field": "name", "en": "[DNT] Aura Never Secret Test Spell", "hash": "322f51bfbba0f124", "src": "db2@1.60.1.71346"}
-{"id": 1283894, "field": "name", "en": "[DNT] Aura Always Secret Test Spell", "hash": "8a6544b201408d9b", "src": "db2@1.60.1.71346"}
-{"id": 1283895, "field": "name", "en": "[DNT] Spell Cast Always Secret Test Spell", "hash": "8bda8f98140b15fe", "src": "db2@1.60.1.71346"}
-{"id": 1283896, "field": "name", "en": "[DNT] Spell Cast Never Secret Test Spell", "hash": "3debd15720e3a01c", "src": "db2@1.60.1.71346"}
-{"id": 1283919, "field": "name", "en": "Totally A Warlock", "hash": "491e403e02339407", "src": "db2@1.60.1.71346"}
-{"id": 1283919, "field": "description", "en": "A 'convincing' disguise Jereman put together so you will be able to infiltrate the warlock camp in the Tainted Foothills. Suspicious activity will break the disguise.", "hash": "206392d87f2c4631", "src": "db2@1.60.1.71346"}
-{"id": 1283919, "field": "aura", "en": "Disguised as a member of the Ashen Reign. Suspicious activity will break the disguise.", "hash": "b9ac729c26be86d5", "src": "db2@1.60.1.71346"}
-{"id": 1283932, "field": "name", "en": "Summon Uber Diablo", "hash": "04051b28145f45a1", "src": "db2@1.60.1.71346"}
-{"id": 1283932, "field": "description", "en": "Right Click to summon and dismiss Diablo.", "hash": "f1cae78ac3234fe2", "src": "db2@1.60.1.71346"}
+{"id": 1283019, "field": "name", "en": "Poisoned Blood", "hash": "123efbf8b5c685bc", "src": "db2@1.60.1.71542"}
+{"id": 1283027, "field": "name", "en": "Poisoned Blood", "hash": "123efbf8b5c685bc", "src": "db2@1.60.1.71542"}
+{"id": 1283027, "field": "description", "en": "Increases damage taken from all sources by $S1%.", "hash": "b75fdd86e6ae4b10", "src": "db2@1.60.1.71542"}
+{"id": 1283027, "field": "aura", "en": "Damage taken increased by $S1%.", "hash": "d82fa4bb5eb976c9", "src": "db2@1.60.1.71542"}
+{"id": 1283033, "field": "name", "en": "Blood Rite", "hash": "9b6755f144f364b5", "src": "db2@1.60.1.71542"}
+{"id": 1283034, "field": "name", "en": "Bloodbolt", "hash": "b7fbc14901177f81", "src": "db2@1.60.1.71542"}
+{"id": 1283034, "field": "description", "en": "Inflicts Physical damage to an enemy.", "hash": "7c1fa4f75f413744", "src": "db2@1.60.1.71542"}
+{"id": 1283073, "field": "name", "en": "Charge", "hash": "024f52bd3f49c2c8", "src": "db2@1.60.1.71542"}
+{"id": 1283073, "field": "description", "en": "Charges an enemy, inflicting normal damage plus $s3.", "hash": "d0deb99512356703", "src": "db2@1.60.1.71542"}
+{"id": 1283076, "field": "name", "en": "Strike", "hash": "8f7d668f0b0fafd3", "src": "db2@1.60.1.71542"}
+{"id": 1283076, "field": "description", "en": "Strikes at an enemy, inflicting weapon damage plus $s1.", "hash": "390464ef84813947", "src": "db2@1.60.1.71542"}
+{"id": 1283081, "field": "name", "en": "Shield Slam", "hash": "93a2c27812451e23", "src": "db2@1.60.1.71542"}
+{"id": 1283081, "field": "description", "en": "Inflicts $s2 damage to an enemy, stunning it for $d.", "hash": "9f56403fdcaeb36a", "src": "db2@1.60.1.71542"}
+{"id": 1283081, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
+{"id": 1283082, "field": "name", "en": "Well Fed", "hash": "6a090b3cdf0900df", "src": "db2@1.60.1.71542"}
+{"id": 1283082, "field": "aura", "en": "Full of boar meat.", "hash": "024a1c6e37f7292a", "src": "db2@1.60.1.71542"}
+{"id": 1283083, "field": "name", "en": "Shield Spike", "hash": "8cd4d2f2c2c78f32", "src": "db2@1.60.1.71542"}
+{"id": 1283086, "field": "name", "en": "Fireball", "hash": "c16308c21a375f45", "src": "db2@1.60.1.71542"}
+{"id": 1283086, "field": "description", "en": "Inflicts Fire damage to an enemy.", "hash": "6c37171098f8f4a6", "src": "db2@1.60.1.71542"}
+{"id": 1283087, "field": "name", "en": "Curse of Blood", "hash": "3df97f310e819912", "src": "db2@1.60.1.71542"}
+{"id": 1283087, "field": "description", "en": "Increases the Physical damage taken by an enemy by $s1 for $d.", "hash": "0c09c9e0cab2c755", "src": "db2@1.60.1.71542"}
+{"id": 1283087, "field": "aura", "en": "Physical damage taken is increased by $s1.", "hash": "a01a31bd30595039", "src": "db2@1.60.1.71542"}
+{"id": 1283098, "field": "name", "en": "Meat Tracking", "hash": "c07716c1e7c7c1d1", "src": "db2@1.60.1.71542"}
+{"id": 1283101, "field": "name", "en": "Scolded", "hash": "851e67fd249e657d", "src": "db2@1.60.1.71542"}
+{"id": 1283101, "field": "aura", "en": "Scolded for eating too much boar meat.", "hash": "05d5834247168f3f", "src": "db2@1.60.1.71542"}
+{"id": 1283133, "field": "name", "en": "Capture Twilight Thrall", "hash": "450ee10e20435a96", "src": "db2@1.60.1.71542"}
+{"id": 1283133, "field": "description", "en": "Captures a subdued Twilight's Thrall. Only works on weakened enemies.", "hash": "a33005e4429f6a1b", "src": "db2@1.60.1.71542"}
+{"id": 1283137, "field": "name", "en": "Set Bait", "hash": "36e89fb69b126fda", "src": "db2@1.60.1.71542"}
+{"id": 1283137, "field": "description", "en": "Place bait to attract the sea monster.", "hash": "c2f265f5b4ae0aba", "src": "db2@1.60.1.71542"}
+{"id": 1283233, "field": "name", "en": "Deluge", "hash": "caa49a2913743612", "src": "db2@1.60.1.71542"}
+{"id": 1283233, "field": "description", "en": "$@spelldesc<1283239>", "hash": "fdaf5daafdbf0da2", "src": "db2@1.60.1.71542"}
+{"id": 1283234, "field": "name", "en": "Deluge", "hash": "caa49a2913743612", "src": "db2@1.60.1.71542"}
+{"id": 1283234, "field": "description", "en": "$@spelldesc<1283239>", "hash": "fdaf5daafdbf0da2", "src": "db2@1.60.1.71542"}
+{"id": 1283237, "field": "name", "en": "Deluge", "hash": "caa49a2913743612", "src": "db2@1.60.1.71542"}
+{"id": 1283237, "field": "description", "en": "$@spelldesc<1283239>", "hash": "fdaf5daafdbf0da2", "src": "db2@1.60.1.71542"}
+{"id": 1283238, "field": "name", "en": "Deluge", "hash": "caa49a2913743612", "src": "db2@1.60.1.71542"}
+{"id": 1283239, "field": "name", "en": "Deluge", "hash": "caa49a2913743612", "src": "db2@1.60.1.71542"}
+{"id": 1283239, "field": "description", "en": "Inflicts $s1 Frost damage to the target enemy.", "hash": "ae1bb2d01c894fbd", "src": "db2@1.60.1.71542"}
+{"id": 1283241, "field": "name", "en": "Deluge", "hash": "caa49a2913743612", "src": "db2@1.60.1.71542"}
+{"id": 1283241, "field": "description", "en": "$@spelldesc<1283239>", "hash": "fdaf5daafdbf0da2", "src": "db2@1.60.1.71542"}
+{"id": 1283250, "field": "name", "en": "Drench", "hash": "ade4e5c66bbaa92a", "src": "db2@1.60.1.71542"}
+{"id": 1283250, "field": "description", "en": "Inflicts $s1 Frost damage to the target.", "hash": "29913cafaaca5b78", "src": "db2@1.60.1.71542"}
+{"id": 1283266, "field": "name", "en": "Drain Blood", "hash": "1546d765c27ba5d1", "src": "db2@1.60.1.71542"}
+{"id": 1283266, "field": "description", "en": "Drains $s1 health every $t1 sec from the target, transferring it to the caster over $d.", "hash": "a2e9c17d6a4fbde9", "src": "db2@1.60.1.71542"}
+{"id": 1283266, "field": "aura", "en": "Dealing $S1 damage and healing Min'loth every $T1 sec.", "hash": "19d83c0907f7fff2", "src": "db2@1.60.1.71542"}
+{"id": 1283269, "field": "name", "en": "Drain Blood", "hash": "1546d765c27ba5d1", "src": "db2@1.60.1.71542"}
+{"id": 1283295, "field": "name", "en": "Transform", "hash": "debc0793699d2c0d", "src": "db2@1.60.1.71542"}
+{"id": 1283295, "field": "description", "en": "Transforms the caster into a serpent and heals them completely.", "hash": "3f9df0a114876af4", "src": "db2@1.60.1.71542"}
+{"id": 1283295, "field": "aura", "en": "Min'loth has assumed his true form.", "hash": "dc9c4f17fb56ed61", "src": "db2@1.60.1.71542"}
+{"id": 1283313, "field": "name", "en": "Poison Bolt Volley", "hash": "b04460f2b16e9e95", "src": "db2@1.60.1.71542"}
+{"id": 1283313, "field": "description", "en": "Shoots poison at an enemy, inflicting Nature damage, then additional damage every $t2 sec. for $d.", "hash": "2c66ca3a5e6ed22c", "src": "db2@1.60.1.71542"}
+{"id": 1283313, "field": "aura", "en": "$s2 Nature damage inflicted every $t2 sec.", "hash": "d8c7b0a1d17a619d", "src": "db2@1.60.1.71542"}
+{"id": 1283327, "field": "name", "en": "Fatal Bite", "hash": "33be658f059fb313", "src": "db2@1.60.1.71542"}
+{"id": 1283327, "field": "description", "en": "Drains $s1 health from an enemy, healing the caster for up to twice that amount.", "hash": "d8208484d9e760cb", "src": "db2@1.60.1.71542"}
+{"id": 1283347, "field": "name", "en": "Horrifying Presence", "hash": "bcecbae84fc59382", "src": "db2@1.60.1.71542"}
+{"id": 1283348, "field": "name", "en": "Horrifying Presence", "hash": "bcecbae84fc59382", "src": "db2@1.60.1.71542"}
+{"id": 1283348, "field": "description", "en": "Reduces all healing received by nearby players by $s1% for $t1 sec.", "hash": "773bf26e54126bbd", "src": "db2@1.60.1.71542"}
+{"id": 1283348, "field": "aura", "en": "Reduces healing received by $S1%.", "hash": "d3864c8f2736ba7b", "src": "db2@1.60.1.71542"}
+{"id": 1283361, "field": "name", "en": "Curse of Weakness", "hash": "4b68d537f037dcae", "src": "db2@1.60.1.71542"}
+{"id": 1283361, "field": "description", "en": "Reduces the Physical damage dealt by an enemy by $s1 for $d. Only one curse per warlock can be active on any one target.", "hash": "64439d5495a52267", "src": "db2@1.60.1.71542"}
+{"id": 1283361, "field": "aura", "en": "Physical damage dealt is reduced by $s1.", "hash": "7e5a09cd42cff05a", "src": "db2@1.60.1.71542"}
+{"id": 1283362, "field": "name", "en": "Shadow Bolt", "hash": "ea2555140aa56399", "src": "db2@1.60.1.71542"}
+{"id": 1283362, "field": "description", "en": "Hurls a bolt of dark magic at an enemy, inflicting Shadow damage.", "hash": "42ce84488001b714", "src": "db2@1.60.1.71542"}
+{"id": 1283364, "field": "name", "en": "Net", "hash": "0014a0e135b13918", "src": "db2@1.60.1.71542"}
+{"id": 1283364, "field": "description", "en": "Immobilizes an enemy for $d.", "hash": "2ea85c1949963683", "src": "db2@1.60.1.71542"}
+{"id": 1283364, "field": "aura", "en": "Immobilized.", "hash": "18deeb81fd599789", "src": "db2@1.60.1.71542"}
+{"id": 1283365, "field": "name", "en": "Shadow Shot", "hash": "ec6aa8a952c31d7d", "src": "db2@1.60.1.71542"}
+{"id": 1283365, "field": "description", "en": "Shoots an enemy, inflicting Shadow damage.", "hash": "3df1ee7b08850445", "src": "db2@1.60.1.71542"}
+{"id": 1283366, "field": "name", "en": "Shadow Shell", "hash": "fa91aecd365c18e5", "src": "db2@1.60.1.71542"}
+{"id": 1283366, "field": "description", "en": "Increases armor for $d.", "hash": "3f9109f0f9c72ea7", "src": "db2@1.60.1.71542"}
+{"id": 1283366, "field": "aura", "en": "Increased armor.", "hash": "d44e6a602bca0b87", "src": "db2@1.60.1.71542"}
+{"id": 1283375, "field": "name", "en": "Clear Transmog Outfit", "hash": "c39c477b4c54f433", "src": "db2@1.60.1.71542"}
+{"id": 1283376, "field": "name", "en": "Equip Transmog Outfit", "hash": "fc32132a6c7f99a7", "src": "db2@1.60.1.71542"}
+{"id": 1283387, "field": "name", "en": "Summon Wisp", "hash": "88128ad0abdda4bc", "src": "db2@1.60.1.71542"}
+{"id": 1283387, "field": "description", "en": "Summons a wisp to aid you. Every $s4% health above $s3% will summon an additional wisp, up to $s2 wisps.", "hash": "a5fb93501f486c7e", "src": "db2@1.60.1.71542"}
+{"id": 1283389, "field": "name", "en": "Summon Wisp", "hash": "88128ad0abdda4bc", "src": "db2@1.60.1.71542"}
+{"id": 1283390, "field": "name", "en": "Sunder Armor", "hash": "194f3875c8cadf79", "src": "db2@1.60.1.71542"}
+{"id": 1283390, "field": "description", "en": "Hacks at an enemy's armor, reducing it by $s1 per Sunder Armor. Can be applied up to 5 times. Lasts $d.", "hash": "b4e55d0c440ef858", "src": "db2@1.60.1.71542"}
+{"id": 1283390, "field": "aura", "en": "Reduced armor.", "hash": "c3d1fc4c19ef9b82", "src": "db2@1.60.1.71542"}
+{"id": 1283391, "field": "name", "en": "Campfire Nearby", "hash": "4d121caa1e5da82e", "src": "db2@1.60.1.71542"}
+{"id": 1283391, "field": "aura", "en": "The pleasant smoke of a campfire drifts in the air from somewhere nearby.", "hash": "9f6c6ac92155f27a", "src": "db2@1.60.1.71542"}
+{"id": 1283400, "field": "name", "en": "Journeyman Campfire", "hash": "b36a498adc5d9ec8", "src": "db2@1.60.1.71542"}
+{"id": 1283400, "field": "description", "en": "Craft a Journeyman Campfire.", "hash": "d3ced4e90e1b3ec5", "src": "db2@1.60.1.71542"}
+{"id": 1283405, "field": "name", "en": "Muscle Tear", "hash": "ab9a532d61745dcd", "src": "db2@1.60.1.71542"}
+{"id": 1283405, "field": "description", "en": "Cripples an enemy, inflicting normal damage plus $s1 and reducing its Strength by $s2 for $d.", "hash": "366d7307be94fa06", "src": "db2@1.60.1.71542"}
+{"id": 1283405, "field": "aura", "en": "Strength reduced by $s2.", "hash": "6e27e5b98e41d53a", "src": "db2@1.60.1.71542"}
+{"id": 1283407, "field": "name", "en": "Shield Charge", "hash": "cb24f083fc596288", "src": "db2@1.60.1.71542"}
+{"id": 1283407, "field": "description", "en": "Charges an enemy, knocking it back and inflicting normal damage plus $s3.", "hash": "dd4784745378939a", "src": "db2@1.60.1.71542"}
+{"id": 1283409, "field": "name", "en": "Hex", "hash": "00130eaf1ddfa296", "src": "db2@1.60.1.71542"}
+{"id": 1283409, "field": "description", "en": "Transforms a player into a snake, wandering around incapacitated for $t1 sec.", "hash": "22089af2805efe02", "src": "db2@1.60.1.71542"}
+{"id": 1283409, "field": "aura", "en": "Hexed.", "hash": "ba4d399dbaf5b2c3", "src": "db2@1.60.1.71542"}
+{"id": 1283410, "field": "name", "en": "Frostbolt", "hash": "07e909249a76c75c", "src": "db2@1.60.1.71542"}
+{"id": 1283410, "field": "description", "en": "Inflicts Frost damage to an enemy and reduces its movement speed for $d.", "hash": "025dbef14d3459ab", "src": "db2@1.60.1.71542"}
+{"id": 1283410, "field": "aura", "en": "Reduced movement speed.", "hash": "eadcb05af3f29532", "src": "db2@1.60.1.71542"}
+{"id": 1283413, "field": "name", "en": "Cleave", "hash": "490af681ad18ef1f", "src": "db2@1.60.1.71542"}
+{"id": 1283413, "field": "description", "en": "Inflicts weapon damage plus $s1 to an enemy and its nearest ally.", "hash": "2a09ac77a0ab5cf4", "src": "db2@1.60.1.71542"}
+{"id": 1283414, "field": "name", "en": "Mortal Strike", "hash": "ea2d918fe2742fc5", "src": "db2@1.60.1.71542"}
+{"id": 1283414, "field": "description", "en": "Inflicts $s1% weapon damage and leaves the target wounded, reducing the effectiveness of any healing by $s2% for $d.", "hash": "9ac3230491b61200", "src": "db2@1.60.1.71542"}
+{"id": 1283414, "field": "aura", "en": "Healing effects reduced by $s2%.", "hash": "25749c0a8dddefc2", "src": "db2@1.60.1.71542"}
+{"id": 1283416, "field": "name", "en": "Poisonous Stab", "hash": "f045f987140e9e35", "src": "db2@1.60.1.71542"}
+{"id": 1283416, "field": "description", "en": "Inflicts $s3 Nature damage to an enemy every $t3 sec., increasing the time between its attacks by $s1% and its movement speed by $s2% for $d.", "hash": "ee8283d34393832c", "src": "db2@1.60.1.71542"}
+{"id": 1283416, "field": "aura", "en": "$s3 Nature damage inflicted every $t3 sec.\r\nTime between attacks increased by $s1%.\r\nMovement speed reduced by $s2%.", "hash": "5c128d7f503dfcfc", "src": "db2@1.60.1.71542"}
+{"id": 1283418, "field": "name", "en": "Mana-Infused Wisp", "hash": "e53b41a253301bec", "src": "db2@1.60.1.71542"}
+{"id": 1283418, "field": "description", "en": "Imbues a wisp with excess mana, allowing heroes to restore $1283460s1% maximum mana once upon contact.", "hash": "b10edb1b850b2128", "src": "db2@1.60.1.71542"}
+{"id": 1283418, "field": "aura", "en": "Imbued with excess mana. Run through the wisp to immediately restore $s1% maximum mana.", "hash": "eb2304e77bc367bb", "src": "db2@1.60.1.71542"}
+{"id": 1283419, "field": "name", "en": "Frost Armor", "hash": "45cfbc6808a485eb", "src": "db2@1.60.1.71542"}
+{"id": 1283419, "field": "description", "en": "Encases the caster in a layer of frost that lasts $d. The thick ice increases armor by $s1, slows melee attackers' movement to $6136s2%, and increases the time between their attacks by $6136s1%.", "hash": "81db9b98b39e0ebc", "src": "db2@1.60.1.71542"}
+{"id": 1283419, "field": "aura", "en": "Armor increased by $s1.\r\nSlowing melee attackers' movement and attacks.", "hash": "2dfb9fc5ade152a9", "src": "db2@1.60.1.71542"}
+{"id": 1283420, "field": "name", "en": "Frostbolt", "hash": "07e909249a76c75c", "src": "db2@1.60.1.71542"}
+{"id": 1283420, "field": "description", "en": "Inflicts Frost damage to an enemy and reduces its movement speed for $d.", "hash": "025dbef14d3459ab", "src": "db2@1.60.1.71542"}
+{"id": 1283420, "field": "aura", "en": "Reduced movement speed.", "hash": "eadcb05af3f29532", "src": "db2@1.60.1.71542"}
+{"id": 1283421, "field": "name", "en": "Lightning Bolt", "hash": "a8d4da7c51e97084", "src": "db2@1.60.1.71542"}
+{"id": 1283421, "field": "description", "en": "Blasts an enemy with lightning, inflicting Nature damage.", "hash": "86118ec0e525b93e", "src": "db2@1.60.1.71542"}
+{"id": 1283422, "field": "name", "en": "Healing Wave", "hash": "be19486873d819cb", "src": "db2@1.60.1.71542"}
+{"id": 1283422, "field": "description", "en": "Calls upon Nature magic to heal an ally.", "hash": "a861c49b618fd296", "src": "db2@1.60.1.71542"}
+{"id": 1283423, "field": "name", "en": "Rend", "hash": "0b1786e1dc4c98f3", "src": "db2@1.60.1.71542"}
+{"id": 1283423, "field": "description", "en": "Inflicts Physical damage to an enemy every $t1 sec for $d.", "hash": "fa8ccd3ae954973c", "src": "db2@1.60.1.71542"}
+{"id": 1283423, "field": "aura", "en": "Physical damage inflicted every $t1 sec.", "hash": "c8fd5ef350c4cc8c", "src": "db2@1.60.1.71542"}
+{"id": 1283424, "field": "name", "en": "Knock Away", "hash": "697513aca16168c8", "src": "db2@1.60.1.71542"}
+{"id": 1283424, "field": "description", "en": "Inflicts normal damage plus $s1 to an enemy and knocks it back.", "hash": "cfea664613593cf0", "src": "db2@1.60.1.71542"}
+{"id": 1283425, "field": "name", "en": "War Stomp", "hash": "7b2c5ab10e248a9c", "src": "db2@1.60.1.71542"}
+{"id": 1283425, "field": "description", "en": "Knocks nearby enemies back.", "hash": "9e3e0fa7a5795dbd", "src": "db2@1.60.1.71542"}
+{"id": 1283439, "field": "name", "en": "Player Area Trigger", "hash": "62242046841abcfe", "src": "db2@1.60.1.71542"}
+{"id": 1283441, "field": "name", "en": "Archimonde", "hash": "1898f6b50391e5ed", "src": "db2@1.60.1.71542"}
+{"id": 1283460, "field": "name", "en": "Mana-Infused Wisp", "hash": "e53b41a253301bec", "src": "db2@1.60.1.71542"}
+{"id": 1283460, "field": "description", "en": "$@spelldesc1283418", "hash": "ed2e841c7a9337bb", "src": "db2@1.60.1.71542"}
+{"id": 1283523, "field": "name", "en": "Destroy", "hash": "2cfb7a99e25d8dc8", "src": "db2@1.60.1.71542"}
+{"id": 1283527, "field": "name", "en": "Navis Mortis", "hash": "b3611e20f21e49bb", "src": "db2@1.60.1.71542"}
+{"id": 1283527, "field": "aura", "en": "Harvesting the remains of what was once a powerful, living ship.", "hash": "b8e0f7db8bb7bf61", "src": "db2@1.60.1.71542"}
+{"id": 1283531, "field": "name", "en": "Navis Mortis", "hash": "b3611e20f21e49bb", "src": "db2@1.60.1.71542"}
+{"id": 1283557, "field": "name", "en": "Crushing Stomp", "hash": "9fd2e726cb1dbeb0", "src": "db2@1.60.1.71542"}
+{"id": 1283557, "field": "description", "en": "Crush a pathetic mortal, instantly killing them.", "hash": "4fed4cc74bd72297", "src": "db2@1.60.1.71542"}
+{"id": 1283567, "field": "name", "en": "Finger of Death", "hash": "18b0fd4f9ff7d5ab", "src": "db2@1.60.1.71542"}
+{"id": 1283567, "field": "description", "en": "Strikes an enemy wisp with the finger of death, mercilessly killing them.", "hash": "7a389fe0ada5e3e8", "src": "db2@1.60.1.71542"}
+{"id": 1283582, "field": "name", "en": "Doomfire", "hash": "a91c55a589067d49", "src": "db2@1.60.1.71542"}
+{"id": 1283582, "field": "description", "en": "Hurl flaming meteors across Hyjal, permanently setting the targeted area ablaze.", "hash": "0590e2c4712ea8df", "src": "db2@1.60.1.71542"}
+{"id": 1283583, "field": "name", "en": "Destroy", "hash": "2cfb7a99e25d8dc8", "src": "db2@1.60.1.71542"}
+{"id": 1283585, "field": "name", "en": "Doomfire", "hash": "a91c55a589067d49", "src": "db2@1.60.1.71542"}
+{"id": 1283585, "field": "description", "en": "$@spelldesc1283582", "hash": "ed2ecab47e8c5a9d", "src": "db2@1.60.1.71542"}
+{"id": 1283585, "field": "aura", "en": "Suffering $w1 Fire damage every $t1 sec.", "hash": "6ba5920a30b8a2d5", "src": "db2@1.60.1.71542"}
+{"id": 1283586, "field": "name", "en": "Profane Ritual", "hash": "2ab84b6ee2861dd1", "src": "db2@1.60.1.71542"}
+{"id": 1283593, "field": "name", "en": "Destroy", "hash": "2cfb7a99e25d8dc8", "src": "db2@1.60.1.71542"}
+{"id": 1283599, "field": "name", "en": "Encounter Begin Trigger", "hash": "4f385dde85a2fad7", "src": "db2@1.60.1.71542"}
+{"id": 1283601, "field": "name", "en": "Destroy", "hash": "2cfb7a99e25d8dc8", "src": "db2@1.60.1.71542"}
+{"id": 1283620, "field": "name", "en": "DEBUG - Projected Texture", "hash": "1a3dee625dfdb933", "src": "db2@1.60.1.71542"}
+{"id": 1283620, "field": "description", "en": "Create an Area Trigger with a Projected Texture at the targeted location. Lasts forever or until you leave the world, whichever is sooner.", "hash": "1cbd6e8dcf1480be", "src": "db2@1.60.1.71542"}
+{"id": 1283627, "field": "name", "en": "Doomfire", "hash": "a91c55a589067d49", "src": "db2@1.60.1.71542"}
+{"id": 1283627, "field": "description", "en": "Hurl flaming meteors across Hyjal, permanently setting the targeted area ablaze.", "hash": "0590e2c4712ea8df", "src": "db2@1.60.1.71542"}
+{"id": 1283679, "field": "name", "en": "Shoot", "hash": "befeed7c70f5ab5b", "src": "db2@1.60.1.71542"}
+{"id": 1283679, "field": "description", "en": "Shoots at an enemy, inflicting Physical damage.", "hash": "75634826c9339361", "src": "db2@1.60.1.71542"}
+{"id": 1283680, "field": "name", "en": "Healing Wave", "hash": "be19486873d819cb", "src": "db2@1.60.1.71542"}
+{"id": 1283680, "field": "description", "en": "Calls upon Nature magic to heal an ally.", "hash": "a861c49b618fd296", "src": "db2@1.60.1.71542"}
+{"id": 1283681, "field": "name", "en": "Chain Lightning", "hash": "a424aa7106c28efc", "src": "db2@1.60.1.71542"}
+{"id": 1283681, "field": "description", "en": "Strikes an enemy with a lightning bolt that arcs to another nearby enemy. The spell affects up to $x1 targets, inflicting greater Nature damage to each successive target.", "hash": "245b0721929b5b67", "src": "db2@1.60.1.71542"}
+{"id": 1283684, "field": "name", "en": "Permanent Feign Death", "hash": "8d0656e759e47199", "src": "db2@1.60.1.71542"}
+{"id": 1283701, "field": "name", "en": "Boosted Disenchanting", "hash": "cb14401dabb0e783", "src": "db2@1.60.1.71542"}
+{"id": 1283701, "field": "aura", "en": "Disenchanting boosted from time spent near Arcane Salvager. While near Arcane Salvager, chance of bonus disenchanting output is increased.", "hash": "df677a13a109d92b", "src": "db2@1.60.1.71542"}
+{"id": 1283792, "field": "name", "en": "Dark Binding", "hash": "8b7d8346ba0c62fc", "src": "db2@1.60.1.71542"}
+{"id": 1283793, "field": "name", "en": "Fel Smoke", "hash": "0b5d9c978af884c3", "src": "db2@1.60.1.71542"}
+{"id": 1283806, "field": "name", "en": "Grip of the Legion", "hash": "4e1198dc5b3060ce", "src": "db2@1.60.1.71542"}
+{"id": 1283806, "field": "description", "en": "Grip the enemy tightly in the fist of the legion, inflicting $s1 Nature damage every $t1 sec for $d.", "hash": "973c0a2437c587b9", "src": "db2@1.60.1.71542"}
+{"id": 1283806, "field": "aura", "en": "$w1% Nature damage inflicted every $t1 sec.", "hash": "857418fdd49d49d6", "src": "db2@1.60.1.71542"}
+{"id": 1283810, "field": "name", "en": "Moonkin Form", "hash": "f766891746133e10", "src": "db2@1.60.1.71542"}
+{"id": 1283822, "field": "name", "en": "Chef's Hat", "hash": "be3ec0755bb1fe72", "src": "db2@1.60.1.71542"}
+{"id": 1283825, "field": "name", "en": "Chef's Hat", "hash": "be3ec0755bb1fe72", "src": "db2@1.60.1.71542"}
+{"id": 1283843, "field": "name", "en": "Lunar Cascade", "hash": "e4e79e52b3b6758a", "src": "db2@1.60.1.71542"}
+{"id": 1283843, "field": "description", "en": "$@spelldesc1283850", "hash": "ed2f92448a74c63b", "src": "db2@1.60.1.71542"}
+{"id": 1283844, "field": "name", "en": "Lunar Cascade", "hash": "e4e79e52b3b6758a", "src": "db2@1.60.1.71542"}
+{"id": 1283849, "field": "name", "en": "Roll Dice!", "hash": "a37c7d50b14d823e", "src": "db2@1.60.1.71542"}
+{"id": 1283850, "field": "name", "en": "Lunar Cascade", "hash": "e4e79e52b3b6758a", "src": "db2@1.60.1.71542"}
+{"id": 1283850, "field": "description", "en": "The caster unleashes a barrage of lunar magic, causing all players within $R yds to suffer $s1 Arcane damage every $t1 sec for $d.", "hash": "6ae83b529cefca22", "src": "db2@1.60.1.71542"}
+{"id": 1283850, "field": "aura", "en": "$s1 Arcane damage inflicted every $t1 sec.", "hash": "d8708d964c16c02d", "src": "db2@1.60.1.71542"}
+{"id": 1283854, "field": "name", "en": "Seasalt Lager", "hash": "36d5d77c5c337db7", "src": "db2@1.60.1.71542"}
+{"id": 1283854, "field": "aura", "en": "Drunk.", "hash": "b009c354423ae881", "src": "db2@1.60.1.71542"}
+{"id": 1283855, "field": "name", "en": "Brilliant Conflagration", "hash": "97ace3fb7330fd81", "src": "db2@1.60.1.71542"}
+{"id": 1283866, "field": "name", "en": "Fishing", "hash": "82d40f960f176e4a", "src": "db2@1.60.1.71542"}
+{"id": 1283884, "field": "name", "en": "[DNT] Cooldown Always Secret Test Spell", "hash": "8d46308d16854893", "src": "db2@1.60.1.71542"}
+{"id": 1283885, "field": "name", "en": "[DNT] Cooldown Never Secret Test Spell", "hash": "c8ae1adddcc9bacb", "src": "db2@1.60.1.71542"}
+{"id": 1283888, "field": "name", "en": "[DNT] Aura Never Secret Test Spell", "hash": "322f51bfbba0f124", "src": "db2@1.60.1.71542"}
+{"id": 1283894, "field": "name", "en": "[DNT] Aura Always Secret Test Spell", "hash": "8a6544b201408d9b", "src": "db2@1.60.1.71542"}
+{"id": 1283895, "field": "name", "en": "[DNT] Spell Cast Always Secret Test Spell", "hash": "8bda8f98140b15fe", "src": "db2@1.60.1.71542"}
+{"id": 1283896, "field": "name", "en": "[DNT] Spell Cast Never Secret Test Spell", "hash": "3debd15720e3a01c", "src": "db2@1.60.1.71542"}
+{"id": 1283919, "field": "name", "en": "Totally A Warlock", "hash": "491e403e02339407", "src": "db2@1.60.1.71542"}
+{"id": 1283919, "field": "description", "en": "A 'convincing' disguise Jereman put together so you will be able to infiltrate the warlock camp in the Tainted Foothills. Suspicious activity will break the disguise.", "hash": "206392d87f2c4631", "src": "db2@1.60.1.71542"}
+{"id": 1283919, "field": "aura", "en": "Disguised as a member of the Ashen Reign. Suspicious activity will break the disguise.", "hash": "b9ac729c26be86d5", "src": "db2@1.60.1.71542"}
+{"id": 1283930, "field": "name", "en": "Egg Sack", "hash": "54a82bdd1a6a194a", "src": "db2@1.60.1.71542"}
+{"id": 1283932, "field": "name", "en": "Summon Uber Diablo", "hash": "04051b28145f45a1", "src": "db2@1.60.1.71542"}
+{"id": 1283932, "field": "description", "en": "Right Click to summon and dismiss Diablo.", "hash": "f1cae78ac3234fe2", "src": "db2@1.60.1.71542"}
+{"id": 1283934, "field": "name", "en": "Fear", "hash": "097bdd043b6b8a3a", "src": "db2@1.60.1.71542"}
+{"id": 1283934, "field": "description", "en": "Strikes fear in an enemy, causing it to flee in terror for $d. Only 1 target can be feared at a time.", "hash": "790d3c3066703ee4", "src": "db2@1.60.1.71542"}
+{"id": 1283934, "field": "aura", "en": "Fleeing in fear.", "hash": "fa67e4a8461af331", "src": "db2@1.60.1.71542"}

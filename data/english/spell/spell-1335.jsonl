@@ -1,5 +1,24 @@
-{"id": 1335243, "field": "name", "en": "(DNT) Onyxia Enrage Timer", "hash": "76ca89e3d4e8ad08", "src": "db2@1.60.1.71346"}
-{"id": 1335330, "field": "name", "en": "Fireball", "hash": "c16308c21a375f45", "src": "db2@1.60.1.71346"}
-{"id": 1335330, "field": "description", "en": "Inflicts $s1 Fire damage to all enemies in a selected area.", "hash": "ee6c0689890eac39", "src": "db2@1.60.1.71346"}
-{"id": 1335338, "field": "name", "en": "Breath", "hash": "b6d8efc4950e0225", "src": "db2@1.60.1.71346"}
-{"id": 1335423, "field": "name", "en": "(DNT) Wild King Portal Cosmetic Aura", "hash": "5449bf72d17e19e6", "src": "db2@1.60.1.71346"}
+{"id": 1335243, "field": "name", "en": "(DNT) Onyxia Enrage Timer", "hash": "76ca89e3d4e8ad08", "src": "db2@1.60.1.71542"}
+{"id": 1335330, "field": "name", "en": "Fireball", "hash": "c16308c21a375f45", "src": "db2@1.60.1.71542"}
+{"id": 1335330, "field": "description", "en": "Inflicts $s1 Fire damage to all enemies in a selected area.", "hash": "ee6c0689890eac39", "src": "db2@1.60.1.71542"}
+{"id": 1335338, "field": "name", "en": "Breath", "hash": "b6d8efc4950e0225", "src": "db2@1.60.1.71542"}
+{"id": 1335345, "field": "name", "en": "Arcane Weakness", "hash": "24a676a84358b904", "src": "db2@1.60.1.71542"}
+{"id": 1335345, "field": "aura", "en": "Arcane resistance reduced by $s1%\r\nArcane damage taken increased by $s2%", "hash": "18e3c6a964c1121d", "src": "db2@1.60.1.71542"}
+{"id": 1335346, "field": "name", "en": "[DNT] Arcane Well", "hash": "d7356d0709f91416", "src": "db2@1.60.1.71542"}
+{"id": 1335347, "field": "name", "en": "[DNT] Attack Speed", "hash": "08f79d3047a46f10", "src": "db2@1.60.1.71542"}
+{"id": 1335354, "field": "name", "en": "[DNT] Gusting Wind", "hash": "83164f3e2a07737d", "src": "db2@1.60.1.71542"}
+{"id": 1335423, "field": "name", "en": "(DNT) Wild King Portal Cosmetic Aura", "hash": "5449bf72d17e19e6", "src": "db2@1.60.1.71542"}
+{"id": 1335469, "field": "name", "en": "Berserk", "hash": "b1e2ab079742debf", "src": "db2@1.60.1.71542"}
+{"id": 1335469, "field": "description", "en": "Increases the caster's attack speed by $s2% and the Physical damage it deals by $s1 for $d.", "hash": "1d3f8a492f089bd8", "src": "db2@1.60.1.71542"}
+{"id": 1335469, "field": "aura", "en": "Physical damage dealt is increased by $s1.\r\nAttack speed increased by $s2%.", "hash": "bc6c8e1d090dadea", "src": "db2@1.60.1.71542"}
+{"id": 1335496, "field": "name", "en": "Portal Effect: Emerald Dream", "hash": "a2e62ac80d139996", "src": "db2@1.60.1.71542"}
+{"id": 1335551, "field": "name", "en": "[DNT] Line of Sight tracker", "hash": "44be61a8fda401a1", "src": "db2@1.60.1.71542"}
+{"id": 1335552, "field": "name", "en": "[DNT] Los Checker", "hash": "2a876352bc257a8a", "src": "db2@1.60.1.71542"}
+{"id": 1335595, "field": "name", "en": "(DNT) Ancient of Decay Missile", "hash": "dcf219ee67c0980f", "src": "db2@1.60.1.71542"}
+{"id": 1335626, "field": "name", "en": "Stun", "hash": "0b3dc5a2a5416483", "src": "db2@1.60.1.71542"}
+{"id": 1335626, "field": "aura", "en": "Stunned", "hash": "a280ed130ac43b19", "src": "db2@1.60.1.71542"}
+{"id": 1335799, "field": "name", "en": "Faulty Wiring", "hash": "f4e3738d9f9a2c14", "src": "db2@1.60.1.71542"}
+{"id": 1335843, "field": "name", "en": "Attack Power 24", "hash": "73c5f5226ca97c48", "src": "db2@1.60.1.71542"}
+{"id": 1335843, "field": "description", "en": "+$s1 Attack Power.", "hash": "ff5c97b29bc1954f", "src": "db2@1.60.1.71542"}
+{"id": 1335846, "field": "name", "en": "Increase Spell Dam 14", "hash": "4f9bcb0fd45f1e51", "src": "db2@1.60.1.71542"}
+{"id": 1335846, "field": "description", "en": "Increases damage and healing done by magical spells and effects by up to $s1.", "hash": "76cbff0ecf96af60", "src": "db2@1.60.1.71542"}

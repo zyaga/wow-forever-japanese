@@ -39,7 +39,6 @@ WFJ.Data.add("english", {
   ["gossip:f5abb388b78855b0"] = { text = "another=4 but=6 failure=5 great=8 how=7 oh=1 one=9 surprise=3 what=2" },
   ["gossip:f5b2ee6b6f6bae14"] = { text = "mind=7 seem=3 skills=5 surely=8" },
   ["gossip:f5b978bdbbc4521e"] = { text = "complete=3 duties=2 leave=5 luck=6 my=1 now=4 remember=9 working=8" },
-  ["gossip:f5be96ca8cdebdb3"] = { text = "all=14 crush=7 dead=1 hooves=20 now=2 others=5 our=19 remember=11 rule=8 spared=21 strongest=4 trampled=15 we=9 when=16 will=22 you=10" },
   ["gossip:f5bec52007ff9685"] = { text = "sighs=1" },
   ["gossip:f5c9c938fb01a63a"] = { text = "discipline=1 prepare=3" },
   ["gossip:f5cf13e5ef7bcd29"] = { text = "and=2 appeared=24 corruption=17 exist=16 formed=1 infancy=4 insane=14 known=22 madness=12 motion=19 noble=5 now=7 one=23 order=6 see=10 wheels=18 you=8 zealotry=15" },

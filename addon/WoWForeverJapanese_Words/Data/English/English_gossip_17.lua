@@ -26,6 +26,7 @@ WFJ.Data.add("english", {
   ["gossip:1772f49f70900e3c"] = { text = "battle=2 coward=6 farewell=5 fool=4 remain=3 this=1" },
   ["gossip:177de68bda8d97f3"] = { text = "city=4 conversation=6 decent=5 get=7 this=3 way=9" },
   ["gossip:177e44d6e5ff41b5"] = { text = "need=3 now=1 what=2" },
+  ["gossip:1781fa2800c69419"] = { text = "city=6 events=3 here=1 part=7 stands=9 still=8 surprised=12 unfolded=2" },
   ["gossip:178c492ebd8d6d2d"] = { text = "'straight=37 age=8 and=27 around=7 believe=44 but=43 children=36 coming=18 exist=29 exists=29 face=47 feared=28 focus=52 hand=50 heard=4 i=5 it=45 jagged=48 land=22 me=14 means=16 myth=35 nothing=15 now=10 rumor=42 runs=51 scar=40 scare=40 started=41 tell=30 then=13 time=3 trolls=19 understood=26 warband=20 waste=23 will=33 word=2 you=11 your=6" },
   ["gossip:1793313e43d31bc3"] = { text = "baby=4 hail=3 king=1" },
   ["gossip:179359d48b23d360"] = { text = "another=1 mortals=4 seems=3" },

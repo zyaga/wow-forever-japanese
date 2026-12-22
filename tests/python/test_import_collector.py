@@ -9,7 +9,7 @@ from wfj.cmd.import_ import run
 from wfj.cmd.import_english import fills_name_slot
 from wfj.core.hashing import key
 from wfj.core.model import english_line, validate_line
-from wfj.core.normalize import normalize_v1
+from wfj.core.normalize import normalize_for, normalize_v1
 from wfj.core.paragraphs import count_english
 from wfj.io.jsonl_store import Store
 
@@ -231,9 +231,9 @@ def test_curated_importers_refuse_to_wipe_their_lines_with_nothing(tmp_path: Pat
     assert merge_source("quest", [], [], "pfquest") == []
 
 
-def test_check_consults_collector_quest_english_only(root, tmp_path: Path, monkeypatch):
-    """Item English from a dump is not consulted (the client's tables hold its templates); quest English is,
-    since what the Forever client shows is the English: its hashes and new quests enter the scopes."""
+def test_check_consults_collector_english(root, tmp_path: Path, monkeypatch):
+    """What the Forever client shows is the English: a quest's dumped text and new quests enter the scopes, and
+    so does an item line where the client's tables hold none (the import never puts one over a template)."""
     import shutil
 
     from wfj.cmd import check, validate
@@ -260,9 +260,11 @@ def test_check_consults_collector_quest_english_only(root, tmp_path: Path, monke
     assert run(["english", "collector", _write(tmp_path, text)]) == 0
     assert any(ln["src"].startswith("collector@") for ln in english.load("item"))
     after = {t: check.build_scopes(english, t) for t in ("item", "quest")}
-    assert {i: (s.fields, s.hashes) for i, s in after["item"].items()} == {
-        i: (s.fields, s.hashes) for i, s in before["item"].items()
-    }
+    unchanged = set(before["item"]) - {25}
+    assert {i: after["item"][i].hashes for i in unchanged} == {i: before["item"][i].hashes for i in unchanged}
+    dumped = "Use: A line no client table gives us."
+    assert "description" not in before["item"][25].fields
+    assert after["item"][25].hashes["description"] == key(normalize_for("item", dumped))
     assert after["quest"][2].hashes["completion"] == key(normalize_v1("Well done, $N."))
     assert after["quest"][999].fields["description"] == "A Forever-only quest."
     assert set(before["quest"]) | {999} == set(after["quest"])

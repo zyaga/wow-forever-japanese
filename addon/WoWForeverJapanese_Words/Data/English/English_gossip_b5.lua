@@ -38,6 +38,7 @@ WFJ.Data.add("english", {
   ["gossip:b5af214d71756a51"] = { text = "he=1 overwhelmed=4 returned=8 still=6 work=3" },
   ["gossip:b5b169c245193fa0"] = { text = "act=7 already=13 but=10 come=15 heroes=17 however=6 just=11 right=9 surprising=3 tact=1 that=8 they=14 world=16" },
   ["gossip:b5b33c9992d1fe0b"] = { text = "darn=2 oh=1" },
+  ["gossip:b5b38070adcb2d29"] = { text = "repairs=1" },
   ["gossip:b5bde38c28ccefcb"] = { text = "finish=3 good=2 time=1" },
   ["gossip:b5cc0825ce0a4622"] = { text = "bolsters=16 corruption=3 fragrance=13 its=10 petals=11 plant=2 powerful=12 resolve=17 rock=7 sea=4 spirits=15 stands=6 strengthens=18 this=1" },
   ["gossip:b5cf805bfdedd91a"] = { text = "barbershop=1" },

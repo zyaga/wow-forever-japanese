@@ -1,6 +1,7 @@
 {"id": 167, "field": "name", "en": "Morhan Coppertongue", "hash": "2b9a80809968d5a4", "src": "collector@1.60.1.70862"}
 {"id": 196, "field": "name", "en": "Eagan Peltskinner", "hash": "798f9e22deee0162", "src": "collector@1.60.1.70205"}
 {"id": 197, "field": "name", "en": "Marshal McBride", "hash": "05b6c4b4e27e9037", "src": "collector@1.60.1.70205"}
+{"id": 198, "field": "name", "en": "Khelden Bremen", "hash": "631817a39a7ed481", "src": "collector@1.60.1.71346"}
 {"id": 219, "field": "name", "en": "Groundskeeper Lomar", "hash": "3187f9f33c96bc41", "src": "collector@1.60.1.71139"}
 {"id": 228, "field": "name", "en": "Avette Fellwood", "hash": "ef91bda88c09bca7", "src": "collector@1.60.1.70959"}
 {"id": 233, "field": "name", "en": "Farmer Saldean", "hash": "8b5ed31f0d463516", "src": "collector@1.60.1.70862"}
@@ -40,6 +41,7 @@
 {"id": 302, "field": "name", "en": "Blind Mary", "hash": "195df5564c1c89f9", "src": "collector@1.60.1.70862"}
 {"id": 311, "field": "name", "en": "Sven Yorgen", "hash": "f86479b508060189", "src": "collector@1.60.1.70862"}
 {"id": 313, "field": "name", "en": "Theocritus", "hash": "6f6811c5fe57b34e", "src": "collector@1.60.1.70888"}
+{"id": 331, "field": "name", "en": "Maginor Dumas", "hash": "6eb4843838872af9", "src": "collector@1.60.1.71346"}
 {"id": 332, "field": "name", "en": "Master Mathias Shaw", "hash": "49359f231edfa704", "src": "collector@1.60.1.70862"}
 {"id": 338, "field": "name", "en": "Mazen Mac'Nadir", "hash": "872e1e2fbd8a7b1c", "src": "collector@1.60.1.70938"}
 {"id": 341, "field": "name", "en": "Foreman Oslow", "hash": "2efa94330eb28a96", "src": "collector@1.60.1.70862"}
@@ -56,6 +58,7 @@
 {"id": 381, "field": "name", "en": "Dockmaster Baren", "hash": "d7bd5cad39ff6668", "src": "collector@1.60.1.70862"}
 {"id": 382, "field": "name", "en": "Marshal Marris", "hash": "47084eedbde8542d", "src": "collector@1.60.1.70862"}
 {"id": 383, "field": "name", "en": "Jason Mathers", "hash": "5080de9fe0b8e722", "src": "collector@1.60.1.70374"}
+{"id": 384, "field": "name", "en": "Katie Hunter", "hash": "cee5d15b9d2152bf", "src": "collector@1.60.1.71542"}
 {"id": 392, "field": "name", "en": "Captain Grayson", "hash": "2b31115de1e617de", "src": "collector@1.60.1.70862"}
 {"id": 415, "field": "name", "en": "Verner Osgood", "hash": "3e1df666b4e3e35a", "src": "collector@1.60.1.70862"}
 {"id": 459, "field": "name", "en": "Drusilla La Salle", "hash": "13a69ef84745b866", "src": "collector@1.60.1.70790"}

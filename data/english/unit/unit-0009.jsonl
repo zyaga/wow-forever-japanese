@@ -22,9 +22,12 @@
 {"id": 9536, "field": "name", "en": "Maxwort Uberglint", "hash": "bc97b440192a69b1", "src": "collector@1.60.1.71139"}
 {"id": 9540, "field": "name", "en": "Enohar Thunderbrew", "hash": "1f58eab8fbd2bed7", "src": "collector@1.60.1.70938"}
 {"id": 9544, "field": "name", "en": "Yuka Screwspigot", "hash": "efbe9d0197973d5e", "src": "collector@1.60.1.71139"}
+{"id": 9550, "field": "name", "en": "Furmund", "hash": "3c288d35f54bd8c9", "src": "collector@1.60.1.71427"}
 {"id": 9560, "field": "name", "en": "Marshal Maxwell", "hash": "c33d1e9bf809d3c2", "src": "collector@1.60.1.71139"}
 {"id": 9561, "field": "name", "en": "Jalinda Sprig", "hash": "ce710c10ee00671a", "src": "collector@1.60.1.71139"}
 {"id": 9562, "field": "name", "en": "Helendis Riverhorn", "hash": "a47ea7780d02beb8", "src": "collector@1.60.1.71139"}
+{"id": 9563, "field": "name", "en": "Ragged John", "hash": "250c22cadd8c3ac9", "src": "collector@1.60.1.71542"}
+{"id": 9565, "field": "name", "en": "Mayara Brightwing", "hash": "05c757841e05eb64", "src": "collector@1.60.1.71427"}
 {"id": 9598, "field": "name", "en": "Arei", "hash": "08d3c275abffb654", "src": "collector@1.60.1.71139"}
 {"id": 9616, "field": "name", "en": "Laris Geardawdle", "hash": "6692e94ae61adbc8", "src": "collector@1.60.1.71091"}
 {"id": 9618, "field": "name", "en": "Karna Remtravel", "hash": "74746c078f128d06", "src": "collector@1.60.1.70938"}

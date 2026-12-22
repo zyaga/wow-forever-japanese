@@ -17,7 +17,7 @@ def _recipe(makefile: str, target: str) -> list[str]:
     return m.group(1).splitlines()
 
 
-CLIENTS = {"classic-era": ("1.15.9.69722", "wago", "wow_classic_era"), "forever": ("1.60.1.71346", "db2", "wowf")}
+CLIENTS = {"classic-era": ("1.15.9.69722", "wago", "wow_classic_era"), "forever": ("1.60.1.71542", "db2", "wowf")}
 # The build whose quest cache was imported, when it is not the tables' build: the scan moves it, never a table pull.
 QUEST_BUILDS: dict[str, str] = {}
 # A quest build behind the tables, for the checks that set forever_QUEST_BUILD on the command line.
@@ -215,6 +215,15 @@ def test_tables_extract_reads_the_client_and_writes_only_inputs(makefile):
 def test_tables_extract_needs_a_client_folder(root):
     r = subprocess.run(["make", "-s", "-C", str(root), "tables-extract"], capture_output=True, text=True, check=False)
     assert r.returncode == 2 and "usage: make tables-extract WOW_DIR=" in r.stdout
+
+
+def test_the_encrypted_rows_are_fetched_between_two_extracts(makefile):
+    """The first extract finds the tables with encrypted rows, wago.tools gives those tables, the second extract
+    adds the rows; and no table import starts while somebody's rows are unread."""
+    recipe = "\n".join(_recipe(makefile, "tables-locked"))
+    assert re.search(r"tables-extract.*tables_stamp unread.*wago-fetch.*tables-extract.*locked_rows\.tsv", recipe, re.S)
+    assert '--fill "$(WAGO_CHECK)"' in "\n".join(_recipe(makefile, "tables-extract"))
+    assert "wfj.dev.tables_stamp check" in _recipe(makefile, "import-tables")[0]
 
 
 def test_client_text_follows_the_names_under_one_label(makefile):

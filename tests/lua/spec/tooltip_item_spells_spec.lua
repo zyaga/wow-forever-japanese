@@ -14,6 +14,9 @@ local UI = {
   TOOLTIP_ITEM_STAT_SPELL_POWER_INCREASE = {
     "Equip: Increases damage and healing done by magical spells and effects by up to %1$d.",
     "装備時: 呪文と効果によるダメージと回復量が最大%1$d増加。" },
+  TOOLTIP_ITEM_STAT_SPELL_HEALING_INCREASE_DAMAGE_INCREASE = {
+    "Equip: Increases healing done by up to %1$d and damage done by up to %2$d for all magical spells and effects.",
+    "装備時: すべての呪文と効果による回復量が最大%1$d、ダメージが最大%2$d増加。" },
   ITEM_SPELL_TRIGGER_ONEQUIP = { "Equip:", "装備時:" },
   ITEM_COOLDOWN_TOTAL = { "(%s Cooldown)", "(クールダウン %s)" },
   INT_SPELL_DURATION_SEC = { "%d sec", "%d秒" },
@@ -23,6 +26,8 @@ local UI = {
 local ITEMS = {
   [1155] = { ja = "自分に対するSleep効果の命中率を$N1%低下させます。", h1 = 0x7614236e, status = "u", values = 1 },
   [6461] = { ja = "$D1ごとに体力を$N1回復します。", h1 = 0xe2d95cbb, status = "u", values = 2 },
+  [266153] = { ja = "回復呪文を使うと、一定確率で対象にウィスプを授けます。ウィスプは$D1かけて対象の体力を$N1回復します。\n\n"
+    .. "対象の体力が$N3%を下回ると、ウィスプは花開き、残りの回復量を一度に与えます。", h1 = 0xdc7fa418, status = "u", values = 3 },
   [273643] = { ja = "対象のWorgenを$D1スタンさせます。", h1 = 0x308da161, status = "u", values = 1 },
 }
 local SPELLS = {
@@ -45,6 +50,12 @@ local ROD = { "Rod of the Sleepwalker", "Binds when picked up", "Two-Hand", "39 
   "(17.7 damage per second)", "+11 Spirit",
   "Equip: Increases damage and healing done by magical spells and effects by up to 32.",
   "Equip: Reduces the hit chance of Sleep effects against you by 5%.", "Requires Level 24" }
+
+local TALDRAMIR = { "Taldramir, the Whispering Wood", "Binds when picked up", "Two-Hand",
+  "Equip: Increases healing done by up to 176 and damage done by up to 58 for all magical spells and effects.",
+  "Equip: Your healing spells have a chance to bestow a wisp onto your target which heals them for 720 health over "
+    .. "18 sec.\n\nIf brought below 20% health, it flourishes to instantly heal for its remaining potential.",
+  "Requires Level 60" }
 
 describe("UI/Tooltip: an item's lines its description does not cover", function()
   local WFJ, tt
@@ -119,6 +130,15 @@ describe("UI/Tooltip: an item's lines its description does not cover", function(
     assert.are.equal("装備時: 呪文と効果によるダメージと回復量が最大32増加。", left(7):GetText())
     assert.are.equal("自分に対するSleep効果の命中率を5%低下させます。", left(8):GetText())
     noMarker(ROD)
+  end)
+
+  it("Taldramir: each line takes its own numbers, the healing line's 176 and 58 never the wisp's", function()
+    Stub.setItemTooltip(tt, link(266153, "Taldramir, the Whispering Wood"), TALDRAMIR)
+    assert.are.equal((UI.TOOLTIP_ITEM_STAT_SPELL_HEALING_INCREASE_DAMAGE_INCREASE[2]
+      :gsub("%%1%$d", "176"):gsub("%%2%$d", "58")), left(4):GetText())
+    assert.are.equal("回復呪文を使うと、一定確率で対象にウィスプを授けます。ウィスプは18秒かけて対象の体力を720回復します。"
+      .. "\n\n対象の体力が20%を下回ると、ウィスプは花開き、残りの回復量を一度に与えます。", left(5):GetText())
+    noMarker(TALDRAMIR)
   end)
 
   it("the reveal key shows every line's English, and release brings the Japanese back", function()

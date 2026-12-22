@@ -1,96 +1,195 @@
-{"id": 1295039, "field": "name", "en": "Serpentbane", "hash": "bb6d8f4e94a5c789", "src": "db2@1.60.1.71346"}
-{"id": 1295039, "field": "description", "en": "Inflict $s1 Fire damage to your current target and an additional $o2 damage over $d. Inflicts $s3 times as much damage to Beast and Serpentine targets.", "hash": "de758ed8f228e432", "src": "db2@1.60.1.71346"}
-{"id": 1295039, "field": "aura", "en": "$w2 Fire damage every $t2 sec.", "hash": "35633d2e98f5ffec", "src": "db2@1.60.1.71346"}
-{"id": 1295064, "field": "name", "en": "Maw of Min'loth", "hash": "bac49ab5af85e925", "src": "db2@1.60.1.71346"}
-{"id": 1295064, "field": "description", "en": "When struck in melee combat, has a $h% chance of stealing $1295065s1 life from the target enemy.", "hash": "c0510843976b447b", "src": "db2@1.60.1.71346"}
-{"id": 1295065, "field": "name", "en": "Fatal Bite", "hash": "33be658f059fb313", "src": "db2@1.60.1.71346"}
-{"id": 1295065, "field": "description", "en": "Steals $s1 life from the target enemy.", "hash": "d67a244e719c40eb", "src": "db2@1.60.1.71346"}
-{"id": 1295197, "field": "name", "en": "Tyler Test Imbue", "hash": "e5d317845018925f", "src": "db2@1.60.1.71346"}
-{"id": 1295197, "field": "description", "en": "Coats a weapon with poison that lasts for 30 min.\r\nEach strike has a $h% chance of poisoning the enemy, increasing their casting time by $11398s1% for $11398d. 100 charges.", "hash": "5baaf717ddc2ee48", "src": "db2@1.60.1.71346"}
-{"id": 1295233, "field": "name", "en": "Heart of the Primeval", "hash": "3835c6fde5db872c", "src": "db2@1.60.1.71346"}
-{"id": 1295233, "field": "description", "en": "Increases damage and healing done by magical spells and effects by up to $s1 for $d.", "hash": "c0d351812af879f2", "src": "db2@1.60.1.71346"}
-{"id": 1295233, "field": "aura", "en": "Spell Power increased by up to $w1.", "hash": "1ccb1167e8b94ab2", "src": "db2@1.60.1.71346"}
-{"id": 1295267, "field": "name", "en": "Soggy Boots", "hash": "5457d9be3fe3f2bc", "src": "db2@1.60.1.71346"}
-{"id": 1295270, "field": "name", "en": "Prototype Pathcarver", "hash": "f43e06afb4a1996e", "src": "db2@1.60.1.71346"}
-{"id": 1295270, "field": "description", "en": "Deal $s1 Physical damage split between up to $s3 nearby enemies. Deals $s2 times as much damage to Plants.", "hash": "26c57258bca4da02", "src": "db2@1.60.1.71346"}
-{"id": 1295271, "field": "name", "en": "Everlook Delivery Bot", "hash": "ee3c517b4953daa6", "src": "db2@1.60.1.71346"}
-{"id": 1295271, "field": "description", "en": "Marks a target for delivery. After landing $s1 to $s2 spells or attacks, deal $1295633s1 Fire damage. Number of spells or attacks is halved in Snowy areas.", "hash": "4503caffc93582bf", "src": "db2@1.60.1.71346"}
-{"id": 1295271, "field": "aura", "en": "Marked for delivery.", "hash": "c53ded1c1ccc4290", "src": "db2@1.60.1.71346"}
-{"id": 1295272, "field": "name", "en": "Parachute-Priest Pager", "hash": "879b81ce6326d804", "src": "db2@1.60.1.71346"}
-{"id": 1295272, "field": "description", "en": "Page Everlook Emergency Services for a Parachute-Priest that will assist in healing allies for $1295661d.", "hash": "d33f204b5b75e45c", "src": "db2@1.60.1.71346"}
-{"id": 1295279, "field": "name", "en": "Feathered Fury", "hash": "7539b42581a555c7", "src": "db2@1.60.1.71346"}
-{"id": 1295279, "field": "description", "en": "Increases attack speed by $s1%.", "hash": "b21e340dcb9dbf93", "src": "db2@1.60.1.71346"}
-{"id": 1295279, "field": "aura", "en": "Attack speed increased by $s1%.", "hash": "8859e2db81bfd99e", "src": "db2@1.60.1.71346"}
-{"id": 1295286, "field": "name", "en": "Test Spell", "hash": "2efc4a14a7d0afe5", "src": "db2@1.60.1.71346"}
-{"id": 1295298, "field": "name", "en": "Battle Memories", "hash": "3ee6b148d881ee0f", "src": "db2@1.60.1.71346"}
-{"id": 1295298, "field": "description", "en": "Hold the scabbard and beckon the Veteran of the Third War to your side at a place from his memory.", "hash": "73a96bf109bbd7d5", "src": "db2@1.60.1.71346"}
-{"id": 1295308, "field": "name", "en": "Summon Feast", "hash": "768603529a1b4e60", "src": "db2@1.60.1.71346"}
-{"id": 1295313, "field": "name", "en": "Booty Bay Bruiser Buckshot", "hash": "0f6f1a9404abb46f", "src": "db2@1.60.1.71346"}
-{"id": 1295313, "field": "description", "en": "Take steady aim and fire a round to knock your target away.", "hash": "0759cb8d1698fa93", "src": "db2@1.60.1.71346"}
-{"id": 1295318, "field": "name", "en": "Reset Check", "hash": "7dbf9932902c4339", "src": "db2@1.60.1.71346"}
-{"id": 1295387, "field": "name", "en": "Ochre Skeletal Warhorse", "hash": "ade4ecc3a56d6b4c", "src": "db2@1.60.1.71346"}
-{"id": 1295387, "field": "description", "en": "Summons and dismisses a rideable skeletal warhorse. This is a very fast mount.", "hash": "d0dfd432473b1e05", "src": "db2@1.60.1.71346"}
-{"id": 1295387, "field": "aura", "en": "$?j1g[Increases ground speed by $j1g%. ][]", "hash": "2195529a9fc68c06", "src": "db2@1.60.1.71346"}
-{"id": 1295392, "field": "name", "en": "Trigger", "hash": "8c94886a50a7fbfb", "src": "db2@1.60.1.71346"}
-{"id": 1295570, "field": "name", "en": "Learn All Taxi Nodes", "hash": "5c0d67b26447bf02", "src": "db2@1.60.1.71346"}
-{"id": 1295571, "field": "name", "en": "Learn All Taxi Nodes", "hash": "5c0d67b26447bf02", "src": "db2@1.60.1.71346"}
-{"id": 1295572, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71346"}
-{"id": 1295577, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71346"}
-{"id": 1295579, "field": "name", "en": "Poison Trap", "hash": "eb874b194fd7c522", "src": "db2@1.60.1.71346"}
-{"id": 1295579, "field": "aura", "en": "$s1 Nature damage every $t1 sec.", "hash": "c85cbfd4b28e1f68", "src": "db2@1.60.1.71346"}
-{"id": 1295580, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71346"}
-{"id": 1295581, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71346"}
-{"id": 1295608, "field": "name", "en": "Warding Candle", "hash": "1fbe4bbaa4ab56bf", "src": "db2@1.60.1.71346"}
-{"id": 1295608, "field": "description", "en": "Attempts to remove $s1 Curse or Bane, and $s2 Disease from the igniter.", "hash": "ab343404fb9957f6", "src": "db2@1.60.1.71346"}
-{"id": 1295609, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71346"}
-{"id": 1295611, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71346"}
-{"id": 1295612, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71346"}
-{"id": 1295613, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71346"}
-{"id": 1295622, "field": "name", "en": "BG Honor Gain Increase", "hash": "2985e0847fee8ee2", "src": "db2@1.60.1.71346"}
-{"id": 1295622, "field": "description", "en": "Honor gains increased by $s1%.\r\n", "hash": "9b9bce7b18d154aa", "src": "db2@1.60.1.71346"}
-{"id": 1295622, "field": "aura", "en": "|cFF00AA99Bonus Event: Honor|r\r\n\r\nHonor gains increased by $s1%.", "hash": "6c62c9e99c848a6b", "src": "db2@1.60.1.71346"}
-{"id": 1295626, "field": "name", "en": "Anchor Here", "hash": "ab60a3883222bf53", "src": "db2@1.60.1.71346"}
-{"id": 1295629, "field": "name", "en": "Darkspear Islands Reputation - Darkspear Raiders", "hash": "a82a548e26c953c6", "src": "db2@1.60.1.71346"}
-{"id": 1295630, "field": "name", "en": "Darkspear Islands Reputation - Theramore Expeditionary Force", "hash": "bd032536c5112573", "src": "db2@1.60.1.71346"}
-{"id": 1295633, "field": "name", "en": "Everlook Delivery Bot", "hash": "ee3c517b4953daa6", "src": "db2@1.60.1.71346"}
-{"id": 1295633, "field": "description", "en": "$@spelldesc1295271", "hash": "ff00529c6c5dd702", "src": "db2@1.60.1.71346"}
-{"id": 1295639, "field": "name", "en": "Riverglades Marsh Gas", "hash": "85433bde3827c313", "src": "db2@1.60.1.71346"}
-{"id": 1295639, "field": "description", "en": "Reduces movement speed by $s1% and increases Fire damage taken by all targets in a $a1 yard radius by $s2 for $d.", "hash": "2091a05c946add25", "src": "db2@1.60.1.71346"}
-{"id": 1295639, "field": "aura", "en": "Movement slowed by $s1%.\r\nFire damage taken is increased by $s2.", "hash": "ef39647a0166be97", "src": "db2@1.60.1.71346"}
-{"id": 1295661, "field": "name", "en": "Parachute-Priest Pager", "hash": "879b81ce6326d804", "src": "db2@1.60.1.71346"}
-{"id": 1295661, "field": "description", "en": "$@spelldesc1295272", "hash": "ff00529d6c5dd703", "src": "db2@1.60.1.71346"}
-{"id": 1295661, "field": "aura", "en": "You are being assisted by Everlook Emergency Services.", "hash": "2cc3e5c6377a7308", "src": "db2@1.60.1.71346"}
-{"id": 1295678, "field": "name", "en": "Umber Galestrider", "hash": "413e1c1d9ecdae5e", "src": "db2@1.60.1.71346"}
-{"id": 1295678, "field": "description", "en": "Summons and dismisses a rideable galestrider crane.", "hash": "e6774841c76c8d3d", "src": "db2@1.60.1.71346"}
-{"id": 1295678, "field": "aura", "en": "$?j1g[Increases ground speed by $j1g%. ][]", "hash": "2195529a9fc68c06", "src": "db2@1.60.1.71346"}
-{"id": 1295682, "field": "name", "en": "Summon", "hash": "a060a71236d3f9b1", "src": "db2@1.60.1.71346"}
-{"id": 1295683, "field": "name", "en": "Swift Umber Galestrider", "hash": "16e0211fda310529", "src": "db2@1.60.1.71346"}
-{"id": 1295683, "field": "description", "en": "Summons and dismisses a rideable crane. This is a very fast mount.", "hash": "12792ccfb3dc9ccb", "src": "db2@1.60.1.71346"}
-{"id": 1295683, "field": "aura", "en": "$?j1g[Increases ground speed by $j1g%. ][]", "hash": "2195529a9fc68c06", "src": "db2@1.60.1.71346"}
-{"id": 1295688, "field": "name", "en": "Tessa's Tonic", "hash": "4f525dad2bb75d77", "src": "db2@1.60.1.71346"}
-{"id": 1295688, "field": "description", "en": "Restores $s1 mana and health.", "hash": "d20116d1fbae313e", "src": "db2@1.60.1.71346"}
-{"id": 1295720, "field": "name", "en": "Imbue Lesser Flame", "hash": "dcf70302add0ba72", "src": "db2@1.60.1.71346"}
-{"id": 1295720, "field": "description", "en": "Imbue a staff with magic for 1 hour, increasing damage done by Fire spells and effects by up to $1306515s1.", "hash": "046a7061fde3d4e1", "src": "db2@1.60.1.71346"}
-{"id": 1295736, "field": "name", "en": "Bolder'ok Boulder", "hash": "14c4208ccd25d63b", "src": "db2@1.60.1.71346"}
-{"id": 1295736, "field": "description", "en": "Launch a boulder, dealing $s1 Physical damage.", "hash": "3f9be70500de65f0", "src": "db2@1.60.1.71346"}
-{"id": 1295738, "field": "name", "en": "Summon Wild Chicken", "hash": "0d689a2292541c85", "src": "db2@1.60.1.71346"}
-{"id": 1295738, "field": "description", "en": "Right Click to summon and dismiss your chicken.", "hash": "58cd270402b302d6", "src": "db2@1.60.1.71346"}
-{"id": 1295739, "field": "name", "en": "Summon Wild Chicken Egg", "hash": "cb5bc2a4ed9c0431", "src": "db2@1.60.1.71346"}
-{"id": 1295744, "field": "name", "en": "Rot", "hash": "0015b223459386e6", "src": "db2@1.60.1.71346"}
-{"id": 1295744, "field": "description", "en": "Diseases target for $s1 Nature damage every $t1 sec for $d. Deals $s2 times as much damage to Aquatic enemies.", "hash": "173c3a1e9cebe417", "src": "db2@1.60.1.71346"}
-{"id": 1295744, "field": "aura", "en": "$s1 Nature damage inflicted every $t1 sec.", "hash": "f6322beccc18b2dd", "src": "db2@1.60.1.71346"}
-{"id": 1295778, "field": "name", "en": "Refinance", "hash": "d544379093e4d07b", "src": "db2@1.60.1.71346"}
-{"id": 1295778, "field": "description", "en": "Consolidate an ally's financial obligations to heal them for $s1 over $d.", "hash": "aa74c8859795f814", "src": "db2@1.60.1.71346"}
-{"id": 1295778, "field": "aura", "en": "Healing for $w1 every $t1 sec.", "hash": "d49646a0cdceb866", "src": "db2@1.60.1.71346"}
-{"id": 1295779, "field": "name", "en": "Flash Sale", "hash": "750722d254b11a29", "src": "db2@1.60.1.71346"}
-{"id": 1295779, "field": "description", "en": "Maximize an ally's savings, healing them for $s1.", "hash": "eaa9fb059f74c5ab", "src": "db2@1.60.1.71346"}
-{"id": 1295780, "field": "name", "en": "Power Word: Deal", "hash": "5bfb9ca1f2b9118c", "src": "db2@1.60.1.71346"}
-{"id": 1295780, "field": "description", "en": "Strike a bargain with an ally to shield them against $s1 damage for up to $d.", "hash": "41da1645c6ac3625", "src": "db2@1.60.1.71346"}
-{"id": 1295780, "field": "aura", "en": "Absorbs $w1 damage.", "hash": "4e7b6db5551b31ff", "src": "db2@1.60.1.71346"}
-{"id": 1295805, "field": "name", "en": "Briny Seafood Stew", "hash": "5100cdba6efb9e01", "src": "db2@1.60.1.71346"}
-{"id": 1295834, "field": "name", "en": "Plain Ol' Paletusk", "hash": "c9817e53e06bc1bd", "src": "db2@1.60.1.71346"}
-{"id": 1295852, "field": "name", "en": "Trigger", "hash": "8c94886a50a7fbfb", "src": "db2@1.60.1.71346"}
-{"id": 1295887, "field": "name", "en": "Kill Credit (DNT)", "hash": "0dab0fa5cf43c242", "src": "db2@1.60.1.71346"}
-{"id": 1295888, "field": "name", "en": "Kill Credit (DNT)", "hash": "0dab0fa5cf43c242", "src": "db2@1.60.1.71346"}
-{"id": 1295904, "field": "name", "en": "[DNT] Test Item Internal Only", "hash": "96a4d91b64b4c00e", "src": "db2@1.60.1.71346"}
-{"id": 1295904, "field": "description", "en": "Equip: Increases attack power by X.", "hash": "7af74a17f414f229", "src": "db2@1.60.1.71346"}
+{"id": 1295039, "field": "name", "en": "Serpentbane", "hash": "bb6d8f4e94a5c789", "src": "db2@1.60.1.71542"}
+{"id": 1295039, "field": "description", "en": "Inflict $s1 Fire damage to your current target and an additional $o2 damage over $d. Inflicts $s3 times as much damage to Beast and Serpentine targets.", "hash": "de758ed8f228e432", "src": "db2@1.60.1.71542"}
+{"id": 1295039, "field": "aura", "en": "$w2 Fire damage every $t2 sec.", "hash": "35633d2e98f5ffec", "src": "db2@1.60.1.71542"}
+{"id": 1295064, "field": "name", "en": "Maw of Min'loth", "hash": "bac49ab5af85e925", "src": "db2@1.60.1.71542"}
+{"id": 1295064, "field": "description", "en": "When struck in melee combat, has a $h% chance of stealing $1295065s1 life from the target enemy.", "hash": "c0510843976b447b", "src": "db2@1.60.1.71542"}
+{"id": 1295065, "field": "name", "en": "Fatal Bite", "hash": "33be658f059fb313", "src": "db2@1.60.1.71542"}
+{"id": 1295065, "field": "description", "en": "Steals $s1 life from the target enemy.", "hash": "d67a244e719c40eb", "src": "db2@1.60.1.71542"}
+{"id": 1295195, "field": "name", "en": "Shadow Wave", "hash": "ecf20d5c6c99f26c", "src": "db2@1.60.1.71542"}
+{"id": 1295197, "field": "name", "en": "Tyler Test Imbue", "hash": "e5d317845018925f", "src": "db2@1.60.1.71542"}
+{"id": 1295197, "field": "description", "en": "Coats a weapon with poison that lasts for 30 min.\r\nEach strike has a $h% chance of poisoning the enemy, increasing their casting time by $11398s1% for $11398d. 100 charges.", "hash": "5baaf717ddc2ee48", "src": "db2@1.60.1.71542"}
+{"id": 1295200, "field": "name", "en": "Shadow Wave", "hash": "ecf20d5c6c99f26c", "src": "db2@1.60.1.71542"}
+{"id": 1295227, "field": "name", "en": "Shadowmeld", "hash": "083b84d70600d4a0", "src": "db2@1.60.1.71542"}
+{"id": 1295227, "field": "description", "en": "Slips into the shadows, reducing the chance for enemies to detect your presence.", "hash": "7ec36b6cfed6092d", "src": "db2@1.60.1.71542"}
+{"id": 1295227, "field": "aura", "en": "Stealthed.", "hash": "150ed46572cb7a09", "src": "db2@1.60.1.71542"}
+{"id": 1295233, "field": "name", "en": "Heart of the Primeval", "hash": "3835c6fde5db872c", "src": "db2@1.60.1.71542"}
+{"id": 1295233, "field": "description", "en": "Increases damage and healing done by magical spells and effects by up to $s1 for $d.", "hash": "c0d351812af879f2", "src": "db2@1.60.1.71542"}
+{"id": 1295233, "field": "aura", "en": "Spell Power increased by up to $w1.", "hash": "1ccb1167e8b94ab2", "src": "db2@1.60.1.71542"}
+{"id": 1295260, "field": "name", "en": "Traps of Night", "hash": "b0b0f95b07c4343f", "src": "db2@1.60.1.71542"}
+{"id": 1295267, "field": "name", "en": "Soggy Boots", "hash": "5457d9be3fe3f2bc", "src": "db2@1.60.1.71542"}
+{"id": 1295270, "field": "name", "en": "Prototype Pathcarver", "hash": "f43e06afb4a1996e", "src": "db2@1.60.1.71542"}
+{"id": 1295270, "field": "description", "en": "Deal $s1 Physical damage split between up to $s3 nearby enemies. Deals $s2 times as much damage to Plants.", "hash": "26c57258bca4da02", "src": "db2@1.60.1.71542"}
+{"id": 1295271, "field": "name", "en": "Everlook Delivery Bot", "hash": "ee3c517b4953daa6", "src": "db2@1.60.1.71542"}
+{"id": 1295271, "field": "description", "en": "Marks a target for delivery. After landing $s1 to $s2 spells or attacks, deal $1295633s1 Fire damage. Number of spells or attacks is halved in Snowy areas.", "hash": "4503caffc93582bf", "src": "db2@1.60.1.71542"}
+{"id": 1295271, "field": "aura", "en": "Marked for delivery.", "hash": "c53ded1c1ccc4290", "src": "db2@1.60.1.71542"}
+{"id": 1295272, "field": "name", "en": "Parachute-Priest Pager", "hash": "879b81ce6326d804", "src": "db2@1.60.1.71542"}
+{"id": 1295272, "field": "description", "en": "Page Everlook Emergency Services for a Parachute-Priest that will assist in healing allies for $1295661d.", "hash": "d33f204b5b75e45c", "src": "db2@1.60.1.71542"}
+{"id": 1295279, "field": "name", "en": "Feathered Fury", "hash": "7539b42581a555c7", "src": "db2@1.60.1.71542"}
+{"id": 1295279, "field": "description", "en": "Increases attack speed by $s1%.", "hash": "b21e340dcb9dbf93", "src": "db2@1.60.1.71542"}
+{"id": 1295279, "field": "aura", "en": "Attack speed increased by $s1%.", "hash": "8859e2db81bfd99e", "src": "db2@1.60.1.71542"}
+{"id": 1295286, "field": "name", "en": "Test Spell", "hash": "2efc4a14a7d0afe5", "src": "db2@1.60.1.71542"}
+{"id": 1295298, "field": "name", "en": "Battle Memories", "hash": "3ee6b148d881ee0f", "src": "db2@1.60.1.71542"}
+{"id": 1295298, "field": "description", "en": "Hold the scabbard and beckon the Veteran of the Third War to your side at a place from his memory.", "hash": "73a96bf109bbd7d5", "src": "db2@1.60.1.71542"}
+{"id": 1295304, "field": "name", "en": "Explosion", "hash": "3411d9337e3ab8ed", "src": "db2@1.60.1.71542"}
+{"id": 1295305, "field": "name", "en": "Explosion", "hash": "3411d9337e3ab8ed", "src": "db2@1.60.1.71542"}
+{"id": 1295307, "field": "name", "en": "(DNT) Bounce", "hash": "56191a26a542b465", "src": "db2@1.60.1.71542"}
+{"id": 1295308, "field": "name", "en": "Summon Feast", "hash": "768603529a1b4e60", "src": "db2@1.60.1.71542"}
+{"id": 1295313, "field": "name", "en": "Booty Bay Bruiser Buckshot", "hash": "0f6f1a9404abb46f", "src": "db2@1.60.1.71542"}
+{"id": 1295313, "field": "description", "en": "Take steady aim and fire a round to knock your target away.", "hash": "0759cb8d1698fa93", "src": "db2@1.60.1.71542"}
+{"id": 1295318, "field": "name", "en": "Reset Check", "hash": "7dbf9932902c4339", "src": "db2@1.60.1.71542"}
+{"id": 1295322, "field": "name", "en": "(DNT) Bounce", "hash": "56191a26a542b465", "src": "db2@1.60.1.71542"}
+{"id": 1295324, "field": "name", "en": "(DNT) Bounce", "hash": "56191a26a542b465", "src": "db2@1.60.1.71542"}
+{"id": 1295327, "field": "name", "en": "(DNT) Bounce", "hash": "56191a26a542b465", "src": "db2@1.60.1.71542"}
+{"id": 1295366, "field": "name", "en": "Curative Spores", "hash": "6ff772dda629ad60", "src": "db2@1.60.1.71542"}
+{"id": 1295366, "field": "description", "en": "$@spelldesc1295371", "hash": "ff0095a570561ac3", "src": "db2@1.60.1.71542"}
+{"id": 1295366, "field": "aura", "en": "Restorative spores heal nearby fungal creatures.", "hash": "e633ac2d9264443f", "src": "db2@1.60.1.71542"}
+{"id": 1295371, "field": "name", "en": "Curative Spores", "hash": "6ff772dda629ad60", "src": "db2@1.60.1.71542"}
+{"id": 1295371, "field": "description", "en": "Curative spores flood the air, healing creatures native to the area by $S1% of their maximum health every $t1 sec.", "hash": "4a2f7b8dd88700fa", "src": "db2@1.60.1.71542"}
+{"id": 1295371, "field": "aura", "en": "Healed for $S1% of maximum health every $t1 sec.", "hash": "d744951dd10f8e93", "src": "db2@1.60.1.71542"}
+{"id": 1295387, "field": "name", "en": "Ochre Skeletal Warhorse", "hash": "ade4ecc3a56d6b4c", "src": "db2@1.60.1.71542"}
+{"id": 1295387, "field": "description", "en": "Summons and dismisses a rideable skeletal warhorse. This is a very fast mount.", "hash": "d0dfd432473b1e05", "src": "db2@1.60.1.71542"}
+{"id": 1295387, "field": "aura", "en": "$?j1g[Increases ground speed by $j1g%. ][]", "hash": "2195529a9fc68c06", "src": "db2@1.60.1.71542"}
+{"id": 1295392, "field": "name", "en": "Trigger", "hash": "8c94886a50a7fbfb", "src": "db2@1.60.1.71542"}
+{"id": 1295482, "field": "name", "en": "Traps of Night", "hash": "b0b0f95b07c4343f", "src": "db2@1.60.1.71542"}
+{"id": 1295483, "field": "name", "en": "Shadow Trap", "hash": "ec8f8d7007dbf8c5", "src": "db2@1.60.1.71542"}
+{"id": 1295487, "field": "name", "en": "Putrescent Aura", "hash": "3fe0e9a01e80dd0e", "src": "db2@1.60.1.71542"}
+{"id": 1295487, "field": "description", "en": "$@spelldesc1295490", "hash": "ff00d9b3744e9e45", "src": "db2@1.60.1.71542"}
+{"id": 1295487, "field": "aura", "en": "Reduces the healing of nearby enemies by $1295490s1%.", "hash": "10d4dbae66ee43e0", "src": "db2@1.60.1.71542"}
+{"id": 1295490, "field": "name", "en": "Putrescent Aura", "hash": "3fe0e9a01e80dd0e", "src": "db2@1.60.1.71542"}
+{"id": 1295490, "field": "description", "en": "A putrescent aura permeates the air, reducing all healing received by $S1%.", "hash": "f54687ebfe41a533", "src": "db2@1.60.1.71542"}
+{"id": 1295490, "field": "aura", "en": "Healing received reduced by $S1%.", "hash": "5e4140da6a17bd77", "src": "db2@1.60.1.71542"}
+{"id": 1295529, "field": "name", "en": "Poison Trap", "hash": "eb874b194fd7c522", "src": "db2@1.60.1.71542"}
+{"id": 1295530, "field": "name", "en": "Safe", "hash": "0b38c44159d27ef8", "src": "db2@1.60.1.71542"}
+{"id": 1295543, "field": "name", "en": "Find Players", "hash": "53e1147646f6bfcb", "src": "db2@1.60.1.71542"}
+{"id": 1295565, "field": "name", "en": "Avatar of Vengeance", "hash": "38dba117e75219f7", "src": "db2@1.60.1.71542"}
+{"id": 1295569, "field": "name", "en": "Shadow Trap", "hash": "ec8f8d7007dbf8c5", "src": "db2@1.60.1.71542"}
+{"id": 1295569, "field": "description", "en": "Inflicts $s1 Shadow damage to all enemies within $a1 yds.", "hash": "a56b7da5705aec91", "src": "db2@1.60.1.71542"}
+{"id": 1295569, "field": "aura", "en": "Rooted in place for $d.", "hash": "d2c13ed8f2e6c5e1", "src": "db2@1.60.1.71542"}
+{"id": 1295570, "field": "name", "en": "Learn All Taxi Nodes", "hash": "5c0d67b26447bf02", "src": "db2@1.60.1.71542"}
+{"id": 1295571, "field": "name", "en": "Learn All Taxi Nodes", "hash": "5c0d67b26447bf02", "src": "db2@1.60.1.71542"}
+{"id": 1295572, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71542"}
+{"id": 1295576, "field": "name", "en": "Poison Trap", "hash": "eb874b194fd7c522", "src": "db2@1.60.1.71542"}
+{"id": 1295577, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71542"}
+{"id": 1295579, "field": "name", "en": "Poison Trap", "hash": "eb874b194fd7c522", "src": "db2@1.60.1.71542"}
+{"id": 1295579, "field": "aura", "en": "$s1 Nature damage every $t1 sec.", "hash": "c85cbfd4b28e1f68", "src": "db2@1.60.1.71542"}
+{"id": 1295580, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71542"}
+{"id": 1295581, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71542"}
+{"id": 1295588, "field": "name", "en": "Seduced", "hash": "bc44a127284d8ff9", "src": "db2@1.60.1.71542"}
+{"id": 1295588, "field": "description", "en": "Seduced by a powerful demon.\r\n", "hash": "26d1cd3289bf7486", "src": "db2@1.60.1.71542"}
+{"id": 1295588, "field": "aura", "en": "Seduced by a powerful demon.", "hash": "26d1cd3289bf7486", "src": "db2@1.60.1.71542"}
+{"id": 1295595, "field": "name", "en": "Translocate", "hash": "edad31c522031165", "src": "db2@1.60.1.71542"}
+{"id": 1295598, "field": "name", "en": "Translocate", "hash": "edad31c522031165", "src": "db2@1.60.1.71542"}
+{"id": 1295608, "field": "name", "en": "Warding Candle", "hash": "1fbe4bbaa4ab56bf", "src": "db2@1.60.1.71542"}
+{"id": 1295608, "field": "description", "en": "Attempts to remove $s1 Curse or Bane, and $s2 Disease from the igniter.", "hash": "ab343404fb9957f6", "src": "db2@1.60.1.71542"}
+{"id": 1295609, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71542"}
+{"id": 1295611, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71542"}
+{"id": 1295612, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71542"}
+{"id": 1295613, "field": "name", "en": "Learn Taxi Nodes", "hash": "98df500107aa6f65", "src": "db2@1.60.1.71542"}
+{"id": 1295621, "field": "name", "en": "Translocate", "hash": "edad31c522031165", "src": "db2@1.60.1.71542"}
+{"id": 1295622, "field": "name", "en": "BG Honor Gain Increase", "hash": "2985e0847fee8ee2", "src": "db2@1.60.1.71542"}
+{"id": 1295622, "field": "description", "en": "Honor gains increased by $s1%.\r\n", "hash": "9b9bce7b18d154aa", "src": "db2@1.60.1.71542"}
+{"id": 1295622, "field": "aura", "en": "|cFF00AA99Bonus Event: Honor|r\r\n\r\nHonor gains increased by $s1%.", "hash": "6c62c9e99c848a6b", "src": "db2@1.60.1.71542"}
+{"id": 1295626, "field": "name", "en": "Anchor Here", "hash": "ab60a3883222bf53", "src": "db2@1.60.1.71542"}
+{"id": 1295629, "field": "name", "en": "Darkspear Islands Reputation - Darkspear Raiders", "hash": "a82a548e26c953c6", "src": "db2@1.60.1.71542"}
+{"id": 1295630, "field": "name", "en": "Darkspear Islands Reputation - Theramore Expeditionary Force", "hash": "bd032536c5112573", "src": "db2@1.60.1.71542"}
+{"id": 1295633, "field": "name", "en": "Everlook Delivery Bot", "hash": "ee3c517b4953daa6", "src": "db2@1.60.1.71542"}
+{"id": 1295633, "field": "description", "en": "$@spelldesc1295271", "hash": "ff00529c6c5dd702", "src": "db2@1.60.1.71542"}
+{"id": 1295636, "field": "name", "en": "Arcane Cascade", "hash": "17ae28ba0032c846", "src": "db2@1.60.1.71542"}
+{"id": 1295636, "field": "description", "en": "$@spelldesc1295641", "hash": "ff015d377c3e8663", "src": "db2@1.60.1.71542"}
+{"id": 1295639, "field": "name", "en": "Riverglades Marsh Gas", "hash": "85433bde3827c313", "src": "db2@1.60.1.71542"}
+{"id": 1295639, "field": "description", "en": "Reduces movement speed by $s1% and increases Fire damage taken by all targets in a $a1 yard radius by $s2 for $d.", "hash": "2091a05c946add25", "src": "db2@1.60.1.71542"}
+{"id": 1295639, "field": "aura", "en": "Movement slowed by $s1%.\r\nFire damage taken is increased by $s2.", "hash": "ef39647a0166be97", "src": "db2@1.60.1.71542"}
+{"id": 1295641, "field": "name", "en": "Arcane Cascade", "hash": "17ae28ba0032c846", "src": "db2@1.60.1.71542"}
+{"id": 1295641, "field": "description", "en": "The Arcane Image releases a blast of magical energy every $1295636t1 sec for $1295636d that inflicts $s1 Arcane damage to all players within $A1 yds of the Image.", "hash": "84149171e98ead5a", "src": "db2@1.60.1.71542"}
+{"id": 1295651, "field": "name", "en": "Runic Tempest", "hash": "2a51a4a76ae4cd73", "src": "db2@1.60.1.71542"}
+{"id": 1295651, "field": "description", "en": "Del'lynar inscribes an arcane rune upon the target, causing them to thrum with arcane power that inflicts $1295659s1 Arcane damage to all players within $1295659A1 yds for $d.", "hash": "77a97cc8495e602a", "src": "db2@1.60.1.71542"}
+{"id": 1295651, "field": "aura", "en": "$1295659s1 Arcane damage inflicted to all players within $1295659A1 yds", "hash": "6233faa1ac1d803c", "src": "db2@1.60.1.71542"}
+{"id": 1295656, "field": "name", "en": "Runic Tempest", "hash": "2a51a4a76ae4cd73", "src": "db2@1.60.1.71542"}
+{"id": 1295659, "field": "name", "en": "Runic Tempest", "hash": "2a51a4a76ae4cd73", "src": "db2@1.60.1.71542"}
+{"id": 1295659, "field": "description", "en": "$@spelldesc1295651", "hash": "ff015dba7c3ea644", "src": "db2@1.60.1.71542"}
+{"id": 1295661, "field": "name", "en": "Parachute-Priest Pager", "hash": "879b81ce6326d804", "src": "db2@1.60.1.71542"}
+{"id": 1295661, "field": "description", "en": "$@spelldesc1295272", "hash": "ff00529d6c5dd703", "src": "db2@1.60.1.71542"}
+{"id": 1295661, "field": "aura", "en": "You are being assisted by Everlook Emergency Services.", "hash": "2cc3e5c6377a7308", "src": "db2@1.60.1.71542"}
+{"id": 1295678, "field": "name", "en": "Umber Galestrider", "hash": "413e1c1d9ecdae5e", "src": "db2@1.60.1.71542"}
+{"id": 1295678, "field": "description", "en": "Summons and dismisses a rideable galestrider crane.", "hash": "e6774841c76c8d3d", "src": "db2@1.60.1.71542"}
+{"id": 1295678, "field": "aura", "en": "$?j1g[Increases ground speed by $j1g%. ][]", "hash": "2195529a9fc68c06", "src": "db2@1.60.1.71542"}
+{"id": 1295682, "field": "name", "en": "Summon", "hash": "a060a71236d3f9b1", "src": "db2@1.60.1.71542"}
+{"id": 1295683, "field": "name", "en": "Swift Umber Galestrider", "hash": "16e0211fda310529", "src": "db2@1.60.1.71542"}
+{"id": 1295683, "field": "description", "en": "Summons and dismisses a rideable crane. This is a very fast mount.", "hash": "12792ccfb3dc9ccb", "src": "db2@1.60.1.71542"}
+{"id": 1295683, "field": "aura", "en": "$?j1g[Increases ground speed by $j1g%. ][]", "hash": "2195529a9fc68c06", "src": "db2@1.60.1.71542"}
+{"id": 1295687, "field": "name", "en": "Infernal Slash", "hash": "83faab1bf5f8dc01", "src": "db2@1.60.1.71542"}
+{"id": 1295687, "field": "description", "en": "Deals $s1 Fire damage split between enemy targets within $a2 yds in front of the caster. Increases Infernal Slash damage taken to all targets affected by $s2%.\r\n", "hash": "bb8aabecbdba07f9", "src": "db2@1.60.1.71542"}
+{"id": 1295687, "field": "aura", "en": "Infernal Slash damage taken increased by $s2%.", "hash": "d81f65f74255e6fb", "src": "db2@1.60.1.71542"}
+{"id": 1295688, "field": "name", "en": "Tessa's Tonic", "hash": "4f525dad2bb75d77", "src": "db2@1.60.1.71542"}
+{"id": 1295688, "field": "description", "en": "Restores $s1 mana and $s2 health.", "hash": "5ff9a361e3b5cda5", "src": "db2@1.60.1.71542"}
+{"id": 1295704, "field": "name", "en": "Mark of Doom", "hash": "200c6245a68da7ec", "src": "db2@1.60.1.71542"}
+{"id": 1295704, "field": "description", "en": "Marks the target with Doom. Dispelling Mark of Doom causes it to detonate inflicting $1295713s1 Shadow damage to allies within $1295713A1 yds. If not dispelled the target is instantly killed.", "hash": "1b2e5546a06c148b", "src": "db2@1.60.1.71542"}
+{"id": 1295704, "field": "aura", "en": "Marks the target for Doom, slaying them and allies within $1295713a1 yds after $d.  Removing Mark of Doom causes the curse to release its energy inflicting $1295713s1 Shadow damage to all players within $1295713A1 yds of the afflicted player.", "hash": "638e5df791d09e0e", "src": "db2@1.60.1.71542"}
+{"id": 1295713, "field": "name", "en": "Mark of Doom", "hash": "200c6245a68da7ec", "src": "db2@1.60.1.71542"}
+{"id": 1295713, "field": "description", "en": "$s1 Shadow damage inflicted to allies within $a1 yds.", "hash": "bbf453a683665e29", "src": "db2@1.60.1.71542"}
+{"id": 1295719, "field": "name", "en": "Rain of Chaos", "hash": "5d3dbc1ece9c117a", "src": "db2@1.60.1.71542"}
+{"id": 1295719, "field": "description", "en": "Calls down a rain of hellfire for $D, dealing $1295722s1 Fire damage every $1295722t1 sec to enemies in the area.\r\n", "hash": "618162678dd080a7", "src": "db2@1.60.1.71542"}
+{"id": 1295719, "field": "aura", "en": "$1295722s1 Fire damage every $1295722t1 sec.", "hash": "d7c386b13d10ff1c", "src": "db2@1.60.1.71542"}
+{"id": 1295720, "field": "name", "en": "Imbue Lesser Flame", "hash": "dcf70302add0ba72", "src": "db2@1.60.1.71542"}
+{"id": 1295720, "field": "description", "en": "Imbue a staff with magic for 1 hour, increasing damage done by Fire spells and effects by up to $1306515s1.", "hash": "046a7061fde3d4e1", "src": "db2@1.60.1.71542"}
+{"id": 1295722, "field": "name", "en": "Rain of Chaos", "hash": "5d3dbc1ece9c117a", "src": "db2@1.60.1.71542"}
+{"id": 1295722, "field": "description", "en": "$@spelldesc1295719", "hash": "ff019ebf80366a89", "src": "db2@1.60.1.71542"}
+{"id": 1295722, "field": "aura", "en": "$@spellaura1295719", "hash": "f938e8b327d61984", "src": "db2@1.60.1.71542"}
+{"id": 1295736, "field": "name", "en": "Bolder'ok Boulder", "hash": "14c4208ccd25d63b", "src": "db2@1.60.1.71542"}
+{"id": 1295736, "field": "description", "en": "Launch a boulder, dealing $s1 Physical damage.", "hash": "3f9be70500de65f0", "src": "db2@1.60.1.71542"}
+{"id": 1295738, "field": "name", "en": "Summon Wild Chicken", "hash": "0d689a2292541c85", "src": "db2@1.60.1.71542"}
+{"id": 1295738, "field": "description", "en": "Right Click to summon and dismiss your chicken.", "hash": "58cd270402b302d6", "src": "db2@1.60.1.71542"}
+{"id": 1295739, "field": "name", "en": "Summon Wild Chicken Egg", "hash": "cb5bc2a4ed9c0431", "src": "db2@1.60.1.71542"}
+{"id": 1295744, "field": "name", "en": "Rot", "hash": "0015b223459386e6", "src": "db2@1.60.1.71542"}
+{"id": 1295744, "field": "description", "en": "Diseases target for $s1 Nature damage every $t1 sec for $d. Deals $s2 times as much damage to Aquatic enemies.", "hash": "173c3a1e9cebe417", "src": "db2@1.60.1.71542"}
+{"id": 1295744, "field": "aura", "en": "$s1 Nature damage inflicted every $t1 sec.", "hash": "f6322beccc18b2dd", "src": "db2@1.60.1.71542"}
+{"id": 1295752, "field": "name", "en": "Arcane Orb", "hash": "7a3fd0b32ead63ab", "src": "db2@1.60.1.71542"}
+{"id": 1295752, "field": "description", "en": "$@spelldesc1295764", "hash": "ff01a149803709e9", "src": "db2@1.60.1.71542"}
+{"id": 1295760, "field": "name", "en": "Arcane Orb", "hash": "7a3fd0b32ead63ab", "src": "db2@1.60.1.71542"}
+{"id": 1295764, "field": "name", "en": "Arcane Orb", "hash": "7a3fd0b32ead63ab", "src": "db2@1.60.1.71542"}
+{"id": 1295764, "field": "description", "en": "Del'lynar forms an orb of magical energy with $s2 charges that travels unerringly towards his current target. Players struck suffer $s1 Arcane damage and gain $@spellname1298674 for $1298674d. Each collision reduces the orb's charges, to a minimum of 1.\r\n\r\nThe orb erupts upon reaching its initial target, inflicting $s1 Arcane damage to all players for each remaining charge and applying $@spellname1298674 for $1298674d to the initial target.", "hash": "1908c2167cc30158", "src": "db2@1.60.1.71542"}
+{"id": 1295767, "field": "name", "en": "Mark of Chaos", "hash": "53d4cb0c9581eae8", "src": "db2@1.60.1.71542"}
+{"id": 1295767, "field": "description", "en": "Burns the target, causing a Legion Flame to appear at the target's location every $66199t1 sec for $66199d. Upon expiry an infernal is summoned at the location.", "hash": "0bde10f3bc3bc6ad", "src": "db2@1.60.1.71542"}
+{"id": 1295767, "field": "aura", "en": "Flame begins to spread from your body, inflicting $1295767s1 Fire damage every $1295767t2 sec. You create Legion Flames every $t2 sec that last $1295767d. Upon expiry an Infernal is summoned at your location.", "hash": "86fc7ae70e47c91a", "src": "db2@1.60.1.71542"}
+{"id": 1295772, "field": "name", "en": "Infernal Fault", "hash": "9e544c7bdffd5282", "src": "db2@1.60.1.71542"}
+{"id": 1295772, "field": "description", "en": "$@spelldesc1295719", "hash": "ff019ebf80366a89", "src": "db2@1.60.1.71542"}
+{"id": 1295772, "field": "aura", "en": "$@spellaura1295719", "hash": "f938e8b327d61984", "src": "db2@1.60.1.71542"}
+{"id": 1295778, "field": "name", "en": "Refinance", "hash": "d544379093e4d07b", "src": "db2@1.60.1.71542"}
+{"id": 1295778, "field": "description", "en": "Consolidate an ally's financial obligations to heal them for $s1 over $d.", "hash": "aa74c8859795f814", "src": "db2@1.60.1.71542"}
+{"id": 1295778, "field": "aura", "en": "Healing for $w1 every $t1 sec.", "hash": "d49646a0cdceb866", "src": "db2@1.60.1.71542"}
+{"id": 1295779, "field": "name", "en": "Flash Sale", "hash": "750722d254b11a29", "src": "db2@1.60.1.71542"}
+{"id": 1295779, "field": "description", "en": "Maximize an ally's savings, healing them for $s1.", "hash": "eaa9fb059f74c5ab", "src": "db2@1.60.1.71542"}
+{"id": 1295780, "field": "name", "en": "Power Word: Deal", "hash": "5bfb9ca1f2b9118c", "src": "db2@1.60.1.71542"}
+{"id": 1295780, "field": "description", "en": "Strike a bargain with an ally to shield them against $s1 damage for up to $d.", "hash": "41da1645c6ac3625", "src": "db2@1.60.1.71542"}
+{"id": 1295780, "field": "aura", "en": "Absorbs $w1 damage.", "hash": "4e7b6db5551b31ff", "src": "db2@1.60.1.71542"}
+{"id": 1295805, "field": "name", "en": "Briny Seafood Stew", "hash": "5100cdba6efb9e01", "src": "db2@1.60.1.71542"}
+{"id": 1295808, "field": "name", "en": "Mark of Chaos", "hash": "53d4cb0c9581eae8", "src": "db2@1.60.1.71542"}
+{"id": 1295808, "field": "description", "en": "$@spelldesc1295767\r\n", "hash": "ff01a14c803709ec", "src": "db2@1.60.1.71542"}
+{"id": 1295809, "field": "name", "en": "Mark of Chaos", "hash": "53d4cb0c9581eae8", "src": "db2@1.60.1.71542"}
+{"id": 1295809, "field": "description", "en": "$@spelldesc1295767", "hash": "ff01a14c803709ec", "src": "db2@1.60.1.71542"}
+{"id": 1295809, "field": "aura", "en": "$s1 Fire damage inflicted every $t2 sec.", "hash": "55daa27eff95bf73", "src": "db2@1.60.1.71542"}
+{"id": 1295816, "field": "name", "en": "Infernal Call", "hash": "7bebcad8b772b32d", "src": "db2@1.60.1.71542"}
+{"id": 1295816, "field": "description", "en": "$@spelldesc1295767", "hash": "ff01a14c803709ec", "src": "db2@1.60.1.71542"}
+{"id": 1295834, "field": "name", "en": "Plain Ol' Paletusk", "hash": "c9817e53e06bc1bd", "src": "db2@1.60.1.71542"}
+{"id": 1295852, "field": "name", "en": "Trigger", "hash": "8c94886a50a7fbfb", "src": "db2@1.60.1.71542"}
+{"id": 1295856, "field": "name", "en": "Infernal Call", "hash": "7bebcad8b772b32d", "src": "db2@1.60.1.71542"}
+{"id": 1295856, "field": "description", "en": "$@spelldesc1295767", "hash": "ff01a14c803709ec", "src": "db2@1.60.1.71542"}
+{"id": 1295873, "field": "name", "en": "Creation", "hash": "abd3a84c2db1915a", "src": "db2@1.60.1.71542"}
+{"id": 1295874, "field": "name", "en": "Hellfire", "hash": "73cccb2d334143d6", "src": "db2@1.60.1.71542"}
+{"id": 1295874, "field": "description", "en": "The Infernal radiates intense hellfire, dealing $1295875s1 Fire damage every $t2 sec to enemies within $1295875a1 yds.", "hash": "5f259eb74715bb81", "src": "db2@1.60.1.71542"}
+{"id": 1295875, "field": "name", "en": "Hellfire", "hash": "73cccb2d334143d6", "src": "db2@1.60.1.71542"}
+{"id": 1295875, "field": "description", "en": "$@spelldesc1295874", "hash": "ff01e4d5842f6d8b", "src": "db2@1.60.1.71542"}
+{"id": 1295887, "field": "name", "en": "Kill Credit (DNT)", "hash": "0dab0fa5cf43c242", "src": "db2@1.60.1.71542"}
+{"id": 1295888, "field": "name", "en": "Kill Credit (DNT)", "hash": "0dab0fa5cf43c242", "src": "db2@1.60.1.71542"}
+{"id": 1295903, "field": "name", "en": "Infernal Slash", "hash": "83faab1bf5f8dc01", "src": "db2@1.60.1.71542"}
+{"id": 1295903, "field": "description", "en": "$@spelldesc1295687\r\n", "hash": "ff015f497c3f05ed", "src": "db2@1.60.1.71542"}
+{"id": 1295904, "field": "name", "en": "[DNT] Test Item Internal Only", "hash": "96a4d91b64b4c00e", "src": "db2@1.60.1.71542"}
+{"id": 1295904, "field": "description", "en": "Equip: Increases attack power by X.", "hash": "7af74a17f414f229", "src": "db2@1.60.1.71542"}
+{"id": 1295981, "field": "name", "en": "Might of the Legion", "hash": "8d861b7e429c7ef7", "src": "db2@1.60.1.71542"}
+{"id": 1295981, "field": "description", "en": "Increases you attack speed by $s2%.", "hash": "eb44c70c06619fa1", "src": "db2@1.60.1.71542"}
+{"id": 1295981, "field": "aura", "en": "Attack speed increased by $s2%.", "hash": "885a25e485b81d5f", "src": "db2@1.60.1.71542"}
+{"id": 1295983, "field": "name", "en": "Cave In", "hash": "bcc8a3c254be12f7", "src": "db2@1.60.1.71542"}
+{"id": 1295983, "field": "description", "en": "Cause a shower of rocks and debris to crash down into the area, stunning enemies for $d.", "hash": "f8e050c3245adecd", "src": "db2@1.60.1.71542"}
+{"id": 1295983, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71542"}
+{"id": 1295984, "field": "name", "en": "Nether Tear", "hash": "45153eac6059aa74", "src": "db2@1.60.1.71542"}
+{"id": 1295984, "field": "description", "en": "Umbrinoth summons a Nether Portal at a nearby location that periodically summons Fel Imps to assault enemies.", "hash": "276df20360cd7857", "src": "db2@1.60.1.71542"}

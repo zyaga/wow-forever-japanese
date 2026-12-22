@@ -244,7 +244,6 @@ WFJ.Data.add("gloss", {
   [52243] = "助力\tじょりょく\taid",
   [52244] = "助力\tじょりょく\tassistance",
   [52245] = "助力\tじょりょく\thelp",
-  [52246] = "助力\tじょりょく\thelp (assistance)",
   [52247] = "助力する\tじょりょくする\taided (us)",
   [52248] = "助力する\tじょりょくする\tassist",
   [52249] = "助力する\tじょりょくする\twould not give aid",

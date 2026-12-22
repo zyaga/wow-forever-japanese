@@ -38,6 +38,7 @@ WFJ.Data.add("english", {
   ["gossip:6c82f465ac73fea5"] = { text = "continue=8 fast=2 i=4 lad=3 learn=1 my=9 see=11 teacher=10 training=7" },
   ["gossip:6c8a8f84282a97f3"] = { text = "astounding=2 discover=5 name=4 return=1 true=3" },
   ["gossip:6c8feeed64a0438a"] = { text = "crater=3 i=2 know=6 live=4 now=1 why=5" },
+  ["gossip:6c904b68902235ca"] = { text = "again=1" },
   ["gossip:6c9825cd6ca5d0cf"] = { text = "bush=6 found=4 hiding=10 rock=8 secret=2 thing=11 underneath=9" },
   ["gossip:6ca052c8fbe43a0a"] = { text = "folks=1 minutes=6 race=4 seats=2 starting=7" },
   ["gossip:6cab0f262b9f2e86"] = { text = "days=4 going=5 like=1" },

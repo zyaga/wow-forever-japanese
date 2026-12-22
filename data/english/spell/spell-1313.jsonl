@@ -1,33 +1,70 @@
-{"id": 1313252, "field": "name", "en": "Lava", "hash": "0a48ad307bfcd0c7", "src": "db2@1.60.1.71346"}
-{"id": 1313291, "field": "name", "en": "Rule of Rage (DND)", "hash": "ad211ce30af7e3b5", "src": "db2@1.60.1.71346"}
-{"id": 1313342, "field": "name", "en": "Flash of Light", "hash": "a5c4251e6cb6cef6", "src": "db2@1.60.1.71346"}
-{"id": 1313342, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71346"}
-{"id": 1313343, "field": "name", "en": "Flash of Light", "hash": "a5c4251e6cb6cef6", "src": "db2@1.60.1.71346"}
-{"id": 1313343, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71346"}
-{"id": 1313344, "field": "name", "en": "Flash of Light", "hash": "a5c4251e6cb6cef6", "src": "db2@1.60.1.71346"}
-{"id": 1313344, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71346"}
-{"id": 1313345, "field": "name", "en": "Flash of Light", "hash": "a5c4251e6cb6cef6", "src": "db2@1.60.1.71346"}
-{"id": 1313345, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71346"}
-{"id": 1313346, "field": "name", "en": "Flash of Light", "hash": "a5c4251e6cb6cef6", "src": "db2@1.60.1.71346"}
-{"id": 1313346, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71346"}
-{"id": 1313348, "field": "name", "en": "Holy Light", "hash": "4ae05da8f5d0fbe2", "src": "db2@1.60.1.71346"}
-{"id": 1313348, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71346"}
-{"id": 1313349, "field": "name", "en": "Holy Light", "hash": "4ae05da8f5d0fbe2", "src": "db2@1.60.1.71346"}
-{"id": 1313349, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71346"}
-{"id": 1313350, "field": "name", "en": "Holy Light", "hash": "4ae05da8f5d0fbe2", "src": "db2@1.60.1.71346"}
-{"id": 1313350, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71346"}
-{"id": 1313351, "field": "name", "en": "Holy Light", "hash": "4ae05da8f5d0fbe2", "src": "db2@1.60.1.71346"}
-{"id": 1313351, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71346"}
-{"id": 1313352, "field": "name", "en": "Holy Light", "hash": "4ae05da8f5d0fbe2", "src": "db2@1.60.1.71346"}
-{"id": 1313352, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71346"}
-{"id": 1313374, "field": "name", "en": "Melt Key", "hash": "4c08f17c541c140e", "src": "db2@1.60.1.71346"}
-{"id": 1313374, "field": "description", "en": "Melt the key at a forge for $s1 Bronze Bars.", "hash": "8a94dcd76d227f33", "src": "db2@1.60.1.71346"}
-{"id": 1313379, "field": "name", "en": "Prayer of Mending", "hash": "4289ee09f10ce2bf", "src": "db2@1.60.1.71346"}
-{"id": 1313379, "field": "description", "en": "Places a spell on the target that heals them the next time they take damage. When the heal occurs, Prayer of Mending jumps to a party or raid member within $41635a1 yds. Jumps up to $48113n times and lasts $48111d after each jump. This spell can only be placed on one target at a time.\r\n", "hash": "c3608d43d97c7e1d", "src": "db2@1.60.1.71346"}
-{"id": 1313381, "field": "name", "en": "Prayer of Mending", "hash": "4289ee09f10ce2bf", "src": "db2@1.60.1.71346"}
-{"id": 1313381, "field": "description", "en": "Places a spell on the target that heals them the next time they take damage. When the heal occurs, Prayer of Mending jumps to a party or raid member within $41635a1 yds. Jumps up to $48113n times and lasts $48111d after each jump. This spell can only be placed on one target at a time.\r\n", "hash": "c3608d43d97c7e1d", "src": "db2@1.60.1.71346"}
-{"id": 1313382, "field": "name", "en": "[DNT] Test Sound", "hash": "41005e118dd5e7ff", "src": "db2@1.60.1.71346"}
-{"id": 1313470, "field": "name", "en": "Generic Sound Squisher - Creature Crusher", "hash": "9532fff067b98ad2", "src": "db2@1.60.1.71346"}
-{"id": 1313503, "field": "name", "en": "DNT", "hash": "0011f6a20dfbb637", "src": "db2@1.60.1.71346"}
-{"id": 1313503, "field": "description", "en": "Smites an enemy, inflicting Holy damage.", "hash": "20941603b5439484", "src": "db2@1.60.1.71346"}
-{"id": 1313618, "field": "name", "en": "Kill Credit (DNT)", "hash": "0dab0fa5cf43c242", "src": "db2@1.60.1.71346"}
+{"id": 1313136, "field": "name", "en": "Crystal Target", "hash": "eda5bedd868eeee5", "src": "db2@1.60.1.71542"}
+{"id": 1313138, "field": "name", "en": "Spawn Dest For Wall Stalker", "hash": "2c5199a98453d80f", "src": "db2@1.60.1.71542"}
+{"id": 1313139, "field": "name", "en": "Crystal Wall", "hash": "3e9b66e92b220a46", "src": "db2@1.60.1.71542"}
+{"id": 1313148, "field": "name", "en": "Fel Fire", "hash": "4a8df2256dd2df03", "src": "db2@1.60.1.71542"}
+{"id": 1313148, "field": "description", "en": "Fel fire inflicts $s1 Fire damage every $t1 sec.\r\n", "hash": "735907fbcb7b9d3a", "src": "db2@1.60.1.71542"}
+{"id": 1313148, "field": "aura", "en": "Fel fire inflicts $s1 Fire damage every $t1 sec.", "hash": "735907fbcb7b9d3a", "src": "db2@1.60.1.71542"}
+{"id": 1313151, "field": "name", "en": "Fel Kindling", "hash": "d22d853651221f2e", "src": "db2@1.60.1.71542"}
+{"id": 1313151, "field": "description", "en": "Inflicting $s1 Fire damage to nearby players.\r\n", "hash": "18716c3b4695f9b5", "src": "db2@1.60.1.71542"}
+{"id": 1313151, "field": "aura", "en": "Inflicting $s1 Fire damage to nearby players.", "hash": "18716c3b4695f9b5", "src": "db2@1.60.1.71542"}
+{"id": 1313152, "field": "name", "en": "Curse of the Mountain", "hash": "02495e40a043eac9", "src": "db2@1.60.1.71542"}
+{"id": 1313152, "field": "aura", "en": "The earth shifts beneath you.", "hash": "649bd89096346450", "src": "db2@1.60.1.71542"}
+{"id": 1313153, "field": "name", "en": "Curse of the Mountain", "hash": "02495e40a043eac9", "src": "db2@1.60.1.71542"}
+{"id": 1313153, "field": "description", "en": "Inflicts $s2 Shadow damage every $t2 sec and roots the target in place.\r\n", "hash": "e3e5975c803c3329", "src": "db2@1.60.1.71542"}
+{"id": 1313153, "field": "aura", "en": "Rooted. Inflicts $s2 Shadow damage every $t2 sec.", "hash": "a28979c4f95e79f4", "src": "db2@1.60.1.71542"}
+{"id": 1313252, "field": "name", "en": "Lava", "hash": "0a48ad307bfcd0c7", "src": "db2@1.60.1.71542"}
+{"id": 1313291, "field": "name", "en": "Rule of Rage (DND)", "hash": "ad211ce30af7e3b5", "src": "db2@1.60.1.71542"}
+{"id": 1313321, "field": "name", "en": "Arcane Bloom", "hash": "1ae15c45be150bb7", "src": "db2@1.60.1.71542"}
+{"id": 1313330, "field": "name", "en": "Arcane Bloom", "hash": "1ae15c45be150bb7", "src": "db2@1.60.1.71542"}
+{"id": 1313330, "field": "aura", "en": "Unstable arcane particles coalesce around your body.", "hash": "6e37da69de909d44", "src": "db2@1.60.1.71542"}
+{"id": 1313333, "field": "name", "en": "Arcane Bloom", "hash": "1ae15c45be150bb7", "src": "db2@1.60.1.71542"}
+{"id": 1313337, "field": "name", "en": "Arcane Bloom", "hash": "1ae15c45be150bb7", "src": "db2@1.60.1.71542"}
+{"id": 1313339, "field": "name", "en": "Arcane Bloom", "hash": "1ae15c45be150bb7", "src": "db2@1.60.1.71542"}
+{"id": 1313342, "field": "name", "en": "Flash of Light", "hash": "a5c4251e6cb6cef6", "src": "db2@1.60.1.71542"}
+{"id": 1313342, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71542"}
+{"id": 1313343, "field": "name", "en": "Flash of Light", "hash": "a5c4251e6cb6cef6", "src": "db2@1.60.1.71542"}
+{"id": 1313343, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71542"}
+{"id": 1313344, "field": "name", "en": "Flash of Light", "hash": "a5c4251e6cb6cef6", "src": "db2@1.60.1.71542"}
+{"id": 1313344, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71542"}
+{"id": 1313345, "field": "name", "en": "Flash of Light", "hash": "a5c4251e6cb6cef6", "src": "db2@1.60.1.71542"}
+{"id": 1313345, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71542"}
+{"id": 1313346, "field": "name", "en": "Flash of Light", "hash": "a5c4251e6cb6cef6", "src": "db2@1.60.1.71542"}
+{"id": 1313346, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71542"}
+{"id": 1313348, "field": "name", "en": "Holy Light", "hash": "4ae05da8f5d0fbe2", "src": "db2@1.60.1.71542"}
+{"id": 1313348, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71542"}
+{"id": 1313349, "field": "name", "en": "Holy Light", "hash": "4ae05da8f5d0fbe2", "src": "db2@1.60.1.71542"}
+{"id": 1313349, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71542"}
+{"id": 1313350, "field": "name", "en": "Holy Light", "hash": "4ae05da8f5d0fbe2", "src": "db2@1.60.1.71542"}
+{"id": 1313350, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71542"}
+{"id": 1313351, "field": "name", "en": "Holy Light", "hash": "4ae05da8f5d0fbe2", "src": "db2@1.60.1.71542"}
+{"id": 1313351, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71542"}
+{"id": 1313352, "field": "name", "en": "Holy Light", "hash": "4ae05da8f5d0fbe2", "src": "db2@1.60.1.71542"}
+{"id": 1313352, "field": "description", "en": "Heals a friendly target for $s1.", "hash": "be4c0f4a3ecc5b98", "src": "db2@1.60.1.71542"}
+{"id": 1313374, "field": "name", "en": "Melt Key", "hash": "4c08f17c541c140e", "src": "db2@1.60.1.71542"}
+{"id": 1313374, "field": "description", "en": "Melt the key at a forge for $s1 Bronze Bars.", "hash": "8a94dcd76d227f33", "src": "db2@1.60.1.71542"}
+{"id": 1313379, "field": "name", "en": "Prayer of Mending", "hash": "4289ee09f10ce2bf", "src": "db2@1.60.1.71542"}
+{"id": 1313379, "field": "description", "en": "Places a spell on the target that heals them the next time they take damage. When the heal occurs, Prayer of Mending jumps to a party or raid member within $41635a1 yds. Jumps up to $48113n times and lasts $48111d after each jump. This spell can only be placed on one target at a time.\r\n", "hash": "c3608d43d97c7e1d", "src": "db2@1.60.1.71542"}
+{"id": 1313381, "field": "name", "en": "Prayer of Mending", "hash": "4289ee09f10ce2bf", "src": "db2@1.60.1.71542"}
+{"id": 1313381, "field": "description", "en": "Places a spell on the target that heals them the next time they take damage. When the heal occurs, Prayer of Mending jumps to a party or raid member within $41635a1 yds. Jumps up to $48113n times and lasts $48111d after each jump. This spell can only be placed on one target at a time.\r\n", "hash": "c3608d43d97c7e1d", "src": "db2@1.60.1.71542"}
+{"id": 1313382, "field": "name", "en": "[DNT] Test Sound", "hash": "41005e118dd5e7ff", "src": "db2@1.60.1.71542"}
+{"id": 1313392, "field": "name", "en": "Summon Shen'dorei Wisp", "hash": "794e94c39dc7ff3a", "src": "db2@1.60.1.71542"}
+{"id": 1313392, "field": "description", "en": "Right Click to summon and dismiss your Shen'dorei Wisp.", "hash": "d66b7a8a8c05a82b", "src": "db2@1.60.1.71542"}
+{"id": 1313470, "field": "name", "en": "Generic Sound Squisher - Creature Crusher", "hash": "9532fff067b98ad2", "src": "db2@1.60.1.71542"}
+{"id": 1313471, "field": "name", "en": "Fear", "hash": "097bdd043b6b8a3a", "src": "db2@1.60.1.71542"}
+{"id": 1313471, "field": "description", "en": "Strikes fear in an enemy, causing it to flee in terror for $d. Only 1 target can be feared at a time.", "hash": "790d3c3066703ee4", "src": "db2@1.60.1.71542"}
+{"id": 1313471, "field": "aura", "en": "Fleeing in fear.", "hash": "fa67e4a8461af331", "src": "db2@1.60.1.71542"}
+{"id": 1313503, "field": "name", "en": "DNT", "hash": "0011f6a20dfbb637", "src": "db2@1.60.1.71542"}
+{"id": 1313503, "field": "description", "en": "Smites an enemy, inflicting Holy damage.", "hash": "20941603b5439484", "src": "db2@1.60.1.71542"}
+{"id": 1313504, "field": "name", "en": "Create Item", "hash": "afadcc2f172246a1", "src": "db2@1.60.1.71542"}
+{"id": 1313543, "field": "name", "en": "Arcane Marker", "hash": "cf507af72218aa47", "src": "db2@1.60.1.71542"}
+{"id": 1313543, "field": "aura", "en": "Your Ancient Heirloom is revealing something.", "hash": "4e580c643327ba99", "src": "db2@1.60.1.71542"}
+{"id": 1313545, "field": "name", "en": "Arcane Marker", "hash": "cf507af72218aa47", "src": "db2@1.60.1.71542"}
+{"id": 1313580, "field": "name", "en": "Arcane Marker", "hash": "cf507af72218aa47", "src": "db2@1.60.1.71542"}
+{"id": 1313618, "field": "name", "en": "Kill Credit (DNT)", "hash": "0dab0fa5cf43c242", "src": "db2@1.60.1.71542"}
+{"id": 1313642, "field": "name", "en": "Create Item", "hash": "afadcc2f172246a1", "src": "db2@1.60.1.71542"}
+{"id": 1313687, "field": "name", "en": "(DNT) Death Transform", "hash": "abd7eb51e373d258", "src": "db2@1.60.1.71542"}
+{"id": 1313907, "field": "name", "en": "Dummy", "hash": "b96ea884878ed073", "src": "db2@1.60.1.71542"}
+{"id": 1313969, "field": "name", "en": "Opening", "hash": "c8c8439c6bc312c3", "src": "db2@1.60.1.71542"}
+{"id": 1313978, "field": "name", "en": "Frigid Depths", "hash": "54c9733a45c97f47", "src": "db2@1.60.1.71542"}
+{"id": 1313978, "field": "aura", "en": "Movement speed slowed by $s1%.", "hash": "79a1e3dfb76d79bd", "src": "db2@1.60.1.71542"}
+{"id": 1313983, "field": "name", "en": "Frigid Depths", "hash": "54c9733a45c97f47", "src": "db2@1.60.1.71542"}

@@ -18,6 +18,7 @@ WFJ.Data.add("english", {
   ["gossip:0d5de14c895f42f5"] = { text = "decades=8 heard=7 mortal=1 mouth=3 that=4 uttered=6 word=5" },
   ["gossip:0d6694e17b0422f2"] = { text = "look=3 northeast=1" },
   ["gossip:0d6b86909f8267e7"] = { text = "adventures=26 always=14 bright=11 doubt=23 dusty=20 duty=8 elder=5 eyed=10 free=33 good=15 got=28 hello=1 here=4 homeland=6 however=17 i=3 later=32 many=27 more=30 old=21 ready=9 see=13 service=7 speak=31 stop=34 this=18 you=24 young=2" },
+  ["gossip:0d6cb539f6fb94c9"] = { text = "bind=21 blade=9 blood=13 breath=8 dragon=2 enter=5 fiery=7 heat=10 her=6 lair=3 manage=4 temper=14 ultimately=11 use=19 your=18" },
   ["gossip:0d7118886b942e58"] = { text = "clothwork=1 found=6 middle=3 renown=2 rise=4" },
   ["gossip:0d72d913d43299cc"] = { text = "my=1 traveler=5 weary=4 welcome=3 what=6" },
   ["gossip:0d76b6599d12646d"] = { text = "bloodshed=2 grant=6 me=5 power=4 this=1 undo=3" },

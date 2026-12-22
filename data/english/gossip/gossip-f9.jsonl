@@ -48,6 +48,7 @@
 {"id": "f9e41e017c1ae5e2", "field": "text", "en": "Vesprystus' hippogryphs will bear you swiftly to your destination.  Seek him out in Rut'theran Village, through the portal which lies in the western section of Darnassus.", "hash": "f9e41e017c1ae5e2", "src": "vmangos@13b49dc"}
 {"id": "f9e611b0d01e695e", "field": "text", "en": "$n, my duties are complete and I shall now take my leave.  Luck to you my $gfellow:lady;, and remember to keep the Bell, Wheel and Candle working!", "hash": "f9e611b0d01e695e", "src": "vmangos@13b49dc"}
 {"id": "f9ed25172b894337", "field": "text", "en": "Slow down, $r. The one you need to kill is already dead. Killing him again will serve no purpose. There are very few ways in which a lich can actually be destroyed and none of those means are available to you or I. That is why I have a plan. A plan that will have a very noticeable and real impact upon the Cult.", "hash": "f9ed25172b894337", "src": "vmangos@13b49dc"}
+{"id": "f9f3ddcb34435d05", "field": "text", "en": "I see.", "hash": "f9f3ddcb34435d05", "src": "collector@1.60.1.71427", "npcs": [257753]}
 {"id": "f9f53221afb85029", "field": "text", "en": "%s sighs.", "hash": "f9f53221afb85029", "src": "vmangos@13b49dc"}
 {"id": "f9facd6e7442e0fb", "field": "text", "en": "In case it wasn't obvious, I'm not here for customer relations.", "hash": "f9facd6e7442e0fb", "src": "vmangos@13b49dc"}
 {"id": "f9ff5bd1f2542a21", "field": "text", "en": "%s begins to search through the badges of fallen Stromgarde defenders...", "hash": "f9ff5bd1f2542a21", "src": "vmangos@13b49dc"}

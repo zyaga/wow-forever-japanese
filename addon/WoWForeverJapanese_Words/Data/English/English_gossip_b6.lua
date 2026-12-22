@@ -48,6 +48,7 @@ WFJ.Data.add("english", {
   ["gossip:b6c41e2231be9e8c"] = { text = "circle=12 corner=9 crave=3 him=6 if=4 instructing=17 often=14 other=15 seek=5 southeast=8 students=16 training=11 village=7 way=2" },
   ["gossip:b6c4cad4e798a2f0"] = { text = "coughs=3 habit=6 i=7 old=5" },
   ["gossip:b6c96d4531a69f0e"] = { text = "blaze=9 dawn=6 fireworks=3 long=1 show=4 sky=8 until=7" },
+  ["gossip:b6ca743210d30f1d"] = { text = "but=33 came=45 city=11 consequence=55 events=62 everything=49 fall=16 grace=15 lost=42 loyalty=29 moment=43 nonetheless=9 particularly=60 past=59 people=5 realize=44 rebellion=38 role=64 seems=14 so=2 soul=51 still=72 strife=17 survive=7 truly=41 try=67 we=40 wound=54 years=35" },
   ["gossip:b6d3df6e9196dd90"] = { text = "again=2 blown=3 need=4 think=1" },
   ["gossip:b6d4ebe261cefe29"] = { text = "drain=6 expedition=2 military=3 supplies=4 this=1" },
   ["gossip:b6de272a4f8ab8cc"] = { text = "assault=6 launch=7 soon=3 themselves=4 they=5 we=2 yourselves=1" },

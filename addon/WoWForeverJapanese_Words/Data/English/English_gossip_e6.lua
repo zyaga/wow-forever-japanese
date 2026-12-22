@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:e600d32c88bbea26"] = { text = "found=1" },
   ["gossip:e60a96bc671f7dbb"] = { text = "get=1 help=2" },
+  ["gossip:e60c4252b7b0eaa2"] = { text = "blinks=12 decontamination=26 faint=17 legs=14 light=10 lights=10 mist=18 neck=3 open=16 radiation=24 sensors=25 small=9 strider=2 swivels=4 tag=20 tailpipe=8 vents=15 you=5" },
   ["gossip:e60e9b9999bb49b0"] = { text = "clean=14 drink=1 establishments=3 get=2 head=10 heard=15 many=4 night=6 only=8 reasonable=12 room=11 sheets=13" },
   ["gossip:e61bfef12c52f424"] = { text = "help=2 need=3 trouble=1" },
   ["gossip:e61c65437310ea10"] = { text = "look=5 survival=2 teach=4 ways=3" },
@@ -25,7 +26,6 @@ WFJ.Data.add("english", {
   ["gossip:e67d746078ee03f0"] = { text = "father=2 please=3" },
   ["gossip:e67ed60b58fc8743"] = { text = "get=3 guys=2 right=1 time=4" },
   ["gossip:e6817059d132428b"] = { text = "ask=14 but=10 looking=4 maybe=16 plucky=1 say=5 tell=15 tower=11 well=6" },
-  ["gossip:e68246ccea9e15f6"] = { text = "folk=11 found=1 habit=8 intact=3 kid=6 surprised=4 thanks=5 use=10 you=2" },
   ["gossip:e6879ce35f7c0a91"] = { text = "almost=1 done=2" },
   ["gossip:e689e4b59a89dfd5"] = { text = "ahead=3 me=1 own=4 without=2" },
   ["gossip:e68b0921fa02efc6"] = { text = "my=1 power=2 taste=3" },

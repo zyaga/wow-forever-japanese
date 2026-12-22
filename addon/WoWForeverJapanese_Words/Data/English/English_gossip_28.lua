@@ -7,6 +7,7 @@ WFJ.Data.add("english", {
   ["gossip:2814faec60514819"] = { text = "ahhh=1 and=12 brazier=6 brotha=35 head=31 items=5 know=26 magic=22 me=28 none=18 ol'=21 ready=2 shrine=30 speak=34 spirit=10 spirits=10 talk=11 together=32 two=25 works=23 world=14 you=9" },
   ["gossip:283173c727846585"] = { text = "fell=12 grace=11 i=10 me=6 this=3 when=13 where=7 why=1 you=14" },
   ["gossip:2837dbb0fe2189f3"] = { text = "well=1" },
+  ["gossip:283b8c91eea43ef4"] = { text = "absorb=33 but=50 cost=43 craft=40 find=18 i=45 lost=2 masters=4 once=19 pay=51 power=21 scattered=9 search=14 secrets=17 things=42 unleashed=6 we=12 when=7 world=8 you=36" },
   ["gossip:284401110313613c"] = { text = "boxes=6 improve=2 picked=5 skill=1" },
   ["gossip:2844fb40fd3d4ded"] = { text = "all=35 attempting=17 but=10 cards=29 collect=36 deck=38 each=26 exchange=46 found=12 give=43 hands=19 knows=9 made=2 mysteries=15 one=8 our=42 powerful=44 purpose=5 really=7 suit=27 tell=22 that=40 their=3 them=37 trinket=45 true=4 types=24 unlock=16 usually=13 villain=18 what=6 who=1" },
   ["gossip:2845a0d2eccfd7e8"] = { text = "adventurer=27 alone=18 ambitious=26 assist=40 beasts=14 beyond=47 brave=25 but=6 cauldron=29 choose=42 confidence=36 denizens=31 dreams=45 dwarves=10 grip=12 held=13 i=2 lumbering=3 man=8 me=17 might=11 one=7 overwhelm=20 reward=50 riches=48 see=1 should=37 squire=4 such=24 surely=19 wealth=49 with=5 would=21 you=23 your=44" },

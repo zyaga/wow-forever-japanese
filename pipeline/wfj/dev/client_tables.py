@@ -2,7 +2,7 @@
 
     python -m wfj.dev.client_tables --wow "<World of Warcraft>" --product wow_classic_era --out <dir>
         [--tables ItemSparse SpellName …] [--against <dir of wago CSVs>] [--hotfixes <DBCache.bin>]
-        [--expect-build 1.60.1.69913]
+        [--expect-build 1.60.1.69913] [--fill <dir of wago CSVs>]
 
 Reads `.build.info` and `Data/` of the install, never writes there (an --out inside it is refused), and makes
 no network call. Writes all selected tables or none: a failed table leaves --out as it was; the written tables
@@ -12,7 +12,11 @@ as `<version>.<build>`, rows, hotfixes and encrypted skips per table. `--against
 column, parsed as the importers read it (and through the importer's own reader where one covers the table),
 with the wago.tools CSVs of the same build and exits 1 on any difference. `--expect-build` refuses, before
 anything is written, an install of another build (a client's folder is pinned to one build, and the
-tables of a build the client no longer runs cannot be extracted again)."""
+tables of a build the client no longer runs cannot be extracted again).
+
+`--fill` reads the rows the install holds encrypted from the wago.tools CSVs of the same build (their stamp
+says which build they are). Either way --out/locked-rows.tsv records, per table with such rows, what was
+added or that nobody read them; the imports refuse a folder with unread ones (`io/locked_rows`)."""
 
 from __future__ import annotations
 
@@ -22,7 +26,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-from wfj.io import casc, client_tables, dbcache, tables_stamp
+from wfj.io import casc, client_tables, dbcache, locked_rows, tables_stamp
 
 SHOW_DIFFERENCES = 20
 
@@ -38,6 +42,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--out", required=True, type=Path)
     ap.add_argument("--tables", nargs="+", help=f"subset of {list(client_tables.TABLES)}")
     ap.add_argument("--against", type=Path, help="dir of wago.tools CSVs of the same build to compare with")
+    ap.add_argument("--fill", type=Path, help="dir of wago.tools CSVs of the same build: the encrypted rows")
     ap.add_argument("--hotfixes", type=Path, help="the client's Cache/ADB/<locale>/DBCache.bin (read only)")
     ap.add_argument("--expect-build", help="refuse an install of any other build (e.g. 1.60.1.69913)")
     args = ap.parse_args(argv)
@@ -69,6 +74,7 @@ def main(argv: list[str] | None = None) -> int:
     failed = False
     with tempfile.TemporaryDirectory(prefix=".client-tables-", dir=args.out) as tmp:
         written = []
+        locked: locked_rows.Rows = {}
         for table in tables:
             try:
                 ex = client_tables.extract(archive, table, hotfixes)
@@ -80,21 +86,18 @@ def main(argv: list[str] | None = None) -> int:
                 print(f"client-tables: {e}", file=sys.stderr)
                 failed = True
                 continue
+            own = len(ex.rows)
+            if n := client_tables.locked_count(ex):
+                try:
+                    locked[table.name] = (n, _fill(ex, args.fill, archive.info.version))
+                except (OSError, ValueError) as e:
+                    print(f"client-tables: --fill {table.name}: {e}", file=sys.stderr)
+                    failed = True
+                    continue
             out = Path(tmp) / f"{table.name}.csv"
             client_tables.write_csv(ex, out)
             written.append(out)
-            print(f"{table.name}: {len(ex.rows)} rows")
-            for s in ex.skipped:
-                print(f"  encrypted: section {s.section}, {s.records} records skipped (key {s.key_name})")
-            if ex.copies_hidden:
-                print(f"  encrypted: {ex.copies_hidden} copied rows hidden (source in a skipped section)")
-            if ex.hotfixed:
-                h = ex.hotfixed
-                print(
-                    f"  hotfixes: {h['replaced']} rows replaced, {h['added']} added, {h['removed']} removed"
-                )
-            for note in ex.notes:
-                print(f"  {note}")
+            _report(ex, own, locked.get(table.name))
             if args.against:
                 failed |= not _compare(table, out, args.against / f"{table.name}.csv", ex.prehotfix)
         if failed:
@@ -107,9 +110,36 @@ def main(argv: list[str] | None = None) -> int:
             shutil.move(str(out), args.out / out.name)
         # the imports check this stamp against their --src / --build; written once every CSV is in
         # place
+        locked_rows.write(args.out, locked, [out.stem for out in written])
         tables_stamp.write(args.out, [out.stem for out in written], f"db2@{archive.info.version}")
     print(f"wrote {len(written)} tables → {args.out} (stamped db2@{archive.info.version})")
     return 0
+
+
+def _report(ex: client_tables.Extracted, own: int, locked: tuple[int, list[str] | None] | None) -> None:
+    """What was read of one table. `own` is the rows the install gave, before any wago.tools row."""
+    print(f"{ex.table.name}: {own} rows")
+    for s in ex.skipped:
+        print(f"  encrypted: section {s.section}, {s.records} records skipped (key {s.key_name})")
+    if ex.copies_hidden:
+        print(f"  encrypted: {ex.copies_hidden} copied rows hidden (source in a skipped section)")
+    if locked is not None and locked[1] is None:
+        print("  encrypted rows not read (no wago.tools copy of this build)")
+    elif locked is not None:
+        print(f"  encrypted: {len(locked[1])} rows added from wago.tools")
+    if ex.hotfixed:
+        h = ex.hotfixed
+        print(f"  hotfixes: {h['replaced']} rows replaced, {h['added']} added, {h['removed']} removed")
+    for note in ex.notes:
+        print(f"  {note}")
+
+
+def _fill(ex: client_tables.Extracted, folder: Path | None, build: str) -> list[str] | None:
+    """The keys added from `folder`'s copy of the table; None when it holds none of this build."""
+    csv = folder / f"{ex.table.name}.csv" if folder else None
+    if csv is None or not csv.is_file() or tables_stamp.read(folder).get(ex.table.name) != f"wago@{build}":
+        return None
+    return client_tables.fill_locked(ex, csv)
 
 
 def _hotfixes(path: Path | None, archive: casc.LocalArchive) -> dbcache.HotfixCache | None:

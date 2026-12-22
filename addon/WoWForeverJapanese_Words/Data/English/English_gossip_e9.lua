@@ -2,6 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:e90e2a237b13c141"] = { text = "i=6 me=1 mind=5 my=3 smell=4" },
+  ["gossip:e9106f6af528947d"] = { text = "battle=2 before=3 circumstances=53 concern=32 constructions=38 defense=6 efforts=47 engineers'=16 even=70 experience=19 genius=62 guild=17 gyrocopters=10 hard=14 here=4 long=41 lumber=29 machinery=21 machines=11 miss=63 mountain=26 old=61 permitted=54 repaid=59 teaching=56 that=60 trees=24 voiced=33 we=35 weld=69 when=34 without=65 working=15 workshop=13" },
   ["gossip:e914eb01c30d4c39"] = { text = "'em=2 charge=1" },
   ["gossip:e917dccb91629a40"] = { text = "but=1 caused=7 formulae=4 initial=5 isn't=9 magical=3 problems=6" },
   ["gossip:e91e6e1bd2587f11"] = { text = "loose=6 round=5 something=2 there's=3 warning=4" },

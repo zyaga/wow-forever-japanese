@@ -9,7 +9,9 @@ import pytest
 
 from wfj.cmd import check, import_english, served
 from wfj.cmd import import_ as imp
-from wfj.core.model import UI_FAMILIES, validate_line
+from wfj.core.hashing import key as hash_key
+from wfj.core.model import UI_FAMILIES, english_line, validate_line
+from wfj.core.normalize import normalize_v1
 from wfj.io import client_tables, wago
 from wfj.io.jsonl_store import Store
 
@@ -159,6 +161,32 @@ def test_wago_ui_imports_only_the_listed_family_keys(root, data, tmp_path):
     assert lines["EmoteText:2"]["en"] == "%s waves at you."
     assert lines["CreatureType:7"]["src"] == f"db2@{BUILD}"
     assert "FactionDescription:2721" not in lines  # a developer row: never listed, never imported
+
+
+def test_the_npc_lines_of_the_client_tables_join_the_gossip_english(root, data, tmp_path):
+    tables = _family_folder(root, tmp_path)
+    known, reworded = "Need a hand, friend?", "The old wording."
+    _csv(tables / "BroadcastText.csv", "ID,Text_lang", [
+        '10,"Who goes there?\r\n\r\nSpeak, $n!"', f'11,"{known}"', "12,The new wording.", "13,A subtitle."])
+    text = {10: "Who goes there?$B$BSpeak, $n!", 11: known, 12: reworded, 13: "A subtitle."}
+    keys = {n: hash_key(normalize_v1(t)) for n, t in text.items()}
+    rows = tmp_path / "family_rows.txt"
+    rows.write_text("".join(f"BroadcastText:{n}  {'curated' if n == 13 else 'gossip'}  {k}  # …\n"
+                            for n, k in keys.items()), encoding="utf-8")
+    sent = english_line(keys[11], "text", known, keys[11], "collector@1.60.1.70000", npcs=[5])
+    Store(data, english=True).save("gossip", [sent])
+    ui_keys = tmp_path / "ui_keys.txt"
+    ui_keys.write_text("FactionDescription:69\n", encoding="utf-8")
+    argv = ["english", "wago-ui", str(tables / "GlobalStrings.excerpt.csv"), str(tables / "ItemSubClass.excerpt.csv"),
+            "--families", str(tables), "--gossip-rows", str(rows), "--keys", str(ui_keys), "--build", BUILD,
+            "--src", "db2"]
+    for _ in range(2):  # a second import adds nothing
+        assert imp.run(argv) == 0
+        lines = {ln["id"]: ln for ln in Store(data, english=True).load("gossip")}
+        assert lines == {
+            keys[11]: sent,  # a line a player sent keeps its source and its speaker
+            keys[10]: english_line(keys[10], "text", text[10], keys[10], f"db2@{BUILD}"),
+        }  # and neither the row reworded since the list was reviewed nor the row with another reason comes in
 
 
 def test_item_subclass_names_take_the_long_name_else_the_short_one(root, tmp_path):

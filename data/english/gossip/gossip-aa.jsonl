@@ -1,5 +1,6 @@
 {"id": "aa0454ef9a7146e3", "field": "text", "en": "Your skill in blacksmithing is exceptional, $n. The time has come to make a decision. There are two paths you may choose: The way of the weaponsmith or the art of the armorsmith.$B$BBe warned, when you have chosen to dedicate yourself to a path, there is no going back. The discipline each path requires leaves no room for hybrids.", "hash": "aa0454ef9a7146e3", "src": "vmangos@13b49dc"}
 {"id": "aa0a17cc818d2d26", "field": "text", "en": "Wahehe! I'm taking you down with me!", "hash": "aa0a17cc818d2d26", "src": "vmangos@13b49dc"}
+{"id": "aa0ce8aa47ac48fb", "field": "text", "en": "<The woman on the riverbank is lifeless, soaked in blood from many visible wounds.>", "hash": "aa0ce8aa47ac48fb", "src": "collector@1.60.1.71427", "npcs": [270191]}
 {"id": "aa11a93a4933a558", "field": "text", "en": "Pamela?  Are you there, honey?", "hash": "aa11a93a4933a558", "src": "vmangos@13b49dc"}
 {"id": "aa1a14fc6ccbf822", "field": "text", "en": "Hi, I am here for training.", "hash": "aa1a14fc6ccbf822", "src": "vmangos@13b49dc"}
 {"id": "aa1aa213dab5d8ce", "field": "text", "en": "This evil I have unleashed... In whose hand does the power my goddess granted to me now lie... By whose hand is it directed?", "hash": "aa1aa213dab5d8ce", "src": "vmangos@13b49dc"}
@@ -39,6 +40,7 @@
 {"id": "aab8743a2e1ea570", "field": "text", "en": "I'm not feeling so well...", "hash": "aab8743a2e1ea570", "src": "vmangos@13b49dc"}
 {"id": "aaba3d1f901064e8", "field": "text", "en": "This moonlight will send you to Ironforge.  But who'd want to leave this party?", "hash": "aaba3d1f901064e8", "src": "vmangos@13b49dc"}
 {"id": "aac0240547a347fe", "field": "text", "en": "All of us, working collectively, have accomplished a great task. Now an even greater one confronts us. We only await the completion of the Horde's gathering efforts and then we shall all confront the Silithid and their masters together.", "hash": "aac0240547a347fe", "src": "vmangos@13b49dc"}
+{"id": "aac63f514782c311", "field": "text", "en": "It clobbering time?", "hash": "aac63f514782c311", "src": "collector@1.60.1.71346"}
 {"id": "aacfb5cab16a76ce", "field": "text", "en": "But his son is dead.", "hash": "aacfb5cab16a76ce", "src": "vmangos@13b49dc"}
 {"id": "aad2f789c68d7920", "field": "text", "en": "The work to rebuild and heal Hyjal begins inside of us. We cannot walk through this summit with poison in the heart, or vengeance on the mind.$B$BMuch energy is spent trying to match the fury of an enemy.$B$BWhat can we do to unwind old injuries, to help restore this land?", "hash": "aad2f789c68d7920", "src": "collector@1.60.1.71139", "npcs": [264795]}
 {"id": "aad4769c0344732e", "field": "text", "en": "Well done! I should be fine on my own from here. Remember to talk to Delgren when you return to Maestra's Post in Ashenvale.", "hash": "aad4769c0344732e", "src": "vmangos@13b49dc"}

@@ -24,6 +24,7 @@ WFJ.Data.add("gossip", {
   ["d299426d276a1c64"] = { "君が探しているのはHall of Legendsだ。Valley of Strengthの西側、そのはるか上にある。士官でなければ中には入れないが、外にいるSergeant Ba'shaとなら話せる。", "." },
   ["d2a0e6a69382621a"] = { "では……Earthenは石から造られたというのか？", "." },
   ["d2a58e9fb644ea16"] = { "やあKnot、俺は仕立屋なんだ。ogreのスーツの作り方を教えてもらえないかな？", "." },
+  ["d2ab567a4ffbfff5"] = { "素晴らしい、では始めよう……", "." },
   ["d2ae026180ad4b65"] = { "そいつらを広間から追い出せ。無用な詮索は要らん。", "." },
   ["d2af1bb5f3135845"] = { "部族の革細工を教えることはできない、{name}。Tanarisへ行き、Narain Soothfancyの家を探しなさい。そこで「Soothsaying for Dummies」という本を調べるのだ。", "." },
   ["d2b403e1d9b2559e"] = { "Hordeのために！", "." },

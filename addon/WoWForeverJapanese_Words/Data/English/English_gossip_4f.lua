@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:4f02874e1918def7"] = { text = "where=1" },
   ["gossip:4f04aa74a646fd68"] = { text = "nerves=2 thorium=1" },
+  ["gossip:4f1833d2d593d3da"] = { text = "defeated=1" },
   ["gossip:4f18677c9b783eba"] = { text = "ambassador=2 efforts=5 here=11 i=1 know=14 mighty=3 progress=7 toward=4 what=13 you=8" },
   ["gossip:4f1bc461163ff1f7"] = { text = "and=2 don't=5 either=4 i=3 money=1" },
   ["gossip:4f37a64ab6915f7c"] = { text = "destination=1 guidance=2 require=3" },
@@ -16,6 +17,7 @@ WFJ.Data.add("english", {
   ["gossip:4f49dc5c7ce5ee6a"] = { text = "my=1 village=2 what=3" },
   ["gossip:4f59dfa4d4992c4c"] = { text = "father=3 get=2 gone=4 inside=1 safe=7 while=5" },
   ["gossip:4f5c84d507f53f93"] = { text = "attack=2 currently=1" },
+  ["gossip:4f6d98b3083a4a77"] = { text = "excited=7 this=1" },
   ["gossip:4f71376c5ee51c1d"] = { text = "cheated=1" },
   ["gossip:4f717e35e6780119"] = { text = "before=4 hurry=5 more=2 show=3 them=1" },
   ["gossip:4f770c9a355e7429"] = { text = "exalted=1" },

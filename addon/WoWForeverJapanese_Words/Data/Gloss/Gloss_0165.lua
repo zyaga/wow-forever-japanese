@@ -556,7 +556,6 @@ WFJ.Data.add("gloss", {
   [165558] = "被験者\tひけんしゃ\ttest subjects",
   [165559] = "裁く\tさばく\tjudged (being judged)",
   [165560] = "裁く\tさばく\tjudges",
-  [165561] = "裂く\tさく\truptures (tears)",
   [165562] = "装備\tそうび\t-wearing (equipment)",
   [165563] = "装備\tそうび\tequipment (slot)",
   [165564] = "装備\tそうび\tequipment (worn)",

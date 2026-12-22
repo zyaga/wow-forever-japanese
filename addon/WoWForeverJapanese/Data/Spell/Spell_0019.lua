@@ -29,7 +29,7 @@ WFJ.Data.add("spell", {
   [19185] = { nil, "動けません。", nil, 0x7d75228d, "mu", nil, 0 },
   [19194] = { "術者に$N1回の追加攻撃を与えます。", nil, 0x2dd42c6d, nil, "um", 1 },
   [19196] = { "敵に突進し、対象とその近くの仲間に$N1のダメージを与え、全員を吹き飛ばします。", nil, 0xad69abce, nil, "um", 1 },
-  [19199] = { "体力とマナを$N1回復します。", nil, 0xae297298, nil, "um", 1 },
+  [19199] = { "体力を$N1、マナを$N2回復します。", nil, 0xb5420f04, nil, "um", 2 },
   [19204] = { "Devilsaur Gauntletsの作り方を習得します。", nil, 0x2902107d, nil, "um", 0 },
   [19213] = { "Onyxia Scale Cloakの作り方を習得します。", nil, 0xbebd8227, nil, "um", 0 },
   [19228] = { "Wing Clipに、$N1%の確率で対象を$D1の間移動不能にする効果を付与します。", nil, 0xabb7dcf7, nil, "um", 2 },

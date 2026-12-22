@@ -821,6 +821,7 @@ WFJ.Data.add("english", {
   ["ui:SPELL_FAILED_CUSTOM_ERROR_2714"] = { text = "all=5 challenge=1 chambers=6 completed=7 deemed=4 must=8" },
   ["ui:SPELL_FAILED_CUSTOM_ERROR_2715"] = { text = "all=8 challenge=4 chambers=9 completed=10 deemed=7 members=1 must=11" },
   ["ui:SPELL_FAILED_CUSTOM_ERROR_2716"] = { text = "requires=1" },
+  ["ui:SPELL_FAILED_CUSTOM_ERROR_2717"] = { text = "ancient=1 masterwork=2 requires=3" },
   ["ui:SPELL_FAILED_CUSTOM_ERROR_272"] = { text = "must=6 this=1 trinket=2 use=3" },
   ["ui:SPELL_FAILED_CUSTOM_ERROR_2725"] = { text = "challenge=2 enter=1 only=4" },
   ["ui:SPELL_FAILED_CUSTOM_ERROR_273"] = { text = "combat=1 must=3" },

@@ -24,6 +24,7 @@ WFJ.Data.add("english", {
   ["gossip:e376e6df7c2df30c"] = { text = "maybe=9 things=7 well=1" },
   ["gossip:e377a84ee7944a78"] = { text = "lost=1" },
   ["gossip:e3788fe11bfcea8b"] = { text = "young=1" },
+  ["gossip:e37d94c0e46ddaa0"] = { text = "distance=3 keeping=4 respectful=2" },
   ["gossip:e389e6732ee520a1"] = { text = "rumors=1 true=2" },
   ["gossip:e3902c53c7fd596d"] = { text = "bandages=1 find=16 house=15 knowledge=10 life=6 necessities=7 plains=5 side=13 such=3 teach=11 things=4 this=9 venoms=2" },
   ["gossip:e3a25f09cbc6cef0"] = { text = "lounge=2 officers'=1" },

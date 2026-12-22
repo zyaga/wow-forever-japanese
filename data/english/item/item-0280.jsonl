@@ -1,197 +1,319 @@
-{"id": 280009, "field": "name", "en": "Titanosaur Scale Pendant", "hash": "98d483ec6a0d2126", "src": "db2@1.60.1.71139"}
-{"id": 280010, "field": "name", "en": "Gargantuan Wristguards", "hash": "267be3734b9c71fd", "src": "db2@1.60.1.71139"}
-{"id": 280011, "field": "name", "en": "Deeproar Cord", "hash": "1b8c2ea0aa0bd658", "src": "db2@1.60.1.71139"}
-{"id": 280012, "field": "name", "en": "Talon of Tor'Rel", "hash": "7654e92fefdb734b", "src": "db2@1.60.1.71139"}
-{"id": 280013, "field": "name", "en": "Frostfang Mail Vest", "hash": "bde0eb949bcce5ae", "src": "db2@1.60.1.71139"}
-{"id": 280014, "field": "name", "en": "Raptorscale Bulwark", "hash": "41463fb6e8c26d67", "src": "db2@1.60.1.71139"}
-{"id": 280015, "field": "name", "en": "Venomvessel Ring", "hash": "fe49d18c2b520aae", "src": "db2@1.60.1.71139"}
-{"id": 280016, "field": "name", "en": "Spiderchitin Wrap", "hash": "e7df76c1ef2d2214", "src": "db2@1.60.1.71139"}
-{"id": 280016, "field": "description", "en": "Increased Feral Combat +$s1.", "hash": "3029c093ccc747e6", "src": "db2@1.60.1.71139"}
-{"id": 280017, "field": "name", "en": "Octoclaw Chain Boots", "hash": "6d1dbba450fdbca1", "src": "db2@1.60.1.71139"}
-{"id": 280018, "field": "name", "en": "Hammer of Thundering Hooves", "hash": "10b0be9e2ac7fe2c", "src": "db2@1.60.1.71139"}
-{"id": 280019, "field": "name", "en": "Dinofrill Casque", "hash": "b2e802676b2996a1", "src": "db2@1.60.1.71139"}
-{"id": 280020, "field": "name", "en": "Deep Jungle Rifle", "hash": "76dc3f2061773789", "src": "db2@1.60.1.71139"}
-{"id": 280021, "field": "name", "en": "Tooth of the Matriarch", "hash": "d33aae7525e4d1b3", "src": "db2@1.60.1.71139"}
-{"id": 280022, "field": "name", "en": "Scaleguard Scimitar", "hash": "c36a42d68c99a712", "src": "db2@1.60.1.71139"}
-{"id": 280023, "field": "name", "en": "Nanaya's Control Spire", "hash": "f7b3851ca19b2cbf", "src": "db2@1.60.1.71139"}
-{"id": 280024, "field": "name", "en": "Legplates of Reinforced Crystal", "hash": "bd5428671481a575", "src": "db2@1.60.1.71139"}
-{"id": 280025, "field": "name", "en": "Leggings of Curation", "hash": "bf281ad908672c74", "src": "db2@1.60.1.71139"}
-{"id": 280026, "field": "name", "en": "Albinofur Grips", "hash": "086e54621cd6b485", "src": "db2@1.60.1.71139"}
-{"id": 280027, "field": "name", "en": "Crownroar Chestplate", "hash": "19f30c1b831908d8", "src": "db2@1.60.1.71139"}
-{"id": 280028, "field": "name", "en": "Heartflame Gauntlets", "hash": "8e80a3439091df19", "src": "db2@1.60.1.71139"}
-{"id": 280029, "field": "name", "en": "Cinderedge Crescent", "hash": "c1764e894a34952d", "src": "db2@1.60.1.71139"}
-{"id": 280031, "field": "name", "en": "Sparklance Wand", "hash": "695c6254a4ecf6a6", "src": "db2@1.60.1.71139"}
-{"id": 280032, "field": "name", "en": "Bolt's Charged Eyeball", "hash": "e2d9acbe3a1e2811", "src": "db2@1.60.1.71139"}
-{"id": 280032, "field": "description", "en": "Equip: Dealing damage has a chance to deal 60 Nature damage to you or your current target. Deals 3 times as much damage to Dinosaurs.", "hash": "dee25a186dac2e5f", "src": "collector@1.60.1.71037"}
-{"id": 280042, "field": "name", "en": "Tattered Spellbook", "hash": "be42159c62b71ad7", "src": "db2@1.60.1.71346"}
-{"id": 280045, "field": "name", "en": "Regal Direhorn Drape", "hash": "82527d64bdb332c4", "src": "db2@1.60.1.71139"}
-{"id": 280056, "field": "name", "en": "Flameslash Crescent", "hash": "c44b2d294bf2123c", "src": "db2@1.60.1.71139"}
-{"id": 280057, "field": "name", "en": "Robes of Dark Summons", "hash": "2da4efb9236c92dc", "src": "db2@1.60.1.71139"}
-{"id": 280058, "field": "name", "en": "Impish Chain Hood", "hash": "53cf577ec6496c1d", "src": "db2@1.60.1.71139"}
-{"id": 280059, "field": "name", "en": "Tuskblade Halberd", "hash": "dba02159eeb7e52e", "src": "db2@1.60.1.71139"}
-{"id": 280060, "field": "name", "en": "Lucky Shovelnose Tuft", "hash": "c0cab59690264537", "src": "db2@1.60.1.71139"}
-{"id": 280060, "field": "description", "en": "Increases your chance to Dodge by $s1% for $d.", "hash": "a3828625958eb311", "src": "db2@1.60.1.71139"}
-{"id": 280061, "field": "name", "en": "Spike Crested Bracers", "hash": "b056ddaff1e265ac", "src": "db2@1.60.1.71139"}
-{"id": 280062, "field": "name", "en": "Cloak of the Fleshborer", "hash": "20cc8f3f98bd0551", "src": "db2@1.60.1.71139"}
-{"id": 280063, "field": "name", "en": "Bloodfur Bulwark", "hash": "5540de9e02776fb6", "src": "db2@1.60.1.71139"}
-{"id": 280064, "field": "name", "en": "Withering Grips", "hash": "eaf16e6115c84fc1", "src": "db2@1.60.1.71139"}
-{"id": 280065, "field": "name", "en": "Behemoth Bones", "hash": "a8b030f36ebbd1d6", "src": "db2@1.60.1.71139"}
-{"id": 280065, "field": "description", "en": "Crack open the bone, healing yourself for $s1 and your nearest ally for $s2. ", "hash": "02d768f2a9c509b7", "src": "db2@1.60.1.71139"}
-{"id": 280066, "field": "name", "en": "Trousers of the Ebon Giant", "hash": "2e80effe15fb100a", "src": "db2@1.60.1.71139"}
-{"id": 280067, "field": "name", "en": "Blackmaw Chain Belt", "hash": "13bf6e1d8bd72521", "src": "db2@1.60.1.71139"}
-{"id": 280068, "field": "name", "en": "Bloody Claws of Attack", "hash": "90882cf840b2a3a0", "src": "db2@1.60.1.71139"}
-{"id": 280068, "field": "description", "en": "Increased Fist Weapons +$s1.", "hash": "cffc03044977ec6c", "src": "db2@1.60.1.71139"}
-{"id": 280069, "field": "name", "en": "Shamanic Wristguards", "hash": "3245602622d1d45c", "src": "db2@1.60.1.71139"}
-{"id": 280070, "field": "name", "en": "Veilpiercer Girdle", "hash": "53eab0f8ce61b2e1", "src": "db2@1.60.1.71139"}
-{"id": 280071, "field": "name", "en": "Flamebreak Talisman", "hash": "7584b9ba8cd327d4", "src": "db2@1.60.1.71139"}
-{"id": 280071, "field": "description", "en": "Increase your agility by $s1 for $d. If there is an elemental nearby, gain an additional $s2.", "hash": "c56ec730993e70e6", "src": "db2@1.60.1.71139"}
-{"id": 280072, "field": "name", "en": "Cowl of Dark Ambition", "hash": "daab865487819fa1", "src": "db2@1.60.1.71139"}
-{"id": 280073, "field": "name", "en": "Burnished Pridescales", "hash": "37d942f1e4dcbbb5", "src": "db2@1.60.1.71139"}
-{"id": 280074, "field": "name", "en": "Scalding Flamehoof", "hash": "ea0138fe3a2072f6", "src": "db2@1.60.1.71139"}
-{"id": 280074, "field": "description", "en": "Increases Fire damage taken by $s1% and movement speed by $s2% for $d.", "hash": "11d99fba9ea87a55", "src": "db2@1.60.1.71139"}
-{"id": 280075, "field": "name", "en": "Bleak Eye Shoulderplates", "hash": "8e27c49d1df90e95", "src": "db2@1.60.1.71139"}
-{"id": 280076, "field": "name", "en": "Horns of Varrox", "hash": "6a1b7f1897e08b74", "src": "db2@1.60.1.71139"}
-{"id": 280077, "field": "name", "en": "Fist of Revelation", "hash": "c8622835d44e0de1", "src": "db2@1.60.1.71139"}
-{"id": 280078, "field": "name", "en": "Apprentice's Protective Treads", "hash": "f7d3984f66332503", "src": "db2@1.60.1.71139"}
-{"id": 280079, "field": "name", "en": "Lunarlight Robe", "hash": "7d4f1def02cb11e8", "src": "db2@1.60.1.71139"}
-{"id": 280080, "field": "name", "en": "Claymore of Two Moons", "hash": "ecff037bf475abfd", "src": "db2@1.60.1.71139"}
-{"id": 280080, "field": "description", "en": "Your attacks have a chance to Wax, dealing $1319378s1 Arcane damage or Wane, granting $1319382s1 Strength for $1319382d.", "hash": "92f3b255410f4315", "src": "db2@1.60.1.71139"}
-{"id": 280081, "field": "name", "en": "Sad-Sack Sandals", "hash": "09ac8204409b002d", "src": "db2@1.60.1.71139"}
-{"id": 280081, "field": "description", "en": "Reduces the hit chance of Fear effects against you by $s1%.", "hash": "d3bb670ecca93f07", "src": "db2@1.60.1.71139"}
-{"id": 280082, "field": "name", "en": "Staff of Sorrow", "hash": "c212629300157f7f", "src": "db2@1.60.1.71139"}
-{"id": 280083, "field": "name", "en": "Truesight Rifle", "hash": "53e8dfd78f65dbb3", "src": "db2@1.60.1.71139"}
-{"id": 280084, "field": "name", "en": "Furbolg Rib Protector", "hash": "ee6152d924cdcf8d", "src": "db2@1.60.1.71139"}
-{"id": 280085, "field": "name", "en": "Tunnelweb Pincer", "hash": "4a5df74d3b3d9f62", "src": "db2@1.60.1.71139"}
-{"id": 280086, "field": "name", "en": "Octofinger Gauntlets", "hash": "316d59512d65fe83", "src": "db2@1.60.1.71139"}
-{"id": 280087, "field": "name", "en": "Soft Nightsaber Pelt", "hash": "2954183bf7b7a428", "src": "db2@1.60.1.71346"}
-{"id": 280088, "field": "name", "en": "Soft Saber Sack", "hash": "72d41404a4b08c1d", "src": "db2@1.60.1.71346"}
-{"id": 280092, "field": "name", "en": "Wyrmtail", "hash": "89ef0aca283cdba9", "src": "db2@1.60.1.71346"}
-{"id": 280095, "field": "name", "en": "Cryptwalker Bracers", "hash": "4da880b831b0fe24", "src": "db2@1.60.1.71139"}
-{"id": 280096, "field": "name", "en": "Tomb Robber's Gloves", "hash": "04ff57c190ddd270", "src": "db2@1.60.1.71139"}
-{"id": 280099, "field": "name", "en": "Crimson Crate", "hash": "d23cfb83254b9735", "src": "db2@1.60.1.71346"}
-{"id": 280103, "field": "name", "en": "Razormaw Incisor", "hash": "28575ae1a7fe967e", "src": "db2@1.60.1.71346"}
-{"id": 280132, "field": "name", "en": "Perfect Razormaw Egg", "hash": "91b39fd731fd6932", "src": "db2@1.60.1.71346"}
-{"id": 280179, "field": "name", "en": "Shipping Label", "hash": "e6d6b8f11fa6869a", "src": "db2@1.60.1.71346"}
-{"id": 280180, "field": "name", "en": "Shipping Label", "hash": "e6d6b8f11fa6869a", "src": "db2@1.60.1.71346"}
-{"id": 280181, "field": "name", "en": "Redstone Basilisk Scale", "hash": "01373ae6287a0678", "src": "db2@1.60.1.71346"}
-{"id": 280203, "field": "name", "en": "Jameson's Training Sword", "hash": "4afdf669afc9a373", "src": "db2@1.60.1.71346"}
-{"id": 280304, "field": "name", "en": "Invisible Dagger", "hash": "24e1060e2b7cae8c", "src": "db2@1.60.1.71139"}
-{"id": 280306, "field": "name", "en": "Whimsical Waistwrap", "hash": "d4e6cc45e2656be1", "src": "db2@1.60.1.71346"}
-{"id": 280307, "field": "name", "en": "Gizmo Girdle", "hash": "d31940a6fc403fd3", "src": "db2@1.60.1.71346"}
-{"id": 280308, "field": "name", "en": "Clanking Cord", "hash": "962b88b8c9b80034", "src": "db2@1.60.1.71346"}
-{"id": 280310, "field": "name", "en": "Floppy Goggles", "hash": "d2f64261f0f4a84a", "src": "db2@1.60.1.71346"}
-{"id": 280310, "field": "description", "en": "Allows you to look far into the distance.", "hash": "4c99356daeaf0bf4", "src": "db2@1.60.1.71346"}
-{"id": 280311, "field": "name", "en": "Bent Goggles", "hash": "916e89084f7cd1aa", "src": "db2@1.60.1.71346"}
-{"id": 280311, "field": "description", "en": "Allows you to look far into the distance.", "hash": "4c99356daeaf0bf4", "src": "db2@1.60.1.71346"}
-{"id": 280312, "field": "name", "en": "Stuckbutton Goggles", "hash": "189ed442b5d323f4", "src": "db2@1.60.1.71346"}
-{"id": 280312, "field": "description", "en": "Allows you to look far into the distance.", "hash": "4c99356daeaf0bf4", "src": "db2@1.60.1.71346"}
-{"id": 280313, "field": "name", "en": "Dented Goggles", "hash": "cef799ad229c134b", "src": "db2@1.60.1.71346"}
-{"id": 280313, "field": "description", "en": "Allows you to look far into the distance.", "hash": "4c99356daeaf0bf4", "src": "db2@1.60.1.71346"}
-{"id": 280317, "field": "name", "en": "Frying Pan", "hash": "0fc1457bc1df76a7", "src": "db2@1.60.1.71346"}
-{"id": 280319, "field": "name", "en": "Unruptured Stalker Gland", "hash": "7d08a95d6ac67798", "src": "db2@1.60.1.71346"}
-{"id": 280321, "field": "name", "en": "Schematic: Whimsical Waistwrap", "hash": "5a7e001fa4776fd9", "src": "db2@1.60.1.71346"}
-{"id": 280321, "field": "description", "en": "Teaches you how to craft Whimsical Waistwrap.", "hash": "1981f33000163d75", "src": "db2@1.60.1.71346"}
-{"id": 280322, "field": "name", "en": "Schematic: Gizmo Girdle", "hash": "a8c9142b7a1d0aa0", "src": "db2@1.60.1.71346"}
-{"id": 280322, "field": "description", "en": "Teaches you how to craft Gizmo Girdle.", "hash": "7c689c4484aad1b5", "src": "db2@1.60.1.71346"}
-{"id": 280323, "field": "name", "en": "Schematic: Clanking Cord", "hash": "ef24c5592553fded", "src": "db2@1.60.1.71346"}
-{"id": 280323, "field": "description", "en": "Teaches you how to craft Clanking Cord.", "hash": "79ff0c1b4f36e989", "src": "db2@1.60.1.71346"}
-{"id": 280324, "field": "name", "en": "Schematic: Serrated Strap", "hash": "764badfb32bf2c05", "src": "db2@1.60.1.71346"}
-{"id": 280324, "field": "description", "en": "Teaches you how to craft Serrated Strap.", "hash": "ee4ab00c17a9e337", "src": "db2@1.60.1.71346"}
-{"id": 280325, "field": "name", "en": "Schematic: Floppy Goggles", "hash": "5a8049aa58c6b2eb", "src": "db2@1.60.1.71346"}
-{"id": 280325, "field": "description", "en": "Teaches you how to craft Floppy Goggles.", "hash": "b5365a536d9d9dd9", "src": "db2@1.60.1.71346"}
-{"id": 280326, "field": "name", "en": "Schematic: Bent Goggles", "hash": "671e5c8dcd599c66", "src": "db2@1.60.1.71346"}
-{"id": 280326, "field": "description", "en": "Teaches you how to craft Bent Goggles.", "hash": "e20ca5c0028e9af9", "src": "db2@1.60.1.71346"}
-{"id": 280327, "field": "name", "en": "Schematic: Stuckbutton Goggles", "hash": "9e36081777e527ec", "src": "db2@1.60.1.71346"}
-{"id": 280327, "field": "description", "en": "Teaches you how to craft Stuckbutton Goggles.", "hash": "c0ae07c21ccef4cb", "src": "db2@1.60.1.71346"}
-{"id": 280328, "field": "name", "en": "Schematic: Dented Goggles", "hash": "5681a0f68a6e1ddb", "src": "db2@1.60.1.71346"}
-{"id": 280328, "field": "description", "en": "Teaches you how to craft Dented Goggles.", "hash": "a9e6062d57b613e8", "src": "db2@1.60.1.71346"}
-{"id": 280330, "field": "name", "en": "Carnage's Head", "hash": "1fe169048aa1efa2", "src": "db2@1.60.1.71346"}
-{"id": 280331, "field": "name", "en": "Malignant Rotclaw Flesh", "hash": "d5daf5c6a2b3bcb0", "src": "db2@1.60.1.71346"}
-{"id": 280331, "field": "description", "en": "Offer the flesh to Carnage, the Razormaw alpha.", "hash": "08e356eff9c138bc", "src": "db2@1.60.1.71346"}
-{"id": 280347, "field": "name", "en": "Shadowgale Squirrel", "hash": "1969d0478c4b19e8", "src": "db2@1.60.1.71346"}
-{"id": 280347, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71346"}
-{"id": 280363, "field": "name", "en": "Nightclaw Mantle", "hash": "1ad5ff9d716c25df", "src": "db2@1.60.1.71139"}
+{"id": 280009, "field": "name", "en": "Titanosaur Scale Pendant", "hash": "98d483ec6a0d2126", "src": "db2@1.60.1.71542"}
+{"id": 280010, "field": "name", "en": "Gargantuan Wristguards", "hash": "267be3734b9c71fd", "src": "db2@1.60.1.71542"}
+{"id": 280011, "field": "name", "en": "Deeproar Cord", "hash": "1b8c2ea0aa0bd658", "src": "db2@1.60.1.71542"}
+{"id": 280012, "field": "name", "en": "Talon of Tor'Rel", "hash": "7654e92fefdb734b", "src": "db2@1.60.1.71542"}
+{"id": 280013, "field": "name", "en": "Frostfang Mail Vest", "hash": "bde0eb949bcce5ae", "src": "db2@1.60.1.71542"}
+{"id": 280014, "field": "name", "en": "Raptorscale Bulwark", "hash": "41463fb6e8c26d67", "src": "db2@1.60.1.71542"}
+{"id": 280015, "field": "name", "en": "Venomvessel Ring", "hash": "fe49d18c2b520aae", "src": "db2@1.60.1.71542"}
+{"id": 280016, "field": "name", "en": "Spiderchitin Wrap", "hash": "e7df76c1ef2d2214", "src": "db2@1.60.1.71542"}
+{"id": 280016, "field": "description", "en": "Increased Feral Combat +$s1.", "hash": "3029c093ccc747e6", "src": "db2@1.60.1.71542"}
+{"id": 280017, "field": "name", "en": "Octoclaw Chain Boots", "hash": "6d1dbba450fdbca1", "src": "db2@1.60.1.71542"}
+{"id": 280018, "field": "name", "en": "Hammer of Thundering Hooves", "hash": "10b0be9e2ac7fe2c", "src": "db2@1.60.1.71542"}
+{"id": 280019, "field": "name", "en": "Dinofrill Casque", "hash": "b2e802676b2996a1", "src": "db2@1.60.1.71542"}
+{"id": 280020, "field": "name", "en": "Deep Jungle Rifle", "hash": "76dc3f2061773789", "src": "db2@1.60.1.71542"}
+{"id": 280021, "field": "name", "en": "Tooth of the Matriarch", "hash": "d33aae7525e4d1b3", "src": "db2@1.60.1.71542"}
+{"id": 280022, "field": "name", "en": "Scaleguard Scimitar", "hash": "c36a42d68c99a712", "src": "db2@1.60.1.71542"}
+{"id": 280023, "field": "name", "en": "Nanaya's Control Spire", "hash": "f7b3851ca19b2cbf", "src": "db2@1.60.1.71542"}
+{"id": 280024, "field": "name", "en": "Legplates of Reinforced Crystal", "hash": "bd5428671481a575", "src": "db2@1.60.1.71542"}
+{"id": 280025, "field": "name", "en": "Leggings of Curation", "hash": "bf281ad908672c74", "src": "db2@1.60.1.71542"}
+{"id": 280026, "field": "name", "en": "Albinofur Grips", "hash": "086e54621cd6b485", "src": "db2@1.60.1.71542"}
+{"id": 280027, "field": "name", "en": "Crownroar Chestplate", "hash": "19f30c1b831908d8", "src": "db2@1.60.1.71542"}
+{"id": 280028, "field": "name", "en": "Heartflame Gauntlets", "hash": "8e80a3439091df19", "src": "db2@1.60.1.71542"}
+{"id": 280029, "field": "name", "en": "Cinderedge Crescent", "hash": "c1764e894a34952d", "src": "db2@1.60.1.71542"}
+{"id": 280031, "field": "name", "en": "Sparklance Wand", "hash": "695c6254a4ecf6a6", "src": "db2@1.60.1.71542"}
+{"id": 280032, "field": "name", "en": "Bolt's Charged Eyeball", "hash": "e2d9acbe3a1e2811", "src": "db2@1.60.1.71542"}
+{"id": 280032, "field": "description", "en": "Dealing damage has a chance to deal $1315996s1 Nature damage to you or your current target. Deals $s2 times as much damage to Dinosaurs.", "hash": "75c424857bbd0290", "src": "db2@1.60.1.71542"}
+{"id": 280042, "field": "name", "en": "Tattered Spellbook", "hash": "be42159c62b71ad7", "src": "db2@1.60.1.71542"}
+{"id": 280045, "field": "name", "en": "Regal Direhorn Drape", "hash": "82527d64bdb332c4", "src": "db2@1.60.1.71542"}
+{"id": 280056, "field": "name", "en": "Flameslash Crescent", "hash": "c44b2d294bf2123c", "src": "db2@1.60.1.71542"}
+{"id": 280057, "field": "name", "en": "Robes of Dark Summons", "hash": "2da4efb9236c92dc", "src": "db2@1.60.1.71542"}
+{"id": 280058, "field": "name", "en": "Impish Chain Hood", "hash": "53cf577ec6496c1d", "src": "db2@1.60.1.71542"}
+{"id": 280059, "field": "name", "en": "Tuskblade Halberd", "hash": "dba02159eeb7e52e", "src": "db2@1.60.1.71542"}
+{"id": 280060, "field": "name", "en": "Lucky Shovelnose Tuft", "hash": "c0cab59690264537", "src": "db2@1.60.1.71542"}
+{"id": 280060, "field": "description", "en": "Increases your chance to Dodge by $s1% for $d.", "hash": "a3828625958eb311", "src": "db2@1.60.1.71542"}
+{"id": 280061, "field": "name", "en": "Spike Crested Bracers", "hash": "b056ddaff1e265ac", "src": "db2@1.60.1.71542"}
+{"id": 280062, "field": "name", "en": "Cloak of the Fleshborer", "hash": "20cc8f3f98bd0551", "src": "db2@1.60.1.71542"}
+{"id": 280063, "field": "name", "en": "Bloodfur Bulwark", "hash": "5540de9e02776fb6", "src": "db2@1.60.1.71542"}
+{"id": 280064, "field": "name", "en": "Withering Grips", "hash": "eaf16e6115c84fc1", "src": "db2@1.60.1.71542"}
+{"id": 280065, "field": "name", "en": "Behemoth Bones", "hash": "a8b030f36ebbd1d6", "src": "db2@1.60.1.71542"}
+{"id": 280065, "field": "description", "en": "Crack open the bone, healing yourself for $s1 and your nearest ally for $s2. ", "hash": "02d768f2a9c509b7", "src": "db2@1.60.1.71542"}
+{"id": 280066, "field": "name", "en": "Trousers of the Ebon Giant", "hash": "2e80effe15fb100a", "src": "db2@1.60.1.71542"}
+{"id": 280067, "field": "name", "en": "Blackmaw Chain Belt", "hash": "13bf6e1d8bd72521", "src": "db2@1.60.1.71542"}
+{"id": 280068, "field": "name", "en": "Bloody Claws of Attack", "hash": "90882cf840b2a3a0", "src": "db2@1.60.1.71542"}
+{"id": 280068, "field": "description", "en": "Increased Fist Weapons +$s1.", "hash": "cffc03044977ec6c", "src": "db2@1.60.1.71542"}
+{"id": 280069, "field": "name", "en": "Shamanic Wristguards", "hash": "3245602622d1d45c", "src": "db2@1.60.1.71542"}
+{"id": 280070, "field": "name", "en": "Veilpiercer Girdle", "hash": "53eab0f8ce61b2e1", "src": "db2@1.60.1.71542"}
+{"id": 280071, "field": "name", "en": "Flamebreak Talisman", "hash": "7584b9ba8cd327d4", "src": "db2@1.60.1.71542"}
+{"id": 280071, "field": "description", "en": "Increase your agility by $s1 for $d. If there is an elemental nearby, gain an additional $s2.", "hash": "c56ec730993e70e6", "src": "db2@1.60.1.71542"}
+{"id": 280072, "field": "name", "en": "Cowl of Dark Ambition", "hash": "daab865487819fa1", "src": "db2@1.60.1.71542"}
+{"id": 280073, "field": "name", "en": "Burnished Pridescales", "hash": "37d942f1e4dcbbb5", "src": "db2@1.60.1.71542"}
+{"id": 280074, "field": "name", "en": "Scalding Flamehoof", "hash": "ea0138fe3a2072f6", "src": "db2@1.60.1.71542"}
+{"id": 280074, "field": "description", "en": "Increases Fire damage taken by $s1% and movement speed by $s2% for $d.", "hash": "11d99fba9ea87a55", "src": "db2@1.60.1.71542"}
+{"id": 280075, "field": "name", "en": "Bleak Eye Shoulderplates", "hash": "8e27c49d1df90e95", "src": "db2@1.60.1.71542"}
+{"id": 280076, "field": "name", "en": "Horns of Varrox", "hash": "6a1b7f1897e08b74", "src": "db2@1.60.1.71542"}
+{"id": 280077, "field": "name", "en": "Fist of Revelation", "hash": "c8622835d44e0de1", "src": "db2@1.60.1.71542"}
+{"id": 280078, "field": "name", "en": "Apprentice's Protective Treads", "hash": "f7d3984f66332503", "src": "db2@1.60.1.71542"}
+{"id": 280079, "field": "name", "en": "Lunarlight Robe", "hash": "7d4f1def02cb11e8", "src": "db2@1.60.1.71542"}
+{"id": 280080, "field": "name", "en": "Claymore of Two Moons", "hash": "ecff037bf475abfd", "src": "db2@1.60.1.71542"}
+{"id": 280080, "field": "description", "en": "Your attacks have a chance to Wax, dealing $1319378s1 Arcane damage or Wane, granting $1319382s1 Strength for $1319382d.", "hash": "92f3b255410f4315", "src": "db2@1.60.1.71542"}
+{"id": 280081, "field": "name", "en": "Sad-Sack Sandals", "hash": "09ac8204409b002d", "src": "db2@1.60.1.71542"}
+{"id": 280081, "field": "description", "en": "Reduces the hit chance of Fear effects against you by $s1%.", "hash": "d3bb670ecca93f07", "src": "db2@1.60.1.71542"}
+{"id": 280082, "field": "name", "en": "Staff of Sorrow", "hash": "c212629300157f7f", "src": "db2@1.60.1.71542"}
+{"id": 280083, "field": "name", "en": "Truesight Rifle", "hash": "53e8dfd78f65dbb3", "src": "db2@1.60.1.71542"}
+{"id": 280084, "field": "name", "en": "Furbolg Rib Protector", "hash": "ee6152d924cdcf8d", "src": "db2@1.60.1.71542"}
+{"id": 280085, "field": "name", "en": "Tunnelweb Pincer", "hash": "4a5df74d3b3d9f62", "src": "db2@1.60.1.71542"}
+{"id": 280086, "field": "name", "en": "Octofinger Gauntlets", "hash": "316d59512d65fe83", "src": "db2@1.60.1.71542"}
+{"id": 280087, "field": "name", "en": "Soft Nightsaber Pelt", "hash": "2954183bf7b7a428", "src": "db2@1.60.1.71542"}
+{"id": 280088, "field": "name", "en": "Soft Saber Sack", "hash": "72d41404a4b08c1d", "src": "db2@1.60.1.71542"}
+{"id": 280092, "field": "name", "en": "Wyrmtail", "hash": "89ef0aca283cdba9", "src": "db2@1.60.1.71542"}
+{"id": 280095, "field": "name", "en": "Cryptwalker Bracers", "hash": "4da880b831b0fe24", "src": "db2@1.60.1.71542"}
+{"id": 280096, "field": "name", "en": "Tomb Robber's Gloves", "hash": "04ff57c190ddd270", "src": "db2@1.60.1.71542"}
+{"id": 280099, "field": "name", "en": "Crimson Crate", "hash": "d23cfb83254b9735", "src": "db2@1.60.1.71542"}
+{"id": 280103, "field": "name", "en": "Razormaw Incisor", "hash": "28575ae1a7fe967e", "src": "db2@1.60.1.71542"}
+{"id": 280132, "field": "name", "en": "Perfect Razormaw Egg", "hash": "91b39fd731fd6932", "src": "db2@1.60.1.71542"}
+{"id": 280179, "field": "name", "en": "Shipping Label", "hash": "e6d6b8f11fa6869a", "src": "db2@1.60.1.71542"}
+{"id": 280180, "field": "name", "en": "Shipping Label", "hash": "e6d6b8f11fa6869a", "src": "db2@1.60.1.71542"}
+{"id": 280181, "field": "name", "en": "Redstone Basilisk Scale", "hash": "01373ae6287a0678", "src": "db2@1.60.1.71542"}
+{"id": 280203, "field": "name", "en": "Jameson's Training Sword", "hash": "4afdf669afc9a373", "src": "db2@1.60.1.71542"}
+{"id": 280205, "field": "name", "en": "Cloak of Wild Majesty", "hash": "d831ce828beff4cb", "src": "db2@1.60.1.71542"}
+{"id": 280206, "field": "name", "en": "Abysswalker Greathammer", "hash": "b188dd06da259604", "src": "db2@1.60.1.71542"}
+{"id": 280206, "field": "description", "en": "Deal $s1 Holy damage to the target. Deals $s2 times as much damage to Undead and Demons.", "hash": "6d51a01e17f77040", "src": "db2@1.60.1.71542"}
+{"id": 280207, "field": "name", "en": "Amalgamation Splitter", "hash": "d2f9f2973132bb02", "src": "db2@1.60.1.71542"}
+{"id": 280207, "field": "description", "en": "Split the target in two, inflicting $o1 Shadow damage over $d. Deals $s2 times as much damage if applied while in front of the target.", "hash": "157f7eb687000900", "src": "db2@1.60.1.71542"}
+{"id": 280208, "field": "name", "en": "Bracers of the Unmade King", "hash": "c6a8a79d4e6e14bd", "src": "db2@1.60.1.71542"}
+{"id": 280209, "field": "name", "en": "Gloves of Stolen Divinity", "hash": "20878d0a74ca3d36", "src": "db2@1.60.1.71542"}
+{"id": 280209, "field": "description", "en": "Increases the chance your Pick Pocket and Distract abilities are successful by $s1%.", "hash": "5204f4a7c5d29129", "src": "db2@1.60.1.71542"}
+{"id": 280210, "field": "name", "en": "Ritualforged Breastplate", "hash": "8a4c68745f4de268", "src": "db2@1.60.1.71542"}
+{"id": 280211, "field": "name", "en": "Bracers of Borrowed Power", "hash": "0840ac5c8272925b", "src": "db2@1.60.1.71542"}
+{"id": 280212, "field": "name", "en": "Band of Fallen Ambition", "hash": "64f3f539e567669f", "src": "db2@1.60.1.71542"}
+{"id": 280213, "field": "name", "en": "Darkened Apotheosis Signet", "hash": "841418d2f87079ad", "src": "db2@1.60.1.71542"}
+{"id": 280213, "field": "description", "en": "Reduces the hit chance of Fear effects against you by $s1%.", "hash": "d3bb670ecca93f07", "src": "db2@1.60.1.71542"}
+{"id": 280304, "field": "name", "en": "Invisible Dagger", "hash": "24e1060e2b7cae8c", "src": "db2@1.60.1.71542"}
+{"id": 280306, "field": "name", "en": "Whimsical Waistwrap", "hash": "d4e6cc45e2656be1", "src": "db2@1.60.1.71542"}
+{"id": 280307, "field": "name", "en": "Gizmo Girdle", "hash": "d31940a6fc403fd3", "src": "db2@1.60.1.71542"}
+{"id": 280308, "field": "name", "en": "Clanking Cord", "hash": "962b88b8c9b80034", "src": "db2@1.60.1.71542"}
+{"id": 280310, "field": "name", "en": "Floppy Goggles", "hash": "d2f64261f0f4a84a", "src": "db2@1.60.1.71542"}
+{"id": 280310, "field": "description", "en": "Allows you to look far into the distance.", "hash": "4c99356daeaf0bf4", "src": "db2@1.60.1.71542"}
+{"id": 280311, "field": "name", "en": "Bent Goggles", "hash": "916e89084f7cd1aa", "src": "db2@1.60.1.71542"}
+{"id": 280311, "field": "description", "en": "Allows you to look far into the distance.", "hash": "4c99356daeaf0bf4", "src": "db2@1.60.1.71542"}
+{"id": 280312, "field": "name", "en": "Stuckbutton Goggles", "hash": "189ed442b5d323f4", "src": "db2@1.60.1.71542"}
+{"id": 280312, "field": "description", "en": "Allows you to look far into the distance.", "hash": "4c99356daeaf0bf4", "src": "db2@1.60.1.71542"}
+{"id": 280313, "field": "name", "en": "Dented Goggles", "hash": "cef799ad229c134b", "src": "db2@1.60.1.71542"}
+{"id": 280313, "field": "description", "en": "Allows you to look far into the distance.", "hash": "4c99356daeaf0bf4", "src": "db2@1.60.1.71542"}
+{"id": 280317, "field": "name", "en": "Frying Pan", "hash": "0fc1457bc1df76a7", "src": "db2@1.60.1.71542"}
+{"id": 280319, "field": "name", "en": "Unruptured Stalker Gland", "hash": "7d08a95d6ac67798", "src": "db2@1.60.1.71542"}
+{"id": 280321, "field": "name", "en": "Schematic: Whimsical Waistwrap", "hash": "5a7e001fa4776fd9", "src": "db2@1.60.1.71542"}
+{"id": 280321, "field": "description", "en": "Teaches you how to craft Whimsical Waistwrap.", "hash": "1981f33000163d75", "src": "db2@1.60.1.71542"}
+{"id": 280322, "field": "name", "en": "Schematic: Gizmo Girdle", "hash": "a8c9142b7a1d0aa0", "src": "db2@1.60.1.71542"}
+{"id": 280322, "field": "description", "en": "Teaches you how to craft Gizmo Girdle.", "hash": "7c689c4484aad1b5", "src": "db2@1.60.1.71542"}
+{"id": 280323, "field": "name", "en": "Schematic: Clanking Cord", "hash": "ef24c5592553fded", "src": "db2@1.60.1.71542"}
+{"id": 280323, "field": "description", "en": "Teaches you how to craft Clanking Cord.", "hash": "79ff0c1b4f36e989", "src": "db2@1.60.1.71542"}
+{"id": 280324, "field": "name", "en": "Schematic: Serrated Strap", "hash": "764badfb32bf2c05", "src": "db2@1.60.1.71542"}
+{"id": 280324, "field": "description", "en": "Teaches you how to craft Serrated Strap.", "hash": "ee4ab00c17a9e337", "src": "db2@1.60.1.71542"}
+{"id": 280325, "field": "name", "en": "Schematic: Floppy Goggles", "hash": "5a8049aa58c6b2eb", "src": "db2@1.60.1.71542"}
+{"id": 280325, "field": "description", "en": "Teaches you how to craft Floppy Goggles.", "hash": "b5365a536d9d9dd9", "src": "db2@1.60.1.71542"}
+{"id": 280326, "field": "name", "en": "Schematic: Bent Goggles", "hash": "671e5c8dcd599c66", "src": "db2@1.60.1.71542"}
+{"id": 280326, "field": "description", "en": "Teaches you how to craft Bent Goggles.", "hash": "e20ca5c0028e9af9", "src": "db2@1.60.1.71542"}
+{"id": 280327, "field": "name", "en": "Schematic: Stuckbutton Goggles", "hash": "9e36081777e527ec", "src": "db2@1.60.1.71542"}
+{"id": 280327, "field": "description", "en": "Teaches you how to craft Stuckbutton Goggles.", "hash": "c0ae07c21ccef4cb", "src": "db2@1.60.1.71542"}
+{"id": 280328, "field": "name", "en": "Schematic: Dented Goggles", "hash": "5681a0f68a6e1ddb", "src": "db2@1.60.1.71542"}
+{"id": 280328, "field": "description", "en": "Teaches you how to craft Dented Goggles.", "hash": "a9e6062d57b613e8", "src": "db2@1.60.1.71542"}
+{"id": 280330, "field": "name", "en": "Carnage's Head", "hash": "1fe169048aa1efa2", "src": "db2@1.60.1.71542"}
+{"id": 280331, "field": "name", "en": "Malignant Rotclaw Flesh", "hash": "d5daf5c6a2b3bcb0", "src": "db2@1.60.1.71542"}
+{"id": 280331, "field": "description", "en": "Offer the flesh to Carnage, the Razormaw alpha.", "hash": "08e356eff9c138bc", "src": "db2@1.60.1.71542"}
+{"id": 280347, "field": "name", "en": "Shadowgale Squirrel", "hash": "1969d0478c4b19e8", "src": "db2@1.60.1.71542"}
+{"id": 280347, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 280363, "field": "name", "en": "Nightclaw Mantle", "hash": "1ad5ff9d716c25df", "src": "db2@1.60.1.71542"}
 {"id": 280363, "field": "description", "en": "Use: Add this appearance to your Account collection.", "hash": "e0037bc6426a5db2", "src": "collector@1.60.1.70862"}
-{"id": 280369, "field": "name", "en": "Dragonmaw Armaments", "hash": "920dbe7a12cb6e69", "src": "db2@1.60.1.71346"}
-{"id": 280375, "field": "name", "en": "Worgen Bits", "hash": "22b50d20ea49e8d6", "src": "db2@1.60.1.71346"}
-{"id": 280390, "field": "name", "en": "Carved Stone Trinket", "hash": "248fc16828012787", "src": "db2@1.60.1.71346"}
-{"id": 280391, "field": "name", "en": "Carved Stone Trinket", "hash": "248fc16828012787", "src": "db2@1.60.1.71346"}
-{"id": 280392, "field": "name", "en": "Howin's Missive", "hash": "23d5429a82772d47", "src": "db2@1.60.1.71346"}
-{"id": 280394, "field": "name", "en": "Goaz Stone", "hash": "71d7ad41ef329850", "src": "db2@1.60.1.71346"}
-{"id": 280394, "field": "description", "en": "Activate a Goaz Warder.", "hash": "3e261b236c4833f1", "src": "db2@1.60.1.71346"}
-{"id": 280395, "field": "name", "en": "Heart of Ados", "hash": "4b921b8202df62b5", "src": "db2@1.60.1.71346"}
-{"id": 280396, "field": "name", "en": "Heart of Modr", "hash": "4d309a87cf685dae", "src": "db2@1.60.1.71346"}
-{"id": 280397, "field": "name", "en": "Heart of Golm", "hash": "4c62ccf87ef9a484", "src": "db2@1.60.1.71346"}
-{"id": 280398, "field": "name", "en": "Heart of Neru", "hash": "4d5050f5351f6a85", "src": "db2@1.60.1.71346"}
-{"id": 280399, "field": "name", "en": "Damaged Scimitar", "hash": "8a5ea7b94c171202", "src": "db2@1.60.1.71346"}
-{"id": 280400, "field": "name", "en": "Worn Bludgeon", "hash": "72c056f278fba567", "src": "db2@1.60.1.71346"}
-{"id": 280402, "field": "name", "en": "Rusty Dagger", "hash": "3d2fbecb9dfa4986", "src": "db2@1.60.1.71346"}
-{"id": 280403, "field": "name", "en": "Whelgar Relic Package", "hash": "b74074053390f589", "src": "db2@1.60.1.71346"}
-{"id": 280404, "field": "name", "en": "Lordaeron Forever Tabard", "hash": "3d950566387eb11c", "src": "db2@1.60.1.71346"}
-{"id": 280413, "field": "name", "en": "Flintfire's Shipment", "hash": "c0b8d3850ceb382b", "src": "db2@1.60.1.71346"}
-{"id": 280417, "field": "name", "en": "Damaged Blue Crystal", "hash": "f74c2cad74d7a63e", "src": "db2@1.60.1.71346"}
-{"id": 280426, "field": "name", "en": "Sack of Fish", "hash": "9b3d2867ba0cfafa", "src": "db2@1.60.1.71346"}
-{"id": 280430, "field": "name", "en": "Mountaineer Gretchen's Report", "hash": "1ce959f24ce1fd23", "src": "db2@1.60.1.71346"}
-{"id": 280438, "field": "name", "en": "Abominable Head", "hash": "0445022b736ef319", "src": "db2@1.60.1.71346"}
-{"id": 280449, "field": "name", "en": "Skyborne Tabard", "hash": "3a3bce844a6a1c55", "src": "db2@1.60.1.71346"}
-{"id": 280456, "field": "name", "en": "Weevil K. Neevil", "hash": "89175ca438b147b9", "src": "db2@1.60.1.71346"}
-{"id": 280456, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71346"}
-{"id": 280459, "field": "name", "en": "Crystal Infused Scale", "hash": "501d547aca2837d9", "src": "db2@1.60.1.71346"}
-{"id": 280502, "field": "name", "en": "Relic of the Fang", "hash": "260b47c5b8d25c5f", "src": "db2@1.60.1.71346"}
-{"id": 280504, "field": "name", "en": "Mudsoaked Scrap", "hash": "93fc7f5c0ee44842", "src": "db2@1.60.1.71346"}
-{"id": 280505, "field": "name", "en": "Old Leather Jacket", "hash": "4576dd64a564d85a", "src": "db2@1.60.1.71139"}
-{"id": 280544, "field": "name", "en": "Cerulean Prideclaw", "hash": "66edc0264cad6ccb", "src": "db2@1.60.1.71346"}
-{"id": 280544, "field": "description", "en": "Teaches you how to summon this mount.", "hash": "720161a49ee51ea5", "src": "db2@1.60.1.71346"}
-{"id": 280567, "field": "name", "en": "Small Sack of Gems", "hash": "41556cae629ed688", "src": "db2@1.60.1.71346"}
-{"id": 280604, "field": "name", "en": "Rage of the Storm", "hash": "d26761d267ee0bf7", "src": "db2@1.60.1.71346"}
-{"id": 280604, "field": "description", "en": "Increases the damage dealt by your Stormstrike ability by $m1%.", "hash": "631b983b0a3ba79b", "src": "db2@1.60.1.71346"}
-{"id": 280605, "field": "name", "en": "Tidebringer's Claw", "hash": "026c91b1c547f392", "src": "db2@1.60.1.71346"}
-{"id": 280605, "field": "description", "en": "Increases the critical strike chance of your Healing Wave and Lesser Healing Wave spells by $m1%.", "hash": "710ee120b4ad9a2c", "src": "db2@1.60.1.71346"}
-{"id": 280607, "field": "name", "en": "Lightning's Grasp", "hash": "f655d6a8c43e7a50", "src": "db2@1.60.1.71346"}
-{"id": 280607, "field": "description", "en": "Increases the critical strike chance of your Lightning Bolt spell by $m1%.", "hash": "9a0e8a224e8b13a0", "src": "db2@1.60.1.71346"}
-{"id": 280608, "field": "name", "en": "Eldarath Relic", "hash": "a0c6f1f0da5fc51b", "src": "db2@1.60.1.71346"}
-{"id": 280610, "field": "name", "en": "Lord Sarthiss' Head", "hash": "c1869e47ad4fbb3d", "src": "db2@1.60.1.71346"}
-{"id": 280611, "field": "name", "en": "Veteran Adventurer's Loyal Companion", "hash": "96faf7d3e097194a", "src": "db2@1.60.1.71346"}
-{"id": 280611, "field": "description", "en": "Teaches you how to summon this mount.", "hash": "720161a49ee51ea5", "src": "db2@1.60.1.71346"}
-{"id": 280612, "field": "name", "en": "Night Watchman's Torch", "hash": "3644c6cf78affe53", "src": "db2@1.60.1.71139"}
-{"id": 280612, "field": "description", "en": "Light the Night Watchman's Torch.", "hash": "49e8f9faaf833460", "src": "db2@1.60.1.71139"}
-{"id": 280614, "field": "name", "en": "Pachimari", "hash": "4989aa7cac976d5d", "src": "db2@1.60.1.71346"}
-{"id": 280614, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71346"}
-{"id": 280615, "field": "name", "en": "Galestrider Chick", "hash": "a029eb16e9f6fef7", "src": "db2@1.60.1.71346"}
-{"id": 280615, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71346"}
-{"id": 280623, "field": "name", "en": "Veteran Adventurer's Rucksack", "hash": "165c7a2978f98b37", "src": "db2@1.60.1.71346"}
-{"id": 280679, "field": "name", "en": "Relic of the Claw", "hash": "25a739c03c43cb3f", "src": "db2@1.60.1.71346"}
-{"id": 280680, "field": "name", "en": "Relic of the Silent Shadow", "hash": "f39b8e29b6fad697", "src": "db2@1.60.1.71346"}
-{"id": 280686, "field": "name", "en": "Rod of Deep Dominion", "hash": "f5cd627bf4b474d1", "src": "db2@1.60.1.71346"}
-{"id": 280696, "field": "name", "en": "Elementalist's Guard", "hash": "fe00d2fc6477ee38", "src": "db2@1.60.1.71346"}
-{"id": 280697, "field": "name", "en": "Plagued Cockroach", "hash": "e2fd7526aa98b961", "src": "db2@1.60.1.71346"}
-{"id": 280697, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71346"}
-{"id": 280699, "field": "name", "en": "Undercity Cockroach", "hash": "970b5f3829f30617", "src": "db2@1.60.1.71346"}
-{"id": 280699, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71346"}
-{"id": 280703, "field": "name", "en": "Jungle Boa", "hash": "686e1d709f1ed9ab", "src": "db2@1.60.1.71346"}
-{"id": 280703, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71346"}
-{"id": 280729, "field": "name", "en": "Shen'dorei Tabard", "hash": "bae0f32c41a167d4", "src": "db2@1.60.1.71346"}
-{"id": 280740, "field": "name", "en": "Shen'dorei Windwell", "hash": "7d00d1521eb9998f", "src": "db2@1.60.1.71346"}
-{"id": 280740, "field": "description", "en": "Summons your own portable Windwell for $d.", "hash": "f17e3f1326c81e32", "src": "db2@1.60.1.71346"}
-{"id": 280766, "field": "name", "en": "Satchel of Potions", "hash": "e8bfc0399b633a8c", "src": "db2@1.60.1.71346"}
-{"id": 280766, "field": "description", "en": "Reach into the bag and hope for the best.\nNot every potion is meant for consumption.", "hash": "8ac045390c535cd0", "src": "db2@1.60.1.71346"}
-{"id": 280794, "field": "name", "en": "Brown Ground Squirrel Whistle", "hash": "6259eb0094c42d8e", "src": "db2@1.60.1.71346"}
-{"id": 280794, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71346"}
-{"id": 280795, "field": "name", "en": "Red Ground Squirrel Whistle", "hash": "095fb9c485c96481", "src": "db2@1.60.1.71346"}
-{"id": 280795, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71346"}
-{"id": 280797, "field": "name", "en": "Rabbit Crate (Arctic)", "hash": "46e318cc77c5451c", "src": "db2@1.60.1.71346"}
-{"id": 280797, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71346"}
-{"id": 280801, "field": "name", "en": "Rabbit Crate (Brown)", "hash": "5d6cb88e1ad1de6c", "src": "db2@1.60.1.71346"}
-{"id": 280801, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71346"}
-{"id": 280803, "field": "name", "en": "Eagle Owl", "hash": "63e7bd18fa6cf59b", "src": "db2@1.60.1.71346"}
-{"id": 280803, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71346"}
-{"id": 280805, "field": "name", "en": "Serrated Raptor Claw", "hash": "02eb0e0f15eaf18b", "src": "db2@1.60.1.71139"}
-{"id": 280805, "field": "description", "en": "Some claws are better for killing than cooking.", "hash": "cd1f6d297330053f", "src": "db2@1.60.1.71139"}
-{"id": 280806, "field": "name", "en": "Stolen Explosives", "hash": "b847acece8b765b7", "src": "db2@1.60.1.71346"}
-{"id": 280831, "field": "name", "en": "Hatescreech's Amulet", "hash": "be23910a66f181b1", "src": "db2@1.60.1.71346"}
-{"id": 280832, "field": "name", "en": "Windmistress Gaedress' Amulet", "hash": "d89601379d63c2b4", "src": "db2@1.60.1.71346"}
-{"id": 280834, "field": "name", "en": "Witchmother Arysa's Amulet", "hash": "847523248de35855", "src": "db2@1.60.1.71346"}
-{"id": 280839, "field": "name", "en": "Blackrock Supplies", "hash": "d7f7b0db838f4c90", "src": "db2@1.60.1.71346"}
-{"id": 280841, "field": "name", "en": "Stolen Weapon", "hash": "89bd77773a76d4fb", "src": "db2@1.60.1.71346"}
-{"id": 280911, "field": "name", "en": "Spiked Collar", "hash": "a74c0964fd3ff81a", "src": "db2@1.60.1.71346"}
-{"id": 280943, "field": "name", "en": "Tome of Tremayne Family Blacksmithing Techniques", "hash": "d175937690cb7a8f", "src": "db2@1.60.1.71346"}
+{"id": 280369, "field": "name", "en": "Dragonmaw Armaments", "hash": "920dbe7a12cb6e69", "src": "db2@1.60.1.71542"}
+{"id": 280375, "field": "name", "en": "Worgen Bits", "hash": "22b50d20ea49e8d6", "src": "db2@1.60.1.71542"}
+{"id": 280390, "field": "name", "en": "Carved Stone Trinket", "hash": "248fc16828012787", "src": "db2@1.60.1.71542"}
+{"id": 280391, "field": "name", "en": "Carved Stone Trinket", "hash": "248fc16828012787", "src": "db2@1.60.1.71542"}
+{"id": 280392, "field": "name", "en": "Howin's Missive", "hash": "23d5429a82772d47", "src": "db2@1.60.1.71542"}
+{"id": 280394, "field": "name", "en": "Goaz Stone", "hash": "71d7ad41ef329850", "src": "db2@1.60.1.71542"}
+{"id": 280394, "field": "description", "en": "Activate a Goaz Warder.", "hash": "3e261b236c4833f1", "src": "db2@1.60.1.71542"}
+{"id": 280395, "field": "name", "en": "Heart of Ados", "hash": "4b921b8202df62b5", "src": "db2@1.60.1.71542"}
+{"id": 280396, "field": "name", "en": "Heart of Modr", "hash": "4d309a87cf685dae", "src": "db2@1.60.1.71542"}
+{"id": 280397, "field": "name", "en": "Heart of Golm", "hash": "4c62ccf87ef9a484", "src": "db2@1.60.1.71542"}
+{"id": 280398, "field": "name", "en": "Heart of Neru", "hash": "4d5050f5351f6a85", "src": "db2@1.60.1.71542"}
+{"id": 280399, "field": "name", "en": "Damaged Scimitar", "hash": "8a5ea7b94c171202", "src": "db2@1.60.1.71542"}
+{"id": 280400, "field": "name", "en": "Worn Bludgeon", "hash": "72c056f278fba567", "src": "db2@1.60.1.71542"}
+{"id": 280402, "field": "name", "en": "Rusty Dagger", "hash": "3d2fbecb9dfa4986", "src": "db2@1.60.1.71542"}
+{"id": 280403, "field": "name", "en": "Whelgar Relic Package", "hash": "b74074053390f589", "src": "db2@1.60.1.71542"}
+{"id": 280404, "field": "name", "en": "Lordaeron Forever Tabard", "hash": "3d950566387eb11c", "src": "db2@1.60.1.71542"}
+{"id": 280413, "field": "name", "en": "Flintfire's Shipment", "hash": "c0b8d3850ceb382b", "src": "db2@1.60.1.71542"}
+{"id": 280417, "field": "name", "en": "Damaged Blue Crystal", "hash": "f74c2cad74d7a63e", "src": "db2@1.60.1.71542"}
+{"id": 280426, "field": "name", "en": "Sack of Fish", "hash": "9b3d2867ba0cfafa", "src": "db2@1.60.1.71542"}
+{"id": 280430, "field": "name", "en": "Mountaineer Gretchen's Report", "hash": "1ce959f24ce1fd23", "src": "db2@1.60.1.71542"}
+{"id": 280438, "field": "name", "en": "Abominable Head", "hash": "0445022b736ef319", "src": "db2@1.60.1.71542"}
+{"id": 280449, "field": "name", "en": "Skyborne Tabard", "hash": "3a3bce844a6a1c55", "src": "db2@1.60.1.71542"}
+{"id": 280450, "field": "name", "en": "Manaflare Robes", "hash": "03294778d7c028ac", "src": "db2@1.60.1.71542"}
+{"id": 280451, "field": "name", "en": "Manaflare Gloves", "hash": "9c898d5b38eab522", "src": "db2@1.60.1.71542"}
+{"id": 280452, "field": "name", "en": "Manaflare Boots", "hash": "ea5151801cb5802b", "src": "db2@1.60.1.71542"}
+{"id": 280453, "field": "name", "en": "Manaflare Pants", "hash": "de30c8708de0dc88", "src": "db2@1.60.1.71542"}
+{"id": 280454, "field": "name", "en": "Manaflare Mantle", "hash": "c069ad75f8b99adb", "src": "db2@1.60.1.71542"}
+{"id": 280455, "field": "name", "en": "Manaflare Crown", "hash": "fc45f226a3d83b52", "src": "db2@1.60.1.71542"}
+{"id": 280456, "field": "name", "en": "Weevil K. Neevil", "hash": "89175ca438b147b9", "src": "db2@1.60.1.71542"}
+{"id": 280456, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 280459, "field": "name", "en": "Crystal Infused Scale", "hash": "501d547aca2837d9", "src": "db2@1.60.1.71542"}
+{"id": 280502, "field": "name", "en": "Relic of the Fang", "hash": "260b47c5b8d25c5f", "src": "db2@1.60.1.71542"}
+{"id": 280504, "field": "name", "en": "Mudsoaked Scrap", "hash": "93fc7f5c0ee44842", "src": "db2@1.60.1.71542"}
+{"id": 280505, "field": "name", "en": "Old Leather Jacket", "hash": "4576dd64a564d85a", "src": "db2@1.60.1.71542"}
+{"id": 280544, "field": "name", "en": "Cerulean Prideclaw", "hash": "66edc0264cad6ccb", "src": "db2@1.60.1.71542"}
+{"id": 280544, "field": "description", "en": "Teaches you how to summon this mount.", "hash": "720161a49ee51ea5", "src": "db2@1.60.1.71542"}
+{"id": 280567, "field": "name", "en": "Small Sack of Gems", "hash": "41556cae629ed688", "src": "db2@1.60.1.71542"}
+{"id": 280579, "field": "name", "en": "Gray Warden Saber Mount", "hash": "efcba4378690cd8f", "src": "db2@1.60.1.71542"}
+{"id": 280579, "field": "description", "en": "Teaches you how to summon this mount.", "hash": "720161a49ee51ea5", "src": "db2@1.60.1.71542"}
+{"id": 280603, "field": "name", "en": "Gray Druid Moose Mount", "hash": "ab81383383f1b069", "src": "db2@1.60.1.71542"}
+{"id": 280603, "field": "description", "en": "Teaches you how to summon this mount.", "hash": "720161a49ee51ea5", "src": "db2@1.60.1.71542"}
+{"id": 280604, "field": "name", "en": "Rage of the Storm", "hash": "d26761d267ee0bf7", "src": "db2@1.60.1.71542"}
+{"id": 280604, "field": "description", "en": "Increases the damage dealt by your Stormstrike ability by $m1%.", "hash": "631b983b0a3ba79b", "src": "db2@1.60.1.71542"}
+{"id": 280605, "field": "name", "en": "Tidebringer's Claw", "hash": "026c91b1c547f392", "src": "db2@1.60.1.71542"}
+{"id": 280605, "field": "description", "en": "Increases the critical strike chance of your Healing Wave and Lesser Healing Wave spells by $m1%.", "hash": "710ee120b4ad9a2c", "src": "db2@1.60.1.71542"}
+{"id": 280607, "field": "name", "en": "Lightning's Grasp", "hash": "f655d6a8c43e7a50", "src": "db2@1.60.1.71542"}
+{"id": 280607, "field": "description", "en": "Increases the critical strike chance of your Lightning Bolt spell by $m1%.", "hash": "9a0e8a224e8b13a0", "src": "db2@1.60.1.71542"}
+{"id": 280608, "field": "name", "en": "Eldarath Relic", "hash": "a0c6f1f0da5fc51b", "src": "db2@1.60.1.71542"}
+{"id": 280610, "field": "name", "en": "Lord Sarthiss' Head", "hash": "c1869e47ad4fbb3d", "src": "db2@1.60.1.71542"}
+{"id": 280611, "field": "name", "en": "Veteran Adventurer's Loyal Companion", "hash": "96faf7d3e097194a", "src": "db2@1.60.1.71542"}
+{"id": 280611, "field": "description", "en": "Teaches you how to summon this mount.", "hash": "720161a49ee51ea5", "src": "db2@1.60.1.71542"}
+{"id": 280612, "field": "name", "en": "Night Watchman's Torch", "hash": "3644c6cf78affe53", "src": "db2@1.60.1.71542"}
+{"id": 280612, "field": "description", "en": "Light the Night Watchman's Torch.", "hash": "49e8f9faaf833460", "src": "db2@1.60.1.71542"}
+{"id": 280614, "field": "name", "en": "Pachimari", "hash": "4989aa7cac976d5d", "src": "db2@1.60.1.71542"}
+{"id": 280614, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 280615, "field": "name", "en": "Galestrider Chick", "hash": "a029eb16e9f6fef7", "src": "db2@1.60.1.71542"}
+{"id": 280615, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 280623, "field": "name", "en": "Veteran Adventurer's Rucksack", "hash": "165c7a2978f98b37", "src": "db2@1.60.1.71542"}
+{"id": 280679, "field": "name", "en": "Relic of the Claw", "hash": "25a739c03c43cb3f", "src": "db2@1.60.1.71542"}
+{"id": 280680, "field": "name", "en": "Relic of the Silent Shadow", "hash": "f39b8e29b6fad697", "src": "db2@1.60.1.71542"}
+{"id": 280686, "field": "name", "en": "Rod of Deep Dominion", "hash": "f5cd627bf4b474d1", "src": "db2@1.60.1.71542"}
+{"id": 280696, "field": "name", "en": "Elementalist's Guard", "hash": "fe00d2fc6477ee38", "src": "db2@1.60.1.71542"}
+{"id": 280697, "field": "name", "en": "Plagued Cockroach", "hash": "e2fd7526aa98b961", "src": "db2@1.60.1.71542"}
+{"id": 280697, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 280699, "field": "name", "en": "Undercity Cockroach", "hash": "970b5f3829f30617", "src": "db2@1.60.1.71542"}
+{"id": 280699, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 280703, "field": "name", "en": "Jungle Boa", "hash": "686e1d709f1ed9ab", "src": "db2@1.60.1.71542"}
+{"id": 280703, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 280729, "field": "name", "en": "Shen'dorei Tabard", "hash": "bae0f32c41a167d4", "src": "db2@1.60.1.71542"}
+{"id": 280740, "field": "name", "en": "Shen'dorei Windwell", "hash": "7d00d1521eb9998f", "src": "db2@1.60.1.71542"}
+{"id": 280740, "field": "description", "en": "Summons your own portable Windwell for $d.", "hash": "f17e3f1326c81e32", "src": "db2@1.60.1.71542"}
+{"id": 280766, "field": "name", "en": "Satchel of Potions", "hash": "e8bfc0399b633a8c", "src": "db2@1.60.1.71542"}
+{"id": 280766, "field": "description", "en": "Reach into the bag and hope for the best.\nNot every potion is meant for consumption.", "hash": "8ac045390c535cd0", "src": "db2@1.60.1.71542"}
+{"id": 280794, "field": "name", "en": "Brown Ground Squirrel Whistle", "hash": "6259eb0094c42d8e", "src": "db2@1.60.1.71542"}
+{"id": 280794, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 280795, "field": "name", "en": "Red Ground Squirrel Whistle", "hash": "095fb9c485c96481", "src": "db2@1.60.1.71542"}
+{"id": 280795, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 280797, "field": "name", "en": "Rabbit Crate (Arctic)", "hash": "46e318cc77c5451c", "src": "db2@1.60.1.71542"}
+{"id": 280797, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 280801, "field": "name", "en": "Rabbit Crate (Brown)", "hash": "5d6cb88e1ad1de6c", "src": "db2@1.60.1.71542"}
+{"id": 280801, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 280803, "field": "name", "en": "Eagle Owl", "hash": "63e7bd18fa6cf59b", "src": "db2@1.60.1.71542"}
+{"id": 280803, "field": "description", "en": "Teaches you how to summon this companion.", "hash": "42caee1b08507b00", "src": "db2@1.60.1.71542"}
+{"id": 280805, "field": "name", "en": "Serrated Raptor Claw", "hash": "02eb0e0f15eaf18b", "src": "db2@1.60.1.71542"}
+{"id": 280805, "field": "description", "en": "Some claws are better for killing than cooking.", "hash": "cd1f6d297330053f", "src": "db2@1.60.1.71542"}
+{"id": 280806, "field": "name", "en": "Stolen Explosives", "hash": "b847acece8b765b7", "src": "db2@1.60.1.71542"}
+{"id": 280831, "field": "name", "en": "Hatescreech's Amulet", "hash": "be23910a66f181b1", "src": "db2@1.60.1.71542"}
+{"id": 280832, "field": "name", "en": "Windmistress Gaedress' Amulet", "hash": "d89601379d63c2b4", "src": "db2@1.60.1.71542"}
+{"id": 280834, "field": "name", "en": "Witchmother Arysa's Amulet", "hash": "847523248de35855", "src": "db2@1.60.1.71542"}
+{"id": 280839, "field": "name", "en": "Blackrock Supplies", "hash": "d7f7b0db838f4c90", "src": "db2@1.60.1.71542"}
+{"id": 280841, "field": "name", "en": "Stolen Weapon", "hash": "89bd77773a76d4fb", "src": "db2@1.60.1.71542"}
+{"id": 280872, "field": "name", "en": "Grimstitch Pants", "hash": "966778717fd69fe5", "src": "db2@1.60.1.71542"}
+{"id": 280875, "field": "name", "en": "Grimstitch Gloves", "hash": "e0859d25a4938f1f", "src": "db2@1.60.1.71542"}
+{"id": 280876, "field": "name", "en": "Grimstitch Spaulders", "hash": "ef25b3ddd439a88d", "src": "db2@1.60.1.71542"}
+{"id": 280877, "field": "name", "en": "Grimstitch Mask", "hash": "21f7b118524f746e", "src": "db2@1.60.1.71542"}
+{"id": 280878, "field": "name", "en": "Grimstitch Boots", "hash": "a28801810eab4388", "src": "db2@1.60.1.71542"}
+{"id": 280879, "field": "name", "en": "Grimstitch Chestpiece", "hash": "07e5f8c5a04eb543", "src": "db2@1.60.1.71542"}
+{"id": 280882, "field": "name", "en": "Demonheart Spaulders", "hash": "10d7c7080db210b7", "src": "db2@1.60.1.71542"}
+{"id": 280883, "field": "name", "en": "Demonheart Robes", "hash": "4030c69deda208af", "src": "db2@1.60.1.71542"}
+{"id": 280886, "field": "name", "en": "Demonheart Leggings", "hash": "1a1d50a387541b7c", "src": "db2@1.60.1.71542"}
+{"id": 280887, "field": "name", "en": "Demonheart Skullcap", "hash": "b3cccb930b62c1ee", "src": "db2@1.60.1.71542"}
+{"id": 280888, "field": "name", "en": "Demonheart Gloves", "hash": "d75f9de5ce91230e", "src": "db2@1.60.1.71542"}
+{"id": 280889, "field": "name", "en": "Demonheart Boots", "hash": "2758d0aa3297602e", "src": "db2@1.60.1.71542"}
+{"id": 280893, "field": "name", "en": "Wildstalker's Gauntlets", "hash": "a9932dc93063ec32", "src": "db2@1.60.1.71542"}
+{"id": 280894, "field": "name", "en": "Wildstalker's Greaves", "hash": "3bbd5e91cab19836", "src": "db2@1.60.1.71542"}
+{"id": 280895, "field": "name", "en": "Wildstalker's Legguards", "hash": "707aac67a935d099", "src": "db2@1.60.1.71542"}
+{"id": 280896, "field": "name", "en": "Wildstalker's Breastplate", "hash": "a9659ea537f5006f", "src": "db2@1.60.1.71542"}
+{"id": 280897, "field": "name", "en": "Wildstalker's Spaulders", "hash": "5368baaa2646f613", "src": "db2@1.60.1.71542"}
+{"id": 280898, "field": "name", "en": "Wildstalker's Helm", "hash": "f4c10a8330a486ad", "src": "db2@1.60.1.71542"}
+{"id": 280899, "field": "name", "en": "Gauntlets of Glory", "hash": "9016f54e35db13a6", "src": "db2@1.60.1.71542"}
+{"id": 280900, "field": "name", "en": "Greaves of Glory", "hash": "e0ca1ef7c3ec36c7", "src": "db2@1.60.1.71542"}
+{"id": 280901, "field": "name", "en": "Legplates of Glory", "hash": "f5ed63be5289549f", "src": "db2@1.60.1.71542"}
+{"id": 280902, "field": "name", "en": "Breastplate of Glory", "hash": "9b9fb14c9abec0b5", "src": "db2@1.60.1.71542"}
+{"id": 280903, "field": "name", "en": "Shoulders of Glory", "hash": "f6ca43125b87e963", "src": "db2@1.60.1.71542"}
+{"id": 280904, "field": "name", "en": "Helm of Glory", "hash": "1651c94bb291989a", "src": "db2@1.60.1.71542"}
+{"id": 280905, "field": "name", "en": "Handguards of Glory", "hash": "8fe0bc0bc7a92536", "src": "db2@1.60.1.71542"}
+{"id": 280906, "field": "name", "en": "Sabatons of Glory", "hash": "e4b5d9e7a2ddcba4", "src": "db2@1.60.1.71542"}
+{"id": 280907, "field": "name", "en": "Legguards of Glory", "hash": "fa2fba478e0cb496", "src": "db2@1.60.1.71542"}
+{"id": 280908, "field": "name", "en": "Chestguard of Glory", "hash": "af3370f433913986", "src": "db2@1.60.1.71542"}
+{"id": 280909, "field": "name", "en": "Pauldrons of Glory", "hash": "d3d7aee25d4728a0", "src": "db2@1.60.1.71542"}
+{"id": 280910, "field": "name", "en": "Greathelm of Glory", "hash": "dfa8851e978527ce", "src": "db2@1.60.1.71542"}
+{"id": 280911, "field": "name", "en": "Spiked Collar", "hash": "a74c0964fd3ff81a", "src": "db2@1.60.1.71542"}
+{"id": 280912, "field": "name", "en": "Robes of Conviction", "hash": "db74896058a07b70", "src": "db2@1.60.1.71542"}
+{"id": 280913, "field": "name", "en": "Handguards of Conviction", "hash": "ae9175fde25f8522", "src": "db2@1.60.1.71542"}
+{"id": 280914, "field": "name", "en": "Boots of Conviction", "hash": "fc78065569f96f41", "src": "db2@1.60.1.71542"}
+{"id": 280915, "field": "name", "en": "Leggings of Conviction", "hash": "3a78ca0773634cff", "src": "db2@1.60.1.71542"}
+{"id": 280917, "field": "name", "en": "Pauldrons of Conviction", "hash": "7ff6b8b4f1c07b92", "src": "db2@1.60.1.71542"}
+{"id": 280918, "field": "name", "en": "Halo of Conviction", "hash": "1c6578af0644a409", "src": "db2@1.60.1.71542"}
+{"id": 280919, "field": "name", "en": "Garb of Conviction", "hash": "bfa1630abe91e7e7", "src": "db2@1.60.1.71542"}
+{"id": 280920, "field": "name", "en": "Gloves of Conviction", "hash": "d653ac777025b3c9", "src": "db2@1.60.1.71542"}
+{"id": 280921, "field": "name", "en": "Treads of Conviction", "hash": "2ec56bb20b2780a0", "src": "db2@1.60.1.71542"}
+{"id": 280922, "field": "name", "en": "Pants of Conviction", "hash": "377783021a3c2047", "src": "db2@1.60.1.71542"}
+{"id": 280923, "field": "name", "en": "Mantle of Conviction", "hash": "8c8a7a96edae81e4", "src": "db2@1.60.1.71542"}
+{"id": 280924, "field": "name", "en": "Crown of Conviction", "hash": "5e2689466b6ea338", "src": "db2@1.60.1.71542"}
+{"id": 280925, "field": "name", "en": "Justice Gauntlets", "hash": "0de0238474d7a0f3", "src": "db2@1.60.1.71542"}
+{"id": 280926, "field": "name", "en": "Justice Greaves", "hash": "6dbfca5f6a630c40", "src": "db2@1.60.1.71542"}
+{"id": 280927, "field": "name", "en": "Justice Leggings", "hash": "afe84a9743f5c05d", "src": "db2@1.60.1.71542"}
+{"id": 280928, "field": "name", "en": "Justice Breastplate", "hash": "5469675f8b825b73", "src": "db2@1.60.1.71542"}
+{"id": 280929, "field": "name", "en": "Justice Spaulders", "hash": "b7b5b0606abaaad4", "src": "db2@1.60.1.71542"}
+{"id": 280930, "field": "name", "en": "Justice Crown", "hash": "2e93bc2185d6e267", "src": "db2@1.60.1.71542"}
+{"id": 280931, "field": "name", "en": "Justice Gloves", "hash": "5a57e6bfaff6da0a", "src": "db2@1.60.1.71542"}
+{"id": 280932, "field": "name", "en": "Justice Treads", "hash": "88057b77340642ba", "src": "db2@1.60.1.71542"}
+{"id": 280933, "field": "name", "en": "Justice Legplates", "hash": "0e736879fd32ac1a", "src": "db2@1.60.1.71542"}
+{"id": 280934, "field": "name", "en": "Justice Tunic", "hash": "5963761af7a73364", "src": "db2@1.60.1.71542"}
+{"id": 280935, "field": "name", "en": "Justice Epaulets", "hash": "40862d4c87a71462", "src": "db2@1.60.1.71542"}
+{"id": 280936, "field": "name", "en": "Justice Headpiece", "hash": "d2fd5fc3307a1604", "src": "db2@1.60.1.71542"}
+{"id": 280937, "field": "name", "en": "Justice Greathelm", "hash": "eafd93658dc94174", "src": "db2@1.60.1.71542"}
+{"id": 280938, "field": "name", "en": "Justice Handguards", "hash": "868c9d3551460ce1", "src": "db2@1.60.1.71542"}
+{"id": 280939, "field": "name", "en": "Justice Sabatons", "hash": "cfc9eecd69bbe574", "src": "db2@1.60.1.71542"}
+{"id": 280940, "field": "name", "en": "Justice Legguards", "hash": "d4c7a21deda9855a", "src": "db2@1.60.1.71542"}
+{"id": 280941, "field": "name", "en": "Justice Chestguard", "hash": "0d33653041b933aa", "src": "db2@1.60.1.71542"}
+{"id": 280942, "field": "name", "en": "Justice Pauldrons", "hash": "1691c47c8c799d97", "src": "db2@1.60.1.71542"}
+{"id": 280943, "field": "name", "en": "Tome of Tremayne Family Blacksmithing Techniques", "hash": "d175937690cb7a8f", "src": "db2@1.60.1.71542"}
+{"id": 280944, "field": "name", "en": "Spiritcaller Epaulets", "hash": "73881e336b42bcb9", "src": "db2@1.60.1.71542"}
+{"id": 280945, "field": "name", "en": "Spiritcaller Greaves", "hash": "4519b2cf288a5f3a", "src": "db2@1.60.1.71542"}
+{"id": 280947, "field": "name", "en": "Spiritcaller Pants", "hash": "2be1735f08218049", "src": "db2@1.60.1.71542"}
+{"id": 280949, "field": "name", "en": "Spiritcaller Gauntlets", "hash": "27de6a3b5a08e251", "src": "db2@1.60.1.71542"}
+{"id": 280950, "field": "name", "en": "Spiritcaller Breastplate", "hash": "cadbead49fbf17e4", "src": "db2@1.60.1.71542"}
+{"id": 280951, "field": "name", "en": "Spiritcaller Helmet", "hash": "de2c0f24ecbbd574", "src": "db2@1.60.1.71542"}
+{"id": 280952, "field": "name", "en": "Spiritcaller Grips", "hash": "902be09381f06746", "src": "db2@1.60.1.71542"}
+{"id": 280953, "field": "name", "en": "Spiritcaller Treads", "hash": "8b9e9899039d4e4b", "src": "db2@1.60.1.71542"}
+{"id": 280954, "field": "name", "en": "Spiritcaller Leggings", "hash": "e2ea3b7e279168b4", "src": "db2@1.60.1.71542"}
+{"id": 280955, "field": "name", "en": "Spiritcaller Armor", "hash": "26daa64d58525997", "src": "db2@1.60.1.71542"}
+{"id": 280956, "field": "name", "en": "Spiritcaller Spaulders", "hash": "d1b3f7174febec32", "src": "db2@1.60.1.71542"}
+{"id": 280957, "field": "name", "en": "Spiritcaller Crown", "hash": "49f69d151e18df13", "src": "db2@1.60.1.71542"}
+{"id": 280958, "field": "name", "en": "Spiritcaller Gloves", "hash": "5df103e17f8de59b", "src": "db2@1.60.1.71542"}
+{"id": 280959, "field": "name", "en": "Spiritcaller Boots", "hash": "3801fc6f96f623db", "src": "db2@1.60.1.71542"}
+{"id": 280960, "field": "name", "en": "Spiritcaller Kilt", "hash": "49eec4f53b11c00f", "src": "db2@1.60.1.71542"}
+{"id": 280961, "field": "name", "en": "Spiritcaller Embrace", "hash": "bfb7568a5976ca08", "src": "db2@1.60.1.71542"}
+{"id": 280962, "field": "name", "en": "Spiritcaller Mantle", "hash": "81d123fb3f5ccb65", "src": "db2@1.60.1.71542"}
+{"id": 280963, "field": "name", "en": "Spiritcaller Headdress", "hash": "1b8bdd5f9b56f019", "src": "db2@1.60.1.71542"}
+{"id": 280965, "field": "name", "en": "Grovekeeper Handguards", "hash": "57e951c2be6385ef", "src": "db2@1.60.1.71542"}
+{"id": 280967, "field": "name", "en": "Grovekeeper Boots", "hash": "aaa6ddf948ac6e06", "src": "db2@1.60.1.71542"}
+{"id": 280971, "field": "name", "en": "Grovekeeper Legguards", "hash": "f79970ae65890edc", "src": "db2@1.60.1.71542"}
+{"id": 280974, "field": "name", "en": "Grovekeeper Chestguard", "hash": "de9019b8aed6acb8", "src": "db2@1.60.1.71542"}
+{"id": 280976, "field": "name", "en": "Grovekeeper Pauldrons", "hash": "3963930d04592719", "src": "db2@1.60.1.71542"}
+{"id": 280977, "field": "name", "en": "Grovekeeper Cover", "hash": "bc3661db435ee998", "src": "db2@1.60.1.71542"}
+{"id": 280986, "field": "name", "en": "Grovekeeper Headdress", "hash": "245f65392e05383d", "src": "db2@1.60.1.71542"}
+{"id": 280987, "field": "name", "en": "Grovekeeper Spaulders", "hash": "da877ef1e29a3445", "src": "db2@1.60.1.71542"}
+{"id": 280988, "field": "name", "en": "Grovekeeper Armor", "hash": "997f87d70a08a3c2", "src": "db2@1.60.1.71542"}
+{"id": 280988, "field": "description", "en": "Increased Feral Combat +$s1.", "hash": "3029c093ccc747e6", "src": "db2@1.60.1.71542"}
+{"id": 280989, "field": "name", "en": "Grovekeeper Leggings", "hash": "d9361b4fdbb48019", "src": "db2@1.60.1.71542"}
+{"id": 280990, "field": "name", "en": "Grovekeeper Treads", "hash": "35fe035e47cf0d56", "src": "db2@1.60.1.71542"}
+{"id": 280991, "field": "name", "en": "Grovekeeper Gauntlets", "hash": "30b1f215ecb72a64", "src": "db2@1.60.1.71542"}
+{"id": 280992, "field": "name", "en": "Grovekeeper Antlers", "hash": "526e8cc3b6721907", "src": "db2@1.60.1.71542"}
+{"id": 280993, "field": "name", "en": "Grovekeeper Mantle", "hash": "2c308ec0838e8a70", "src": "db2@1.60.1.71542"}
+{"id": 280994, "field": "name", "en": "Grovekeeper Leathers", "hash": "d829f466934205af", "src": "db2@1.60.1.71542"}
+{"id": 280995, "field": "name", "en": "Grovekeeper Kilt", "hash": "c20391e8acd5835f", "src": "db2@1.60.1.71542"}
+{"id": 280996, "field": "name", "en": "Grovekeeper Sandals", "hash": "d6e1869de26a879b", "src": "db2@1.60.1.71542"}
+{"id": 280997, "field": "name", "en": "Grovekeeper Mitts", "hash": "6af13104a02982c5", "src": "db2@1.60.1.71542"}
+{"id": 280998, "field": "name", "en": "Grovekeeper Cowl", "hash": "c0f2bcdf5968d84c", "src": "db2@1.60.1.71542"}
+{"id": 280999, "field": "name", "en": "Grovekeeper Shoulderpads", "hash": "02991834bb121975", "src": "db2@1.60.1.71542"}

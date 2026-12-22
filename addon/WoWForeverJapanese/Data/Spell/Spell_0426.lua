@@ -2,7 +2,7 @@
 local _, WFJ = ...
 WFJ.Data.add("spell", {
   [426019] = { "食べます（自己責任で）。", "新たな種類の視覚を授かっています。", 0xe672e39d, 0x39c94c25, "uu", 0, 0 },
-  [426065] = { "Holy ShockとFlash of Lightのクリティカルヒットで、$D1以内に唱える次のHoly Lightの詠唱時間が$N2秒短縮されます。", nil, 0x649bcbed, nil, "um", 2 },
+  [426065] = { "Holy ShockとFlash of Lightのクリティカルヒットにより、$D2の間、Holy Lightの詠唱時間が$D1短縮されます。", nil, 0x75d54f70, nil, "um", 2 },
   [426072] = { nil, "ひらめきに満ちています。", nil, 0x12978998, "mu", nil, 0 },
   [426080] = { nil, "入力を吸収して、無効化の障壁を作り出しています。", nil, 0xeefe44e4, "mu", nil, 0 },
   [426084] = { nil, "今にも外れそうな寄せ集めの保護用アイアンウィーブの層に包まれています。このアーマーの層はいつ剥がれ落ちてもおかしくありません。", nil, 0x19e2e2b3, "mu", nil, 0 },
@@ -14,8 +14,8 @@ WFJ.Data.add("spell", {
   [426173] = { "Judgementの射程が$N1ヤード延び、すべての呪文の呪文命中率が$N2%上昇します。", nil, 0xe1aed3a5, nil, "um", 2 },
   [426174] = { "Malleable Protectionのアビリティを得ます：\n\n$I1\nDivine Protectionの間も行動できるようになり、効果時間が$N1%延長されますが、無敵になる代わりに受けるダメージを$N2%減少させるだけになります。さらに、Holy Shieldを使用すると、防御スキルが$N4を超えるポイントごとにAttack Powerを$N3得て、$D1持続します。", nil, 0x00244963, nil, "um", 5 },
   [426175] = { "ベルトにMalleable Protectionのルーンを刻みます：\n\n$I1\nDivine Protection中も行動できるようになり、その効果時間が$N1%延長されますが、無敵になる代わりに受けるダメージを$N2%軽減するだけになります。さらに、Holy Shieldを発動すると、$N4を超える防御スキルのポイントごとにAttack Powerを$N3得ます。効果時間は$D1です。", nil, 0x523ac40a, nil, "um", 5 },
-  [426179] = { "Infusion of Lightのアビリティを得ます：\n\n$I1\nHoly ShockとFlash of Lightのクリティカルヒットにより、$D1以内に詠唱する次のHoly Lightの詠唱時間が$D2短縮されます。", nil, 0x58b745f4, nil, "um", 2 },
-  [426180] = { "ベルトにInfusion of Lightのルーンを刻みます：\n\n$I1\nHoly ShockとFlash of Lightのクリティカルヒットにより、$D1以内に詠唱する次のHoly Lightの詠唱時間が$D2短縮されます。", nil, 0x4905da9b, nil, "um", 2 },
+  [426179] = { "Infusion of Lightのアビリティを得ます：\n\n$I1\nHoly ShockとFlash of Lightのクリティカルヒットにより、$D2の間、Holy Lightの詠唱時間が$D1短縮されます。", nil, 0x58b745f4, nil, "um", 2 },
+  [426180] = { "ベルトにInfusion of Lightのルーンを刻みます：\n\n$I1\nHoly ShockとFlash of Lightのクリティカルヒットにより、$D2の間、Holy Lightの詠唱時間が$D1短縮されます。", nil, 0x4905da9b, nil, "um", 2 },
   [426192] = { nil, "そもそもmurlocに水中呼吸なんて必要なのでしょうか？", nil, 0x90149cf9, "mu", nil, 0 },
   [426195] = { "使用すると、$D1の間一時的に最大体力が$N1%増加します。効果が切れると、得た体力は失われます。さらに、Metamorphosis中はVengeanceによって翼で落下速度が遅くなります。", "Metamorphosis中は、体力が最大値の$N1%増加し、落下速度が遅くなります。", 0x56419bc8, 0x7d0d7712, "uu", 2, 1 },
   [426199] = { "$D1ごとに$N1のShadowダメージを与えます。", "$D1ごとに$N1のShadowダメージを受けます。", 0x89116fee, 0x89116fee, "uu", 2, 2 },

@@ -204,7 +204,6 @@ WFJ.Data.add("gloss", {
   [16201] = "だけ\tだけ\tonly (all)",
   [16202] = "だけ\tだけ\tonly (alone)",
   [16203] = "だけ\tだけ\tonly (between)",
-  [16204] = "だけ\tだけ\tonly (but)",
   [16205] = "だけ\tだけ\tonly (except)",
   [16206] = "だけ\tだけ\tonly (for)",
   [16207] = "だけ\tだけ\tonly (it is up to)",

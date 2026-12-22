@@ -7,6 +7,7 @@
 {"id": 10216, "field": "name", "en": "Gubber Blump", "hash": "dd25b418ddf013af", "src": "collector@1.60.1.70840"}
 {"id": 10219, "field": "name", "en": "Gwennyth Bly'Leggonde", "hash": "2434e8e7fe48afff", "src": "collector@1.60.1.70840"}
 {"id": 10260, "field": "name", "en": "Kibler", "hash": "f02020752017b09a", "src": "collector@1.60.1.71139"}
+{"id": 10266, "field": "name", "en": "Ug'thok", "hash": "edcd3364df204c27", "src": "collector@1.60.1.71091"}
 {"id": 10267, "field": "name", "en": "Tinkee Steamboil", "hash": "b0872af6932ecf32", "src": "collector@1.60.1.71139"}
 {"id": 10301, "field": "name", "en": "Jaron Stoneshaper", "hash": "b25f5decba7d48b5", "src": "collector@1.60.1.71139"}
 {"id": 10302, "field": "name", "en": "Krakle", "hash": "8df8fc3764f6d325", "src": "collector@1.60.1.71139"}
@@ -23,6 +24,7 @@
 {"id": 10537, "field": "name", "en": "Cliffwatcher Longhorn", "hash": "a28da6740d7ae5eb", "src": "collector@1.60.1.70888"}
 {"id": 10539, "field": "name", "en": "Hagar Lightninghoof", "hash": "78c8b0f633616b04", "src": "collector@1.60.1.70888"}
 {"id": 10616, "field": "name", "en": "Supervisor Raelen", "hash": "9785508733da24dd", "src": "collector@1.60.1.70425"}
+{"id": 10618, "field": "name", "en": "Rivern Frostwind", "hash": "4db68f89a87c49f2", "src": "collector@1.60.1.71309"}
 {"id": 10638, "field": "name", "en": "Kanati Greycloud", "hash": "fd1b8880b5c25264", "src": "collector@1.60.1.70938"}
 {"id": 10645, "field": "name", "en": "Thalia Amberhide", "hash": "e1af019cf5bf5292", "src": "collector@1.60.1.70938"}
 {"id": 10646, "field": "name", "en": "Lakota Windsong", "hash": "af8dcc506397ccd9", "src": "collector@1.60.1.70938"}

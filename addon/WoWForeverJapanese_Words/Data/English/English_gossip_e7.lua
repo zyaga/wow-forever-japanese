@@ -16,6 +16,7 @@ WFJ.Data.add("english", {
   ["gossip:e73acaf106325915"] = { text = "altered=3 another=7 cauldron=17 day=8 dominating=2 effects=5 least=6 plague=4 sure=16 them=9 though=11 we=1" },
   ["gossip:e745146f4a8fd844"] = { text = "flesh=1 hunger=2" },
   ["gossip:e7481573cf34ec28"] = { text = "eat=4 help=1 them=3" },
+  ["gossip:e74a60dd1c87be7e"] = { text = "brilliant=13 brothers=5 camp=19 idea=14 imagine=23 jungles=16 nobody=6 oh=1 setting=11 shop=10 territory=8 years=24" },
   ["gossip:e74b11eb1a01a8c6"] = { text = "bread=1 sir=3" },
   ["gossip:e74b5ea2b6c1854d"] = { text = "allergic=1 anyway=2 it=5 kitties=7 mean=4 my=6 what=3" },
   ["gossip:e754e5e573dbf608"] = { text = "but=3 getting=6 me=4 stop=7" },

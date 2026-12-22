@@ -40,6 +40,7 @@
 {"id": "ecd045df8a2fd869", "field": "text", "en": "Never cross a Dwarf!", "hash": "ecd045df8a2fd869", "src": "vmangos@13b49dc"}
 {"id": "ecda2a459aa04733", "field": "text", "en": "%s looks as though he's been stymied. He takes a few moments to recover from his wounds.", "hash": "ecda2a459aa04733", "src": "vmangos@13b49dc"}
 {"id": "ecda2d9128888aaa", "field": "text", "en": "The Timbermaw furbolgs.", "hash": "ecda2d9128888aaa", "src": "vmangos@13b49dc"}
+{"id": "ecdefa380d6cf6d5", "field": "text", "en": "<Reach for the buckle holding the backpack shut.>", "hash": "ecdefa380d6cf6d5", "src": "collector@1.60.1.71427", "npcs": [254644]}
 {"id": "ece56bfcd5437302", "field": "text", "en": "Of course, Warchief!", "hash": "ece56bfcd5437302", "src": "vmangos@13b49dc"}
 {"id": "ece653c6a9f4b26e", "field": "text", "en": "What do you need?", "hash": "ece653c6a9f4b26e", "src": "vmangos@13b49dc"}
 {"id": "ecea746010c6e6ad", "field": "text", "en": "Chol'aruk will feast!", "hash": "ecea746010c6e6ad", "src": "collector@1.60.1.70862"}

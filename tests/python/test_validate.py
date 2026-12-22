@@ -110,6 +110,46 @@ def _q(id_, field, ja, status, h, cls="human"):
     return ln
 
 
+def _held_line(id_, field, reasons):
+    line = _q(id_, field, "一", "rejected", "d311f9a5c36057a2", cls="machine")
+    line["reasons"] = reasons
+    return line
+
+
+def test_a_finished_line_that_does_not_ship_needs_a_written_reason(tmp_path, capsys):
+    en = [english_line(1, "title", "X", "d311f9a5c36057a2", "pfquest@7786596")]
+    lines = [
+        _q(1, "title", "一", "trusted", "d311f9a5c36057a2"),
+        _held_line(1, "description", ["alignment_failed:Orgrimmar"]),
+        _held_line(1, "objectives", ["ruled_reject"]),
+        _held_line(2, "title", ["no_english_id"]),
+    ]
+    data = _tree(tmp_path, lines, en)
+    held = tmp_path / "held_lines.tsv"
+    store, english = Store(data), Store(data, english=True)
+    # no list: only the line of the id the build has text for, and no ruling, is a problem
+    (problem,) = validate.rule_held(store, english, held)
+    assert problem.startswith("held: quest 1/description is translated and does not ship (alignment_failed:Orgrimmar)")
+    assert "1 finished line(s) belong to ids this build has no text for" in capsys.readouterr().out
+    held.write_text("# why\nquest\t1\tdescription\tthe build has no such text\n", encoding="utf-8")
+    assert validate.rule_held(store, english, held) == []
+    # a listed line that ships leaves the list
+    held.write_text("quest\t1\tdescription\tr\nquest\t1\ttitle\tr\n", encoding="utf-8")
+    assert validate.rule_held(store, english, held) == [
+        "held: quest 1/title is in held_lines.tsv but is not a held line"
+    ]
+    # a line with no reason is not a listed line
+    held.write_text("quest\t1\tdescription\t \n", encoding="utf-8")
+    (problem,) = validate.rule_held(store, english, held)
+    assert problem.startswith("held: held_lines.tsv:1: expected")
+
+
+def test_the_repo_holds_no_finished_line_without_a_reason(root):
+    data = root / "data"
+    path = root / "pipeline" / validate.HELD_FILE
+    assert validate.rule_held(Store(data), Store(data, english=True), path) == []
+
+
 def test_schema_rule_flags_invalid_lines(tmp_path):
     bad = _q(1, "title", "x", "trusted", "d311f9a5c36057a2")
     bad["status"] = "bogus"

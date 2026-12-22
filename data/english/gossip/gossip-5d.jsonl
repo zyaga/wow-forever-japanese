@@ -1,5 +1,6 @@
 {"id": "5d134bf1b1e4c583", "field": "text", "en": "Sandstorm coming from the south, take co...That's no sandstorm! INCOMING QIRAJI ARMY!", "hash": "5d134bf1b1e4c583", "src": "vmangos@13b49dc"}
 {"id": "5d148aaa216104cd", "field": "text", "en": "All Hail $n, slayer of Hakkar, and hero of Azeroth!", "hash": "5d148aaa216104cd", "src": "vmangos@13b49dc"}
+{"id": "5d1b4dfefe52279d", "field": "text", "en": "Wha- what the?! It doesn't work?! YOU DOUBLE-CROSSED ME. I'LL SEAR THE FLESH FROM YOUR MISERABLE BONES!", "hash": "5d1b4dfefe52279d", "src": "collector@1.60.1.71427"}
 {"id": "5d265b2ac02e837b", "field": "text", "en": "Nothing beats the sound of a twin-carb, fork-ring steam engine burning pure firestone!", "hash": "5d265b2ac02e837b", "src": "vmangos@13b49dc"}
 {"id": "5d2a5ddda00cfbc8", "field": "text", "en": "What are these Tonk Control Consoles?", "hash": "5d2a5ddda00cfbc8", "src": "vmangos@13b49dc"}
 {"id": "5d2f7d9299dd422b", "field": "text", "en": "Launch me!", "hash": "5d2f7d9299dd422b", "src": "vmangos@13b49dc"}
@@ -39,6 +40,7 @@
 {"id": "5dd674e97915fd6b", "field": "text", "en": "The first kill goes to me! Anyone care to wager?", "hash": "5dd674e97915fd6b", "src": "vmangos@13b49dc"}
 {"id": "5dd9401edb5c6712", "field": "text", "en": "No - not another one! I'll have your heads for this atrocity!", "hash": "5dd9401edb5c6712", "src": "vmangos@13b49dc"}
 {"id": "5dda5d1cddca5794", "field": "text", "en": "You there! Be careful! Your sacred shen'dorei gifts are not to be used for amusement!", "hash": "5dda5d1cddca5794", "src": "collector@1.60.1.70245"}
+{"id": "5ddfc93a8524ee76", "field": "text", "en": "This skycutter will take you right to the wondrous open plains of Mulgore.", "hash": "5ddfc93a8524ee76", "src": "collector@1.60.1.71091", "npcs": [275270]}
 {"id": "5de01066ad6d3e52", "field": "text", "en": "Hey!  Thanks for saving my hide!  I think I'll be lying down for a while until I recover my strength.", "hash": "5de01066ad6d3e52", "src": "vmangos@13b49dc"}
 {"id": "5de5171e0f2ac009", "field": "text", "en": "There are basics that must be learned. Trianna is standing nearby, speak with her and return to me later.", "hash": "5de5171e0f2ac009", "src": "vmangos@13b49dc"}
 {"id": "5de83dc8d2701990", "field": "text", "en": "Ok, enough!  I give up!", "hash": "5de83dc8d2701990", "src": "vmangos@13b49dc"}

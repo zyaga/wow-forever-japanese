@@ -52,6 +52,7 @@ WFJ.Data.add("english", {
   ["gossip:f4e0a50c9161178b"] = { text = "you=1 yourself=2" },
   ["gossip:f4eb71c5b6bb2692"] = { text = "little=2 nothing=5" },
   ["gossip:f4ecbaead1ca8662"] = { text = "crafting=8 fitting=6 gift=7 have=14 here=2 him=9 himself=1 lives=3 perhaps=17 say=4 seek=10 wisdom=13 words=15" },
+  ["gossip:f4f23c42ae892ac4"] = { text = "another=5 here=4 lesson=9 perhaps=8 see=7 shop=2 welcome=3" },
   ["gossip:f4f30325de1c73b7"] = { text = "beyond=8 brazenly=6 damned=23 demise=4 disregarded=10 foolishly=1 hard=16 harvester=11 lonely=25 now=19 one=12 only=21 own=3 path=26 powers=9 realm=13 sought=5 understanding=7 walk=27 way=20 you=2" },
   ["gossip:f4fa9a88b9406c19"] = { text = "my=3 right=2 wisdom=4 you=5" },
 })

@@ -174,6 +174,9 @@ BATTLE_PET_NEW_PET  # a pet added to the pet journal, a line the C client writes
 DUEL_COUNTDOWN  # the duel countdown, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
 GAMEPAD_CONNECTED  # a game controller connected, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
 GAMEPAD_DISCONNECTED  # a game controller disconnected, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+PVP_REQUIRED_FOR_CAPTURE  # the notice that an objective needs PvP combat on, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+PVP_TOGGLE_OFF_VERBOSE  # PvP combat switched off, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+PVP_TOGGLE_ON_VERBOSE  # PvP combat switched on, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
 RESET_FAILED_NOTIFY  # the instance reset notice to players still inside, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
 TARGET_ICON_SET  # a raid target icon set by a player, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
 TRANSMOGRIFIED_HEADER  # a line the C client writes into an item tooltip ("Transmogrified to:" over the appearance's name): no Lua names it; UI/Tooltip's structural pass matches it

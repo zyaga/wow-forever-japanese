@@ -221,7 +221,6 @@ WFJ.Data.add("gloss", {
   [115220] = "蓄え\tたくわえ\tstash (store)",
   [115221] = "蓄え\tたくわえ\tstash (supplies)",
   [115222] = "蓄え\tたくわえ\tstock (savings)",
-  [115223] = "蓄え\tたくわえ\tstock (stores)",
   [115224] = "蓄え\tたくわえ\tstocked (supplies)",
   [115225] = "蓄え\tたくわえ\tstockpile",
   [115226] = "蓄え\tたくわえ\tstocks",

@@ -314,7 +314,8 @@ def fill_repeats(ja: str, words: list[list[str]]) -> list[list[str]]:
     first = {}
     for _, _, entry in placed:
         first.setdefault(entry[0], entry)
-    for word, entry in first.items():
+    # the longest words first: 木 would otherwise take the 木 of a second 材木 and leave that word no card
+    for word, entry in sorted(first.items(), key=lambda item: -len(item[0])):
         at = ja.find(word)
         while at >= 0:
             end = at + len(word)

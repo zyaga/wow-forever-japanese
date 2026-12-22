@@ -25,6 +25,7 @@ WFJ.Data.add("english", {
   ["gossip:388924e3cbc6d3e4"] = { text = "deadly=10 deal=14 especially=7 every=4 he=13 known=2 man=1 master=6 mastered=6 nearly=3 need=12 new=15 shipments=17 techniques=8 training=11 waiting=18 weapon=5 weapons=5" },
   ["gossip:388cd8e6703eda19"] = { text = "all=2 come=1 dazzle=5 elixirs=4" },
   ["gossip:388dcb1b1ac4a380"] = { text = "happy=3 learn=2 things=1" },
+  ["gossip:3890125402daf6fd"] = { text = "ancient=6 bushes=3 corrupted=5 creak=2 tainted=7 trees=1 woods=8" },
   ["gossip:3897cdaa9b643769"] = { text = "second=1 through=3 turn=2" },
   ["gossip:3898d8d19e2f7f84"] = { text = "execute=5 interrupt=3 our=1 prayer=2 them=4" },
   ["gossip:3898ffd1e47efc4b"] = { text = "tomb=2 your=1" },

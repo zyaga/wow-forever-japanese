@@ -15,6 +15,7 @@ WFJ.Data.add("english", {
   ["gossip:44237eb400651463"] = { text = "and=6 interesting=4 my=1 one=8 question=2 response=5 wrong=7" },
   ["gossip:44246aed8dd5264f"] = { text = "dismissed=3 done=1 soldier=2" },
   ["gossip:4424a8cacd07199e"] = { text = "me=2 run=3" },
+  ["gossip:44256b44b1eee0b6"] = { text = "arcane=2 best=25 bet=26 blade=35 brought=28 cleanse=20 excellent=1 finish=36 finished=36 form=40 freely=12 go=8 hope=45 long=17 magic=3 masterwork=38 nearly=31 once=11 perhaps=48 proper=9 sorcerers=10 there=24 this=37 tome=29 walking=14 we=43 witness=44 world=13 you=27" },
   ["gossip:4436eeb65bb4915d"] = { text = "found=2 western=1" },
   ["gossip:443d9598ae60cdd0"] = { text = "liar=1" },
   ["gossip:44403091060725d5"] = { text = "ago=26 blasted=3 called=15 circulated=41 city=4 dark=10 even=19 fear=22 foes=21 formidable=20 found=37 half=29 halves=34 home=6 however=31 instilling=24 known=12 legends=14 may=38 mysticism=11 particular=8 powerful=16 rumors=40 ruthlessness=9 somewhere=36 split=30 sun=2 sword=17 tell=18 that=39 this=1 troll=5 trolls=5 walls=35 weakness=23 weapon=25" },

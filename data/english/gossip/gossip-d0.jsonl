@@ -33,12 +33,14 @@
 {"id": "d09d42cc7b689ea0", "field": "text", "en": "%s wriggles in place while facing you. Maybe you should inspect it?", "hash": "d09d42cc7b689ea0", "src": "collector@1.60.1.70888"}
 {"id": "d09f0b82e3d7a1c4", "field": "text", "en": "Kodohide Leatherworkers is what you want.  Find it in the middle of The Drag.", "hash": "d09f0b82e3d7a1c4", "src": "vmangos@13b49dc"}
 {"id": "d0a062b8151c629d", "field": "text", "en": "%s wildly flips through the pages of a large tome.", "hash": "d0a062b8151c629d", "src": "vmangos@13b49dc"}
+{"id": "d0ab470f891d7379", "field": "text", "en": "<This woman must have been forcefully drowned in the shallows of the riverbank.>", "hash": "d0ab470f891d7379", "src": "collector@1.60.1.71427", "npcs": [270192]}
 {"id": "d0bcc91ef5a6932c", "field": "text", "en": "Thank you again for helping Hilary, $g mister : miss;!  When I grow up, I wanna be a hero just like you!", "hash": "d0bcc91ef5a6932c", "src": "vmangos@13b49dc"}
 {"id": "d0bda16ed9c75477", "field": "text", "en": "No! My friend... what's happened? This is all my fault...", "hash": "d0bda16ed9c75477", "src": "vmangos@13b49dc"}
 {"id": "d0c14264c4924743", "field": "text", "en": "So then the array of magics would cascade into a chain reaction of positively charged energies.", "hash": "d0c14264c4924743", "src": "vmangos@13b49dc"}
 {"id": "d0cd46daf912d3f0", "field": "text", "en": "How can I free you?", "hash": "d0cd46daf912d3f0", "src": "vmangos@13b49dc"}
 {"id": "d0d094899f0e05fe", "field": "text", "en": "I shall.", "hash": "d0d094899f0e05fe", "src": "vmangos@13b49dc"}
 {"id": "d0d42c4ce72e9b5b", "field": "text", "en": "Beware!  I am under attack!", "hash": "d0d42c4ce72e9b5b", "src": "vmangos@13b49dc"}
+{"id": "d0d4d0c348df451c", "field": "text", "en": "Ya seen this one then?", "hash": "d0d4d0c348df451c", "src": "collector@1.60.1.71346"}
 {"id": "d0da57d57454a87e", "field": "text", "en": "Is that all?", "hash": "d0da57d57454a87e", "src": "vmangos@13b49dc"}
 {"id": "d0dbcb58c9022c6f", "field": "text", "en": "Tower Point was destroyed by the Alliance!", "hash": "d0dbcb58c9022c6f", "src": "vmangos@13b49dc"}
 {"id": "d0e503bd869d015f", "field": "text", "en": "Show your courage, men and women of Azeroth!  Drive back the Qiraji invaders!", "hash": "d0e503bd869d015f", "src": "vmangos@13b49dc"}

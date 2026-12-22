@@ -14,7 +14,7 @@ blizzard_alliedracesui lod 4
 blizzard_animadiversionui lod 8
 blizzard_animatedshine login 2
 blizzard_apidocumentation lod 8
-blizzard_apidocumentationgenerated lod 642
+blizzard_apidocumentationgenerated lod 643
 blizzard_archaeologyui lod 4
 blizzard_ardenwealdgardening lod 3
 blizzard_arrowcalloutframe gated 0
@@ -111,7 +111,7 @@ blizzard_deprecatedtransmog login 1
 blizzard_deprecatedunitscript login 1
 blizzard_dispatcher lod 1
 blizzard_durabilityframe login 2
-blizzard_editmode login 20
+blizzard_editmode login 21
 blizzard_encounterjournal gated 0
 blizzard_encountertimeline gated 0
 blizzard_encounterwarnings gated 0
@@ -284,7 +284,7 @@ blizzard_shakeutil login 1
 blizzard_sharedmapdataproviders lod 79
 blizzard_sharedtalentui login 40
 blizzard_sharedwidgetframes login 2
-blizzard_sharedxml login 239
+blizzard_sharedxml login 240
 blizzard_sharedxmlbase login 42
 blizzard_sharedxmlgame login 10
 blizzard_simplecheckout login 4

@@ -61,6 +61,7 @@ WFJ.Data.add("english", {
   ["gossip:f7f13fb867905157"] = { text = "observing=1" },
   ["gossip:f7f23579348fb3d1"] = { text = "bombs=2 he=8 heh=1 like=5 make=6 outer=9 ring=10 show=7 us=3" },
   ["gossip:f7f50691cb6facbf"] = { text = "abide=4 here=1 miscreant=5 our=2 rules=3" },
+  ["gossip:f7f67be074f3da15"] = { text = "can't=3 heck=5 what=1" },
   ["gossip:f7f82bf278ac8c1b"] = { text = "grant=3 me=2 wisdom=1" },
   ["gossip:f7fc6db848444ef2"] = { text = "but=7 can=18 compassion=15 execute=6 him=5 instructions=3 justice=12 my=1 per=4 possible=8 served=13 show=16 some=14 way=11" },
   ["gossip:f7fef512e8e1510e"] = { text = "trainer=1 where=2" },

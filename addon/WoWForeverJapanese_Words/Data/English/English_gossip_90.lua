@@ -42,6 +42,7 @@ WFJ.Data.add("english", {
   ["gossip:90c6ecf997d7ea59"] = { text = "brothers=4 my=1 side=2" },
   ["gossip:90c855db862e2c03"] = { text = "just=4 yourselves=1" },
   ["gossip:90c858e3b4a0a737"] = { text = "possess=3 proof=1" },
+  ["gossip:90d8fc2b92a9a4e5"] = { text = "another=2 blade=6 day=1 perhaps=8 prismatic=5 wield=7" },
   ["gossip:90e09488e98ffa8d"] = { text = "all=6 console=1 dials=5 dimmed=3 everything=8 gauges=4 idling=9 lights=2 read=7" },
   ["gossip:90e3e7dcbf2d90f0"] = { text = "doing=2 intruders=3 what=1" },
   ["gossip:90ec970e3374b90f"] = { text = "ale=3 enough=9 his=2 mistress=1 more=4 tell=6" },

@@ -33,6 +33,7 @@ WFJ.Data.add("english", {
   ["gossip:1b945388f31414af"] = { text = "collected=2 embodiment=14 fragments=3 inviting=17 locate=6 origin=5 pull=10 rift=8 there=7 through=9 we=13 world=16 you=1 yourself=12" },
   ["gossip:1b99480f5e33c78c"] = { text = "cast=8 defeated=3 heart=1 his=4 nether=7 wretched=5" },
   ["gossip:1b9a823e5ca5d076"] = { text = "all=9 blue=4 brooms=8 days=1 drown=6 him=2 his=7 robe=5 that=3 too=10" },
+  ["gossip:1ba3a00b950b87b9"] = { text = "blow=15 citizens=2 day=7 glorious=10 hero=4 mother=18 our=9 people=1 round=3 slain=19 this=6 under=13" },
   ["gossip:1ba4f8d18110a00b"] = { text = "around=5 careful=6 dangerous=2 place=3 this=1" },
   ["gossip:1bb9c4dfe3019937"] = { text = "accepting=59 all=12 basis=38 before=64 earth=15 elements=13 forget=54 foundation=18 gain=48 good=1 greater=45 her=40 here=2 indeed=9 it=20 laws=41 life=37 make=57 never=53 new=61 next=6 now=55 observing=42 only=35 open=65 path=62 patience=26 prepared=10 proper=31 protect=28 represents=19 respect=32 return=3 secrets=52 shares=51 she=36 show=33 signifies=4 stamina=24 step=7 strength=22 that=29 things=17 will=49 wisdom=47 you=5 your=21" },
   ["gossip:1bba15e717b75829"] = { text = "degrees=2 measuring=1" },

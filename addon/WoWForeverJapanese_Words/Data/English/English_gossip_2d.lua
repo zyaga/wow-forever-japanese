@@ -13,6 +13,7 @@ WFJ.Data.add("english", {
   ["gossip:2d21d3b171390cc7"] = { text = "eat=6 fish=8 huge=7 hunt=3 land=1 people=5 walk=2" },
   ["gossip:2d228add02bd838c"] = { text = "challenge=11 come=15 death=17 duke=4 here=13 i=5 lapdog=8 listen=2 meet=18 this=1 vile=3 you=10 your=6" },
   ["gossip:2d2f6cb8b932efa2"] = { text = "calls=2 help=1" },
+  ["gossip:2d31a5d35294007f"] = { text = "help=2 someone=1" },
   ["gossip:2d379281255d120f"] = { text = "banter=2 beautiful=20 desire=8 harming=22 horses=21 if=9 ignorance=18 little=5 my=6 ride=14 seek=11 skeletal=12 steed=13 steeds=7 teach=15 time=4 will=16 you=1 your=17" },
   ["gossip:2d3ccfb27940744c"] = { text = "closer=6 complete=3 last=1 now=4 serum=2 talk=7" },
   ["gossip:2d4b0e0f80304739"] = { text = "can=4 fine=9 here=7 hurry=1 own=8 should=10" },
@@ -42,6 +43,7 @@ WFJ.Data.add("english", {
   ["gossip:2de45d1f1c649a7b"] = { text = "begin=9 brush=10 class=8 end=5 free=11 lesson=3 new=7 shortly=6 summoning=2" },
   ["gossip:2de4990e94a0c823"] = { text = "find=7 i=1 important=8 leave=5 please=4 seeking=3 someone=2 them=6" },
   ["gossip:2dec9de91048f5bc"] = { text = "amok=3 anything=4" },
+  ["gossip:2decb6b44dfab1c4"] = { text = "get=3 here=2 intruders=1" },
   ["gossip:2df2b98a302364e0"] = { text = "burp=9 care=8 once=1 saw=2" },
   ["gossip:2df97ef165aa60f5"] = { text = "and=7 come=5 consumed=8 domain=2 my=1 step=3 who=4" },
 })
