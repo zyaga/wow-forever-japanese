@@ -455,6 +455,40 @@ display id. The new lines were drafted with their word lists; three turn-in text
 merge had dropped were drafted again. A creature pass in game answered 428 of 428 NPCs the voice had no model for;
 their displays, races and sexes come from the client's creature cache.
 
+### 1.60.1.71346 → 1.60.1.71542, with fifty-two players' sends (2026-12-22)
+
+The sends (#299 to #307, #310 to #319, #321 to #326, #329, #330, #333 to #349 and #351 to #358) carry lines from three
+builds: 1.60.1.71346, 1.60.1.71427 and 1.60.1.71542. They were imported first, none refused. Two lines were put right
+by hand. A send recorded an item line before the client had filled it in, so its whole text was `Use:`; the intake now
+refuses such a line (`label_only`). And a second key for one greeting ("forest $R population", recorded by a troll
+beside the "forest troll population" that already ships) was dropped. Quest 7790's turn-in, recorded by a Skyborne
+player, had `$R` where the quest speaks of two Skyborne elves; its English is back to the word. The intake can only put
+such a word back when it has an earlier line to compare with, and here there was none.
+
+Quest cache: 5,911 records, 143 of them placeholders; 202 quests with earlier English that this build did not answer
+keep it. Client tables: the wago.tools cross-check finds no value that differs; the rows wago has and ours lacks are the
+encrypted sections again (ItemSparse 89, Spell and SpellName 930, ItemEffect 55, QuestV2 92, GlobalStrings 1,
+SpellItemEnchantment 1); QuestV2's highest id is 100,489. The UI extract: 3 files differ from 71346 (the language list,
+the shared XML's file list and a new shop file); none is a window the addon hooks. Served text: no new column.
+Client-table rows: 49 new NPC lines, listed as `gossip`. Eight of them no send has carried yet, so they show in English
+until one does (304779, 306277, 311269, 324570, 328596, 328598, 328600, 328602).
+
+The import order of 70888: no line fell back to an older source. The maintainer's Collector file added 2 quest texts and
+3 quest NPC records. The build empties 24 old placeholder quests, whose stand-in English (48 lines) is gone; only one of
+them shipped Japanese (5659, three lines).
+
+| Type | Reworded and drafted again | Stays as it was, listed | Drafted |
+|---|---|---|---|
+| quest | 14 turn-ins, 5 progress | the descriptions of 7795, 7800, 7805, 7811, 7818, 7823, 7824 and 7836 stay stale: the build serves no English for them; three hand-written turn-ins (5922, 5928, 5930) were read again and kept | 121 titles, 109 objectives, 109 descriptions, 49 progress, 62 turn-ins |
+| gossip | none | one line in an in-game language | 94 |
+| item | 22 lines | 279976 (too many forms of one line); 18204, 18205 and 18813 have no description on this build, so theirs is gone | 103 that ship; 266147 and 266153 are drafted but have no item row in the build, so they wait |
+| spell | 47 descriptions and auras | 1454, hand-written, kept; 40 descriptions and 10 auras the client's own data leaves incomplete | 43 descriptions, 24 auras |
+| ui | 3 (the Health tooltips) | none | 5 (three PvP flag lines, two in-game mails) |
+| objective, area, book | none | 11 book pages (pictures, or a name) | 22 objectives |
+
+Names: 192 words spelled. A game typo is kept as the game's ("fromRime Slam", "snowlder") and the Japanese says what is
+meant.
+
 ### 1.60.1.71139 → 1.60.1.71346, with thirty-nine players' sends (2026-12-09)
 
 The sends showed two builds since 71139: 1.60.1.71309 and 1.60.1.71346. They were imported first, while the scan

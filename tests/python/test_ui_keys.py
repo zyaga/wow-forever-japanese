@@ -139,6 +139,7 @@ DRAFT_SOURCES = {"draft-ui", "draft-r70685-ui", "draft-r70707-ui", "draft-r70755
                  "draft-r71139-ui-sg12",  # chat lines players' Collectors found, and a reworded criterion
                  "draft-r71346-ui-sg12",  # the spell failure line new on 1.60.1.71346
                  "draft-r71346-chat-sg12", "draft-r71346-ui-words-sg12",  # more chat lines players' Collectors found (/chathelp, duels, icons)
+                 "draft-r71542-ui-sg12",  # the PvP flag lines, two in-game mails and the Health tooltips of 1.60.1.71542
                  "draft-ui-drunk-sg12",  # how drunk the character or a player nearby is, in chat
                  "draft-ui-friends-window-sg12",  # the friends window the client shows with its social system on
                  "draft-ui-tooltip-words-sg12",  # "Enemy" before a range, "Crafting Reagent"

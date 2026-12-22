@@ -9,6 +9,12 @@ an old setting stops working). A release moves those lines under its version num
 
 ## Unreleased
 
+### Added
+- Japanese for what Forever 1.60.1.71542 added and for what players sent with the English Collector in 52 sends: 94 NPC lines, 121 quest progress and turn-in texts, 125 more quest titles, 109 of them with their objectives and description (with word cards), 105 item tooltips, many of them on gear that works better in one kind of place or against one kind of enemy, and 67 spell and aura tooltips. The new names are spelled in katakana for players who chose Japanese names, and the new quest and NPC lines are voiced.
+
+### Changed
+- The spell and item tooltips the game reworded on 1.60.1.71542 follow the new wording, the hunter's fire traps and Infusion of Light among them, and so do the character window's Health tooltips. 19 quest texts the game or a player's send corrected are written again from the new English.
+
 ## 0.18.1 - 2026-12-20
 
 ### Fixed
