@@ -91,6 +91,8 @@ describe("Core/Voice: format 3 packs", function()
     assert.are.same({ "Levels1to10 2026.11.14-bbbb (format 3, 1 lines)", "Old 2026.10.11-aaaa (format 2, 1 lines)" },
       V.packList())
     assert.are.same({ "Old 2026.10.11-aaaa" }, V.outdated())
+    assert.are.equal("Levels 1-10 (part 2)", (V.packTitle("WoWForeverJapanese_VoiceLevels1to10Part2")))
+    assert.are.equal("Levels1to10Pt2", (V.packTitle("WoWForeverJapanese_VoiceLevels1to10Pt2"))) -- no such naming
   end)
 end)
 
@@ -247,8 +249,7 @@ describe("UI/VoicePlayer: a line in sentences", function()
     Stub.showDetail()
     assert.are.equal(0, #sounds)
     assert.are.equal(1, #printed)
-    assert.truthy(printed[1]:find("VoiceLevels1to10 2026.11.14-bbbb", 1, true)
-      or printed[1]:find("Levels1to10 2026.11.14-bbbb", 1, true))
+    assert.truthy(printed[1]:find("the voice pack Levels 1-10 2026.11.14-bbbb is older", 1, true))
   end)
 
   it("at login, packs in an older format are named once and every pack goes to the log", function()
@@ -268,11 +269,11 @@ describe("UI/VoicePlayer: a line in sentences", function()
     setup("off")
     WFJ.Voice.expect({ FOLDER, "WoWForeverJapanese_VoiceLevels1to10Part2", "NotAPack", 7,
       "WoWForeverJapanese_VoiceOther" })
-    assert.are.same({ "Levels1to10Part2", "Other" }, WFJ.Voice.missing())
+    assert.are.same({ "Levels 1-10 (part 2)", "Other" }, WFJ.Voice.missing())
     WFJ.VoicePlayer.announcePacks()
     WFJ.VoicePlayer.announcePacks()
     assert.are.equal(1, #printed)
-    assert.truthy(printed[1]:find("did not load: Levels1to10Part2, Other", 1, true))
+    assert.truthy(printed[1]:find("did not load: Levels 1-10 (part 2), Other", 1, true))
   end)
 
   it("names no missing pack while the voice is off, or with no list from the entry", function()

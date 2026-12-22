@@ -105,7 +105,7 @@ When the sentence cannot be played, the button shows greyed, and its tooltip, in
 
 The button is hidden on the front, in the done state, with no voice pack, and for a word from text that is never voiced (window labels, titles, objectives). Translation, the voice switch, the reveal key and the direction do not hide or stop it: it is a study tool, used in English mode too.
 
-The sound plays alone on the Master channel through `PlaySoundFile`, each file started when the one before ends by the pack's lengths (`C_Timer.After`), the same way the voice player chains a line's sentences. It does not go through the voice queue: no voice panel, no dialog mute, no lowered volumes. It plays the line's main voice only, never a speaker's variant. Once it has started it stops a voice line that is playing and the lines waiting their turn (`VoicePlayer.stop`), and a voice line starting stops it. It also stops on the next card or a grade, Collapse, Close and the combat hide. It fires the State event `studyVoice` when it starts and ends, and the button follows it.
+The sound plays alone on the Master channel through `PlaySoundFile`, each file started when the one before ends by the pack's lengths (`C_Timer.After`), the same way the voice player chains a line's sentences. It does not go through the voice queue: no voice panel, no dialog mute. It plays the line's main voice only, never a speaker's variant. Once it has started it stops a voice line that is playing and the lines waiting their turn (`VoicePlayer.stop`), and a voice line starting stops it. It also stops on the next card or a grade, Collapse, Close and the combat hide. It fires the State event `studyVoice` when it starts and ends, and the button follows it.
 
 **An English word** ([Word list → English entries](word-list.md#english-entries); an entry with `lang = "en"`, saved in English first). The front shows the English word and the English sentence it was saved from, with the word marked. The sentence's other English words take their English word cards (`Words.lineSpans` asks `Readings.englishLookup` for an English entry), never the tested word. The back shows how the word is said, between slashes, when the entry has a pronunciation; then, a half line lower, the Japanese word with its reading and, on the next line, the Japanese sentence that holds it (`jaSentence`). There is no dictionary form line. Its play button speaks that Japanese sentence. The scheduler, the queue, the grades and the sounds are the same: an English entry is a card like any other, and Japanese and English words share one queue and one daily cap.
 
@@ -129,7 +129,7 @@ Every string is in English and Japanese, in the language the addon's windows use
 | way in | where |
 |---|---|
 | the tab | click |
-| `/wfj study` | chat; `/wfj help` lists it |
+| `/wfj study` | chat; the About page's command list names it |
 | **Study words (N due)** | the minimap button's right-click menu, after Export words |
 | **Study words: open / collapse the card** | the key binding `WFJ_STUDY` (unbound by default; it toggles: the card collapses when it is showing, else opens) |
 | **Open the study card** | the Words settings page's Study section |
@@ -144,7 +144,7 @@ The card's header carries three buttons of one size, 24 px, the client's own: th
 
 **The tick.** While the tab or the card is on screen a 15-second ticker (`C_Timer.NewTicker`) refreshes the counts, so a word that comes due shows on the tab, and a card in the done state asks for it; with both off screen (closed, collapsed with nothing waiting, hidden in combat) the ticker is cancelled. A save, a removal, a grade or a setting change refreshes at once: Core/Words fires the State event `words` on every change, the settings fire `study`, and the `enabled` and `language` events (translation on or off, the reveal key flipping the language) only re-label what is on screen.
 
-**Settings.** The Words page's second section, **Study** / 学習: an explanation, `study.tab` ("Show the study tab when words are due"), `study.flight` ("Open the study card when a flight starts"), `study.newPerDay` ("New words per day"), `study.combatHide` ("Hide the study window in combat"), `study.sound` ("Play a sound on Good"), a status line `N due, N new words left today`, and the Open button ([Settings → Settings pages](settings.md#settings-pages)). The About page's readings line names `/wfj study`.
+**Settings.** The Words page's second section, **Study** / 学習: an explanation, `study.tab` ("Show the study tab when words are due"), `study.flight` ("Open the study card when a flight starts"), `study.newPerDay` ("New words per day"), `study.combatHide` ("Hide the study window in combat"), `study.sound` ("Play the study card's sounds"), a status line `N due, N new words left today`, and the Open button ([Settings → Settings pages](settings.md#settings-pages)). The About page's command list names `/wfj study`.
 
 ## Key files
 - `addon/WoWForeverJapanese/Core/Fsrs.lua`: the FSRS-6 model: `W()` (a fresh copy of the 21 defaults), `retrievability`, `review` (pure)
@@ -171,7 +171,7 @@ The card's header carries three buttons of one size, 24 px, the client's own: th
 - The card is always recoverable: no setting and no close can keep `/wfj study`, the minimap menu, the binding or the Words page from opening it, and `/wfj study reset` always brings it back on screen.
 - The export is unchanged by studying: it adds no column and changes no line. The Audio column comes only from the word list window's Include audio box.
 - Nothing about a word's audio is stored: `WFJ_Words` and `WFJ_Study` keep the same fields, and the sentence's files are found each time from the shipped line and the loaded packs.
-- The card plays only audio whose Japanese hash equals the shipped line's, and never while translation or the voice is off.
+- The card plays only audio whose Japanese hash equals the shipped line's. Translation and the voice switch do not stop it.
 
 ## Edge cases
 - **A word removed while on the card.** The list's change event moves on at once to the next word; its state is gone, so saving it again starts as new.

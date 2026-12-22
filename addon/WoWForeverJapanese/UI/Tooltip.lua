@@ -1173,6 +1173,10 @@ local function showHidden(frame, kind, id, lines)
   local index = WFJ.UIIndex
   local rights = Tooltip.lines(frame, "Right")
   local name = (rows[1] and not rows[1].hidden) and texts[1] or nil
+  local nameJa -- the spell's or item's own name, on whichever rows repeat it
+  if name and WFJ.State.names and WFJ.Names.item(name) then
+    nameJa = WFJ.Render.preview(surface, name, nil, area, "name", name)
+  end
   local n, runApplied = 0, false
   local function ui(en, row1)
     if not index or type(en) ~= "string" or en == "" then return nil end
@@ -1202,7 +1206,9 @@ local function showHidden(frame, kind, id, lines)
       local fs, en = lines[fi].fs, texts[di]
       if first and di > first and di <= last then
         if runApplied then writeHidden(frame, fs, WFJ.Render.BLANK); n = n + 1 end
-      elseif fi > 1 and en ~= name then
+      elseif en == name then
+        if type(nameJa) == "string" then writeHidden(frame, fs, nameJa); n = n + 1 end
+      elseif fi > 1 then
         local ja = ui(en)
         if type(ja) == "string" then writeHidden(frame, fs, ja); n = n + 1 end
       end
@@ -2155,7 +2161,7 @@ function Tooltip.init()
       end
     end
   end
-  for _, event in ipairs({ "enabled", "area", "language" }) do
+  for _, event in ipairs({ "enabled", "area", "language", "names" }) do
     WFJ.State.on(event, function() pcall(Tooltip.restoreHidden) end)
   end
   -- Latched last, not first: if a registration or a hook raises, Main's guard records the failure and the

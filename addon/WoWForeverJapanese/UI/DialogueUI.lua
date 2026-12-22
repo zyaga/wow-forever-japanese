@@ -775,10 +775,10 @@ local function release()
   lastHandler = nil
 end
 
--- The tags over a quest page's title ("Daily", "Dungeon") are buttons Dialogue UI makes as needed; one holding a
--- game string gets its Japanese on its text and is laid out again by its own Layout. A tag Dialogue UI fills in after
--- the page drew (its quest data came late) is written by the button's own SetQuestTagNameAndIcon [read: Dialogue UI
--- 1.0.7 b, QuestHeaderWidget.lua]: each tag button found is followed there too, once.
+-- The tags over a quest page's title ("Dungeon", "Elite") are buttons Dialogue UI makes as needed; one holding a
+-- string of the dictionary gets its Japanese on its text and is laid out again by its own Layout. A tag Dialogue UI
+-- fills in after the page drew (its quest data came late) is written by the button's own SetQuestTagNameAndIcon
+-- [read: Dialogue UI 1.0.7 b, QuestHeaderWidget.lua]: each tag button found is followed there too, once.
 local tagFollowed = setmetatable({}, { __mode = "k" })
 
 -- A tag's Japanese can end up in Dialogue UI's own face, which has no Japanese letters (empty boxes). The one known
@@ -894,7 +894,7 @@ install = function()
     hook(f, handler, function(self) guarded(afterHandler, self) end)
   end
   DialogueUI.onClose(f, release)
-  for _, event in ipairs({ "language", "enabled", "area", "markers" }) do
+  for _, event in ipairs({ "language", "enabled", "area", "markers", "names" }) do
     WFJ.State.on(event, function() guarded(refresh) end)
   end
   if WFJ.VoicePlayer and type(WFJ.VoicePlayer.addWindow) == "function" then

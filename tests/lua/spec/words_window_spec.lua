@@ -234,9 +234,14 @@ describe("the lines that name the save click", function()
     assert.is_truthy(f.summary.en:GetText():find("Shift+click", 1, true))
     WFJ.Settings.set("words.saveClick", "off")
     en, ja = T.withSaveClick("about.readings")
-    assert.is_truthy(en:find(T.T["words.clickOff"].en, 1, true))
-    assert.is_truthy(ja:find(T.T["words.clickOff"].ja, 1, true))
-    assert.is_nil(en:find("Ctrl+click", 1, true))
+    assert.are.same({ T.T["about.readings.off"].en, T.T["about.readings.off"].ja }, { en, ja })
+    -- a sentence of its own, never "save it with <a sentence>"
+    en, ja = T.withSaveClick("words.empty")
+    assert.are.same({ T.T["words.empty.off"].en, T.T["words.empty.off"].ja }, { en, ja })
+    for _, line in ipairs({ en, ja }) do
+      assert.is_nil(line:find("%s", 1, true))
+      assert.is_nil(line:find("Ctrl+click", 1, true))
+    end
     _G.IsMacClient = nil
     F.clear()
   end)

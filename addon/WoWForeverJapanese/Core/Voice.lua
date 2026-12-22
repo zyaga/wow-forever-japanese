@@ -215,7 +215,28 @@ local function versionOf(folder)
   return type(v) == "string" and v ~= "" and v or "?"
 end
 
--- A pack folder as a player reads it: its name after the common prefix, and its version.
+-- A pack folder as a player reads it, the way the packs are titled on CurseForge: …VoiceLevels1to10Part2 →
+-- "Levels 1-10 (part 2)", …VoiceOther → "Other". → en, ja, and a level pack's first and last level
+function Voice.packTitle(folder)
+  local rest = folder:sub(#Voice.FOLDER + 1)
+  local lo, hi, tail = rest:match("^Levels(%d+)to(%d+)(.*)$")
+  local part = tail and (tail == "" and "" or tail:match("^Part(%d+)$"))
+  if part then
+    local en, ja = ("Levels %s-%s"):format(lo, hi), ("レベル%s-%s"):format(lo, hi)
+    if part ~= "" then en, ja = ("%s (part %s)"):format(en, part), ("%s（パート%s）"):format(ja, part) end
+    return en, ja, tonumber(lo), tonumber(hi)
+  end
+  if rest == "Other" then return "Other", "その他" end
+  if rest == "" then return "Voice", "音声" end
+  return rest, rest
+end
+
+-- A pack's build as a notice names it: its title and its version.
+function Voice.buildName(folder)
+  return (Voice.packTitle(folder)) .. " " .. versionOf(folder)
+end
+
+-- A pack folder for the log: its name after the common prefix, and its version.
 function Voice.packName(folder)
   local short = type(folder) == "string" and folder:gsub("^" .. Voice.FOLDER, "") or "?"
   return (short == "" and folder or short) .. " " .. versionOf(folder)
@@ -231,12 +252,12 @@ function Voice.packList()
   return out
 end
 
--- → the registered packs built in an older format than this addon reads best, sorted ("Levels1to10 2026.10.11-…")
+-- → the registered packs built in an older format than this addon reads best, sorted ("Levels 1-10 2026.10.11-…")
 function Voice.outdated()
   local out = {}
   for folder, n in pairs(packs) do
     if n > 0 and type(formats[folder]) == "number" and formats[folder] < Voice.CURRENT then
-      out[#out + 1] = Voice.packName(folder)
+      out[#out + 1] = Voice.buildName(folder)
     end
   end
   table.sort(out)
@@ -253,11 +274,11 @@ function Voice.expect(list)
   end
 end
 
--- → the packs the entry installs that did not register (not installed, or turned off), short names, in its order
+-- → the packs the entry installs that did not register (not installed, or turned off), titles, in its order
 function Voice.missing()
   local out = {}
   for _, folder in ipairs(expected) do
-    if not packs[folder] then out[#out + 1] = (folder:gsub("^" .. Voice.FOLDER, "")) end
+    if not packs[folder] then out[#out + 1] = (Voice.packTitle(folder)) end
   end
   return out
 end
