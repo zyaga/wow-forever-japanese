@@ -514,8 +514,8 @@ send records only the form its player saw.
 Names: 263 words spelled. A game typo is kept as the game's ("fromRime Slam", "snowlder") and the Japanese says what is
 meant.
 
-Voice: 259 files (226 new, 33 changed) read from 235 lines, 22,852 characters, and timed last, none failed. Every line
-with a known speaker is voiced.
+Voice: 259 files (226 new, 33 changed) read from 235 lines, 22,852 characters, and timed last, none failed. The 98
+speakers with no known race or gender still get no voice.
 
 ### 1.60.1.71139 → 1.60.1.71346, with thirty-nine players' sends (2026-12-09)
 
