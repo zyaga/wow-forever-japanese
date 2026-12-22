@@ -31,7 +31,7 @@ sequenceDiagram
 The save click is read by `UI/Readings` while the mouse is over a covered word and handed to `UI/WordSave`, which checks the modifiers and saves; the cover never takes the click ([Readings → Saving a word](readings.md#saving-a-word)). The setting `words.saveClick` picks it: `ctrl` (default), `shift`, `meta` (Cmd, Mac client only), `click` (no modifier) or `off`. It is never the reveal key's own modifier; changing the reveal key onto it moves it to the next free choice ([Settings → The save click and the reveal key](settings.md#the-save-click-and-the-reveal-key)).
 
 `Words.add(input, now)` returns:
-- `added`: a new entry. The tint flashes and chat prints `Saved: <word> (N words)`, in English and Japanese on one line.
+- `added`: a new entry. The tint flashes and chat prints `WFJ: Saved: <word> (N words) ・ 保存しました：<word>（N語）`, both languages on one line.
 - `exists`: an entry with the same key is already in the list; nothing changes. Chat prints `Already saved: <word>`.
 - `refused`: the list was saved by a newer addon version (below), or the input is incomplete. Chat prints that the list cannot be changed here.
 
@@ -55,13 +55,13 @@ The key index is rebuilt from the entries on load and kept in memory only; it is
 | `sentence` | the Japanese sentence around the word, as shown |
 | `wf`, `wl` | the word's first and last byte inside `sentence` |
 | `kind`, `id` | the reading row's kind and id |
-| `source` | where it was shown: `quest`, `gossip`, `book`, `window`, `item` or `spell` |
+| `source` | where it was shown: `quest`, `gossip`, `book`, `window`, `item`, `spell` or `chat` |
 | `questId`, `questTitle` | for a `quest.*` kind only: the quest id and the shipped Japanese quest title |
 | `saved` | `time()` at the save |
 | `shot` | the screenshot's file name, when one was taken |
 
 - **The sentence** is cut at 。！？!? or a line break on each side of the word and kept whole, however long it is (a quest paragraph with no full stop is kept up to its line breaks), so the study card and Anki show the sentence the voice reads. It is the Japanese the player saw, so where the line names the character it holds the character's name: the player's own data, on the player's own machine.
-- **The source** comes from the surface the word was shown on: `questframe.*` and `questmap.*` are `quest` (a quest-window line keyed by its English, such as a conditional description, is still quest text, with no quest id); `gossip` is `gossip`; `itemtext` is `book`; on the voice panel a `quest.*` kind is `quest`, `book` is `book` and anything else `gossip`; every other surface is `window`. On a [frozen tooltip](readings.md#tooltip-text-and-the-frozen-tooltip) the line's kind decides: `item.*` is `item`, `spell.*` is `spell`, `ui` is `window` and `quest.title` is `quest`. A chat word's kind `chat` is none of these, so its source is `gossip`.
+- **The source** comes from the surface the word was shown on: `questframe.*` and `questmap.*` are `quest` (a quest-window line keyed by its English, such as a conditional description, is still quest text, with no quest id); `gossip` is `gossip`; `itemtext` is `book`; on the voice panel a `quest.*` kind is `quest`, `book` is `book` and anything else `gossip`; every other surface is `window`. On a [frozen tooltip](readings.md#tooltip-text-and-the-frozen-tooltip) the line's kind decides: `item.*` is `item`, `spell.*` is `spell`, `ui` is `window` and `quest.title` is `quest`. A word saved from a chat message has the kind and the source `chat`.
 - Tabs and line breaks inside any field become spaces, so a field never breaks the export's columns.
 
 ### English entries
@@ -156,8 +156,8 @@ Saving a word moves its [word status](word-status.md) up: a saved word with no s
 
 ### Where to find it
 - **The word card** shows a grey hint, `Ctrl+click: save word ・ Ctrl+clickで単語を保存` (naming the chosen click), until the first save ever; nothing while the save click is `off`.
-- **The About page line and the word list window's empty state** say how to save a word, naming the save click as set.
-- **The About page**'s readings line and `/wfj help` name the save click and `/wfj words`.
+- **The About page line and the word list window's empty state** say how to save a word, naming the save click as set. With the save click off, the empty window has its own sentence, which says to turn it on in the Words settings.
+- **The About page**'s readings line names the save click (or, with it off, only the word cards) and `/wfj study`; its command list names `/wfj words`.
 - **The Words settings page** (単語帳): what the list is, the save click, the screenshot setting, how many words are saved, and the export button ([Settings → Settings pages](settings.md#settings-pages)).
 - **The minimap button**'s right-click menu: **Export words (N)**.
 

@@ -13,10 +13,22 @@ an old setting stops working). A release moves those lines under its version num
 - Japanese for what Forever 1.60.1.71542 added and for what players sent with the English Collector in 52 sends: 121 NPC lines, 27 of them read from the game's own files before anyone met the NPC, 123 quest progress and turn-in texts, 125 more quest titles, 109 of them with their objectives and description (with word cards), 170 item tooltips, many of them on gear that works better in one kind of place or against one kind of enemy, and 738 spell and aura tooltips. Most of the spells and 65 of the items come from entries the game's files keep encrypted, which earlier versions left in English, Moongazer's Lens and Taldramir, the Whispering Wood among them. The new names are spelled in katakana for players who chose Japanese names, and the new quest and NPC lines are voiced where it is known who says them.
 
 ### Changed
+- In English first, the `/wfj` status line, the About & Help page and the messages about the hold key now say the key shows Japanese. They always said English.
+- The study setting that turns off all three card sounds is now called **Play the study card's sounds**. It used to name only Good.
+- The command list on the About & Help page names every command: `/wfj known`, `/wfj panel reset` and the Words and Voice pages of `/wfj config` were missing.
+- The pictures in the welcome tour no longer show a Japanese quest title over English names, which the addon never shows now.
 - The spell and item tooltips the game reworded on 1.60.1.71542 follow the new wording, Mortal Strike, Power Infusion and Infusion of Light among them, and so do the character window's Health tooltips. 14 quest texts the game or a player's send corrected are written again from the new English, and two quest offers by women no longer read as a man's.
 
 ### Fixed
 - Word cards and word status marks in chat find the right Japanese words. A particle could take the first characters of the next word, so はあなたに感謝した showed はあ ("huh") and never あなた, and のささやき showed のさ and さや. The addon now compares the ways a line can be cut and takes the most likely one. Cutting the game's own Japanese the same way, about 1 stretch of Japanese in 130 has a wrong cut, where it was 1 in 9. A word that is in none of the lists still has no card.
+- **Highlight → Common words that are the only new word** can be chosen. The menu went back to the old choice every time, and `/wfj marks.highlight commonNew` was refused.
+- With Japanese names on, the name on an action bar tooltip stays Japanese in combat, and the quest's title is Japanese in the question about abandoning it and in the tooltip of a quest timer.
+- With Dialogue UI, switching names between English and Japanese changes the open window at once.
+- A nameplate setting you turn off yourself after choosing Japanese names stays off. The addon turned it on again at the next login.
+- Holding the key for English, or playing in English first, lets the game's own spoken error lines be heard. They were muted there with no Japanese line in their place.
+- Voice panel: once the last line has ended, the play button plays that line again. It did nothing. On a client with no picture for your faction, the compact strip stays a compact strip.
+- Voice packs that come in parts are named in words, such as "Levels 1-10 (part 2)", and the About & Help page counts the parts of one band as one.
+- In the welcome tour, trying to change the key during a fight says why it is refused. The empty word list shows a proper sentence when the save click is off.
 
 ## 0.18.1 - 2026-12-20
 

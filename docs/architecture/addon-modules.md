@@ -263,7 +263,7 @@ Modules, in Main's `forever` order (load-on-demand addon in the last column; bla
 | `Professions` | `professions` | Professions book / window title and missing-profession slots; the spell buttons' name and rank word drawn over them on the addon's own labels, as `SpellBookNames` does (the buttons are secure and never written; the game's text keeps all but its alpha); a profession tab's tooltip, the profession's name | `Blizzard_ProfessionsBook`, `Blizzard_Professions` |
 | `Crafting` | `crafting` | crafting page, recipe list, schematic, item flyout | `Blizzard_Professions` |
 | `CustomerOrders` | `customerorders` | crafting-orders customer window | `Blizzard_ProfessionsCustomerOrders` |
-| `QuestTimer` | `questtimer` | quest timer panel | |
+| `QuestTimer` | `questtimer` | quest timer panel | with Japanese names on, a row's tooltip shows the quest's Japanese title (`onTooltip`, after `GameTooltip:Show`) |
 | `Trade` · `Loot` · `GroupLoot` · `Taxi` · `Tabard` · `Petition` · `GuildRegistrar` · `DressUp` · `CastingBar` · `MapLegend` | one surface each (lowercase name) | the `Blizzard_UIPanels_Game` windows: trade, loot, need / greed rolls and master loot, classic flight map, tabard vendor, guild charter, guild master, dressing room, player cast bar, map legend | |
 | `WorldMap` | `worldmap` | world map chrome (nav bar, filter / pin buttons, coordinates) | |
 | `MapPins` | `mappins` | map pin tooltips | `Blizzard_SharedMapDataProviders` |

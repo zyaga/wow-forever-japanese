@@ -92,13 +92,14 @@ still open, `QuestMap.onCombatEnded` runs the list pass again and the Japanese c
 Japanese as before; the protected call is only refused in combat. The details pane, the window title, the legend, the
 map pins' tooltips and the tracker were left translated in combat during that narrowing and caused no block.
 
-## Update: spell names drawn over the spellbook's own (an experiment, to be confirmed by a combat run)
+## Update: spell names drawn over the spellbook's own (confirmed by a combat run)
 
 With Japanese names on, the spellbook shows each spell's name in Japanese again, the way the Consequences above
 describe: the addon draws its own FontString over the game's name instead of writing into it (`UI/SpellBookNames`).
 The names were the first thing the addon drew on the spellbook's page; the words around them follow in the next
-section. It is believed not to touch what the game measures,
-for these reasons, each read from the client's code (1.60.1.71037). It is not proven in game yet.
+section. It does not touch what the game measures,
+for these reasons, each read from the client's code (1.60.1.71037), and a combat run bore them out: the maintainer
+fought with the spellbook open and reloaded, and no action was blocked under the addon's name.
 
 - **The label is the addon's.** It is a FontString on a frame the addon creates. That frame is a child of
   `PlayerSpellsFrame.SpellBookFrame` so that it is shown and hidden with the book, and it is anchored to the game's
@@ -127,14 +128,14 @@ for these reasons, each read from the client's code (1.60.1.71037). It is not pr
 
 What the code cannot show is whether a property this addon set on a FontString leaves the FontString's other
 answers (`GetText`, `GetStringHeight`) clean for the game. Text and font did not; alpha is expected to, because
-nothing the game reads depends on it. One play session decides: the problem log gets a `spellbooknames` entry the
+nothing the game reads depends on it. One play session was to decide, and it passed: the problem log gets a `spellbooknames` entry the
 first time the labels show, the taint watch's event list gets a line for each alpha write, and any block naming this
-addon is recorded as before ([Testing](../testing/strategy.md), the spellbook names check). If a block shows up,
-the experiment is removed (the list is at the end of the next section).
+addon is recorded as before ([Testing](../testing/strategy.md), the spellbook names check). If a block ever shows up,
+the module is removed (the list is at the end of the next section).
 
 ### The words around the names: subtext, level line, headers, page number
 
-The maintainer ran the names in game: they show in Japanese in the right place and colour, and the problem log held
+The maintainer first ran the names alone in game: they show in Japanese in the right place and colour, and the problem log held
 no blocked action under the addon's name. The same module now covers the other English on that page the same way:
 the addon's own label over the game's text, alpha 0 on the game's text and nothing else, from the addon's own frame.
 These are the texts whose Japanese, written into them, caused the block this record is about. Each was read in the
@@ -173,8 +174,8 @@ The cost stays bounded: nothing runs while the book is closed, and a pass over a
 text with the one its label was made from and looks nothing up.
 
 The first-pass problem log entry now counts the labels of each kind (`names`, `subtexts`, `levels`, `headers`,
-`pages`). The same play session decides, with one more thing to watch: the subtext and level line are what the
-block was traced to, so a block after this change and none before it points at them.
+`pages`). The combat run covered these words too. The subtext and level line are what the
+block was traced to, so a block after a later change here points at them first.
 
 Taking it out:
 
@@ -182,6 +183,6 @@ Taking it out:
   lines ("the words around the names" to "end of the words") and, in `SpellBookNames.tick`, the two `words(...)`
   lines with the `elseif` between them and the `pageNumber(paged)` line; in its spec, delete the second `describe`;
   in `pipeline/name_surfaces.txt`, delete its header line and its subtext line.
-- **The whole experiment:** `UI/SpellBookNames.lua`, its spec, its line in the TOC, in `tests/python/test_toc_check.py`,
+- **The whole module:** `UI/SpellBookNames.lua`, its spec, its line in the TOC, in `tests/python/test_toc_check.py`,
   in `tests/python/test_forbidden_calls.py` and in `tests/lua/spec/addon_load_spec.lua`, its step in `Main.lua`, and
   its line in `pipeline/name_surfaces.txt`.

@@ -53,7 +53,7 @@ text and the name over a creature's head disagreeing.
    client marks secret, such as a unit's name it hides in combat. Places where writing text taints a path the client
    measures on the way to a protected action: the professions page's cast buttons, the world map's
    navigation bar. The spellbook's rows are such a place too: there the addon writes nothing and draws the name on
-   its own label over the game's, an experiment a combat run must confirm
+   its own label over the game's, which held through a fight with the spellbook open
    ([ADR-058, update](058-text-blizzard-measures-on-a-protected-path-stays-untouched.md)). The name the client draws over a creature's head when it has no nameplate: no widget exists.
 9. **Names over heads use nameplates.** When the player chooses Japanese names, the addon turns on every client
    setting a creature with a name needs for a nameplate: `nameplateShowFriendlyNpcs` (friendly NPCs),
@@ -61,9 +61,9 @@ text and the name over a creature's head disagreeing.
    too) and `nameplateShowEnemyMinions` and `nameplateShowEnemyMinus` (enemy minions and minor units). A player's
    nameplate is not asked for, because a player's name is never changed. Each setting that was off is turned on,
    its earlier value saved (`namePlatesWas`), and put back when the player chooses English names. Each setting is
-   turned on once (`namePlatesAsked`): a value the player sets by hand afterwards is left alone, and while one of the
+   turned on once (`namePlatesAsked`): a value the player sets by hand afterwards is left alone, at later logins too, and while one of the
    first three is off one chat line says names over those heads show in English. In combat the write waits for the
-   fight to end. Creature
+   fight to end, and one a reload cuts off is made at the next load (`namePlatesPending`). Creature
    nameplates and the target, focus, target-of-target, boss and party frames show the Japanese name. A nameplate
    measures its name and anchors its clickable area to it with a restricted call, so the nameplate name is kept
    only while a run in combat records no blocked action ([Client limits](../architecture/client-limits.md)).

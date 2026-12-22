@@ -9,13 +9,14 @@ body:
         Thank you. Code changes start here: describe the change before writing it, so nobody writes something
         that cannot go in. Some ideas are declined because they do not fit the project's
         [principles](https://github.com/zyaga/wow-forever-japanese/blob/main/docs/architecture/principles.md)
-        (for example anything that hides English names, adds a dependency, or puts stored English text in the
-        addon). For a wrong or awkward translation, use the translation report. This issue is public. English or
+        (for example anything that adds a dependency, shows both languages at once, or puts stored English text
+        in the addon). Whether names show in English or in Japanese is each player's choice, in the settings. For a wrong or awkward translation, use the translation report. This issue is public. English or
         Japanese, either is fine.
 
         ありがとうございます。コードの変更はここから始めます。書き始める前に内容を説明してください。
         プロジェクトの[原則](https://github.com/zyaga/wow-forever-japanese/blob/main/docs/architecture/principles.md)（英語）に合わない提案
-        （英語の名前を隠す、依存ライブラリを増やす、英語のテキストをアドオンに保存する、など）はお断りすることがあります。
+        （依存ライブラリを増やす、両方の言語を同時に表示する、英語のテキストをアドオンに保存する、など）はお断りすることがあります。
+        名前を英語と日本語のどちらで表示するかは、設定で各プレイヤーが選べます。
         誤訳や不自然な訳は、翻訳の報告をご利用ください。この Issue は公開されます。英語でも日本語でも大丈夫です。
   - type: textarea
     id: what

@@ -19,9 +19,15 @@ body:
         it (its id, its sex and its model id), so the line can be given the right voice. For a game message in chat that is not translated yet it holds the name of the interface string the game wrote it from (such as `DRUNK_MESSAGE_OTHER1`), never the message. It saves your class and race, because some game lines change depending on
         them. It holds **no character name, account, realm, location, chat
         or time data.** Wording that depends on your character's gender ("sir" / "madam") is kept as your game
-        shows it. A zipped saved file also holds the addon's settings, the names and titles of quest NPCs you met (for the
-        voice panel, with the voice installed) and its problem log (`WFJ_Log`: times, Lua memory, and the names of game
-        functions and frames that failed). This issue is public.
+        shows it.
+
+        **A zipped saved file holds everything the addon keeps, so it holds more:** the addon's settings; the words you
+        saved, with the sentence, the quest and the time of each; your study progress; the words you marked as known
+        or ignored; the chat words you added yourself; translation reports you wrote and have not sent; what was sent to
+        Anki; the names and titles of quest NPCs you met (for the voice panel, with the voice installed); and the
+        problem log (`WFJ_Log`: times, Lua memory, the names of game functions and frames that failed, and the
+        addon's own error messages). If you do not want those to be public, send the text from the window instead.
+        This issue is public.
 
         ありがとうございます。このフォームはゲームから開きます。設定の「英語テキスト収集」ページで「英語を送る」をクリックするか
         `/wfj collector send` と入力し、ウィンドウの手順に従ってください。下の欄はリンクで入力されるか、ウィンドウの文字列を貼り付けます。
@@ -37,7 +43,13 @@ body:
         クラスと種族は保存されます。ゲームの文章の一部がそれによって変わるためです。
         **キャラクター名・アカウント・レルム・位置・チャット・時刻の情報は含まれません。**
         キャラクターの性別で変わる言い回し（"sir" / "madam"）はゲームの表示どおりに残ります。
-        zip にした保存ファイルには、アドオンの設定、出会ったクエストNPCの名前と肩書き（音声パネル用、音声を入れている場合）、問題ログ（`WFJ_Log`：時刻、Lua のメモリ量、失敗したゲームの関数やフレームの名前）も含まれます。
+
+        **zip にした保存ファイルには、アドオンが保存しているものがすべて入るため、内容が増えます。**
+        アドオンの設定、保存した単語（文、クエスト、保存した時刻つき）、学習の進み具合、「知っている」「無視」にした単語、
+        自分で追加したチャットの単語、書いたまま送っていない翻訳の報告、Anki に送った内容、
+        出会ったクエストNPCの名前と肩書き（音声パネル用、音声を入れている場合）、
+        問題ログ（`WFJ_Log`：時刻、Lua のメモリ量、失敗したゲームの関数やフレームの名前、アドオン自身のエラーメッセージ）です。
+        これらを公開したくない場合は、ウィンドウの文字列を貼り付けて送ってください。
         この Issue は公開されます。
   - type: textarea
     id: dump
