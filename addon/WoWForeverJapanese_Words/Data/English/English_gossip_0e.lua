@@ -48,5 +48,6 @@ WFJ.Data.add("english", {
   ["gossip:0ee740c901b3eed8"] = { text = "help=2 kill=1" },
   ["gossip:0ee8a9b28be7e2a5"] = { text = "enemies=6 far=3 forest=4 lurk=7 many=5 quickly=1" },
   ["gossip:0eed165b5188148b"] = { text = "before=5 decide=4 lad=2 one=3 try=7 worry=1" },
+  ["gossip:0ef206835006fe71"] = { text = "activity=3 coastal=1 horizon=2 reported=5" },
   ["gossip:0efb602a50dc5880"] = { text = "awaits=4 come=3 your=1" },
 })

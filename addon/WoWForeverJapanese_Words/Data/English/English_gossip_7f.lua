@@ -51,4 +51,5 @@ WFJ.Data.add("english", {
   ["gossip:7fdfc75ee6e59938"] = { text = "ahh=1 food=2 time=3" },
   ["gossip:7fe14bc086538afb"] = { text = "go=4 look=6 priest=1 ring=3 there=5 trainer=2" },
   ["gossip:7fe9dec311167360"] = { text = "lost=1" },
+  ["gossip:7ffb885185063ace"] = { text = "later=5" },
 })

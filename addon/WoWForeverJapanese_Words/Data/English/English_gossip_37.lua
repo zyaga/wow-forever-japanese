@@ -15,6 +15,7 @@ WFJ.Data.add("english", {
   ["gossip:373814e9bca34b13"] = { text = "run=1" },
   ["gossip:373c11fe7bd9a723"] = { text = "climbing=5 get=3 right=1 safe=6 there=2 thing=4" },
   ["gossip:373ee341c4e64826"] = { text = "bread=2 fresh=1" },
+  ["gossip:373f23e54cde1d06"] = { text = "accept=56 adventuring=34 alert=9 and=53 bit=38 companion=54 ears=4 ground=43 guard=30 hoof=42 horse=2 impatient=39 looks=10 once=33 one=41 paws=44 perhaps=29 relaxed=12 rider=51 scars=22 seems=40 small=21 stance=13 this=1 walking=3 watches=17 world=35 you=6" },
   ["gossip:3743095dd5fd0cb0"] = { text = "alone=2 handle=3 help=4 this=1" },
   ["gossip:37455bce1587b1c1"] = { text = "matters=2 past=1 toil=4" },
   ["gossip:3748421288575130"] = { text = "daisies=2 done=14 fine=11 ha=6 how=4 just=7 oh=1 pick=3 profession=12 she=16 side=17 teasing=8 works=19 ye=5" },

@@ -7,7 +7,7 @@ WFJ.Data.add("english", {
   ["gossip:460bc3d369626d65"] = { text = "good=3 people=4 sometimes=1 visit=2" },
   ["gossip:4611564be7160cd3"] = { text = "any=5 come=7 costs=1 could=8 direction=6 protect=3 they=4" },
   ["gossip:46195ba318452c14"] = { text = "pathetic=1" },
-  ["gossip:462f67778bbf9813"] = { text = "and=13 dead=2 earth=14 fall=5 he=1 land=7 name=18 now=4 remember=12 rule=8 sing=19 spirits=15 this=6 time=16 we=10 when=9 will=20 you=11 your=17" },
+  ["gossip:462dc7994e40674c"] = { text = "doing=16 hello=12 level=10 mountain=7 perfect=3 this=1 top=8" },
   ["gossip:463122705acb1ea2"] = { text = "aid=15 assistance=8 battle=10 bringing=14 fight=1 future=11 my=7 some=4 steps=2 success=12 successes=5 well=3 you=13" },
   ["gossip:46337db68f6ae336"] = { text = "infidels=2 stop=1" },
   ["gossip:4633c6cd0479b3b4"] = { text = "flares=3 help=6 lost=2 whistle=1" },

@@ -553,7 +553,6 @@ WFJ.Data.add("gloss", {
   [18556] = "できる\tできる\tmaybe I can",
   [18557] = "できる\tできる\tmight (be able to)",
   [18558] = "できる\tできる\tmight I (can do)",
-  [18559] = "できる\tできる\tmight have (be able to do)",
   [18560] = "できる\tできる\tmust not (can't)",
   [18561] = "できる\tできる\tneeds to be made of",
   [18562] = "できる\tできる\tnot (done)",

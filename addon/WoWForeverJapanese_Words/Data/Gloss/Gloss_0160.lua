@@ -120,7 +120,6 @@ WFJ.Data.add("gloss", {
   [160118] = "吸収量\tきゅうしゅうりょう\tabsorb value",
   [160119] = "吸収量\tきゅうしゅうりょう\tabsorption amount",
   [160120] = "吸収量\tきゅうしゅうりょう\tamount absorbed",
-  [160121] = "吸収量\tきゅうしゅうりょう\tamount drained",
   [160122] = "吸収量\tきゅうしゅうりょう\tamount drained (absorbed)",
   [160123] = "吸水性\tきゅうすいせい\tabsorbency",
   [160124] = "吹き抜ける\tふきぬける\twhistles through (blows through)",

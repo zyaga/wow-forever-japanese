@@ -28,6 +28,7 @@ WFJ.Data.add("english", {
   ["gossip:6994ab7ce211cf9a"] = { text = "hi=2 my=3 oh=1" },
   ["gossip:69961a7e952607a6"] = { text = "mines=1 tell=2" },
   ["gossip:69992b88f3bbc042"] = { text = "all=4 cooking=2 got=5 mon=6 need=1 supplies=3" },
+  ["gossip:699a6dd6b9d471db"] = { text = "accept=27 additional=8 always=4 behalf=16 continuing=17 efforts=18 hand=23 if=7 need=5 once=1 part=6 ready=25 recognized=20 resources=9 stack=22 sure=21 we=3" },
   ["gossip:699de0ad9f92a993"] = { text = "battlemaster=5 decision=2 find=6 luck=7 made=3 our=4 right=1" },
   ["gossip:69a2a3705aad5dd5"] = { text = "aid=10 battlemaster=6 find=7 our=5 she=8 the=2 thee=2 upon=3 way=9" },
   ["gossip:69a5668e2272f902"] = { text = "appears=5 brought=4 cooking=11 happy=10 if=9 inclination=7 learn=6 train=13 way=3 ways=3 winds=1 you=2" },

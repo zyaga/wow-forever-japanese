@@ -23,6 +23,7 @@ WFJ.Data.add("english", {
   ["gossip:f09bc1cdde31bfd8"] = { text = "appear=8 call=4 name=3 order=9 patient=6 screen=7 turn=1" },
   ["gossip:f0a982cd3dbcc48a"] = { text = "i=1 what=2" },
   ["gossip:f0adfac52a8eae3f"] = { text = "done=2 what=1" },
+  ["gossip:f0b1fdfc977ef1d3"] = { text = "gave=3 going=6 her=7 memory=1" },
   ["gossip:f0b92989bbac2be7"] = { text = "ancestors=4 brother=2 disciples=8 great=14 honor=5 i=1 joy=15 like=3 secrets=11 share=12 those=6" },
   ["gossip:f0ba0fccf017f2e4"] = { text = "come=5 despair=1 doom=3 mortals=2" },
   ["gossip:f0c5f7363c198e1d"] = { text = "all=7 cities=2 don't=4 enemies'=1 friendly=8 grudges=11 here=6 home=9 old=10 remain=12 teleport=3 work=5" },

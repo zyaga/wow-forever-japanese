@@ -34,6 +34,8 @@ WFJ.Data.add("english", {
   ["gossip:279c8ecd4c8c7f6e"] = { text = "bestow=17 her=12 knowledge=15 leatherworker=6 made=7 maybe=18 practice=2 quite=3 road=9 some=16 travel=11 visit=13 west=10 years=1" },
   ["gossip:27a8ccbb80ff88f9"] = { text = "bad=1 keep=3 people=2" },
   ["gossip:27b0d52afadbad53"] = { text = "before=11 but=3 came=10 drove=13 future=1 opportunity=5 place=9 rediscover=16 reliance=14 this=4 uncertain=2 us=12 we=7" },
+  ["gossip:27b77c848c44bdea"] = { text = "but=8 celebrate=15 good=6 importantly=11 lives=14 lost=3 mourn=5 perhaps=9 survived=12 that=1 those=4 tragedy=2" },
+  ["gossip:27b965b3eaae1978"] = { text = "big=5 go=2 instead=1 place=4" },
   ["gossip:27ba0c7a6e45cf07"] = { text = "assault=3 barely=2 if=6 lot=8 more=7 need=9 send=4 supplies=1 want=5" },
   ["gossip:27c1d8ac637f2d42"] = { text = "yawww=1" },
   ["gossip:27c52fdea46652dd"] = { text = "begin=7 examination=1 ground=4 phlebotomy=6 ready=2 when=3" },

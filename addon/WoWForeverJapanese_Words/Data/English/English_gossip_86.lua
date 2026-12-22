@@ -36,6 +36,7 @@ WFJ.Data.add("english", {
   ["gossip:869caec3f8e66924"] = { text = "thank=1" },
   ["gossip:86a5c5f8f51f364a"] = { text = "across=21 almost=17 appear=18 appearance=12 beaten=5 betrayal=23 clues=33 death=3 demise=32 downstream=30 drowned=9 faction=20 family=22 feud=19 judging=13 look=7 looking=7 one=8 other=10 regalia=28 related=14 river=35 search=37 shore=24 soaked=11 source=36 strewn=29 these=1 washed=31" },
   ["gossip:86a6c511e21bdb47"] = { text = "bones=6 help=4 information=9 new=8 research=12 so=3 these=5" },
+  ["gossip:86acd822348cc011"] = { text = "all=24 both=1 but=12 fight=4 find=8 foe=32 friend=21 harm=18 hope=23 kin=17 lose=25 make=22 may=11 now=9 pure=30 roam=29 same=2 see=38 show=5 side=3 slay=34 strong=13 true=37 way=6 ways=6 you=7" },
   ["gossip:86add64096897e61"] = { text = "bones=5 foolish=1 snap=6 this=3 weak=4" },
   ["gossip:86af9fc72bc05640"] = { text = "ah=1 drink=15 family=7 food=14 former=6 found=4 i=12 letter=3 news=8 offer=13 one=5 suppose=11 thank=9 you=2" },
   ["gossip:86b2d2e7103c2498"] = { text = "acts=5 believe=12 extension=4 fist=2 show=11 something=10 very=3 want=7 weapon=6 yes=8" },

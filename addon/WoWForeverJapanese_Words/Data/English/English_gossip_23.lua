@@ -8,6 +8,7 @@ WFJ.Data.add("english", {
   ["gossip:2316c67cc8d03d48"] = { text = "else=1 know=2" },
   ["gossip:231a027f287e819d"] = { text = "report=2 retrieve=3 your=1" },
   ["gossip:231ab37d4c6ada71"] = { text = "better=5 flesh=3 maggot=2 prove=8 you=1" },
+  ["gossip:231bbec7714608b2"] = { text = "anywhere=45 bad=62 because=6 bound=10 close=39 course=2 creatures=12 dirt=3 dirtwalkers=52 enjoy=59 everything=24 fly=19 ground=38 here=53 land=9 lot=25 perhaps=66 really=21 running=58 seem=35 seems=35 shame=22 such=32 take=49 taking=49 that=1 there=55 thing=34 time=36 walk=5 walking=5 worry=7 you=14" },
   ["gossip:231fc41ee92c3712"] = { text = "better=6 borrow=26 boss=11 come=19 control=9 deadline=14 decided=27 given=15 grips=10 hands=8 i=16 interchangeable=7 latest=5 my=4 new=2 one=25 pretty=12 prototypes=24 see=1 shredder=3 steal=29 strict=13 their=23" },
   ["gossip:23228672524b7324"] = { text = "almost=5 supplies=4 troops=1 upgrade=2" },
   ["gossip:23256d871509e288"] = { text = "busy=4 now=1 what=2" },

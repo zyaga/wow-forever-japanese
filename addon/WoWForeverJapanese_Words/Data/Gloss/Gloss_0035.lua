@@ -967,7 +967,6 @@ WFJ.Data.add("gloss", {
   [35970] = "一匹残らず\tいっぴきのこらず\tevery last one",
   [35971] = "一区切り\tひとくぎり\tdone (a break)",
   [35972] = "一口\tひとくち\ta mouthful",
-  [35973] = "一口\tひとくち\ta taste (a sip)",
   [35974] = "一口\tひとくち\ta taste (one mouthful)",
   [35975] = "一口\tひとくち\ta taste (one sip)",
   [35976] = "一口\tひとくち\tbite (mouthful)",

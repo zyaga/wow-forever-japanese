@@ -21,6 +21,7 @@ WFJ.Data.add("spell", {
   [1304778] = { nil, "スタミナが$N1%上昇します。", nil, 0x0852e08c, "mu", nil, 1 },
   [1304780] = { nil, "敏捷性が$N1%上昇します。", nil, 0x41f6cfd1, "mu", nil, 1 },
   [1304782] = { nil, "筋力が$N1%上昇します。", nil, 0x1edb61ed, "mu", nil, 1 },
+  [1304936] = { "$N2ヤード以内の近くの敵に$N1のFrostダメージを与えます。", nil, 0xa2f549cc, nil, "um", 2 },
   [1304982] = { nil, "Stone of Bindingがなければ倒せません。", nil, 0xf2d6e0a6, "mu", nil, 0 },
   [1304986] = { nil, "Stone of Bindingがなければ倒せません。", nil, 0xf2d6e0a6, "mu", nil, 0 },
   [1304989] = { nil, "Stone of Bindingがなければ倒せません。", nil, 0xf2d6e0a6, "mu", nil, 0 },

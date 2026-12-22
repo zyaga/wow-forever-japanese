@@ -11,5 +11,6 @@ WFJ.Data.add("spell", {
   [1284560] = { "Darkspear Flagを持っています。\nこの旗を支配下の拠点に運ぶとVictory Pointsを獲得できます。", "Darkspear Flagを持っています。\nこの旗を支配下の拠点に運ぶと、Victory Pointsを得られます。", 0x4d8866b3, 0x4d8866b3, "uu", 0, 0 },
   [1284701] = { "フェルの灰で実験された動物にConcoction of Cleansingを使用します。", nil, 0x8ab34ce5, nil, "um", 0 },
   [1284734] = { "走る速度と泳ぐ速度を$N1%上昇させます。", "走る速度と泳ぐ速度が$N1%上昇しています。", 0x8cde9701, 0x9f1cfad8, "uu", 1, 1 },
+  [1284777] = { "死んだプレイヤーを体力 $N1、マナ $N2の状態で蘇生させます。戦闘中は使用できません。", nil, 0xe77fdb08, nil, "um", 2 },
   [1284783] = { "Barkskin Burrowのfurbolgとの評判を永続的に上げます。", nil, 0x900cff67, nil, "um", 0 },
 })

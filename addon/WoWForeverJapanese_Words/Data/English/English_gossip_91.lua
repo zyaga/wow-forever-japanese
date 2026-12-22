@@ -46,6 +46,7 @@ WFJ.Data.add("english", {
   ["gossip:91d4d3a2bd2acf58"] = { text = "come=6 magic=1 mix=3 only=4 place=5 spirits=2" },
   ["gossip:91d6548a299bf42f"] = { text = "business=11 long=3 or=10 rebuild=2 time=4 took=5 visiting=9 welcome=1 worth=7" },
   ["gossip:91db2e742fc6b5a1"] = { text = "dare=6 me=4 wimp=7 zerg=5" },
+  ["gossip:91db755f01fba311"] = { text = "afterlife=4 close=27 east=6 engineers=2 gravestone=7 great=1 i=19 lines=29 nature=32 never=13 onslaught=24 piloted=16 rests=5 unholy=23 upon=34" },
   ["gossip:91e1e326884eb73d"] = { text = "all=1 arrive=10 await=20 begin=18 complete=15 days=8 final=4 forces=13 gathered=2 gong=16 hero=19 our=12 preparation=5 reunification=14 ring=17 should=11 transported=7 within=9" },
   ["gossip:91f15550fae25581"] = { text = "challenge=8 feet=4 me=7 my=3 worms=5 you=1" },
   ["gossip:91f18130985c6c3f"] = { text = "abilities=11 enhance=18 fallen=12 foes=7 give=21 great=15 many=8 me=20 much=3 otherworldly=10 our=6 pebble=2 power=17 see=5 suffering=14 their=13 time=19 use=4 welcome=1 your=9" },

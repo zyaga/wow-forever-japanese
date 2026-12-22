@@ -319,7 +319,6 @@ WFJ.Data.add("gloss", {
   [163316] = "毒効果\tどくこうか\tpoison effects",
   [163317] = "毒液\tどくえき\tvenoms",
   [163318] = "毒状態\tどくじょうたい\tpoisoned",
-  [163319] = "毒矢\tどくや\tpoisoned arrow",
   [163320] = "毒蛇\tどくじゃ\tviper",
   [163321] = "毒袋\tどくぶくろ\tpoison sac",
   [163322] = "毒針\tどくばり\tpoisonous sting",

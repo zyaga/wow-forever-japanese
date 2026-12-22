@@ -6,6 +6,7 @@ WFJ.Data.add("objective", {
   [475013] = { "Arathi Basinの戦場を3回完了する", 0xa98e93bc, "." },
   [475014] = { "Arathi Basinでプレイヤーを25人倒す", 0xa5edc350, "." },
   [475015] = { "Darkspear Islandsの戦場を3回完了する", 0x983a6bff, "." },
+  [475016] = { "Darkspear Islandsでプレイヤーを25人倒す", 0xdefeba82, "." },
   [475024] = { "習得：Apprentice Riding", 0x90bd4f18, "." },
   [475063] = { "左右の歯車を調整する", 0xcd70dfd6, "." },
   [475072] = { "貯蔵塔の近くにトゲの種を植える", 0xb5563293, "." },

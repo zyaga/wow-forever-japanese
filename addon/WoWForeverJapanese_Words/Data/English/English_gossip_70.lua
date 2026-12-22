@@ -38,6 +38,7 @@ WFJ.Data.add("english", {
   ["gossip:70b58576c90202be"] = { text = "bait=10 extras=1 i=4 one=8 paid=5 pay=7 some=2" },
   ["gossip:70b58c7bf440bdd2"] = { text = "trainer=1 where=2" },
   ["gossip:70bd2790ce58c87e"] = { text = "calls=6 deal=9 drones=3 enough=12 he=4 pay=1 zombies=2" },
+  ["gossip:70bd6aaaf1b6bad8"] = { text = "alchemy=1 i=5 like=8 man=7 spare=6 teach=3 techniques=2" },
   ["gossip:70c0efcaefe9c4fa"] = { text = "finding=1" },
   ["gossip:70c2cbdf7fa9a81f"] = { text = "fool=7 heed=3 my=1 reckless=6 sham=5 warnings=2" },
   ["gossip:70c352390813eef1"] = { text = "charge=4 honor=5 lines=3 slain=2" },

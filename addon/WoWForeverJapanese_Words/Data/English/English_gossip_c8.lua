@@ -21,7 +21,6 @@ WFJ.Data.add("english", {
   ["gossip:c84a62dcd44ac730"] = { text = "enemy=6 far=10 great=2 pride=3 serve=5 travel=11 vanquish=7 we=1 with=4" },
   ["gossip:c854482cd468b490"] = { text = "deaths=3 least=1" },
   ["gossip:c85a471985228757"] = { text = "bring=3 gobbledygook=2 magic=1 swear=5" },
-  ["gossip:c85c03f57dc03fc5"] = { text = "certainly=29 cloth=32 depleted=10 donate=35 equipment=4 fine=23 gift=24 goal=18 heavily=9 increase=30 mages=2 now=36 order=26 others=14 our=1 outfitting=5 pieces=12 proper=3 reach=19 should=20 silk=7 spare=13 standing=28 stores=8 such=22 support=16 would=31 your=27" },
   ["gossip:c8611eaec34d2c5e"] = { text = "command=14 impart=6 it=7 now=2 power=11 spell=5 summoning=3 unleashed=10 upon=9 use=17 used=17 well=1 wisely=16 you=8" },
   ["gossip:c8620fb75095e29b"] = { text = "look=1 sandworm=5 that=4 there=2" },
   ["gossip:c86a58cf5369c5c6"] = { text = "assignment=4 complete=6 consider=12 my=1 need=7 prove=10 student=2 worthy=9" },

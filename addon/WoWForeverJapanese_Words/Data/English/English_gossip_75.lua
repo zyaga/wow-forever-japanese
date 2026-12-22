@@ -50,6 +50,7 @@ WFJ.Data.add("english", {
   ["gossip:75dcc4574e51e792"] = { text = "come=4 company=2 someone=1 wondering=5" },
   ["gossip:75df5f169953e95d"] = { text = "all=15 arrive=16 beat=22 begin=29 capable=4 completed=7 day=13 gates=23 gong=21 materiel=11 one=20 open=24 organization=3 preparations=6 reassemble=19 shipped=12 should=17 speak=10 such=2 then=18 truly=27 unexpected=5 war=28 within=14 you=1" },
   ["gossip:75e117f8de9abd44"] = { text = "friend=4 go=8 good=5 look=3 meats=2 my=1 provisions=6 without=7 won't=9" },
+  ["gossip:75e9f22c905c305d"] = { text = "hops=2" },
   ["gossip:75ed5780f471121b"] = { text = "arcane=3 aura=5 come=12 energy=4 even=9 homeland=17 mage=8 nature=15 our=16 plight=18 sit=13 speak=20 strong=10 such=7 surrounds=2 you=1" },
   ["gossip:75edbaf9722c2dbd"] = { text = "beam=3 invitation=7 leads=4 moonlight=2 ready=5 this=1 use=8" },
   ["gossip:75f6784dc660380a"] = { text = "right=3 start=4 treats=2 wondrous=1" },

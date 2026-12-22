@@ -33,6 +33,7 @@ WFJ.Data.add("english", {
   ["gossip:bfd88187610a05c0"] = { text = "i=1" },
   ["gossip:bfd89937f972ee0b"] = { text = "adventurer=33 beast=8 but=28 came=22 city=43 countless=15 cursed=7 deep=13 draw=10 far=31 followed=4 free=27 homeland=29 i=1 innocents=16 journeyed=14 lair=12 land=39 now=25 obsessed=6 offer=41 once=2 passage=40 power=9 return=36 reviving=5 sacrifice=18 senses=21 slaying=34 so=30 special=38 this=11 trapped=23 ways=3 wish=42 witnessing=19" },
   ["gossip:bfd9b08f0f66dbde"] = { text = "thanks=2 wheeee=1" },
+  ["gossip:bfde479b26301686"] = { text = "basics=41 basis=29 camp=10 campfire=23 camps=10 center=9 complete=26 cooking=35 cooks=35 craft=6 fire=37 if=18 learned=42 make=38 most=34 need=21 one=32 own=4 set=11 teach=39 town=8 try=17 wilderness=19 without=24 you=3" },
   ["gossip:bfe15194e15a4689"] = { text = "demoralized=2 runs=3" },
   ["gossip:bfe228ffb029c7d5"] = { text = "appears=11 constant=7 despite=12 embedded=6 handling=9 humanoid=4 large=3 manipulation=8 orb=1 print=5 surface=2" },
   ["gossip:bfe35fddf6df5a4d"] = { text = "against=20 also=18 boy=27 decorated=17 goodies=11 handing=12 help=21 holiday=28 looking=32 many=13 mean=3 needs=22 or=9 orphanage=24 season=16 sick=26 someone=31 their=19 towns=14 treat=10 treats=10 trick=8 what=1 world=5" },

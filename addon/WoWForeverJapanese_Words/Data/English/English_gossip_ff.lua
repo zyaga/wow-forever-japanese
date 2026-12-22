@@ -9,6 +9,7 @@ WFJ.Data.add("english", {
   ["gossip:ff2358fd57238ad3"] = { text = "didn't=5 fossil=2 here=3 leave=4 nope=1" },
   ["gossip:ff2485b95203d998"] = { text = "one=6 train=2 you=1 young=5" },
   ["gossip:ff27de9f7ec11cee"] = { text = "begin=4 burning=1 celebrate=11 come=9 festival=8 just=5 liberation=10 located=7 minutes=2 west=6" },
+  ["gossip:ff28f241f2f93420"] = { text = "goblin=1 heard=4 one=3 pirate=2" },
   ["gossip:ff2d4d26f84284d8"] = { text = "against=13 inferior=2 many=6 my=11 prove=16 so=7 staff=1 strength=15 their=14 think=4 weapon=3" },
   ["gossip:ff36d45a60800ef1"] = { text = "continue=2 interesting=1" },
   ["gossip:ff4bccc32175dabd"] = { text = "begins=2 ritual=1" },

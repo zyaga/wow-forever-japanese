@@ -621,7 +621,6 @@ WFJ.Data.add("gloss", {
   [161618] = "強打する\tきょうだする\tslam (strike hard)",
   [161619] = "強打する\tきょうだする\tslams",
   [161620] = "強敵\tきょうてき\tpowerful foes",
-  [161621] = "強烈\tきょうれつ\tbrutal (intense)",
   [161622] = "強烈\tきょうれつ\toverwhelming (intense)",
   [161623] = "強烈\tきょうれつ\tpotent (intense)",
   [161624] = "強烈\tきょうれつ\tpowerful",

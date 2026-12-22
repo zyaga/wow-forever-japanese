@@ -18,6 +18,7 @@ WFJ.Data.add("english", {
   ["gossip:4a497f443eea70ec"] = { text = "chat=30 company=21 course=27 deal=44 enough=31 finally=10 former=20 going=39 him=37 how=13 i=41 know=9 living=22 me=1 member=23 must=25 my=19 one=4 refreshing=15 return=38 right=28 see=2 sent=24 spirit=36 talk=11 things=34 work=43 you=18" },
   ["gossip:4a50aaa181fce321"] = { text = "bolts=2 offer=4 see=5 what=3" },
   ["gossip:4a583d7f4489607f"] = { text = "fish=5 hook=2 our=8 water=4 worm=1" },
+  ["gossip:4a6319cd63d7e4d8"] = { text = "and=33 approach=1 calm=28 companion=34 eyes=7 forward=13 gleam=8 looking=19 mane=24 natured=27 nuzzle=15 rider=31 seem=17 seems=17 shakes=25 snort=26 softly=4 steed=3 treats=18 turns=10 watch=12 whinnies=5 you=11" },
   ["gossip:4a65ff07b4939863"] = { text = "calm=11 enough=10 heed=6 honor=3 inside=8 it=4 listen=9 mountain=2 says=5 survive=1 you=7" },
   ["gossip:4a6d6aa8cb401786"] = { text = "affairs=2 corruptor=8 demonic=1 face=9 great=7 meddling=3 mortal=5" },
   ["gossip:4a71710a5f536154"] = { text = "bellows=5 betters=16 commander=14 cultist=6 errands=18 lordship=9 merely=20 or=15 ring=10 run=19 sense=8 stone=4 thunderous=1 truly=13 voice=3 you=12 your=7" },

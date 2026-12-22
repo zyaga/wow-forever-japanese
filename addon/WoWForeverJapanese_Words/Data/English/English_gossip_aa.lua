@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:aa0454ef9a7146e3"] = { text = "art=12 choose=7 come=6 decision=4 dedicate=17 discipline=24 each=21 exceptional=3 going=19 hybrids=25 path=8 paths=8 requires=23 room=26 skill=2 time=5 warned=13 way=11 your=1 yourself=16" },
   ["gossip:aa0a17cc818d2d26"] = { text = "wahehe=1" },
+  ["gossip:aa0ce8aa47ac48fb"] = { text = "blood=8 many=4 riverbank=1 visible=5 woman=2 wounds=6" },
   ["gossip:aa11a93a4933a558"] = { text = "honey=3 there=1" },
   ["gossip:aa1a14fc6ccbf822"] = { text = "hi=1 training=2" },
   ["gossip:aa1aa213dab5d8ce"] = { text = "evil=4 goddess=6 granted=8 hand=12 i=1 lie=14 me=7 my=5 now=10 power=9 this=3 unleashed=2 whose=11" },
@@ -42,6 +43,7 @@ WFJ.Data.add("english", {
   ["gossip:aab8743a2e1ea570"] = { text = "feeling=1" },
   ["gossip:aaba3d1f901064e8"] = { text = "but=5 leave=8 moonlight=2 party=7 send=4 this=1 you=3" },
   ["gossip:aac0240547a347fe"] = { text = "accomplished=6 all=2 await=16 collectively=3 completion=15 confront=12 confronts=12 even=8 gathering=14 great=4 greater=9 masters=21 now=7 only=13 task=5 then=18 together=20 us=1" },
+  ["gossip:aac63f514782c311"] = { text = "clobbering=1 time=2" },
   ["gossip:aacfb5cab16a76ce"] = { text = "but=1 dead=4 his=2 son=3" },
   ["gossip:aad2f789c68d7920"] = { text = "begins=6 cannot=17 enemy=18 energy=22 fury=19 heal=2 heart=7 help=30 injuries=25 inside=5 land=28 match=20 mind=9 old=24 poison=8 rebuild=1 restore=29 spent=23 summit=14 this=13 unwind=26 us=4 vengeance=10 walk=15 we=33 with=11 work=3" },
   ["gossip:aad4769c0344732e"] = { text = "done=1 fine=4 here=2 remember=7 return=5 talk=6" },

@@ -3,7 +3,6 @@ local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:1200572c30f6818f"] = { text = "attacks=2 look=1" },
   ["gossip:12043cb4af2087c6"] = { text = "arena=11 call=6 machine=10 monstrosity=8 nothing=1 steam=4 tank=5 that=7 you=3" },
-  ["gossip:12099df54a06cbf6"] = { text = "add=23 benevolent=25 fabrics=3 gift=26 goal=20 if=38 low=6 most=2 need=15 only=14 other=1 others=1 reach=21 ready=36 should=22 stocks=5 stores=8 such=24 support=19 take=40 total=12 you=10 your=30" },
   ["gossip:120f5180668de574"] = { text = "benefactors=3 clumsy=6 elemental=2 i=11 our=1 planes=7 searching=5 signs=4 them=13 throughout=9 upon=14" },
   ["gossip:120fab1d77a0c4ad"] = { text = "help=3 i=1 look=6 trainer=5" },
   ["gossip:1210412a5071952d"] = { text = "bothering=4 tell=5 what=2 you=3" },

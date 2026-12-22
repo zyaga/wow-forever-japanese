@@ -7,6 +7,7 @@ WFJ.Data.add("english", {
   ["gossip:a109d7b9158efdb9"] = { text = "bonds=3 free=1 last=2" },
   ["gossip:a10a988922243366"] = { text = "another=2 lost=1 need=3" },
   ["gossip:a111acf490e5e8b4"] = { text = "and=5 day=3 hard=1 me=8 perfected=7 return=10 skills=6 train=2" },
+  ["gossip:a1151c912861a8a1"] = { text = "all=5 arcane=14 barrier=15 became=18 cause=32 concerned=7 determine=34 disturbance=3 during=12 endeavor=38 erected=22 extremely=6 help=39 hope=36 increase=44 lesser=20 magic=2 maintain=17 protected=13 reconstruction=11 soon=33 standing=41 still=24 suddenly=16 surely=43 that=35 this=1 vulnerable=28 wards=21" },
   ["gossip:a118f0ffcf767521"] = { text = "brought=19 dishonor=25 domain=2 granting=6 great=7 if=22 it=23 kindness=8 leader=17 me=3 not=15 our=16 overstay=13 rate=10 sanctuary=4 shown=9 trouble=18 welcome=11 wish=14" },
   ["gossip:a11b47ad7b8317da"] = { text = "arts=3 greetings=1 hidden=2 learn=4" },
   ["gossip:a11e30da2ad5ceef"] = { text = "yes=1" },

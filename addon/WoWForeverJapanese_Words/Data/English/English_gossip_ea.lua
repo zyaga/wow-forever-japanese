@@ -52,6 +52,7 @@ WFJ.Data.add("english", {
   ["gossip:eac6575607d8e8ea"] = { text = "informative=7 story=3 thanks=1 uplifting=5 very=4 your=2" },
   ["gossip:eac9370c77062388"] = { text = "filthy=3 hah=1 right=2" },
   ["gossip:ead0334f22c5c563"] = { text = "expecting=1 get=5 outcome=2 quite=3" },
+  ["gossip:ead092497f42102d"] = { text = "called=42 celebrating=9 city=29 difficult=34 estranged=46 grave=5 guilt=21 hide=22 home=41 inner=17 kin=3 library=43 life=8 many=2 myself=7 once=40 order=13 own=20 painful=31 sanctum=18 selfish=10 stare=6 still=16 this=27 truths=32" },
   ["gossip:ead471e3bcac2f5b"] = { text = "arrival=8 comes=17 everyone=13 everything=10 just=7 make=12 often=19 people=4 perfect=11 really=2 rude=3 rush=14 stranger=6 town=16" },
   ["gossip:ead4a910cfc69c9e"] = { text = "all=3 dead=4 heard=5" },
   ["gossip:eadc8682795d6390"] = { text = "alongside=11 corner=9 inn=10 look=13 northwest=8 right=6 sure=1 town=4" },

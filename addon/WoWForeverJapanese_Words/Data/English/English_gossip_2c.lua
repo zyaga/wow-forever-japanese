@@ -5,6 +5,7 @@ WFJ.Data.add("english", {
   ["gossip:2c046b7e92ecb863"] = { text = "alive=8 arm=3 big=2 breath=15 clear=9 doesn't=18 eye=12 head=10 look=5 mean=4 need=13 sharp=11" },
   ["gossip:2c07051ea2800540"] = { text = "agony=2 ceases=3 finally=1" },
   ["gossip:2c08fecaa5e59c84"] = { text = "accept=14 acting=4 adventurers=7 assist=8 behalf=3 beneficial=17 deeds=27 different=12 duty=10 enter=29 greetings=1 hand=22 i=2 most=16 my=9 once=21 quantities=13 received=6 recognition=35 records=28 result=30 service=34 set=20 signets=11 will=36 you=15 your=26" },
+  ["gossip:2c0b0ee568983fd1"] = { text = "stop=2 you=1" },
   ["gossip:2c0dbb0375fbeb77"] = { text = "my=1 punch=5 quite=4 stout=3 that=2" },
   ["gossip:2c0eeede64d05213"] = { text = "shelter=2" },
   ["gossip:2c115ce71a4f8f0d"] = { text = "currently=14 manner=2 proper=10 remarkable=3 resides=15 she=13 surely=11 teach=6 that=5" },

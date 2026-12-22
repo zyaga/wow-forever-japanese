@@ -3,6 +3,7 @@ local _, WFJ = ...
 WFJ.Data.add("english", {
   ["gossip:d80056a4f304250d"] = { text = "above=5 claws=15 fight=11 folk=8 homes=6 kind=2 like=9 make=7 not=13 one=16 our=4 ours=4 seen=3 short=14 you=12 your=1" },
   ["gossip:d8007068d6ce4f9a"] = { text = "most=1 pleased=2" },
+  ["gossip:d804d26a428b14f6"] = { text = "bear=43 brews=25 burden=44 calls=21 carve=12 closer=33 crumble=9 earth=3 envy=39 finest=4 horizon=22 like=17 may=40 mountains=8 now=18 one=32 patience=1 return=27 rivers=10 seen=13 slow=14 step=30 stubborn=15 successful=26 trouble=24 true=16 valleys=11 virtue=5 whole=31 wisdom=38" },
   ["gossip:d805d55fd1573d9c"] = { text = "against=3 fight=5 idea=4 ready=7 what=2" },
   ["gossip:d80942942c68aafb"] = { text = "all=1 lost=2" },
   ["gossip:d8104e33ff3ebea9"] = { text = "hands=3 her=1 pack=2" },

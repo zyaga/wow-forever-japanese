@@ -21,6 +21,7 @@ WFJ.Data.add("english", {
   ["gossip:b38033d4e0514d5f"] = { text = "after=5 carefully=15 head=18 many=3 may=25 my=1 one=22 only=21 place=11 recovered=7 reunited=23 rod=19 savior=12 scepter=2 this=10 truly=9 years=4 you=6" },
   ["gossip:b3811fffbe9beed9"] = { text = "ding=1" },
   ["gossip:b383e96e471c6a7d"] = { text = "bit=14 bottled=7 canary=20 coin=15 drinks=11 even=17 everything=5 initial=2 knows=1 like=21 marine=19 normally=9 past=4 purse=13 rumors=3 sayin'=29 seems=8 singin'=22 these=26 tight=6 time=24 uptight=18 word=28" },
+  ["gossip:b38cb94df96f966a"] = { text = "actually=2 yes=1" },
   ["gossip:b38d02ee74a46147"] = { text = "attack=17 beacon=4 central=6 coordinates=12 crater=9 eastern=8 finally=1 flight=15 grounds=7 my=14 plant=10 take=5 this=3" },
   ["gossip:b38f53df7f72a691"] = { text = "kill=1" },
   ["gossip:b391a05cb38301ad"] = { text = "back=4 cargo=10 exotic=9 haul=2 load=7 now=3 quite=1 should=13 some=11 supplies=6 this=8 trip=5 unload=12" },

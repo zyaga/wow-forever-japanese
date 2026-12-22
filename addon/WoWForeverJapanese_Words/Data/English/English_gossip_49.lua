@@ -33,6 +33,7 @@ WFJ.Data.add("english", {
   ["gossip:49ad68a926009f2f"] = { text = "laugh=2 loose=3 sinister=1" },
   ["gossip:49af4aa89722ad27"] = { text = "believe=12 can=46 clearly=22 communication=10 elemental=47 fragments=42 hear=36 hushed=39 i=8 key=11 left=25 many=3 melody=41 our=28 planes=48 point=1 power=29 quiet=27 rang=23 salvation=54 see=49 simple=9 so=21 something=35 songs=18 spirits=13 still=14 strength=52 they=24 those=37 tone=40 us=19 weakened=30 when=16 wind=17" },
   ["gossip:49b024a7c8b28308"] = { text = "can=2 cook=1 i=3 recipe=5 teach=4" },
+  ["gossip:49b246e7eef1bc1b"] = { text = "agent=1 begone=14 cheap=4 disguise=5 eavesdrop=8 insults=12 intelligence=10 now=13 such=3 tell=2" },
   ["gossip:49b437f13d0aa6e4"] = { text = "drinks=1 free=2" },
   ["gossip:49b72426ab41b58e"] = { text = "come=4 you=2" },
   ["gossip:49b9c272e750dd0c"] = { text = "always=2 fresh=3 greater=10 nana=1 pie=5 said=15 slice=8 thing=11 toasty=7 warm=6 world=12" },

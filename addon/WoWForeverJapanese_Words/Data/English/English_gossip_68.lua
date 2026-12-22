@@ -36,6 +36,7 @@ WFJ.Data.add("english", {
   ["gossip:68ba633d66b9fbfc"] = { text = "before=8 browse=10 citizens=5 i=6 leave=7 sale=2 wares=1" },
   ["gossip:68c14849f62f93d3"] = { text = "cold=8 eternal=2 fire=3 forever=5 guide=11 i=1 light=12 most=7 reborn=6 when=9 you=10" },
   ["gossip:68c331fdae09355e"] = { text = "almost=30 and=21 angry=19 blackout=15 crazy=11 damned=18 fend=28 girl=8 girls=8 her=26 hit=14 me=20 mean=2 miracle=29 monkey=22 nutso=6 orc=24 ordinarily=12 positively=23 possessed=32 recovered=16 seemed=33 she=5 straight=9 us=10 went=27 what=1" },
+  ["gossip:68c7b82ef6af3ddf"] = { text = "bring=10 data=15 fragments=13 magic=4 me=8 motes=5 travels=1 unstable=3" },
   ["gossip:68cad18d52b40a00"] = { text = "believes=11 conversation=2 excuse=5 having=3 he=6 hello=1 land=8 saving=9 this=7" },
   ["gossip:68cf2a504189f7c1"] = { text = "insolence=2 little=6 mine=10 price=3 soul=9 this=1 ultimate=4 vermin=7 your=8" },
   ["gossip:68d40a299d86fc1a"] = { text = "fight=3 us=1" },

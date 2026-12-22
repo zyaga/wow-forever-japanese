@@ -21,6 +21,7 @@ WFJ.Data.add("english", {
   ["gossip:94682c7cd9887b4f"] = { text = "conversation=3 i=1 this=2 unworthy=4" },
   ["gossip:946fae27ca5aca7c"] = { text = "controls=1 who=2" },
   ["gossip:9471734e720da414"] = { text = "i=1 that=2 think=4 way=3" },
+  ["gossip:9476e4a26a38cc1b"] = { text = "bring=13 continue=10 find=9 fragments=7 magic=6 me=11 please=14 service=1 thank=2 travels=3 unnoticed=17" },
   ["gossip:948067e0aa6413f1"] = { text = "all=5 choose=3 delicious=7 difficult=4 eat=2 smell=8 so=6 which=1" },
   ["gossip:9482b0a4d42e8f26"] = { text = "counterattacks=2 retaliation=1" },
   ["gossip:9482efc663971eb4"] = { text = "rub=1" },

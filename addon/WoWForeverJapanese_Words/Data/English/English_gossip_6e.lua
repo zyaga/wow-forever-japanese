@@ -34,6 +34,7 @@ WFJ.Data.add("english", {
   ["gossip:6ea647bddde9355f"] = { text = "mortals=6 quick=2 shall=5 work=4 you=3 yourselves=8" },
   ["gossip:6ea944b62f6ff84c"] = { text = "cry=8 lifted=9 power=4 slayers=7 undeniable=3 witness=5 your=1" },
   ["gossip:6eab780790426016"] = { text = "bad=7 constant=1 mind=4 place=8 such=6" },
+  ["gossip:6eafaaaa3e1b6acc"] = { text = "earn=41 easy=34 first=5 hey=1 learn=31 legacy=23 live=24 loyalty=40 methods=11 others=18 quite=8 respect=37 secret=12 speaking=4 tame=6 technique=30 themselves=39 time=26 ways=17 you=3 yourself=28" },
   ["gossip:6eb2960511f6ea81"] = { text = "bridge=1 fish=3 go=2" },
   ["gossip:6eb52fab11eac6fe"] = { text = "education=9 fan=14 heart=22 maybe=5 members=12 no=2 our=16 primary=7 societies=17 source=10 stop=1 strike=21 their=6 there=13 training=8 ultimately=15 way=18" },
   ["gossip:6ebcae1ae7142c2e"] = { text = "alongside=31 cry=37 elementals=17 encountered=12 happening=4 harmony=32 imitation=22 just=8 kindly=34 lesser=16 likely=13 lived=33 non=25 pale=21 petty=14 simply=5 spirits=7 sprites=15 this=2 true=18 vanished=9 we=28 why=1 wind=6 years=29" },

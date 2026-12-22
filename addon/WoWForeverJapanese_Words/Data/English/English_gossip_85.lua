@@ -38,6 +38,7 @@ WFJ.Data.add("english", {
   ["gossip:85be39641a49b9d5"] = { text = "what=1" },
   ["gossip:85be89d98dc58094"] = { text = "i=1 love=2" },
   ["gossip:85c82867611e0e77"] = { text = "beyond=15 cradle=3 even=6 heavens=11 known=5 larger=7 now=4 our=1 part=9 people=2 pierce=13 possessing=20 see=16 skysight=19 so=17 strong=18 that=14 themselves=12 those=21 world=8" },
+  ["gossip:85ca48a1bae049d0"] = { text = "about=10 but=6 now=7 speak=2 you=1" },
   ["gossip:85cf09aa02268fb9"] = { text = "life=2" },
   ["gossip:85d1c56c1b1479ab"] = { text = "anticipating=14 area=9 druids=6 hail=1 here=4 monitoring=8 movement=7 something=10 stationed=5" },
   ["gossip:85d5cd356d54be57"] = { text = "face=4 if=3" },
