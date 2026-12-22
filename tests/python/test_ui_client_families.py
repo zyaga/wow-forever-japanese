@@ -9,7 +9,7 @@ import pytest
 
 from wfj.cmd import check, import_english, served
 from wfj.cmd import import_ as imp
-from wfj.core.hashing import key
+from wfj.core.hashing import key as hash_key
 from wfj.core.model import UI_FAMILIES, english_line, validate_line
 from wfj.core.normalize import normalize_v1
 from wfj.io import client_tables, wago
@@ -169,7 +169,7 @@ def test_the_npc_lines_of_the_client_tables_join_the_gossip_english(root, data, 
     _csv(tables / "BroadcastText.csv", "ID,Text_lang", [
         '10,"Who goes there?\r\n\r\nSpeak, $n!"', f'11,"{known}"', "12,The new wording.", "13,A subtitle."])
     text = {10: "Who goes there?$B$BSpeak, $n!", 11: known, 12: reworded, 13: "A subtitle."}
-    keys = {n: key(normalize_v1(t)) for n, t in text.items()}
+    keys = {n: hash_key(normalize_v1(t)) for n, t in text.items()}
     rows = tmp_path / "family_rows.txt"
     rows.write_text("".join(f"BroadcastText:{n}  {'curated' if n == 13 else 'gossip'}  {k}  # …\n"
                             for n, k in keys.items()), encoding="utf-8")
