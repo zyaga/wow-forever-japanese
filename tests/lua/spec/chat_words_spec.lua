@@ -71,6 +71,119 @@ describe("Core/ChatWords", function()
     assert.equals("私", w.word)
   end)
 
+  -- every word of a line, in order
+  local function cut(W, text)
+    local out = {}
+    for _, w in ipairs(W.japaneseIn(text, 1, #text)) do out[#out + 1] = w.word end
+    return out
+  end
+
+  -- a small game: a word's last number is how rare it is, and a row with no reading joins words
+  local function cutGame()
+    local WFJ = load()
+    WFJ.Data.add("chatja", { ["はあ"] = "はあ=1=12", ["あなた"] = "あなた=1=5", ["感謝した"] = "かんしゃした=1=11",
+      ["のさ"] = "のさ=1=11", ["さや"] = "さや=1=13", ["は"] = "==3", ["に"] = "==3", ["の"] = "==2", ["のは"] = "==6",
+      ["へ"] = "==5", ["持って"] = "もって=1=9", ["持っている"] = "もっている=1=8" })
+    WFJ.Data.add("chatword", { ["ささやき"] = "ささやき\ta whisper" })
+    return WFJ
+  end
+
+  it("cuts a particle from the word after it, where the two start another word", function()
+    local W = cutGame().ChatWords
+    assert.same({ "あなた", "感謝した" }, cut(W, "はあなたに感謝した。"))
+    assert.same({ "ささやき" }, cut(W, "のささやき"))
+    assert.same({ "ささやき" }, cut(W, "へのささやき"))
+    assert.equals("あなた", W.japaneseAt("はあなたに感謝した。", 4).word)
+    assert.same({ "はあ" }, cut(W, "はあ。")) -- the word itself still has its card
+    -- あぶない is in no list: no part of it is lent to はあ
+    assert.same({}, cut(W, "はあぶ"))
+  end)
+
+  it("gives a joining word no card, and passes over what is in no list", function()
+    local W = cutGame().ChatWords
+    assert.same({}, cut(W, "のは"))
+    assert.is_nil(W.japaneseAt("のは", 1))
+    assert.same({ "あなた" }, cut(W, "ぬぬあなた"))
+    assert.same({}, cut(W, "ぬ"))
+    assert.same({}, cut(W, ""))
+  end)
+
+  it("takes the whole word before a shorter one with endings, and lets no word cross a full stop", function()
+    local W = cutGame().ChatWords
+    assert.same({ "持っている" }, cut(W, "持っている"))
+    assert.same({ "あなた" }, cut(W, "は。あなた"))
+  end)
+
+  it("joins a verb's endings to a stem only, and か, よ and ね to any word", function()
+    local WFJ = cutGame()
+    local W = WFJ.ChatWords
+    WFJ.Data.add("gloss", { [5] = "かい\tかい\t(question)" })
+    WFJ.Data.add("chatja", { ["かい"] = "かい=5=8", ["いません"] = "いません=3=10" })
+    assert.same({ "いませんか" }, cut(W, "だれかいませんか"))
+    assert.same({ "かいよ" }, cut(W, "かいよ"))
+    assert.same({ "行きました" }, cut(W, "行きました"))
+    assert.is_true(W.add("ja", "ばふり", "ばふり", "to buff")) -- an own word may be a stem
+    assert.same({ "ばふります" }, cut(W, "ばふります"))
+  end)
+
+  it("joins them to a noun with a kanji too, and lets the verb's own row have the word", function()
+    local WFJ = cutGame()
+    local W = WFJ.ChatWords
+    WFJ.Data.add("gloss", { [6] = "狩り\tかり\ta hunt", [7] = "手伝い\tてつだい\thelp", [8] = "手伝う\tてつだう\tto help" })
+    WFJ.Data.add("gloss", { [9] = "答え\tこたえ\tan answer" })
+    WFJ.Data.add("chatja", { ["答え"] = "こたえ=9=9", ["したくない"] = "したくない=3=9",
+      ["倒し"] = "たおし=3=9" })
+    WFJ.Data.add("chatja", { ["狩り"] = "かり=6=8", ["手伝い"] = "てつだい=7=8", ["手伝いましょう"] = "てつだいましょう=8=13" })
+    assert.same({ "狩りましょう" }, cut(W, "狩りましょう"))
+    assert.same({ "狩り" }, cut(W, "狩りた")) -- た starts the next word
+    assert.same({ "答えてください" }, cut(W, "答えてください"))
+    assert.same({ "倒したくない" }, cut(W, "倒したくない"))
+    assert.equals("to help", W.japaneseAt("手伝いましょうか", 1).card.meaning)
+  end)
+
+  it("leaves か to から after an ending", function()
+    local WFJ = cutGame()
+    WFJ.Data.add("chatja", { ["から"] = "から=1=5" })
+    assert.same({ "行きません", "から" }, cut(WFJ.ChatWords, "行きませんから"))
+    assert.same({ "行きませんか" }, cut(WFJ.ChatWords, "行きませんか"))
+  end)
+
+  it("keeps the longer word where its parts cost the same", function()
+    local WFJ = cutGame()
+    WFJ.Data.add("chatja", { ["のに"] = "のに=1=5" })
+    assert.same({ "あなた", "のに" }, cut(WFJ.ChatWords, "あなたのに"))
+  end)
+
+  it("cuts an own word out of a line whatever the lists hold", function()
+    local W = cutGame().ChatWords
+    assert.is_true(W.add("ja", "なたに", "なたに", "mine"))
+    assert.same({ "なたに", "感謝した" }, cut(W, "なたに感謝した"))
+    assert.is_true(W.add("ja", "のに", "のに", "even though"))
+    assert.same({ "あなた", "のに" }, cut(W, "あなたのに")) -- the two commonest particles
+  end)
+
+  it("reads the rows of an older word data folder, which say nothing of how common a word is", function()
+    local WFJ = load()
+    WFJ.Data.add("chatja", { ["あなた"] = "あなた=1", ["はあ"] = "はあ=1", ["森"] = "もり" })
+    assert.same({ "あなた", "森" }, cut(WFJ.ChatWords, "はあなた森"))
+    assert.equals("today", WFJ.ChatWords.japaneseAt("あなた", 1).card.meaning)
+    assert.equals("もり", WFJ.ChatWords.japaneseAt("森", 1).reading)
+  end)
+
+  it("keeps a line's cut until the own words change or the word data arrives", function()
+    local WFJ = load()
+    local W = WFJ.ChatWords
+    local line = "今日はぬるぽ"
+    local first = W.japaneseIn(line, 1, #line)
+    assert.equals(first, W.japaneseIn(line, 1, #line)) -- the very same table: not cut again
+    W.add("ja", "ぬるぽ", "ぬるぽ", "a joke")
+    assert.same({ "今日", "ぬるぽ" }, cut(W, line))
+    W.remove("ぬるぽ")
+    assert.same({ "今日" }, cut(W, line))
+    WFJ.Data.add("chatja", { ["ぬるぽ"] = "ぬるぽ=1=9" })
+    assert.same({ "今日", "ぬるぽ" }, cut(W, line))
+  end)
+
   it("finds an English word with its Japanese and how it is said, and none in a link", function()
     local W = load().ChatWords
     local found = wordsOf(W.englishAt, SAY)

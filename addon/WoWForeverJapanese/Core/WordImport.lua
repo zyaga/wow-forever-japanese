@@ -24,11 +24,12 @@ local function fromForm(piece)
   local F = WFJ.WordFrequency
   local row = WFJ.Data.chatja[piece]
   if type(row) ~= "string" then return nil end
-  local reading, n = row:match("^([^=]+)=?(%d*)$")
+  local reading, n = row:match("^([^=]+)=?(%d*)=?%d*$")
+  if not reading then return nil end -- a word that only joins others
   local g = WFJ.Glosses and WFJ.Glosses.get(tonumber(n))
   if g then return F.forms(g.lemma) or { g.lemma .. "\t" .. g.lemmaReading } end
-  local key = reading and (piece .. "\t" .. reading)
-  return key and F.rank("ja", key) and { key } or nil
+  local key = piece .. "\t" .. reading
+  return F.rank("ja", key) and { key } or nil
 end
 
 local function kana(piece)

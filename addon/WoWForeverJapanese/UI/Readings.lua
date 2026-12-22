@@ -168,7 +168,8 @@ function View.spanAreas(fs, text, first, last, where)
   return areasOf(fs, text, first, last, where, false)
 end
 
--- A word's areas on a visible chat line (UI/ChatCards): the one kind of text whose escape sequences are counted.
+-- A word's areas on a visible chat line (UI/ChatCards, UI/ChatMarks): the one kind of text whose escape sequences
+-- are counted.
 function View.chatSpanAreas(line, text, first, last)
   return areasOf(line, text, first, last, "chat", true)
 end

@@ -1,5 +1,6 @@
 - **Japanese for the newest Forever patch.** What 1.60.1.71542 added: 125 more quests, among them the Winterspring and Hyjal lines around the Wild King and the "prove your work" profession quests, with word cards on every line.
 - **52 Collector sends are in.** 121 NPC lines and 123 quest progress and turn-in texts, most of them text only players could see. Thank you to everyone who sent theirs in.
+- **Chat word cards find the right words.** In はあなたに感謝した the card now shows あなた, not はあ ("huh"). Word cards and word status marks in chat cut Japanese far more accurately. Thank you to the player who reported it.
 - **New gear reads in Japanese.** 170 item tooltips and 738 spell and aura tooltips, most of them for items and spells the game keeps encrypted, such as Taldramir, the Whispering Wood.
 - **Reworded tooltips follow the game.** Mortal Strike, Power Infusion, Infusion of Light, the Health tooltips in the character window and the other lines this patch changed.
 - **Voice and names.** The new quest and NPC lines are voiced where it is known who says them, and every new name has its katakana if you chose Japanese names.

@@ -18,6 +18,13 @@ describe("Core/WordImport", function()
     assert.are.same({ 3, 0, 0, 0 }, { r.marked, r.already, r.kept, #r.missing })
   end)
 
+  it("matches a form whose row also says how common it is, and never a word that only joins others", function()
+    local WFJ = Env.load()
+    WFJ.Data.add("chatja", { ["開いて"] = "ひらいて=5=9", ["のは"] = "==6" })
+    assert.same({ "開く\tあく", "開く\tひらく" }, WFJ.WordImport.match("ja", "開いて"))
+    assert.is_nil(WFJ.WordImport.match("ja", "のは"))
+  end)
+
   it("marks a dictionary form in every reading the game has for it", function()
     local WFJ = Env.load()
     WFJ.WordImport.apply("ja", "開く", "known")

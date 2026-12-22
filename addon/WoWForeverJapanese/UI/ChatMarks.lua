@@ -11,9 +11,14 @@ WFJ.ChatMarks = ChatMarks
 local Compat = WFJ.Compat
 
 ChatMarks.EVERY = 0.25 -- seconds between looks
+ChatMarks.BUDGET_MS = 2 -- how long one look may go on starting lines; the lines left wait for the next frame
 
 local overlays = setmetatable({}, { __mode = "k" }) -- chat line → its overlay frame
-local drawnAt = -1 -- the status version the overlays were last drawn for
+
+-- What the marks were drawn from, as one number: it moves when a word's status or one of the player's own words does.
+local function version()
+  return WFJ.WordStatus.version() + WFJ.ChatWords.version()
+end
 
 local function on()
   local S = WFJ.State
@@ -69,7 +74,7 @@ local function draw(line, text, width)
   end
   overlay:ClearAllPoints()
   overlay:SetAllPoints(line)
-  overlay.text, overlay.width = text, width
+  overlay.text, overlay.width, overlay.version = text, width, version()
   local english = WFJ.State.direction == "en"
   local words, list = {}, {}
   for _, w in ipairs(ChatMarks.words(text, english)) do
@@ -92,15 +97,18 @@ local function draw(line, text, width)
   return WFJ.WordMarks.paint(overlay, words, plan)
 end
 
--- One look at the chat frames: each visible, readable line shows the marks for the text it holds now.
+-- One look at the chat frames: each visible, readable line shows the marks for the text it holds now. A full chat
+-- window can change at once (a scroll, a tab, a status set), so a look stops starting lines after BUDGET_MS; a line
+-- left over shows no marks until its turn. → lines drawn, whether any are left
 function ChatMarks.look()
   if not on() then
     for _, overlay in pairs(overlays) do if overlay.text then clear(overlay) end end
     return 0
   end
-  local version = WFJ.WordStatus.version()
-  local redraw = version ~= drawnAt
-  drawnAt = version
+  local now = version()
+  local clock = Compat.resolve("debugprofilestop")
+  local stop = clock and clock() + ChatMarks.BUDGET_MS
+  local left = false
   local names = Compat.resolve("CHAT_FRAMES")
   local live, drawn = {}, 0
   for _, name in ipairs(type(names) == "table" and names or {}) do
@@ -115,11 +123,16 @@ function ChatMarks.look()
           live[line] = true
           local overlay = overlays[line]
           -- drawn again for other text, and for the same text laid out at another width
-          if redraw or not overlay or overlay.text ~= text or overlay.width ~= width then
-            draw(line, text, width)
-            drawn = drawn + 1
+          if not overlay or overlay.text ~= text or overlay.width ~= width or overlay.version ~= now then
+            if drawn > 0 and stop and clock() >= stop then
+              left = true
+              if overlay then clear(overlay) end
+            else
+              draw(line, text, width)
+              drawn = drawn + 1
+            end
           end
-          overlays[line]:SetAlpha(alpha) -- the marks fade with their line
+          if overlays[line] then overlays[line]:SetAlpha(alpha) end -- the marks fade with their line
         end
       end
     end
@@ -127,11 +140,11 @@ function ChatMarks.look()
   for line, overlay in pairs(overlays) do
     if overlay.text and not live[line] then clear(overlay) end
   end
-  return drawn
+  return drawn, left
 end
 
 local function follow()
-  drawnAt = -1 -- a setting moved: every line is drawn again
+  for _, overlay in pairs(overlays) do overlay.version = nil end -- a setting moved: every line is drawn again
   local want = WFJ.State.enabled and WFJ.Settings.get("marks.enabled") == true
     and WFJ.Settings.get("marks.chat") == true
   if ChatMarks.driver then
@@ -143,12 +156,12 @@ end
 function ChatMarks.init()
   if ChatMarks.driver then return false end
   ChatMarks.driver = CreateFrame("Frame")
-  local since = 0
+  local since, left = 0, false
   ChatMarks.driver:SetScript("OnUpdate", function(_, elapsed) -- a hidden frame gets no updates
     since = since + elapsed
-    if since < ChatMarks.EVERY then return end
+    if since < ChatMarks.EVERY and not left then return end
     since = 0
-    ChatMarks.look()
+    left = select(2, ChatMarks.look())
   end)
   WFJ.State.on("wordMarks", follow)
   WFJ.State.on("enabled", follow)

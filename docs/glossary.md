@@ -724,9 +724,14 @@ _Avoid_: chat translation (no chat line is translated), chat translator
 → [Chat tools](systems/chat-tools.md) · [ADR-109](adr/109-chat-tools.md)
 
 **Chat word list**:
-The words a chat line's [[Word card]] can show, in three layers looked up in order: the player's [[Own chat words]], the hand-written chat list (`data/chat/words-ja.jsonl` and `words-en.jsonl`: chat words and abbreviations in both languages, with [[Provenance]]), and the general lists `make generate` builds from the shipped readings (each Japanese word with the reading and meaning it carries most, each English word with the [[Dictionary form]] of the Japanese word used for it most). Chat has no reading rows of its own: the card is found from these lists, so it shows a word's most used meaning, not one written for the chat sentence.
-_Avoid_: chat dictionary, chat glossary, chat reading rows (chat has none), vocabulary
-→ [Chat tools → The word lists](systems/chat-tools.md#the-word-lists) · [ADR-109](adr/109-chat-tools.md)
+The words a chat line's [[Word card]] can show, in three layers looked up in order: the player's [[Own chat words]], the hand-written chat list (`data/chat/words-ja.jsonl` and `words-en.jsonl`: chat words and abbreviations in both languages, with [[Provenance]]), and the general lists `make generate` builds from the shipped readings (about 67,200 Japanese words, each with the reading and meaning it carries most and how rare it is, and about 18,900 English words, each with the [[Dictionary form]] of the Japanese word used for it most). A line a player typed has no reading row: the line is cut into words by these lists and the card is found from them, so it shows a word's most used meaning, not one written for the chat sentence.
+_Avoid_: chat dictionary, chat glossary, chat reading rows (a typed line has none), vocabulary
+→ [Chat tools → The word lists](systems/chat-tools.md#the-word-lists) · [ADR-109](adr/109-chat-tools.md) · [ADR-120](adr/120-chat-lines-are-cut-the-most-likely-way.md)
+
+**Joining word**:
+A particle (は, の, に) or a short run of hiragana (での, のを) that stands around the listed words of the shipped lines. It is a row of the [[Chat word list]] with no reading, only how rare it is (`==3`), so a chat line can be cut before and after it. It never takes a [[Word card]] or a status mark. `make generate` ships one for each such run used 100 times or more that holds no listed word.
+_Avoid_: particle on its own (some joining words are runs of several), stop word, filler
+→ [Chat tools → The word lists](systems/chat-tools.md#the-word-lists) · [ADR-120](adr/120-chat-lines-are-cut-the-most-likely-way.md)
 
 **Own chat words**:
 Words a player adds by hand for chat, in the chat words window (`/wfj chatwords`, or **My chat words** on the Words settings page): a Japanese word with its [[Reading]] and [[Meaning]], or an English word with its Japanese. Kept account-wide in `WFJ_ChatWords`, never shipped, and looked up before every shipped [[Chat word list]]. Not the [[Word list]]: own chat words teach the addon a word; the word list keeps words the player saved to study. In Japanese: 自分のチャット単語.

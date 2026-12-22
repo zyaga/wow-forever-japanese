@@ -1,6 +1,7 @@
 """The chat word lists: the general lists made from the shipped readings, and the hand-written chat list."""
 
 import json
+from collections import Counter
 
 import pytest
 
@@ -26,12 +27,14 @@ def test_a_japanese_word_gets_the_reading_and_meaning_it_is_used_with_most():
         rec([["今日", "こんにち"], ["行き", "いき", *GO]]),
         rec([["今日", "きょう", *TODAY]]),
     ]
-    assert cw.japanese_rows(records, MEANINGS) == {"今日": "きょう=1", "行き": "いき=3"}
+    uses = cw.uses((rec_["words"], "今日行き") for rec_ in records)
+    # 今日 is 3 of the 5 uses, 行き 2 of them: the number is how rare a word is
+    assert cw.japanese_rows(records, MEANINGS, uses) == {"今日": "きょう=1=1", "行き": "いき=3=1"}
 
 
 def test_a_pair_with_a_meaning_wins_over_a_more_used_pair_without_one():
     records = [rec([["行き", "ゆき"]]), rec([["行き", "ゆき"]]), rec([["行き", "いき", *GO]])]
-    assert cw.japanese_rows(records, MEANINGS) == {"行き": "いき=3"}
+    assert cw.japanese_rows(records, MEANINGS, Counter({"行き": 3, "の": 997})) == {"行き": "いき=3=6"}
 
 
 def test_words_a_chat_card_cannot_use_are_left_out():
@@ -43,7 +46,38 @@ def test_words_a_chat_card_cannot_use_are_left_out():
         rec([["一二三四五六七八九十一二三", "いち"]]),  # longer than the addon looks for
         rec([["森", "もり"]]),
     ]
-    assert cw.japanese_rows(records, MEANINGS) == {"それ": "それ=9", "森": "もり"}
+    uses = Counter({"の": 10, "それ": 10, "森": 10})
+    assert cw.japanese_rows(records, MEANINGS, uses) == {"それ": "それ=9=1", "森": "もり==1"}
+
+
+def test_the_uses_count_the_listed_words_and_the_kana_between_them():
+    words = [["あなた", "あなた"], ["感謝した", "かんしゃした"]]
+    lines = [(words, "{name}はあなたに感謝した。"), (words, "あなたには、感謝した"), ([], "のは")]
+    assert cw.uses(lines) == Counter({"あなた": 2, "感謝した": 2, "は": 1, "に": 1, "には": 1})
+
+
+def test_the_uses_leave_out_a_name_between_words_and_a_line_whose_words_are_not_in_it():
+    lines = [([["森", "もり"]], "オグリマーの森"), ([["森", "もり"]], "山")]
+    assert cw.uses(lines) == Counter({"の": 1, "森": 1})
+
+
+def test_joining_words_ship_with_no_reading_and_only_the_often_used_ones():
+    uses = Counter({"は": 5000, "のは": 100, "のにも": 99, "から": 900, "森": 700})
+    rows = cw.joining_rows(uses, {"から": "から=3=2"})
+    assert rows == {"は": "==1", "のは": "==4"}
+
+
+def test_a_run_that_holds_a_listed_word_is_no_joining_word():
+    uses = Counter({"のところへ": 400, "での": 400, "ところ": 900})
+    assert set(cw.joining_rows(uses, {"ところ": "ところ=1=6"})) == {"での"}
+
+
+def test_a_word_made_of_joining_words_is_no_rarer_than_they_are():
+    joining = {"の": "==2", "に": "==3", "のに": "==9"}
+    rows = {"のに": "のに=4=7", "のには": "のには=5=11", "あなた": "あなた=6=6", "に": "に=7=1"}
+    assert cw.keep_whole(rows, joining) == {
+        "のに": "のに=4=5", "のには": "のには=5=11", "あなた": "あなた=6=6", "に": "に=7=1",
+    }
 
 
 def test_an_english_word_gets_the_dictionary_form_of_the_japanese_word_used_for_it_most():

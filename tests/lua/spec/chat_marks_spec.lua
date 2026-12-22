@@ -52,12 +52,54 @@ describe("word status marks on chat", function()
     assert.equals(SAID, line:GetText()) -- the chat line is left as it is
   end)
 
+  it("follows a change of the player's own words", function()
+    ChatMarks.look()
+    WFJ.ChatWords.add("ja", "ダンジョン", "ダンジョン", "dungeon")
+    assert.equals(1, ChatMarks.look())
+    assert.equals(0, ChatMarks.look())
+  end)
+
   it("follows a status change, and draws nothing again while nothing changed", function()
     ChatMarks.look()
     assert.equals(0, ChatMarks.look())
     Status.set("ja", "今日\tきょう", "known")
     assert.equals(1, ChatMarks.look())
     assert.equals(2, marks())
+  end)
+
+  it("stops at its share of a frame, with no old marks on the lines left, and goes on in the next", function()
+    ChatMarks.look()
+    local clock, was = 0, _G.debugprofilestop
+    _G.debugprofilestop = function() clock = clock + 1.5; return clock end -- each reading 1.5 ms later
+    for i = 2, 4 do frame.visibleLines[i] = Env.line(SAID, Env.SAY) end
+    line:SetText("|Hplayer:Taro:12:SAY|h[Taro]|h says: 今日は")
+    line.messageInfo.message = line:GetText()
+    local frames, total = 0, 0
+    repeat
+      local n, left = ChatMarks.look()
+      frames, total = frames + 1, total + n
+      if left then
+        for _, f in ipairs(Stub.frames) do
+          if f.markTex and f.shown ~= false then assert.equals(f.allPoints:GetText(), f.text) end
+        end
+      end
+    until not left or frames > 10
+    _G.debugprofilestop = was
+    assert.equals(4, total)
+    assert.is_true(frames > 1)
+    assert.equals(0, (ChatMarks.look()))
+  end)
+
+  it("looks again on the very next frame while lines are left", function()
+    ChatMarks.look()
+    local looks, look = 0, ChatMarks.look
+    ChatMarks.look = function() looks = looks + 1; return 1, looks == 1 end
+    local tick = ChatMarks.driver:GetScript("OnUpdate")
+    tick(ChatMarks.driver, ChatMarks.EVERY)
+    tick(ChatMarks.driver, 0.01)
+    tick(ChatMarks.driver, 0.01)
+    ChatMarks.look = look
+    assert.equals(2, looks)
   end)
 
   it("marks nothing with the chat place off, which is how it starts", function()

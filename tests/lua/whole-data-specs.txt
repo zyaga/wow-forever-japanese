@@ -4,3 +4,4 @@
 # load paths it runs are counted nowhere else.
 tests/lua/spec/uistrings_names_spec.lua
 tests/lua/spec/readings_shipped_spec.lua
+tests/lua/spec/chat_cut_shipped_spec.lua

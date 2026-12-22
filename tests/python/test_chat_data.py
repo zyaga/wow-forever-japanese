@@ -8,7 +8,7 @@ from wfj.core import chat_words as cw
 
 ADDON = Path("addon") / "WoWForeverJapanese"
 WORDS = Path("addon") / "WoWForeverJapanese_Words"  # the word data folder (ADR-119)
-MAX_GENERATED_BYTES = 6 * 1024 * 1024  # the chat lists are always in memory: a jump in size is looked at
+MAX_GENERATED_BYTES = 6 * 1024 * 1024  # in memory while a word feature is on: a jump in size is looked at
 
 
 def lua_number(root: Path, rel: str, name: str) -> int:
