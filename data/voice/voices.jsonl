@@ -159,6 +159,7 @@
 {"creature": 1105, "voice": "qdwarfmaleguard", "row": "set dwarfmaleguardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 1139, "voice": "qdwarfmalestandard", "row": "set dwarfmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 1141, "voice": "qhumanmalestandard", "row": "set humanmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
+{"creature": 1148, "voice": "qorcfemalestandard", "row": "set orcfemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}
 {"creature": 1154, "voice": "qdwarfmalestandard", "row": "set dwarfmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 1156, "voice": "qnightelffemalestandard", "row": "set nightelffemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 1182, "voice": "qhumanmaleofficial", "row": "set humanmaleofficialnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
@@ -1756,6 +1757,7 @@
 {"creature": 11626, "voice": "qgoblinmaleguard", "row": "set goblinmaleguardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 11627, "voice": "qtaurenmaleshaman", "row": "set taurenmaleshamannpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 11629, "voice": "qhumanfemalewarrior", "row": "set humanfemalewarriornpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
+{"creature": 11701, "voice": "qtrollmalestandard", "row": "set trollmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}
 {"creature": 11706, "voice": "qnightelfmaleofficial", "row": "set nightelfmaleofficialnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
 {"creature": 11711, "voice": "qnightelffemalestandard", "row": "set nightelffemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 11715, "voice": "qnightelffemalesentinel", "row": "set nightelffemalesentinelnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
@@ -1817,6 +1819,7 @@
 {"creature": 11957, "voice": "qtaurenmaleshaman", "row": "set taurenmaleshamannpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 12018, "voice": "qtaurenmaleelder", "row": "set taurenmaleeldernpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 12022, "voice": "qnightelffemalestandard", "row": "set nightelffemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
+{"creature": 12024, "voice": "qnightelffemalestandard", "row": "set nightelffemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}
 {"creature": 12031, "voice": "qtrollfemalelaidback", "row": "set trollfemalelaidbacknpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 12032, "voice": "qtrollfemalestandard", "row": "set trollfemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 12042, "voice": "qnightelfmaleofficial", "row": "set nightelfmaleofficialnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
@@ -2448,6 +2451,7 @@
 {"creature": 250929, "voice": "qgnomemalezany", "row": "set gnomemalezanynpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 251001, "voice": "qundeadmalewarrior", "row": "set undeadmalewarriornpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 251166, "voice": "qtaurenmaleelder", "row": "set taurenmaleeldernpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
+{"creature": 251320, "voice": "qhumanmalestandard", "row": "set humanmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}
 {"creature": 251361, "voice": "qskybourneelfmale3776", "row": "set skybourneelfmale3776npc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 251362, "voice": "qskybourneelffemale3773", "row": "set skybourneelffemale3773npc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 251363, "voice": "qskybourneelffemale3773", "row": "set skybourneelffemale3773npc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
@@ -2599,8 +2603,11 @@
 {"creature": 257065, "voice": "qskybourneelfmale3776", "row": "set skybourneelfmale3776npc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 257087, "voice": "qhumanfemaleofficial", "row": "set humanfemaleofficialnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-16"}}
 {"creature": 257250, "voice": "qhumanmalestandard", "row": "set humanmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
+{"creature": 257281, "voice": "qorcmaleguard", "row": "set orcmaleguardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}
 {"creature": 257282, "voice": "qhumanmalestandard", "row": "set humanmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-09"}}
 {"creature": 257304, "voice": "qhumanfemalestandard", "row": "set humanfemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-30"}}
+{"creature": 257317, "voice": "qorcmaleguard", "row": "set orcmaleguardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}
+{"creature": 257437, "voice": "qgoblinfemalezany", "row": "set goblinfemalezanynpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}
 {"creature": 257446, "voice": "qdwarfmalestandard", "row": "set dwarfmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 257551, "voice": "qskybourneelffemale3773", "row": "set skybourneelffemale3773npc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 257554, "voice": "qskybourneelfmale3776", "row": "set skybourneelfmale3776npc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
@@ -2623,6 +2630,7 @@
 {"creature": 258570, "voice": "qorcmalestandard", "row": "set orcmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
 {"creature": 258697, "voice": "qhumanmalestandard", "row": "set humanmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
 {"creature": 258785, "voice": "qgnomefemalestandard", "row": "set gnomefemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-12"}}
+{"creature": 258912, "voice": "qnightelffemalepriestess", "row": "set nightelffemalepriestessnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}
 {"creature": 258930, "voice": "qhumanmalestandard", "row": "set humanmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 258935, "voice": "qhumanmalestandard", "row": "set humanmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
 {"creature": 258963, "voice": "qhumanmalestandard", "row": "set humanmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
@@ -2678,6 +2686,7 @@
 {"creature": 262024, "voice": "qnightelffemalestandard", "row": "set nightelffemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-30"}}
 {"creature": 262031, "voice": "qhumanfemalestandard", "row": "set humanfemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
 {"creature": 262143, "voice": "qtaurenmalewarrior", "row": "set taurenmalewarriornpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-09"}}
+{"creature": 262284, "voice": "qgoblinmalegruff", "row": "set goblinmalegruffnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}
 {"creature": 262294, "voice": "qdwarfmalestandard", "row": "set dwarfmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-09"}}
 {"creature": 262379, "voice": "qgoblinmalegruff", "row": "set goblinmalegruffnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-30"}}
 {"creature": 262388, "voice": "qtrollfemalestandard", "row": "set trollfemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-09"}}
@@ -2733,6 +2742,7 @@
 {"creature": 266802, "voice": "qorcmalestandard", "row": "set orcmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
 {"creature": 266803, "voice": "qhumanmalestandard", "row": "set humanmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
 {"creature": 266847, "voice": "qhumanfemalestandard", "row": "set humanfemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
+{"creature": 266861, "voice": "qnightelffemalestandard", "row": "set nightelffemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}
 {"creature": 266881, "voice": "qtrollfemalestandard", "row": "set trollfemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 266940, "voice": "qorcmaleguard", "row": "set orcmaleguardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 267007, "voice": "qhumanmaleofficial", "row": "set humanmaleofficialnpc", "female": "qhumanfemaleofficial", "female_row": "set humanfemaleofficialnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
@@ -2779,7 +2789,9 @@
 {"creature": 269647, "voice": "qtaurenmalewarrior", "row": "set taurenmalewarriornpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
 {"creature": 270038, "voice": "qundeadmalestandard", "row": "set undeadmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 270054, "voice": "qdwarffemaleguard", "row": "set dwarffemaleguardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
+{"creature": 270112, "voice": "qskybourneelffemale3773", "row": "set skybourneelffemale3773npc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}
 {"creature": 270191, "voice": "qskybourneelffemale3773", "row": "set skybourneelffemale3773npc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-30"}}
+{"creature": 270192, "voice": "qskybourneelffemale3773", "row": "set skybourneelffemale3773npc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}
 {"creature": 270263, "voice": "qdwarffemaleguard", "row": "set dwarffemaleguardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
 {"creature": 270269, "voice": "qnightelfmalestandard", "row": "set nightelfmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
 {"creature": 270438, "voice": "qundeadmalewarrior", "row": "set undeadmalewarriornpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-12"}}
@@ -2838,3 +2850,4 @@
 {"creature": 277055, "voice": "qgoblinmalezany", "row": "set goblinmalezanynpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-21"}}
 {"creature": 277182, "voice": "qtaurenmalewarrior", "row": "set taurenmalewarriornpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-06"}}
 {"creature": 277311, "voice": "qhumanmalestandard", "row": "set humanmalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-11-30"}}
+{"creature": 278088, "voice": "qhumanfemalestandard", "row": "set humanfemalestandardnpc", "provenance": {"source": "cast@voice.toml", "imported": "2026-12-22"}}

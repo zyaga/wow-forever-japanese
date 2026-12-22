@@ -2354,6 +2354,7 @@
 {"creature": 258113, "female": "dwarffemalematernalnpc", "provenance": {"source": "spoken@e960574", "imported": "2026-12-22"}}
 {"creature": 258203, "female": "dwarffemaleguardnpc", "provenance": {"source": "spoken@e960574", "imported": "2026-12-22"}}
 {"creature": 258785, "female": "gnomefemalestandardnpc", "provenance": {"source": "spoken@e960574", "imported": "2026-12-22"}}
+{"creature": 258912, "female": "nightelffemalepriestessnpc", "provenance": {"source": "spoken@e960574", "imported": "2026-12-22"}}
 {"creature": 258930, "male": "humanmalestandardnpc", "provenance": {"source": "spoken@e960574", "imported": "2026-12-22"}}
 {"creature": 259012, "female": "skybourneelffemale3773npc", "provenance": {"source": "spoken@e960574", "imported": "2026-12-22"}}
 {"creature": 259013, "male": "skybourneelfmale3776npc", "provenance": {"source": "spoken@e960574", "imported": "2026-12-22"}}
