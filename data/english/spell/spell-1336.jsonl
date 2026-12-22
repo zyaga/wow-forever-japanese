@@ -1,0 +1,9 @@
+{"id": 1336299, "field": "name", "en": "Poison Charge", "hash": "4d18f99f06efe72a", "src": "db2@1.60.1.71542"}
+{"id": 1336299, "field": "description", "en": "Charges an enemy and causes poison damage to all within 10 yards of the target.", "hash": "92628d27463b0d85", "src": "db2@1.60.1.71542"}
+{"id": 1336299, "field": "aura", "en": "$s2 Nature damage inflicted every $t2 sec.", "hash": "d8c7b0a1d17a619d", "src": "db2@1.60.1.71542"}
+{"id": 1336382, "field": "name", "en": "[DNT] Weakened Damage", "hash": "7a3389e58321cc8a", "src": "db2@1.60.1.71542"}
+{"id": 1336382, "field": "description", "en": "Damage reduced by $s1%", "hash": "b4172b03b1b34522", "src": "db2@1.60.1.71542"}
+{"id": 1336600, "field": "name", "en": "[DNT] Generic Reset", "hash": "5dc2b453ad7ee111", "src": "db2@1.60.1.71542"}
+{"id": 1336640, "field": "name", "en": "(DNT) Teleport Corpse", "hash": "7c1435e62aeebd9f", "src": "db2@1.60.1.71542"}
+{"id": 1336677, "field": "name", "en": "[DNT] Event Proc", "hash": "f5e7debf9df2b262", "src": "db2@1.60.1.71542"}
+{"id": 1336678, "field": "name", "en": "[DNT] Heal Proc", "hash": "13c69b31452cfe9f", "src": "db2@1.60.1.71542"}

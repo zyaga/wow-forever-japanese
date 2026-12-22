@@ -13564,6 +13564,8 @@ MailBody:660  # I am a mail that was generated via a quest that can never be in 
 MailBody:661  # Greetings, $n. I just wanted to let you know that I've made my way to Dalaran and retri...
 MailBody:662  # Greetings, $n.  The Supreme Magister has need of your aid. Please take the attached mis...
 MailBody:403  # We've supplied you with a whole new set of high-level gear, but attached you'll find all t...
+MailBody:417  # Our records indicate an item of exceptional value has been requested for you. You will fin...
+MailBody:641  # Greetings, We were able to provide the restoration you requested. If you need any further ...
 # QuestTag (QuestInfo.InfoName_lang)
 QuestTag:1  # Elite
 QuestTag:21  # Life
@@ -15570,6 +15572,10 @@ GAMEPAD_CONNECTED
 GAMEPAD_DISCONNECTED
 RESET_FAILED_NOTIFY
 TARGET_ICON_SET
+# PvP combat switched on or off, and the objective that asks for it: found by Collectors the same way
+PVP_REQUIRED_FOR_CAPTURE
+PVP_TOGGLE_OFF_VERBOSE
+PVP_TOGGLE_ON_VERBOSE
 
 # ── The friends window the client shows when its social system is on (SocialUIFrame) and the add-friend box ──
 ENTER_CHARACTER_NAME_OR_BATTLETAG

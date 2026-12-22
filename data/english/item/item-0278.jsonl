@@ -1,104 +1,436 @@
-{"id": 278002, "field": "name", "en": "Valley Cosh", "hash": "0589e3fb955a6de2", "src": "db2@1.60.1.71346"}
-{"id": 278017, "field": "name", "en": "Refunded Ring", "hash": "a78536016254ff64", "src": "db2@1.60.1.71346"}
-{"id": 278018, "field": "name", "en": "Renegotiated Ring", "hash": "ffbbe616f20c2cfd", "src": "db2@1.60.1.71346"}
-{"id": 278019, "field": "name", "en": "Apology Ring", "hash": "a56af94bf8b7d455", "src": "db2@1.60.1.71346"}
-{"id": 278029, "field": "name", "en": "Dark Purple Berries", "hash": "cbf4de718e9fecd0", "src": "db2@1.60.1.71346"}
-{"id": 278030, "field": "name", "en": "Scarlet Banner", "hash": "6fa77b402c2de3ff", "src": "db2@1.60.1.71346"}
-{"id": 278030, "field": "description", "en": "Raise a Scarlet Banner at a campsite. Requires a Campfire nearby.", "hash": "c1dc1b97f061c612", "src": "db2@1.60.1.71346"}
-{"id": 278049, "field": "name", "en": "Excavation Tools", "hash": "417702d1ada17ac2", "src": "db2@1.60.1.71346"}
-{"id": 278051, "field": "name", "en": "Monogrammed Silver Hair Clip", "hash": "fb225202d10cb882", "src": "db2@1.60.1.71346"}
-{"id": 278051, "field": "description", "en": "K.D.", "hash": "0a18eb012419231f", "src": "db2@1.60.1.71346"}
-{"id": 278066, "field": "name", "en": "Level 60 Tradeskill Supplies", "hash": "9fa870ff182c53c6", "src": "db2@1.60.1.71346"}
-{"id": 278066, "field": "description", "en": "Contains money and currency needed to test tradeskills at level 60.", "hash": "0b9c54632ca878a9", "src": "db2@1.60.1.71346"}
-{"id": 278069, "field": "name", "en": "Potion of Tradeskill Testing - Level 60", "hash": "4ef95de595673997", "src": "db2@1.60.1.71346"}
-{"id": 278069, "field": "description", "en": "Provides a mountain of tradeskill materials to test tradeskills, as well as money and tokens needed to purchase recipes and materials.", "hash": "925578ddecd0466d", "src": "db2@1.60.1.71346"}
-{"id": 278078, "field": "name", "en": "Prepared Incense", "hash": "d95dd71420f4b565", "src": "db2@1.60.1.71346"}
-{"id": 278078, "field": "description", "en": "Spread the incense over the southern cliff of Hunter Rise.", "hash": "55017d5c0ab6fb20", "src": "db2@1.60.1.71346"}
-{"id": 278079, "field": "name", "en": "Bundle of Herbs", "hash": "764506f11573d12f", "src": "db2@1.60.1.71346"}
-{"id": 278079, "field": "description", "en": "Combine a Bundle of Herbs, a Bundle of Dried Cedar Twigs, Sinew Thread, and Ceremonial Flint and Tinder to create Prepared Incense.", "hash": "8e38e0e9a4158938", "src": "db2@1.60.1.71346"}
-{"id": 278080, "field": "name", "en": "Bundle of Dried Cedar Twigs", "hash": "b66654b9c3c740d4", "src": "db2@1.60.1.71346"}
-{"id": 278080, "field": "description", "en": "Combine a Bundle of Herbs, a Bundle of Dried Cedar Twigs, Sinew Thread, and Ceremonial Flint and Tinder to create Prepared Incense.", "hash": "8e38e0e9a4158938", "src": "db2@1.60.1.71346"}
-{"id": 278081, "field": "name", "en": "Sinew Thread", "hash": "93cb6978c762611b", "src": "db2@1.60.1.71346"}
-{"id": 278081, "field": "description", "en": "Combine a Bundle of Herbs, a Bundle of Dried Cedar Twigs, Sinew Thread, and Ceremonial Flint and Tinder to create Prepared Incense.", "hash": "8e38e0e9a4158938", "src": "db2@1.60.1.71346"}
-{"id": 278083, "field": "name", "en": "Ceremonial Flint and Tinder", "hash": "e987d61742474724", "src": "db2@1.60.1.71346"}
-{"id": 278083, "field": "description", "en": "Combine a Bundle of Herbs, a Bundle of Dried Cedar Twigs, Sinew Thread, and Ceremonial Flint and Tinder to create Prepared Incense.", "hash": "8e38e0e9a4158938", "src": "db2@1.60.1.71346"}
-{"id": 278091, "field": "name", "en": "Hailspite Frostmoss", "hash": "803c7e7b2f1bd645", "src": "db2@1.60.1.71346"}
-{"id": 278097, "field": "name", "en": "Kuroma's Head", "hash": "491dd7a18ed88492", "src": "db2@1.60.1.71346"}
-{"id": 278098, "field": "name", "en": "Kamuro's Head", "hash": "c702a4bf4c36948c", "src": "db2@1.60.1.71346"}
-{"id": 278117, "field": "name", "en": "Hard Boiled Eggs", "hash": "efcbfa8888ab4e3e", "src": "db2@1.60.1.71346"}
-{"id": 278117, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71346"}
-{"id": 278118, "field": "name", "en": "Rich Broth", "hash": "c14d1dca2e91d267", "src": "db2@1.60.1.71346"}
-{"id": 278118, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71346"}
-{"id": 278119, "field": "name", "en": "Bread with Butter", "hash": "16c593b3c461488c", "src": "db2@1.60.1.71346"}
-{"id": 278119, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71346"}
-{"id": 278120, "field": "name", "en": "Fruit Platter", "hash": "964b7792fd0dcc38", "src": "db2@1.60.1.71346"}
-{"id": 278120, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71346"}
-{"id": 278121, "field": "name", "en": "Smoked Sausage", "hash": "330b60d464b72721", "src": "db2@1.60.1.71346"}
-{"id": 278121, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71346"}
-{"id": 278122, "field": "name", "en": "Carrot Salad", "hash": "9feec5a5f87e8127", "src": "db2@1.60.1.71346"}
-{"id": 278122, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71346"}
-{"id": 278157, "field": "name", "en": "Premier Grand Marshal's Tome of Restoration", "hash": "695eef03f40bcb38", "src": "db2@1.60.1.71346"}
-{"id": 278158, "field": "name", "en": "Premier Grand Marshal's Tome of Power", "hash": "99de7bb59afd8675", "src": "db2@1.60.1.71346"}
-{"id": 278159, "field": "name", "en": "Lean Worg Flank", "hash": "874dc130ae54a31b", "src": "db2@1.60.1.71346"}
-{"id": 278160, "field": "name", "en": "Twitching Spider Carcass", "hash": "ea6d154a5e11be97", "src": "db2@1.60.1.71346"}
-{"id": 278161, "field": "name", "en": "Dark Iron Delight", "hash": "03cf92e49351aa61", "src": "db2@1.60.1.71346"}
-{"id": 278162, "field": "name", "en": "Pouch of Chipped Hearthstones", "hash": "581ae3ccf01a063e", "src": "db2@1.60.1.71346"}
-{"id": 278162, "field": "description", "en": "Toss a Hearthstone to a wounded Slave Worker, after knocking some sense into them.", "hash": "2d946e0d25c7b9ff", "src": "db2@1.60.1.71346"}
-{"id": 278186, "field": "name", "en": "Brilliantly Polished Bangle", "hash": "d857ce99c59c9a62", "src": "db2@1.60.1.71346"}
-{"id": 278191, "field": "name", "en": "Desert Debris", "hash": "b6e7cfc9ca3d8c48", "src": "db2@1.60.1.71346"}
-{"id": 278194, "field": "name", "en": "Crate of Radioactive Refuse", "hash": "7e076aa52db9991e", "src": "db2@1.60.1.71346"}
-{"id": 278194, "field": "description", "en": "Discard hazardous materials a safe distance away from Gadgetzan and other garbage.", "hash": "c144223edb527891", "src": "db2@1.60.1.71346"}
-{"id": 278201, "field": "name", "en": "Mirkweed Pods", "hash": "b2d93b95a16c18d5", "src": "db2@1.60.1.71346"}
-{"id": 278202, "field": "description", "en": "Chance on hit: Dispels a magic effect on the current foe.", "hash": "34fd4de4b5e4e490", "src": "collector@1.60.1.71346"}
-{"id": 278208, "field": "description", "en": "Equip: Increased Defense +10.$B$BUse: Increases healing received by up to 252 for 20 sec.", "hash": "2e6aa0035fbb8781", "src": "collector@1.60.1.71346"}
-{"id": 278211, "field": "description", "en": "Equip: Movement speed increased by 5% in Forest and Grassland areas.", "hash": "cfc8f9f6685eb84b", "src": "collector@1.60.1.71346"}
-{"id": 278225, "field": "name", "en": "Surgical Spidersilk", "hash": "da627ee4a102073e", "src": "db2@1.60.1.71346"}
-{"id": 278229, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 2.0%.$B$BEquip: Increases damage and healing done by magical spells and effects by up to 98.$B$BEquip: Chance on harmful spell cast to deal 82 to 114 Shadow damage to the target and drain 98 Mana. Deals 3 times as much damage to Undead.", "hash": "5c386ad1bb485e28", "src": "collector@1.60.1.71427"}
-{"id": 278242, "field": "name", "en": "Duskbat Wing Membrane", "hash": "1426213fec6bed5b", "src": "db2@1.60.1.71346"}
-{"id": 278243, "field": "name", "en": "Darkhound Hide", "hash": "19b007b673410620", "src": "db2@1.60.1.71346"}
-{"id": 278244, "field": "name", "en": "Vile Fin Murloc Skin", "hash": "76e53e9d8b096b1c", "src": "db2@1.60.1.71346"}
-{"id": 278259, "field": "description", "en": "Equip: +10 Attack Power.$B$BEquip: Reduces the hit chance of Fear effects against you by 5%.", "hash": "9d9f5a4e6d4c55f3", "src": "collector@1.60.1.71346"}
-{"id": 278265, "field": "name", "en": "Nutritious Slime Sludge", "hash": "99a68a338f01b72a", "src": "db2@1.60.1.71346"}
-{"id": 278265, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71346"}
-{"id": 278398, "field": "name", "en": "Excavation Tools", "hash": "417702d1ada17ac2", "src": "db2@1.60.1.71346"}
-{"id": 278402, "field": "name", "en": "Unstudied Artifact", "hash": "4dd2ce31d6352fca", "src": "db2@1.60.1.71346"}
-{"id": 278403, "field": "name", "en": "Explorers' League Mining Helmet", "hash": "1657170eb33da642", "src": "db2@1.60.1.71346"}
-{"id": 278404, "field": "name", "en": "Pristine Mattock", "hash": "5922ac1d396c2770", "src": "db2@1.60.1.71346"}
-{"id": 278423, "field": "name", "en": "Monster - Mining Pick", "hash": "0a105a9662c8a768", "src": "db2@1.60.1.71346"}
-{"id": 278433, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%.$B$BEquip: +38 Attack Power. In Haunted areas, gain an additional 12 Attack Power.", "hash": "267341536b803491", "src": "collector@1.60.1.71427"}
-{"id": 278436, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%.$B$BEquip: +24 Ranged Attack Power.$B$BEquip: Reduces the hit chance of Charm effects against you by 5%.", "hash": "83013e3cc5e3c8fc", "src": "collector@1.60.1.71427"}
-{"id": 278440, "field": "description", "en": "Equip: Shock casts against Undead reduce the remaining cooldown on Stormstrike by 0.5 sec.", "hash": "8b34795e8da9cf7e", "src": "collector@1.60.1.71427"}
-{"id": 278450, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%.$B$BEquip: Increases healing done by up to 35 and damage done by up to 12 for all magical spells and effects.$B$BEquip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects while in Haunted areas.", "hash": "0fd8f81e42de5852", "src": "collector@1.60.1.71427"}
-{"id": 278461, "field": "description", "en": "Equip: Improves your chance to hit by 1.0%.$B$BChance on hit: Deal 51 to 71 Nature damage to the target. Deals 3 times as much damage to Dragonkin and Winged enemies.", "hash": "3cbea9eb9f42cf8e", "src": "collector@1.60.1.71346"}
-{"id": 278462, "field": "name", "en": "Packaged Tonics", "hash": "1b7b82ea7b03619e", "src": "db2@1.60.1.71346"}
-{"id": 278468, "field": "name", "en": "Premier Grand Marshal's Barricade", "hash": "a8cc8f55a37ae667", "src": "db2@1.60.1.71346"}
-{"id": 278469, "field": "name", "en": "Premier High Warlord's Barricade", "hash": "6638d4ae7652db41", "src": "db2@1.60.1.71346"}
-{"id": 278476, "field": "description", "en": "Equip: Restores 15 Health per 5 sec.$B$BEquip: Restores 235 Health when you kill a Dragonkin that gives experience. This effect cannot occur more than once every 10 sec.", "hash": "0821cc6c8f6bf253", "src": "collector@1.60.1.71346"}
-{"id": 278477, "field": "description", "en": "Equip: Increased Feral Combat +1.", "hash": "d3ffd891d175f020", "src": "collector@1.60.1.71346"}
-{"id": 278501, "field": "description", "en": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects.$B$BEquip: Improves your chance to get a critical strike or heal by 6.0% against targets below 25% Health.", "hash": "9636779b59774b16", "src": "collector@1.60.1.71346"}
-{"id": 278504, "field": "description", "en": "Equip: +51 Attack Power against Undead.$B$BEquip: Increases damage done to Undead by magical spells and effects by up to 30.$B$BEquip: Reduces the hit chance of Charm effects against you by 10%.", "hash": "d711539db7fcbb6a", "src": "collector@1.60.1.71427"}
-{"id": 278515, "field": "name", "en": "Mus'hale's Stolen Supplies", "hash": "dd04a7f325b95d86", "src": "db2@1.60.1.71346"}
-{"id": 278515, "field": "description", "en": "Contains a variety of useful adventuring resources, including those needed to take rubbings of rocks!", "hash": "7ee77e29580a5ed6", "src": "db2@1.60.1.71346"}
-{"id": 278543, "field": "name", "en": "Pouch of Tomb Dust", "hash": "c0ce9a5679fff241", "src": "db2@1.60.1.71346"}
-{"id": 278543, "field": "description", "en": "Throw the loosely tied pouch of tomb dust into The Great Sea.", "hash": "ce53b4ddf1e71a45", "src": "db2@1.60.1.71346"}
-{"id": 278545, "field": "description", "en": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects. This effect is doubled during the Day.", "hash": "e63eace72e1853ad", "src": "collector@1.60.1.71427"}
-{"id": 278551, "field": "description", "en": "Equip: Increases healing done by up to 176 and damage done by up to 58 for all magical spells and effects.$B$BEquip: Healing spells have a chance to call forth an Onyxia Whelpling to protect you in battle for 15 sec.", "hash": "c3a547318c3b84eb", "src": "collector@1.60.1.71346"}
-{"id": 278567, "field": "name", "en": "Stromgarde Hood", "hash": "9a94dd847febd1d6", "src": "db2@1.60.1.71139"}
-{"id": 278569, "field": "name", "en": "Yesterday's Leftovers", "hash": "c2b906a44ef728a6", "src": "db2@1.60.1.71346"}
-{"id": 278569, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71346"}
-{"id": 278570, "field": "name", "en": "Mardenholde Armbands", "hash": "a75409f1918bdcea", "src": "db2@1.60.1.71139"}
-{"id": 278611, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%. This effect is doubled in Snowy areas.", "hash": "3bf1e07800c0a7d5", "src": "collector@1.60.1.71346"}
-{"id": 278656, "field": "description", "en": "Equip: Increases damage and healing done by up to 21 for all magical spells and effects. This effect is doubled in Snowy areas.", "hash": "18a809e57b9add9a", "src": "collector@1.60.1.71346"}
-{"id": 278661, "field": "description", "en": "Equip: Increases damage done by Holy spells and effects by up to 13.$B$BChance on hit: Increases damage and healing done by magical spells and effects by up to 50 for 10 sec.", "hash": "10baa27c79c16507", "src": "collector@1.60.1.71427"}
-{"id": 278744, "field": "name", "en": "Mirage Mirror", "hash": "6847d38af54cf414", "src": "db2@1.60.1.71346"}
-{"id": 278796, "field": "name", "en": "Condensed Elemental Fragment", "hash": "d7be45d78cd777dd", "src": "db2@1.60.1.71346"}
-{"id": 278797, "field": "name", "en": "Crystallized Elemental Shard", "hash": "e762fa5fb907b278", "src": "db2@1.60.1.71346"}
-{"id": 278836, "field": "name", "en": "Head of Rend Blackhand", "hash": "6789e0f839deb758", "src": "db2@1.60.1.71346"}
-{"id": 278836, "field": "description", "en": "Proof of demise of the Warchief of Blackrock Mountain", "hash": "2a47a693be130b2f", "src": "db2@1.60.1.71346"}
-{"id": 278868, "field": "name", "en": "Tremayne Family Blacksmithing Techniques", "hash": "1b38379721b4df5f", "src": "db2@1.60.1.71346"}
-{"id": 278920, "field": "description", "en": "Equip: Increased Defense +9.$B$BEquip: Increases your chance to Block attacks with a shield by 1.0%. This effect is doubled in Mountainous areas.", "hash": "b7e768a8c106cb16", "src": "collector@1.60.1.71346"}
-{"id": 278929, "field": "description", "en": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects.$B$BEquip: Decreases all threat generated by 2%.", "hash": "3379064d6786173b", "src": "collector@1.60.1.71427"}
-{"id": 278936, "field": "description", "en": "Equip: Increased Defense +10.$B$BEquip: Reduces the duration of all poison effects applied to you by 10%.", "hash": "09d267c9c0cbdb8d", "src": "collector@1.60.1.71427"}
-{"id": 278938, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%.$B$BEquip: Increases healing done by up to 33 and damage done by up to 11 for all magical spells and effects.$B$BEquip: Your healing spells have a 7% chance to remove 1 Poison effect from the target.", "hash": "39a287397fc7655f", "src": "collector@1.60.1.71427"}
-{"id": 278939, "field": "description", "en": "Equip: +30 Attack Power.$B$BUse: Negates the next Knockback effect taken within 10 sec, but prevents jumping while active.", "hash": "275e1c3b53d6a412", "src": "collector@1.60.1.71427"}
-{"id": 278975, "field": "description", "en": "Equip: Increases your attack speed and casting speed by 1.5%.$B$BUse: Increases movement speed while walking backwards by 200% for 12 sec.", "hash": "8215d75ffc9fe97a", "src": "collector@1.60.1.71427"}
+{"id": 278002, "field": "name", "en": "Valley Cosh", "hash": "0589e3fb955a6de2", "src": "db2@1.60.1.71542"}
+{"id": 278017, "field": "name", "en": "Refunded Ring", "hash": "a78536016254ff64", "src": "db2@1.60.1.71542"}
+{"id": 278018, "field": "name", "en": "Renegotiated Ring", "hash": "ffbbe616f20c2cfd", "src": "db2@1.60.1.71542"}
+{"id": 278019, "field": "name", "en": "Apology Ring", "hash": "a56af94bf8b7d455", "src": "db2@1.60.1.71542"}
+{"id": 278029, "field": "name", "en": "Dark Purple Berries", "hash": "cbf4de718e9fecd0", "src": "db2@1.60.1.71542"}
+{"id": 278030, "field": "name", "en": "Scarlet Banner", "hash": "6fa77b402c2de3ff", "src": "db2@1.60.1.71542"}
+{"id": 278030, "field": "description", "en": "Raise a Scarlet Banner at a campsite. Requires a Campfire nearby.", "hash": "c1dc1b97f061c612", "src": "db2@1.60.1.71542"}
+{"id": 278049, "field": "name", "en": "Excavation Tools", "hash": "417702d1ada17ac2", "src": "db2@1.60.1.71542"}
+{"id": 278051, "field": "name", "en": "Monogrammed Silver Hair Clip", "hash": "fb225202d10cb882", "src": "db2@1.60.1.71542"}
+{"id": 278051, "field": "description", "en": "K.D.", "hash": "0a18eb012419231f", "src": "db2@1.60.1.71542"}
+{"id": 278066, "field": "name", "en": "Level 60 Tradeskill Supplies", "hash": "9fa870ff182c53c6", "src": "db2@1.60.1.71542"}
+{"id": 278066, "field": "description", "en": "Contains money and currency needed to test tradeskills at level 60.", "hash": "0b9c54632ca878a9", "src": "db2@1.60.1.71542"}
+{"id": 278069, "field": "name", "en": "Potion of Tradeskill Testing - Level 60", "hash": "4ef95de595673997", "src": "db2@1.60.1.71542"}
+{"id": 278069, "field": "description", "en": "Provides a mountain of tradeskill materials to test tradeskills, as well as money and tokens needed to purchase recipes and materials.", "hash": "925578ddecd0466d", "src": "db2@1.60.1.71542"}
+{"id": 278078, "field": "name", "en": "Prepared Incense", "hash": "d95dd71420f4b565", "src": "db2@1.60.1.71542"}
+{"id": 278078, "field": "description", "en": "Spread the incense over the southern cliff of Hunter Rise.", "hash": "55017d5c0ab6fb20", "src": "db2@1.60.1.71542"}
+{"id": 278079, "field": "name", "en": "Bundle of Herbs", "hash": "764506f11573d12f", "src": "db2@1.60.1.71542"}
+{"id": 278079, "field": "description", "en": "Combine a Bundle of Herbs, a Bundle of Dried Cedar Twigs, Sinew Thread, and Ceremonial Flint and Tinder to create Prepared Incense.", "hash": "8e38e0e9a4158938", "src": "db2@1.60.1.71542"}
+{"id": 278080, "field": "name", "en": "Bundle of Dried Cedar Twigs", "hash": "b66654b9c3c740d4", "src": "db2@1.60.1.71542"}
+{"id": 278080, "field": "description", "en": "Combine a Bundle of Herbs, a Bundle of Dried Cedar Twigs, Sinew Thread, and Ceremonial Flint and Tinder to create Prepared Incense.", "hash": "8e38e0e9a4158938", "src": "db2@1.60.1.71542"}
+{"id": 278081, "field": "name", "en": "Sinew Thread", "hash": "93cb6978c762611b", "src": "db2@1.60.1.71542"}
+{"id": 278081, "field": "description", "en": "Combine a Bundle of Herbs, a Bundle of Dried Cedar Twigs, Sinew Thread, and Ceremonial Flint and Tinder to create Prepared Incense.", "hash": "8e38e0e9a4158938", "src": "db2@1.60.1.71542"}
+{"id": 278083, "field": "name", "en": "Ceremonial Flint and Tinder", "hash": "e987d61742474724", "src": "db2@1.60.1.71542"}
+{"id": 278083, "field": "description", "en": "Combine a Bundle of Herbs, a Bundle of Dried Cedar Twigs, Sinew Thread, and Ceremonial Flint and Tinder to create Prepared Incense.", "hash": "8e38e0e9a4158938", "src": "db2@1.60.1.71542"}
+{"id": 278091, "field": "name", "en": "Hailspite Frostmoss", "hash": "803c7e7b2f1bd645", "src": "db2@1.60.1.71542"}
+{"id": 278097, "field": "name", "en": "Kuroma's Head", "hash": "491dd7a18ed88492", "src": "db2@1.60.1.71542"}
+{"id": 278098, "field": "name", "en": "Kamuro's Head", "hash": "c702a4bf4c36948c", "src": "db2@1.60.1.71542"}
+{"id": 278117, "field": "name", "en": "Hard Boiled Eggs", "hash": "efcbfa8888ab4e3e", "src": "db2@1.60.1.71542"}
+{"id": 278117, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71542"}
+{"id": 278118, "field": "name", "en": "Rich Broth", "hash": "c14d1dca2e91d267", "src": "db2@1.60.1.71542"}
+{"id": 278118, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71542"}
+{"id": 278119, "field": "name", "en": "Bread with Butter", "hash": "16c593b3c461488c", "src": "db2@1.60.1.71542"}
+{"id": 278119, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71542"}
+{"id": 278120, "field": "name", "en": "Fruit Platter", "hash": "964b7792fd0dcc38", "src": "db2@1.60.1.71542"}
+{"id": 278120, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71542"}
+{"id": 278121, "field": "name", "en": "Smoked Sausage", "hash": "330b60d464b72721", "src": "db2@1.60.1.71542"}
+{"id": 278121, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71542"}
+{"id": 278122, "field": "name", "en": "Carrot Salad", "hash": "9feec5a5f87e8127", "src": "db2@1.60.1.71542"}
+{"id": 278122, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71542"}
+{"id": 278157, "field": "name", "en": "Premier Grand Marshal's Tome of Restoration", "hash": "695eef03f40bcb38", "src": "db2@1.60.1.71542"}
+{"id": 278158, "field": "name", "en": "Premier Grand Marshal's Tome of Power", "hash": "99de7bb59afd8675", "src": "db2@1.60.1.71542"}
+{"id": 278159, "field": "name", "en": "Lean Worg Flank", "hash": "874dc130ae54a31b", "src": "db2@1.60.1.71542"}
+{"id": 278160, "field": "name", "en": "Twitching Spider Carcass", "hash": "ea6d154a5e11be97", "src": "db2@1.60.1.71542"}
+{"id": 278161, "field": "name", "en": "Dark Iron Delight", "hash": "03cf92e49351aa61", "src": "db2@1.60.1.71542"}
+{"id": 278162, "field": "name", "en": "Pouch of Chipped Hearthstones", "hash": "581ae3ccf01a063e", "src": "db2@1.60.1.71542"}
+{"id": 278162, "field": "description", "en": "Toss a Hearthstone to a wounded Slave Worker, after knocking some sense into them.", "hash": "2d946e0d25c7b9ff", "src": "db2@1.60.1.71542"}
+{"id": 278186, "field": "name", "en": "Brilliantly Polished Bangle", "hash": "d857ce99c59c9a62", "src": "db2@1.60.1.71542"}
+{"id": 278191, "field": "name", "en": "Desert Debris", "hash": "b6e7cfc9ca3d8c48", "src": "db2@1.60.1.71542"}
+{"id": 278194, "field": "name", "en": "Crate of Radioactive Refuse", "hash": "7e076aa52db9991e", "src": "db2@1.60.1.71542"}
+{"id": 278194, "field": "description", "en": "Discard hazardous materials a safe distance away from Gadgetzan and other garbage.", "hash": "c144223edb527891", "src": "db2@1.60.1.71542"}
+{"id": 278201, "field": "name", "en": "Mirkweed Pods", "hash": "b2d93b95a16c18d5", "src": "db2@1.60.1.71542"}
+{"id": 278202, "field": "name", "en": "Dreampiercer", "hash": "627b67fb26ada5f9", "src": "db2@1.60.1.71542"}
+{"id": 278202, "field": "description", "en": "Dispels a magic effect on the current foe.", "hash": "3a8c2eca73aea453", "src": "db2@1.60.1.71542"}
+{"id": 278203, "field": "name", "en": "Moonwoven Leggings", "hash": "7a6721a9c5855e15", "src": "db2@1.60.1.71542"}
+{"id": 278203, "field": "description", "en": "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. This effect is doubled at Night.", "hash": "2f2ab7c9eec9c0a3", "src": "db2@1.60.1.71542"}
+{"id": 278204, "field": "name", "en": "Wildkeeper's Cord", "hash": "342c1019d556be3d", "src": "db2@1.60.1.71542"}
+{"id": 278205, "field": "name", "en": "Longwatch Handguards", "hash": "ce766f5e252a6ef3", "src": "db2@1.60.1.71542"}
+{"id": 278206, "field": "name", "en": "Dreamcaller's Visage", "hash": "da6506b8233168dd", "src": "db2@1.60.1.71542"}
+{"id": 278207, "field": "name", "en": "Ironoak Breastplate", "hash": "d580b2b72beba67e", "src": "db2@1.60.1.71542"}
+{"id": 278208, "field": "name", "en": "Seed of Eternity", "hash": "48835e020a46e599", "src": "db2@1.60.1.71542"}
+{"id": 278208, "field": "description", "en": "Increases healing received by up to $s1 for $d.", "hash": "f70197eb66113d2b", "src": "db2@1.60.1.71542"}
+{"id": 278209, "field": "name", "en": "Bandalar's Grasp", "hash": "c435811d2994813e", "src": "db2@1.60.1.71542"}
+{"id": 278210, "field": "name", "en": "Moonwake Bands", "hash": "525ae0ce5357ac44", "src": "db2@1.60.1.71542"}
+{"id": 278211, "field": "name", "en": "Grovewalker Treads", "hash": "b249535ac4537ac3", "src": "db2@1.60.1.71542"}
+{"id": 278211, "field": "description", "en": "Movement speed increased by $s1% in Forest and Grassland areas.", "hash": "ace399bb0519f0fb", "src": "db2@1.60.1.71542"}
+{"id": 278212, "field": "name", "en": "Mantle of the Greatstag", "hash": "f33703363ddc9605", "src": "db2@1.60.1.71542"}
+{"id": 278213, "field": "name", "en": "Stormroot Bindings", "hash": "af0850188d987c2c", "src": "db2@1.60.1.71542"}
+{"id": 278214, "field": "name", "en": "Rootbreaker Boots", "hash": "cca46f268b270b14", "src": "db2@1.60.1.71542"}
+{"id": 278215, "field": "name", "en": "Drape of the Black Thorn", "hash": "e0be23ccb8e264e3", "src": "db2@1.60.1.71542"}
+{"id": 278216, "field": "name", "en": "Bulwark of Lost Seasons", "hash": "6bd33e4e5d896ec6", "src": "db2@1.60.1.71542"}
+{"id": 278216, "field": "description", "en": "Deals $1306675s1 damage whenever you block. Damage range and school change with the Season.", "hash": "62e17739ea2d9569", "src": "db2@1.60.1.71542"}
+{"id": 278217, "field": "name", "en": "Wyr'raendor, the Rotcleaver", "hash": "58ad83531c8d1a59", "src": "db2@1.60.1.71542"}
+{"id": 278217, "field": "description", "en": "Deal $s1 Nature damage to the target and their nearest ally. Deals $s2 times as much damage to Plants and Undead.", "hash": "782a5ec1dd0277de", "src": "db2@1.60.1.71542"}
+{"id": 278218, "field": "name", "en": "Rumination", "hash": "5830fc67dfe7233f", "src": "db2@1.60.1.71542"}
+{"id": 278218, "field": "description", "en": "Misses with Rumination have a $h% chance to strike again.", "hash": "754bf10b9fbe8d6f", "src": "db2@1.60.1.71542"}
+{"id": 278219, "field": "name", "en": "Featherstorm Longbow", "hash": "e9d9889bb4b6ee07", "src": "db2@1.60.1.71542"}
+{"id": 278219, "field": "description", "en": "Strike your ranged target with a Storm Shot for $s1 Nature damage.", "hash": "1d21e374982e7de8", "src": "db2@1.60.1.71542"}
+{"id": 278220, "field": "name", "en": "Stormwraith's Talon", "hash": "022ffb391016314a", "src": "db2@1.60.1.71542"}
+{"id": 278221, "field": "name", "en": "Eventide Blade", "hash": "5b0e15a1e9f31281", "src": "db2@1.60.1.71542"}
+{"id": 278222, "field": "name", "en": "Beastbreaker", "hash": "b6533a38e5d5b6fb", "src": "db2@1.60.1.71542"}
+{"id": 278223, "field": "name", "en": "Fang of the Forlorn", "hash": "daf1a0f5479388e0", "src": "db2@1.60.1.71542"}
+{"id": 278223, "field": "description", "en": "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects while in Snowy areas.", "hash": "5e083193e1d7ae7f", "src": "db2@1.60.1.71542"}
+{"id": 278224, "field": "name", "en": "Yjn'raathma, Sword of the Still Wind", "hash": "8ea227c490ebf6ca", "src": "db2@1.60.1.71542"}
+{"id": 278224, "field": "description", "en": "Blasts a target for $s1 Frost damage. In Snowy areas, also deals an additional $1306934s1 Fire damage.", "hash": "f4ed7b651e7cc44f", "src": "db2@1.60.1.71542"}
+{"id": 278225, "field": "name", "en": "Surgical Spidersilk", "hash": "da627ee4a102073e", "src": "db2@1.60.1.71542"}
+{"id": 278226, "field": "name", "en": "Wand of Forgotten Wails", "hash": "3218afc9b19541d4", "src": "db2@1.60.1.71542"}
+{"id": 278227, "field": "name", "en": "Dreadmire Hatchet", "hash": "295bec70bfda222e", "src": "db2@1.60.1.71542"}
+{"id": 278228, "field": "name", "en": "Halberd of Regret", "hash": "aa51661d7929f4d6", "src": "db2@1.60.1.71542"}
+{"id": 278229, "field": "name", "en": "Soulrip Staff", "hash": "36eef90da465cf6b", "src": "db2@1.60.1.71542"}
+{"id": 278229, "field": "description", "en": "Chance on harmful spell cast to deal $1307288s1 Shadow damage to the target and drain $1307288s3 Mana. Deals $1307288s2 times as much damage to Undead.\r\n", "hash": "61828e5c1db91586", "src": "db2@1.60.1.71542"}
+{"id": 278236, "field": "name", "en": "Robe of Withered Boughs", "hash": "965c8725413ea62a", "src": "db2@1.60.1.71542"}
+{"id": 278236, "field": "description", "en": "Reduces the hit chance of Root and Snare effects against you by $s1%.", "hash": "2ff366ecb1f1b4d7", "src": "db2@1.60.1.71542"}
+{"id": 278237, "field": "name", "en": "Mask of Festering Madness", "hash": "acbddac752c33f96", "src": "db2@1.60.1.71542"}
+{"id": 278237, "field": "description", "en": "Reduces the duration of all Disease effects applied to you by $m1%.", "hash": "290e598c499e196e", "src": "db2@1.60.1.71542"}
+{"id": 278238, "field": "name", "en": "Thornrot Treads", "hash": "32d45e1aec90a19d", "src": "db2@1.60.1.71542"}
+{"id": 278238, "field": "description", "en": "Reduces the Mana cost of spells by $s1%.", "hash": "fce6c921bc99912c", "src": "db2@1.60.1.71542"}
+{"id": 278239, "field": "name", "en": "Grips of Fading Life", "hash": "e2b8593ccb6bffc4", "src": "db2@1.60.1.71542"}
+{"id": 278240, "field": "name", "en": "Rootbound Girdle", "hash": "898ffba96ddb4834", "src": "db2@1.60.1.71542"}
+{"id": 278242, "field": "name", "en": "Duskbat Wing Membrane", "hash": "1426213fec6bed5b", "src": "db2@1.60.1.71542"}
+{"id": 278243, "field": "name", "en": "Darkhound Hide", "hash": "19b007b673410620", "src": "db2@1.60.1.71542"}
+{"id": 278244, "field": "name", "en": "Vile Fin Murloc Skin", "hash": "76e53e9d8b096b1c", "src": "db2@1.60.1.71542"}
+{"id": 278247, "field": "name", "en": "Hood of Twisted Renewal", "hash": "6b21b4f871f06dc4", "src": "db2@1.60.1.71542"}
+{"id": 278248, "field": "name", "en": "Leggings of Forgotten Duty", "hash": "7117064160c914a8", "src": "db2@1.60.1.71542"}
+{"id": 278250, "field": "name", "en": "Sporebloom Bracers", "hash": "9587b76022e56df4", "src": "db2@1.60.1.71542"}
+{"id": 278250, "field": "description", "en": "Restores $s1 Health per 5 sec in Swamp areas.", "hash": "9d7617d46cc425fa", "src": "db2@1.60.1.71542"}
+{"id": 278251, "field": "name", "en": "Blightbark Hauberk", "hash": "2e606492efed3ef6", "src": "db2@1.60.1.71542"}
+{"id": 278253, "field": "name", "en": "Fallen Grove Sabatons", "hash": "506b591d4156c396", "src": "db2@1.60.1.71542"}
+{"id": 278253, "field": "description", "en": "Restores $s1 Mana per 5 sec in Wasteland areas.", "hash": "6fa484efbedb9970", "src": "db2@1.60.1.71542"}
+{"id": 278254, "field": "name", "en": "Footwraps of the Fallen Watch", "hash": "cde30183b67e2f2e", "src": "db2@1.60.1.71542"}
+{"id": 278255, "field": "name", "en": "Echoesworn Brigandine", "hash": "fc6c907eca8a2c9e", "src": "db2@1.60.1.71542"}
+{"id": 278256, "field": "name", "en": "Belt of Endless Marches", "hash": "4a8bff3278481a0c", "src": "db2@1.60.1.71542"}
+{"id": 278257, "field": "name", "en": "Spiritbound Wristguards", "hash": "9779f119baf9bd21", "src": "db2@1.60.1.71542"}
+{"id": 278258, "field": "name", "en": "Greathelm of the Colossus", "hash": "6f6116dd5ec4e1b0", "src": "db2@1.60.1.71542"}
+{"id": 278258, "field": "description", "en": "Increases melee attack range by $s2 yds.", "hash": "bd2d58cc1f54c191", "src": "db2@1.60.1.71542"}
+{"id": 278259, "field": "name", "en": "Phantom Commander Cloak", "hash": "2f0aae800bfb389d", "src": "db2@1.60.1.71542"}
+{"id": 278259, "field": "description", "en": "Reduces the hit chance of Fear effects against you by $s1%.", "hash": "d3bb670ecca93f07", "src": "db2@1.60.1.71542"}
+{"id": 278260, "field": "name", "en": "Wraithfang Knives", "hash": "aaedbda267997b30", "src": "db2@1.60.1.71542"}
+{"id": 278263, "field": "name", "en": "Spritewing Mantle", "hash": "bb5ddab5f33c1129", "src": "db2@1.60.1.71542"}
+{"id": 278264, "field": "name", "en": "Vaelorian's Clutches", "hash": "c60ba1f22617397d", "src": "db2@1.60.1.71542"}
+{"id": 278264, "field": "description", "en": "Improves your chance to hit with Off Hand attacks by ${$s1}.1%.", "hash": "944126458cad2a31", "src": "db2@1.60.1.71542"}
+{"id": 278265, "field": "name", "en": "Nutritious Slime Sludge", "hash": "99a68a338f01b72a", "src": "db2@1.60.1.71542"}
+{"id": 278265, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71542"}
+{"id": 278266, "field": "name", "en": "Legionstriders", "hash": "79abe1424fad153b", "src": "db2@1.60.1.71542"}
+{"id": 278267, "field": "name", "en": "Legguards of the Last Stand", "hash": "44614f1c80234705", "src": "db2@1.60.1.71542"}
+{"id": 278268, "field": "name", "en": "Girdle of Living Granite", "hash": "3ed5be4302519298", "src": "db2@1.60.1.71542"}
+{"id": 278268, "field": "description", "en": "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects while in Mountainous areas.", "hash": "06635fa76fdd414a", "src": "db2@1.60.1.71542"}
+{"id": 278269, "field": "name", "en": "Basaltus' Seal", "hash": "6e39361d372752f6", "src": "db2@1.60.1.71542"}
+{"id": 278270, "field": "name", "en": "Decayer's Drape", "hash": "6094ac7781c0daba", "src": "db2@1.60.1.71542"}
+{"id": 278271, "field": "name", "en": "Seed of Unreason", "hash": "633598fa2acf913f", "src": "db2@1.60.1.71542"}
+{"id": 278272, "field": "name", "en": "Belt of Restorative Gales", "hash": "8c97bc243f8ebbd3", "src": "db2@1.60.1.71542"}
+{"id": 278273, "field": "name", "en": "Roostkeeper's Visage", "hash": "78954869811e5522", "src": "db2@1.60.1.71542"}
+{"id": 278274, "field": "name", "en": "Summitrider Footpads", "hash": "2000dfdcc114be98", "src": "db2@1.60.1.71542"}
+{"id": 278275, "field": "name", "en": "Cuirass of the Broken Oath", "hash": "b61ff5fad5d47562", "src": "db2@1.60.1.71542"}
+{"id": 278277, "field": "name", "en": "Huntmaster's Gauntlets", "hash": "760c49a49aad3bd7", "src": "db2@1.60.1.71542"}
+{"id": 278278, "field": "name", "en": "Libram of the Wild Sky", "hash": "5c2037a39999ea46", "src": "db2@1.60.1.71542"}
+{"id": 278278, "field": "description", "en": "Judgement casts against Beasts reduce the remaining cooldown on Holy Strike by ${$s1/-1000}.1 sec.", "hash": "a0cbc08723faf672", "src": "db2@1.60.1.71542"}
+{"id": 278280, "field": "name", "en": "Tempestwing Circlet", "hash": "9e368c7245647aae", "src": "db2@1.60.1.71542"}
+{"id": 278294, "field": "name", "en": "Dusksong Dungarees", "hash": "c8720101ed0bcda5", "src": "db2@1.60.1.71542"}
+{"id": 278295, "field": "name", "en": "Girdle of Soothing Winds", "hash": "cc30a0d70ff05bd9", "src": "db2@1.60.1.71542"}
+{"id": 278296, "field": "name", "en": "Aerieguard Breastplate", "hash": "a2f93afdb84832f8", "src": "db2@1.60.1.71542"}
+{"id": 278297, "field": "name", "en": "Thundercrest Pauldrons", "hash": "8c6db2b857cdc8c2", "src": "db2@1.60.1.71542"}
+{"id": 278298, "field": "name", "en": "Skywarden Pendant", "hash": "e42ad9b8194ab71a", "src": "db2@1.60.1.71542"}
+{"id": 278298, "field": "description", "en": "Reduces ranged damage taken by $s1.", "hash": "2b81b3f64d35f2b7", "src": "db2@1.60.1.71542"}
+{"id": 278299, "field": "name", "en": "Robe of Veiled Stars", "hash": "9720ad34b9cf68e6", "src": "db2@1.60.1.71542"}
+{"id": 278299, "field": "description", "en": "Decreases all threat generated by $s1%.", "hash": "1d5e0373124c8e6a", "src": "db2@1.60.1.71542"}
+{"id": 278300, "field": "name", "en": "Astral Bindings", "hash": "a42808ec45e1066c", "src": "db2@1.60.1.71542"}
+{"id": 278301, "field": "name", "en": "Phasewalkers", "hash": "ab32d1644bf6a652", "src": "db2@1.60.1.71542"}
+{"id": 278302, "field": "name", "en": "Crown of the Crescent Hunt", "hash": "61519e9043df1bc1", "src": "db2@1.60.1.71542"}
+{"id": 278303, "field": "name", "en": "Shattering Star Girdle", "hash": "63ef5d2611a3423c", "src": "db2@1.60.1.71542"}
+{"id": 278304, "field": "name", "en": "Prism of Duality", "hash": "8e434b8f6ead617a", "src": "db2@1.60.1.71542"}
+{"id": 278304, "field": "description", "en": "Chance on harmful spellcast to deal $1308132s1 Nature or Arcane damage. Deals $s1 times as much damage to Elves.", "hash": "a4025a16e0e25af0", "src": "db2@1.60.1.71542"}
+{"id": 278305, "field": "name", "en": "Wand of Pale Light", "hash": "4d6e47c879ef3040", "src": "db2@1.60.1.71542"}
+{"id": 278306, "field": "name", "en": "Moonstep Slippers", "hash": "135b5baecfaeb147", "src": "db2@1.60.1.71542"}
+{"id": 278307, "field": "name", "en": "Starshaper Vestments", "hash": "6bf7100f6e437109", "src": "db2@1.60.1.71542"}
+{"id": 278308, "field": "name", "en": "Moonsplitter Cord", "hash": "1d37ba07d1f581de", "src": "db2@1.60.1.71542"}
+{"id": 278309, "field": "name", "en": "Starfall Leggings", "hash": "d22858b31c08373b", "src": "db2@1.60.1.71542"}
+{"id": 278310, "field": "name", "en": "Gauntlets of Lunar Resolve", "hash": "736596a3f0106f09", "src": "db2@1.60.1.71542"}
+{"id": 278311, "field": "name", "en": "Ring of Last Light", "hash": "9cbfa60a30603de0", "src": "db2@1.60.1.71542"}
+{"id": 278312, "field": "name", "en": "Frozen Shoulderpads", "hash": "bb654adf54bad592", "src": "db2@1.60.1.71542"}
+{"id": 278313, "field": "name", "en": "Cowl of Winter's Grace", "hash": "00616367d240c9a4", "src": "db2@1.60.1.71542"}
+{"id": 278314, "field": "name", "en": "Chain of the Dark Elder", "hash": "5175b3b047f6d39e", "src": "db2@1.60.1.71542"}
+{"id": 278315, "field": "name", "en": "Helm of the Unbreakable", "hash": "c518a8852d94a378", "src": "db2@1.60.1.71542"}
+{"id": 278316, "field": "name", "en": "Froststride Sabatons", "hash": "cb929f77f8fd852e", "src": "db2@1.60.1.71542"}
+{"id": 278316, "field": "description", "en": "Movement speed increased by $s1% in Snowy areas.", "hash": "8f5163d79b722390", "src": "db2@1.60.1.71542"}
+{"id": 278317, "field": "name", "en": "Shroud of Vitality", "hash": "303512c465305f5b", "src": "db2@1.60.1.71542"}
+{"id": 278318, "field": "name", "en": "Headdress of Enduring Faith", "hash": "ccfb7c4b3311410b", "src": "db2@1.60.1.71542"}
+{"id": 278319, "field": "name", "en": "Leggings of the White Summit", "hash": "16922c28ce74b63c", "src": "db2@1.60.1.71542"}
+{"id": 278320, "field": "name", "en": "Waistband of Ala'ro", "hash": "dd20ef91eba3d40f", "src": "db2@1.60.1.71542"}
+{"id": 278321, "field": "name", "en": "Snowdrift Bindings", "hash": "b1fe84baa3e99dea", "src": "db2@1.60.1.71542"}
+{"id": 278322, "field": "name", "en": "Bearclaw Bracers", "hash": "da03bd5be0dae00d", "src": "db2@1.60.1.71542"}
+{"id": 278323, "field": "name", "en": "Great Bear's Mark", "hash": "d57a6daa5d4d21c2", "src": "db2@1.60.1.71542"}
+{"id": 278389, "field": "name", "en": "Wildweave Pants", "hash": "2a4bd18b4b02de9d", "src": "db2@1.60.1.71542"}
+{"id": 278390, "field": "name", "en": "Godhunter Grips", "hash": "d904a6294d354d47", "src": "db2@1.60.1.71542"}
+{"id": 278392, "field": "name", "en": "Grovemender's Cinch", "hash": "acd5ddf65ac98a48", "src": "db2@1.60.1.71542"}
+{"id": 278393, "field": "name", "en": "Primeval Beast Girdle", "hash": "c222a675f46e4138", "src": "db2@1.60.1.71542"}
+{"id": 278394, "field": "name", "en": "Drake Root Pauldrons", "hash": "59a38ce6d6f18fd3", "src": "db2@1.60.1.71542"}
+{"id": 278395, "field": "name", "en": "Band of the Bound Wyrm", "hash": "e44a9957bdbc2df5", "src": "db2@1.60.1.71542"}
+{"id": 278398, "field": "name", "en": "Excavation Tools", "hash": "417702d1ada17ac2", "src": "db2@1.60.1.71542"}
+{"id": 278402, "field": "name", "en": "Unstudied Artifact", "hash": "4dd2ce31d6352fca", "src": "db2@1.60.1.71542"}
+{"id": 278403, "field": "name", "en": "Explorers' League Mining Helmet", "hash": "1657170eb33da642", "src": "db2@1.60.1.71542"}
+{"id": 278404, "field": "name", "en": "Pristine Mattock", "hash": "5922ac1d396c2770", "src": "db2@1.60.1.71542"}
+{"id": 278405, "field": "name", "en": "Despair's End", "hash": "cf03c81833fcf182", "src": "db2@1.60.1.71542"}
+{"id": 278407, "field": "name", "en": "Gloves of Flourishing Grace", "hash": "9fd4d8b29330f790", "src": "db2@1.60.1.71542"}
+{"id": 278408, "field": "name", "en": "Chaps of Faded Reverie", "hash": "630bdc7bdf3a31c3", "src": "db2@1.60.1.71542"}
+{"id": 278409, "field": "name", "en": "Ashleaf Treads", "hash": "f2758ff985f2153b", "src": "db2@1.60.1.71542"}
+{"id": 278410, "field": "name", "en": "Spaulders of the King's Hunt", "hash": "55d85b438634e518", "src": "db2@1.60.1.71542"}
+{"id": 278411, "field": "name", "en": "Legplates of Predatory Instinct", "hash": "31fb7483e2eeb4d8", "src": "db2@1.60.1.71542"}
+{"id": 278412, "field": "name", "en": "Cloak of the Unerring", "hash": "006d2082a313dc58", "src": "db2@1.60.1.71542"}
+{"id": 278413, "field": "name", "en": "Mirewoven Mitts", "hash": "39a361397b8cd2e3", "src": "db2@1.60.1.71542"}
+{"id": 278414, "field": "name", "en": "Miststalker Leggings", "hash": "79eea6e589c2945c", "src": "db2@1.60.1.71542"}
+{"id": 278416, "field": "name", "en": "Belt of Faded Steps", "hash": "8ed5200bf94c07db", "src": "db2@1.60.1.71542"}
+{"id": 278417, "field": "name", "en": "Helm of the Murkwatch", "hash": "5bb877a5f890f637", "src": "db2@1.60.1.71542"}
+{"id": 278418, "field": "name", "en": "Suffocating Gauntlets", "hash": "9ba9caf94292fe0d", "src": "db2@1.60.1.71542"}
+{"id": 278419, "field": "name", "en": "Old Gloomlurker Eye", "hash": "2efcaa693bc517c9", "src": "db2@1.60.1.71542"}
+{"id": 278419, "field": "description", "en": "Increases your effective stealth detection level by ${$s1/5} for $d.", "hash": "dda95b42db46599c", "src": "db2@1.60.1.71542"}
+{"id": 278420, "field": "name", "en": "Robe of Unseen Whispers", "hash": "1b0d8634cb189e5d", "src": "db2@1.60.1.71542"}
+{"id": 278421, "field": "name", "en": "Spaulders of Lost Paths", "hash": "5333d8e9f30899fb", "src": "db2@1.60.1.71542"}
+{"id": 278422, "field": "name", "en": "Gloomhide Chestguard", "hash": "07d5342746d09858", "src": "db2@1.60.1.71542"}
+{"id": 278423, "field": "name", "en": "Monster - Mining Pick", "hash": "0a105a9662c8a768", "src": "db2@1.60.1.71542"}
+{"id": 278424, "field": "name", "en": "Girdle of the Drowned", "hash": "148dcdcf6c461e1e", "src": "db2@1.60.1.71542"}
+{"id": 278425, "field": "name", "en": "Patient Terror Pauldrons", "hash": "162649f4b5dfda81", "src": "db2@1.60.1.71542"}
+{"id": 278426, "field": "name", "en": "Gloomrunner's Ring", "hash": "6c5cdd2482376edf", "src": "db2@1.60.1.71542"}
+{"id": 278427, "field": "name", "en": "Worldspine Maul", "hash": "98e748afcdda2283", "src": "db2@1.60.1.71542"}
+{"id": 278428, "field": "name", "en": "Cincture of Possession", "hash": "40552812078ceda4", "src": "db2@1.60.1.71542"}
+{"id": 278429, "field": "name", "en": "Dreambound Husk", "hash": "7540d2cb7662409a", "src": "db2@1.60.1.71542"}
+{"id": 278430, "field": "name", "en": "Rothide Handguards", "hash": "113c9e1cb0b1ac57", "src": "db2@1.60.1.71542"}
+{"id": 278431, "field": "name", "en": "Pauldrons of the Hollow God", "hash": "82db9b0ee3e6ffd8", "src": "db2@1.60.1.71542"}
+{"id": 278432, "field": "name", "en": "Helm of the Empty Vessel", "hash": "82e27f2c22de58f8", "src": "db2@1.60.1.71542"}
+{"id": 278433, "field": "name", "en": "Loop of Lingering Echoes", "hash": "57f33d27cf7b40d2", "src": "db2@1.60.1.71542"}
+{"id": 278433, "field": "description", "en": "+$s1 Attack Power. In Haunted areas, gain an additional $1307199s1 Attack Power.", "hash": "ed5b597e3603d95b", "src": "db2@1.60.1.71542"}
+{"id": 278434, "field": "name", "en": "Specterskin Bracers", "hash": "439aeb6dc2964c90", "src": "db2@1.60.1.71542"}
+{"id": 278435, "field": "name", "en": "Bands of the Abyss", "hash": "f228b1484a77d309", "src": "db2@1.60.1.71542"}
+{"id": 278436, "field": "name", "en": "Leggings of Borrowed Flesh", "hash": "0567657341af268a", "src": "db2@1.60.1.71542"}
+{"id": 278436, "field": "description", "en": "Reduces the hit chance of Charm effects against you by $s1%.", "hash": "7e411fc29be68a2d", "src": "db2@1.60.1.71542"}
+{"id": 278438, "field": "name", "en": "Soulwake Gauntlets", "hash": "99e97576d824fea7", "src": "db2@1.60.1.71542"}
+{"id": 278439, "field": "name", "en": "Monolith Sabatons", "hash": "d162a49c4e04aa06", "src": "db2@1.60.1.71542"}
+{"id": 278440, "field": "name", "en": "Totem of The Undergrove", "hash": "1022b091f668ff33", "src": "db2@1.60.1.71542"}
+{"id": 278440, "field": "description", "en": "Shock casts against Undead reduce the remaining cooldown on Stormstrike by ${$s1/-1000}.1 sec.", "hash": "89d162c57edd2748", "src": "db2@1.60.1.71542"}
+{"id": 278441, "field": "name", "en": "Dreamless Sky Epaulets", "hash": "1f18f1a78f0c99a3", "src": "db2@1.60.1.71542"}
+{"id": 278442, "field": "name", "en": "Sunken Spaulders", "hash": "19ded68a3efb6c6b", "src": "db2@1.60.1.71542"}
+{"id": 278443, "field": "name", "en": "Leggings of Ancient Council", "hash": "fd5b49e7fa95b889", "src": "db2@1.60.1.71542"}
+{"id": 278444, "field": "name", "en": "Boots of Emerald Lightning", "hash": "a4c271c70c635814", "src": "db2@1.60.1.71542"}
+{"id": 278445, "field": "name", "en": "Vambraces of Bound Spirit", "hash": "12f8132515b80900", "src": "db2@1.60.1.71542"}
+{"id": 278446, "field": "name", "en": "Cloak of the Verdant Conclave", "hash": "4fede56dc445f4fa", "src": "db2@1.60.1.71542"}
+{"id": 278447, "field": "name", "en": "Sacred Glade Talwar", "hash": "95c0897889e76315", "src": "db2@1.60.1.71542"}
+{"id": 278448, "field": "name", "en": "Lucid Slumber Leggings", "hash": "f88146b6bc1c75d2", "src": "db2@1.60.1.71542"}
+{"id": 278449, "field": "name", "en": "Tunic of the Restless", "hash": "b17adcb920b54603", "src": "db2@1.60.1.71542"}
+{"id": 278450, "field": "name", "en": "Phantomspeaker Mask", "hash": "7d833b8ef1459bff", "src": "db2@1.60.1.71542"}
+{"id": 278450, "field": "description", "en": "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects while in Haunted areas.", "hash": "4a6abc51c8ad3114", "src": "db2@1.60.1.71542"}
+{"id": 278451, "field": "name", "en": "Crown of Vigilance", "hash": "0c3113e97cef8509", "src": "db2@1.60.1.71542"}
+{"id": 278452, "field": "name", "en": "Warplate of Burden", "hash": "f82fe803dd4d35e3", "src": "db2@1.60.1.71542"}
+{"id": 278452, "field": "description", "en": "Increases Strength by $1307762s1 while carrying a full inventory.", "hash": "b1509013d5fd7469", "src": "db2@1.60.1.71542"}
+{"id": 278453, "field": "name", "en": "Whisperchain Amulet", "hash": "ae9fab0765f90a69", "src": "db2@1.60.1.71542"}
+{"id": 278454, "field": "name", "en": "Astralthorn Dagger", "hash": "a491afffd271819e", "src": "db2@1.60.1.71542"}
+{"id": 278455, "field": "name", "en": "Footwraps of Serenity", "hash": "5a0693c746a195d6", "src": "db2@1.60.1.71542"}
+{"id": 278456, "field": "name", "en": "Rootbinder's Boots", "hash": "9a11c48ed2ba8863", "src": "db2@1.60.1.71542"}
+{"id": 278456, "field": "description", "en": "Call upon nature's protection for $d. The first enemy to strike you with a melee attack becomes Rooted for $1307520d.", "hash": "79b025917cd39ec8", "src": "db2@1.60.1.71542"}
+{"id": 278457, "field": "name", "en": "Starsong Circlet", "hash": "cf6b8e61d1e6facd", "src": "db2@1.60.1.71542"}
+{"id": 278458, "field": "name", "en": "Bracers of Natural Order", "hash": "d4a5c75c7c851508", "src": "db2@1.60.1.71542"}
+{"id": 278459, "field": "name", "en": "Direclaw Greaves", "hash": "ef4f0fc53c46a1b9", "src": "db2@1.60.1.71542"}
+{"id": 278460, "field": "name", "en": "Idol of the Wild Court", "hash": "e77c612de143674f", "src": "db2@1.60.1.71542"}
+{"id": 278460, "field": "description", "en": "Wrath critical strikes extend the duration of your Insect Swarm on the target by ${$s1/1000} sec. Against Beasts, this duration is extended by an additional ${$s2/1000} sec.", "hash": "7161a38a26312555", "src": "db2@1.60.1.71542"}
+{"id": 278461, "field": "name", "en": "Secare'alas, Edge of Shattering Skies", "hash": "5e20b4072d15e9ae", "src": "db2@1.60.1.71542"}
+{"id": 278461, "field": "description", "en": "Deal $s1 Nature damage to the target. Deals $s2 times as much damage to Dragonkin and Winged enemies.", "hash": "583039a30154ac37", "src": "db2@1.60.1.71542"}
+{"id": 278462, "field": "name", "en": "Packaged Tonics", "hash": "1b7b82ea7b03619e", "src": "db2@1.60.1.71542"}
+{"id": 278463, "field": "name", "en": "Shriekstep Slippers", "hash": "db2e175b685ac7cf", "src": "db2@1.60.1.71542"}
+{"id": 278464, "field": "name", "en": "Gloves of Bitter Service", "hash": "4af8b8a89c6af7d3", "src": "db2@1.60.1.71542"}
+{"id": 278468, "field": "name", "en": "Premier Grand Marshal's Barricade", "hash": "a8cc8f55a37ae667", "src": "db2@1.60.1.71542"}
+{"id": 278469, "field": "name", "en": "Premier High Warlord's Barricade", "hash": "6638d4ae7652db41", "src": "db2@1.60.1.71542"}
+{"id": 278473, "field": "name", "en": "Sky-Shorn Bracers", "hash": "eaa637a8c2d6b4a3", "src": "db2@1.60.1.71542"}
+{"id": 278474, "field": "name", "en": "Legplates of Mourning", "hash": "5c199eed6ffeb818", "src": "db2@1.60.1.71542"}
+{"id": 278475, "field": "name", "en": "Gorget of Remorse", "hash": "078eac48b5a7ff5a", "src": "db2@1.60.1.71542"}
+{"id": 278476, "field": "name", "en": "Bark of the Scale", "hash": "3c667575788cce15", "src": "db2@1.60.1.71542"}
+{"id": 278476, "field": "description", "en": "Restores $1305426s1 Health when you kill a Dragonkin that gives experience. This effect cannot occur more than once every $proccooldown sec.", "hash": "73c05b1b507f2572", "src": "db2@1.60.1.71542"}
+{"id": 278477, "field": "name", "en": "Sorlandris, Branch of a Thousand Shapes", "hash": "c3374260a726a238", "src": "db2@1.60.1.71542"}
+{"id": 278477, "field": "description", "en": "Increased Feral Combat +$s1.", "hash": "3029c093ccc747e6", "src": "db2@1.60.1.71542"}
+{"id": 278478, "field": "name", "en": "Temerabor, Greatsword of Reckoning", "hash": "7d8252d9b2c052d7", "src": "db2@1.60.1.71542"}
+{"id": 278480, "field": "name", "en": "Foreststalker Treads", "hash": "836330eaf52b1afe", "src": "db2@1.60.1.71542"}
+{"id": 278480, "field": "description", "en": "Increases your effective stealth level by ${$s1/5} in Forest and Grassland areas.", "hash": "fa463cc7f6061cf1", "src": "db2@1.60.1.71542"}
+{"id": 278481, "field": "name", "en": "Final Bloom Spaulders", "hash": "93c00a9e3ce3548b", "src": "db2@1.60.1.71542"}
+{"id": 278486, "field": "name", "en": "Mortal King Legguards", "hash": "64f4ae2805f4dc83", "src": "db2@1.60.1.71542"}
+{"id": 278487, "field": "name", "en": "Wild God's Favor", "hash": "bbad4c68a9766660", "src": "db2@1.60.1.71542"}
+{"id": 278488, "field": "name", "en": "Thaloruun, Crown of the Wild King", "hash": "e5e9cadc43546cb4", "src": "db2@1.60.1.71542"}
+{"id": 278495, "field": "name", "en": "King's Covenant", "hash": "0758fcdb0b353fbc", "src": "db2@1.60.1.71542"}
+{"id": 278496, "field": "name", "en": "Starbreaker Gauntlets", "hash": "2dd78d6f8add398b", "src": "db2@1.60.1.71542"}
+{"id": 278497, "field": "name", "en": "Cord of Ancient Burden", "hash": "5af01f109c34a42b", "src": "db2@1.60.1.71542"}
+{"id": 278498, "field": "name", "en": "Astraea's Promise", "hash": "b3dc04c3d7a0d331", "src": "db2@1.60.1.71542"}
+{"id": 278499, "field": "name", "en": "Kindred Bands", "hash": "27b7a65f3d03c153", "src": "db2@1.60.1.71542"}
+{"id": 278500, "field": "name", "en": "Convergence Plate", "hash": "d559dc8e2f493f23", "src": "db2@1.60.1.71542"}
+{"id": 278501, "field": "name", "en": "Blackthorne Boots", "hash": "7413b46da26a9f11", "src": "db2@1.60.1.71542"}
+{"id": 278501, "field": "description", "en": "Improves your chance to get a critical strike or heal by ${$s1}.1% against targets below $s2% Health.", "hash": "a3c35c01ca1e561e", "src": "db2@1.60.1.71542"}
+{"id": 278502, "field": "name", "en": "Stillwind's Bindings", "hash": "f9a11ab1eff8f3e3", "src": "db2@1.60.1.71542"}
+{"id": 278503, "field": "name", "en": "Boots of Hidden Tracks", "hash": "cdb8829ec9db0998", "src": "db2@1.60.1.71542"}
+{"id": 278503, "field": "description", "en": "Increases your effective stealth level by ${$s1/5}.", "hash": "01a7b84cec031551", "src": "db2@1.60.1.71542"}
+{"id": 278504, "field": "name", "en": "Gharalis' Nightmare", "hash": "25a2fe18f2b40695", "src": "db2@1.60.1.71542"}
+{"id": 278504, "field": "description", "en": "Reduces the hit chance of Charm effects against you by $s1%.", "hash": "7e411fc29be68a2d", "src": "db2@1.60.1.71542"}
+{"id": 278505, "field": "name", "en": "Shackles of Lost Sisters", "hash": "7c88d9904cebf834", "src": "db2@1.60.1.71542"}
+{"id": 278506, "field": "name", "en": "Ring of Root and Star", "hash": "e6c428df1f8f3c78", "src": "db2@1.60.1.71542"}
+{"id": 278506, "field": "description", "en": "When struck in combat you inflict $s1 Nature and $1307509s1 Arcane damage to the attacker.", "hash": "605e5266455b0801", "src": "db2@1.60.1.71542"}
+{"id": 278507, "field": "name", "en": "Dream Prison Shackles", "hash": "d08e129ea6472a42", "src": "db2@1.60.1.71542"}
+{"id": 278508, "field": "name", "en": "Last Seer's Handwraps", "hash": "e63233bb68b7bf2d", "src": "db2@1.60.1.71542"}
+{"id": 278509, "field": "name", "en": "Vest of the Lightless Sky", "hash": "0551eb477a703653", "src": "db2@1.60.1.71542"}
+{"id": 278510, "field": "name", "en": "Thunderwake Handguards", "hash": "1397aeece7ac3c40", "src": "db2@1.60.1.71542"}
+{"id": 278511, "field": "name", "en": "Kaldorei Resistance Leggings", "hash": "bcaaa61122c4f343", "src": "db2@1.60.1.71542"}
+{"id": 278513, "field": "name", "en": "Belt of Fallen Kingdoms", "hash": "79e3b8b6c53ffef2", "src": "db2@1.60.1.71542"}
+{"id": 278514, "field": "name", "en": "Shroud of Bygone Thrones", "hash": "e46ed53c5b2de17a", "src": "db2@1.60.1.71542"}
+{"id": 278515, "field": "name", "en": "Mus'hale's Stolen Supplies", "hash": "dd04a7f325b95d86", "src": "db2@1.60.1.71542"}
+{"id": 278515, "field": "description", "en": "Contains a variety of useful adventuring resources, including those needed to take rubbings of rocks!", "hash": "7ee77e29580a5ed6", "src": "db2@1.60.1.71542"}
+{"id": 278519, "field": "name", "en": "Votive Ring", "hash": "a6644f7c8b85d2bd", "src": "db2@1.60.1.71542"}
+{"id": 278520, "field": "name", "en": "Moonscribe Trousers", "hash": "c50a4c81cb7c31b1", "src": "db2@1.60.1.71542"}
+{"id": 278522, "field": "name", "en": "Footpads of the Sisterhood", "hash": "189f2586961f3870", "src": "db2@1.60.1.71542"}
+{"id": 278524, "field": "name", "en": "Moon Guard Warhelm", "hash": "9da9a2c1034994c2", "src": "db2@1.60.1.71542"}
+{"id": 278526, "field": "name", "en": "Pauldrons of Zin-Azshari", "hash": "4bbbe4657fdb822e", "src": "db2@1.60.1.71542"}
+{"id": 278537, "field": "name", "en": "Great-Horn Gauntlets", "hash": "c604e5580bc10093", "src": "db2@1.60.1.71542"}
+{"id": 278538, "field": "name", "en": "Oath of Elune", "hash": "80dfc96c0aa20b21", "src": "db2@1.60.1.71542"}
+{"id": 278539, "field": "name", "en": "Astral Veil", "hash": "2a53ddf773918471", "src": "db2@1.60.1.71542"}
+{"id": 278540, "field": "name", "en": "Starlight Throwing Knives", "hash": "b6dfd64f39b0dcd7", "src": "db2@1.60.1.71542"}
+{"id": 278540, "field": "description", "en": "Increases all threat generated by $s1%.", "hash": "78253b7d48d26af3", "src": "db2@1.60.1.71542"}
+{"id": 278541, "field": "name", "en": "Vest of Unshackled Beasts", "hash": "dbac6fc5bd27fb56", "src": "db2@1.60.1.71542"}
+{"id": 278542, "field": "name", "en": "Dreamsap Wristguards", "hash": "60dd3d1811078a48", "src": "db2@1.60.1.71542"}
+{"id": 278543, "field": "name", "en": "Pouch of Tomb Dust", "hash": "c0ce9a5679fff241", "src": "db2@1.60.1.71542"}
+{"id": 278543, "field": "description", "en": "Throw the loosely tied pouch of tomb dust into The Great Sea.", "hash": "ce53b4ddf1e71a45", "src": "db2@1.60.1.71542"}
+{"id": 278544, "field": "name", "en": "Wildfang Chainmail", "hash": "b538afc945a38f5d", "src": "db2@1.60.1.71542"}
+{"id": 278545, "field": "name", "en": "Dawnbloom Bracers", "hash": "34a846802d8b6fa2", "src": "db2@1.60.1.71542"}
+{"id": 278545, "field": "description", "en": "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. This effect is doubled during the Day.", "hash": "bc018319be757f52", "src": "db2@1.60.1.71542"}
+{"id": 278546, "field": "name", "en": "Shockseed Amulet", "hash": "0347dd9495b2c6ec", "src": "db2@1.60.1.71542"}
+{"id": 278547, "field": "name", "en": "Nighthunt Signet", "hash": "05c6010420e32c16", "src": "db2@1.60.1.71542"}
+{"id": 278548, "field": "name", "en": "Sash of the Broodmother", "hash": "b07ddc8a23d9e179", "src": "db2@1.60.1.71542"}
+{"id": 278549, "field": "name", "en": "Bracers of Royal Authority", "hash": "b59135a8b91d4e0f", "src": "db2@1.60.1.71542"}
+{"id": 278550, "field": "name", "en": "Regent's Veil", "hash": "68f72a34e92e567a", "src": "db2@1.60.1.71542"}
+{"id": 278551, "field": "name", "en": "Matron's Call", "hash": "1dae2b384b8e794b", "src": "db2@1.60.1.71542"}
+{"id": 278551, "field": "description", "en": "Healing spells have a chance to call forth an Onyxia Whelpling to protect you in battle for $1305718d.", "hash": "9d00a5a64827d794", "src": "db2@1.60.1.71542"}
+{"id": 278552, "field": "name", "en": "Grips of Influence", "hash": "36bc0a32a1bba216", "src": "db2@1.60.1.71542"}
+{"id": 278553, "field": "name", "en": "Prestor's Stride", "hash": "723a8d270d1682ce", "src": "db2@1.60.1.71542"}
+{"id": 278555, "field": "name", "en": "Deepscar Knucklebreaker", "hash": "6b301095fd9de82d", "src": "db2@1.60.1.71542"}
+{"id": 278556, "field": "name", "en": "Sayaadstep Sandals", "hash": "e12e74eac3ef2b9f", "src": "db2@1.60.1.71542"}
+{"id": 278567, "field": "name", "en": "Stromgarde Hood", "hash": "9a94dd847febd1d6", "src": "db2@1.60.1.71542"}
+{"id": 278569, "field": "name", "en": "Yesterday's Leftovers", "hash": "c2b906a44ef728a6", "src": "db2@1.60.1.71542"}
+{"id": 278569, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71542"}
+{"id": 278570, "field": "name", "en": "Mardenholde Armbands", "hash": "a75409f1918bdcea", "src": "db2@1.60.1.71542"}
+{"id": 278607, "field": "name", "en": "Auroral Epaulets", "hash": "8f8c4fc361308cec", "src": "db2@1.60.1.71542"}
+{"id": 278608, "field": "name", "en": "Demonhide Harness", "hash": "4a1c303c650fce3b", "src": "db2@1.60.1.71542"}
+{"id": 278611, "field": "name", "en": "Legguards of Bitter Cold", "hash": "2199540ea0544a8d", "src": "db2@1.60.1.71542"}
+{"id": 278611, "field": "description", "en": "Improves your chance to get a critical strike by ${$s1}.1%. This effect is doubled in Snowy areas.", "hash": "375b73abc567c6a8", "src": "db2@1.60.1.71542"}
+{"id": 278613, "field": "name", "en": "Pit Lord Pauldrons", "hash": "0bf5d699d3521ee6", "src": "db2@1.60.1.71542"}
+{"id": 278614, "field": "name", "en": "Strataspike", "hash": "180917b9b8dd666f", "src": "db2@1.60.1.71542"}
+{"id": 278615, "field": "name", "en": "Crown of the Hollow Queen", "hash": "9de211594aca2923", "src": "db2@1.60.1.71542"}
+{"id": 278616, "field": "name", "en": "Winterhide Cinch", "hash": "574489c3e2ec7deb", "src": "db2@1.60.1.71542"}
+{"id": 278655, "field": "name", "en": "Felclaw Gauntlets", "hash": "aa06d0d0aa959efb", "src": "db2@1.60.1.71542"}
+{"id": 278656, "field": "name", "en": "Snowrunners", "hash": "7229bc77991e4087", "src": "db2@1.60.1.71542"}
+{"id": 278656, "field": "description", "en": "Increases damage and healing done by up to $s1 for all magical spells and effects. This effect is doubled in Snowy areas.", "hash": "427f066583330c95", "src": "db2@1.60.1.71542"}
+{"id": 278657, "field": "name", "en": "Deepwell Armguards", "hash": "a62bbc841a5a6356", "src": "db2@1.60.1.71542"}
+{"id": 278658, "field": "name", "en": "Crystalline Rampart", "hash": "70e2d52f53bbedfa", "src": "db2@1.60.1.71542"}
+{"id": 278659, "field": "name", "en": "Webwoven Sash", "hash": "43be6afa96ffdb81", "src": "db2@1.60.1.71542"}
+{"id": 278660, "field": "name", "en": "Twin Fang Mantle", "hash": "111b4f491ece598d", "src": "db2@1.60.1.71542"}
+{"id": 278661, "field": "name", "en": "Hexcalibur", "hash": "3448bc607ef69002", "src": "db2@1.60.1.71542"}
+{"id": 278661, "field": "description", "en": "Increases damage and healing done by magical spells and effects by up to $s1 for $d.\nThe bearer heard destiny. Others heard madness.", "hash": "538a86cf25fdca15", "src": "db2@1.60.1.71542"}
+{"id": 278662, "field": "name", "en": "Garb of Endless Gleam", "hash": "f270d833a73c824d", "src": "db2@1.60.1.71542"}
+{"id": 278663, "field": "name", "en": "Cabochon-Stitched Leggings", "hash": "3dd72c1c055b14da", "src": "db2@1.60.1.71542"}
+{"id": 278664, "field": "name", "en": "Gallowsbough", "hash": "8b64d38308e5c59a", "src": "db2@1.60.1.71542"}
+{"id": 278665, "field": "name", "en": "Riftbite", "hash": "97d16971f83042e6", "src": "db2@1.60.1.71542"}
+{"id": 278665, "field": "description", "en": "Deal $s1 Arcane damage to the target. Deals $s2 times as much damage if the target is casting.", "hash": "272e5187cdbca9e1", "src": "db2@1.60.1.71542"}
+{"id": 278666, "field": "name", "en": "Crystalstring Hornbow", "hash": "314ff49407125051", "src": "db2@1.60.1.71542"}
+{"id": 278667, "field": "name", "en": "Sorrow's Reflection", "hash": "88c700d75fc89332", "src": "db2@1.60.1.71542"}
+{"id": 278668, "field": "name", "en": "The Tangleclaw", "hash": "a6d830a669c82fac", "src": "db2@1.60.1.71542"}
+{"id": 278669, "field": "name", "en": "Blackmaw Chopper", "hash": "701561b3d8459029", "src": "db2@1.60.1.71542"}
+{"id": 278670, "field": "name", "en": "Edge of Obsession", "hash": "b508b03f62cc7ec5", "src": "db2@1.60.1.71542"}
+{"id": 278671, "field": "name", "en": "Parallax", "hash": "815f984339ac0699", "src": "db2@1.60.1.71542"}
+{"id": 278678, "field": "name", "en": "Drazhuul, Harvester of Empires", "hash": "0599c504ebfffa16", "src": "db2@1.60.1.71542"}
+{"id": 278744, "field": "name", "en": "Mirage Mirror", "hash": "6847d38af54cf414", "src": "db2@1.60.1.71542"}
+{"id": 278796, "field": "name", "en": "Condensed Elemental Fragment", "hash": "d7be45d78cd777dd", "src": "db2@1.60.1.71542"}
+{"id": 278797, "field": "name", "en": "Crystallized Elemental Shard", "hash": "e762fa5fb907b278", "src": "db2@1.60.1.71542"}
+{"id": 278836, "field": "name", "en": "Head of Rend Blackhand", "hash": "6789e0f839deb758", "src": "db2@1.60.1.71542"}
+{"id": 278836, "field": "description", "en": "Proof of demise of the Warchief of Blackrock Mountain", "hash": "2a47a693be130b2f", "src": "db2@1.60.1.71542"}
+{"id": 278868, "field": "name", "en": "Tremayne Family Blacksmithing Techniques", "hash": "1b38379721b4df5f", "src": "db2@1.60.1.71542"}
+{"id": 278913, "field": "name", "en": "Umbrinoth's Heart", "hash": "b58c6091623f37ed", "src": "db2@1.60.1.71542"}
+{"id": 278914, "field": "name", "en": "Crystalheart Skullcap", "hash": "0800ae05cadd2981", "src": "db2@1.60.1.71542"}
+{"id": 278915, "field": "name", "en": "Pauldrons of Shattered Summits", "hash": "a66ff5a783c756e4", "src": "db2@1.60.1.71542"}
+{"id": 278915, "field": "description", "en": "Strength increased by $s1 in Mountainous areas.", "hash": "cba6c44e9bb4cd6b", "src": "db2@1.60.1.71542"}
+{"id": 278916, "field": "name", "en": "Waistguard of Hidden Splendor", "hash": "7d5f7d6e69c61e7e", "src": "db2@1.60.1.71542"}
+{"id": 278918, "field": "name", "en": "Gemcutter's Grips", "hash": "7a49a92505f3540d", "src": "db2@1.60.1.71542"}
+{"id": 278919, "field": "name", "en": "Pulsewalker Boots", "hash": "5569375c787cd2c8", "src": "db2@1.60.1.71542"}
+{"id": 278920, "field": "name", "en": "Talusguard Legplates", "hash": "d17165220f485739", "src": "db2@1.60.1.71542"}
+{"id": 278920, "field": "description", "en": "Increases your chance to Block attacks with a shield by ${$s1/5}.1%. This effect is doubled in Mountainous areas.", "hash": "8d25e1c95d82da08", "src": "db2@1.60.1.71542"}
+{"id": 278921, "field": "name", "en": "Ring of Violet Diamonds", "hash": "fff311e4ee1af033", "src": "db2@1.60.1.71542"}
+{"id": 278923, "field": "name", "en": "Grips of Tortured Worlds", "hash": "85653409db352eef", "src": "db2@1.60.1.71542"}
+{"id": 278924, "field": "name", "en": "Mooncrusher Handguards", "hash": "11bf9672ed47fd4f", "src": "db2@1.60.1.71542"}
+{"id": 278925, "field": "name", "en": "Skullforged Pauldrons", "hash": "f7c144c30aa17a27", "src": "db2@1.60.1.71542"}
+{"id": 278926, "field": "name", "en": "Fallen World Girdle", "hash": "4ea20d15c77a340e", "src": "db2@1.60.1.71542"}
+{"id": 278927, "field": "name", "en": "Purified Loop", "hash": "833d3601c3673f83", "src": "db2@1.60.1.71542"}
+{"id": 278928, "field": "name", "en": "Manaflow Bracers", "hash": "359327b1451c8d88", "src": "db2@1.60.1.71542"}
+{"id": 278929, "field": "name", "en": "Moonmist Mask", "hash": "46ee7af4087ef4eb", "src": "db2@1.60.1.71542"}
+{"id": 278929, "field": "description", "en": "Decreases all threat generated by $s1%.", "hash": "1d5e0373124c8e6a", "src": "db2@1.60.1.71542"}
+{"id": 278930, "field": "name", "en": "Stillwater Striders", "hash": "6984c5834fd5ccb3", "src": "db2@1.60.1.71542"}
+{"id": 278930, "field": "description", "en": "Improves your chance to get a critical strike by ${$s1/14}.1%. This effect is doubled while in or on Water.", "hash": "e3393badf6457006", "src": "db2@1.60.1.71542"}
+{"id": 278931, "field": "name", "en": "Breastplate of the Drowned Moon", "hash": "2356f58f19b6d499", "src": "db2@1.60.1.71542"}
+{"id": 278932, "field": "name", "en": "Undertow Legplates", "hash": "43a3ea712b3dd6ed", "src": "db2@1.60.1.71542"}
+{"id": 278933, "field": "name", "en": "Riptide Pendant", "hash": "1e341d0ed403b709", "src": "db2@1.60.1.71542"}
+{"id": 278934, "field": "name", "en": "Dreadspun Legwraps", "hash": "d92a4c212a183da9", "src": "db2@1.60.1.71542"}
+{"id": 278935, "field": "name", "en": "Scarletfang Vest", "hash": "aa23ec7ade448f3f", "src": "db2@1.60.1.71542"}
+{"id": 278936, "field": "name", "en": "Mask of the Dreadmother", "hash": "c437981913da4c02", "src": "db2@1.60.1.71542"}
+{"id": 278936, "field": "description", "en": "Reduces the duration of all poison effects applied to you by $m1%.", "hash": "bbcd536633f2c7f3", "src": "db2@1.60.1.71542"}
+{"id": 278937, "field": "name", "en": "Flickerstep Treads", "hash": "dcc44cb40ba167d4", "src": "db2@1.60.1.71542"}
+{"id": 278938, "field": "name", "en": "Venomclasp Gauntlets", "hash": "e28fc30fab8b1749", "src": "db2@1.60.1.71542"}
+{"id": 278938, "field": "description", "en": "Your healing spells have a $h% chance to remove $1297369s1 Poison effect from the target.", "hash": "163f309db1c1a7e3", "src": "db2@1.60.1.71542"}
+{"id": 278939, "field": "name", "en": "The Hanging Thread", "hash": "dea85706b6a64741", "src": "db2@1.60.1.71542"}
+{"id": 278939, "field": "description", "en": "Negates the next Knockback effect taken within $d, but prevents jumping while active.", "hash": "2e55c7f7e1567937", "src": "db2@1.60.1.71542"}
+{"id": 278940, "field": "name", "en": "Circlet of Preserved Moments", "hash": "7fe123dd28aa108d", "src": "db2@1.60.1.71542"}
+{"id": 278941, "field": "name", "en": "Songwood Grasps", "hash": "027a2d5047b19dff", "src": "db2@1.60.1.71542"}
+{"id": 278942, "field": "name", "en": "Gravesilk Mantle", "hash": "d7760eb59f3b1f19", "src": "db2@1.60.1.71542"}
+{"id": 278943, "field": "name", "en": "Bracers of Elsewhere", "hash": "e563bc748920096e", "src": "db2@1.60.1.71542"}
+{"id": 278944, "field": "name", "en": "Waistguard of the Inexorable", "hash": "a1787f1fe918daea", "src": "db2@1.60.1.71542"}
+{"id": 278944, "field": "description", "en": "Reduces the hit chance of Root and Snare effects against you by $s1%.", "hash": "2ff366ecb1f1b4d7", "src": "db2@1.60.1.71542"}
+{"id": 278945, "field": "name", "en": "The Uncertain Circle", "hash": "a216a2a70277c10c", "src": "db2@1.60.1.71542"}
+{"id": 278946, "field": "name", "en": "Deepburn Mantle", "hash": "ed413da047b9b97a", "src": "db2@1.60.1.71542"}
+{"id": 278947, "field": "name", "en": "Hands of the Ancestors", "hash": "565305cb03196402", "src": "db2@1.60.1.71542"}
+{"id": 278948, "field": "name", "en": "Destructive Bindings", "hash": "511259f4dffaabfa", "src": "db2@1.60.1.71542"}
+{"id": 278951, "field": "name", "en": "Darklash Girdle", "hash": "4c6022ae7ebb8d72", "src": "db2@1.60.1.71542"}
+{"id": 278956, "field": "name", "en": "Doomseer Breastplate", "hash": "b16d22a3effaa323", "src": "db2@1.60.1.71542"}
+{"id": 278957, "field": "name", "en": "Buriza-Do Kyanon", "hash": "172667be280cb53f", "src": "db2@1.60.1.71542"}
+{"id": 278957, "field": "description", "en": "Deal $s2 Frost damage and slow movement speed by $s1% for $d. Strikes up to ${$x2-1} additional nearby enemies, may strike the original target multiple times.", "hash": "27921a251c6e7585", "src": "db2@1.60.1.71542"}
+{"id": 278958, "field": "name", "en": "Greatbear Legguards", "hash": "73e24dad65e1c05e", "src": "db2@1.60.1.71542"}
+{"id": 278959, "field": "name", "en": "Skyhowl Spaulder", "hash": "ebb8cee8b376bd59", "src": "db2@1.60.1.71542"}
+{"id": 278960, "field": "name", "en": "Crown of the Blackmaw", "hash": "1d0d22c0d6d2b122", "src": "db2@1.60.1.71542"}
+{"id": 278961, "field": "name", "en": "Earthshaker Sabatons", "hash": "2ec43e5f3f896f1c", "src": "db2@1.60.1.71542"}
+{"id": 278962, "field": "name", "en": "Omenfur Pelt", "hash": "02689adc692c039c", "src": "db2@1.60.1.71542"}
+{"id": 278963, "field": "name", "en": "Totem of Elders", "hash": "98fe56e93d2a0277", "src": "db2@1.60.1.71542"}
+{"id": 278963, "field": "description", "en": "Fire Nova damage extends the duration of your Flame Shock on the target by ${$s1/1000} sec. Against Beasts, this duration is extended by an additional ${$s2/1000} sec.", "hash": "282524ea9448eb91", "src": "db2@1.60.1.71542"}
+{"id": 278964, "field": "name", "en": "Darlissa's Embrace", "hash": "686c6c5cd6384107", "src": "db2@1.60.1.71542"}
+{"id": 278965, "field": "name", "en": "Lover's Guile", "hash": "5497f77b54cac5ee", "src": "db2@1.60.1.71542"}
+{"id": 278965, "field": "description", "en": "Reduces the hit chance of Charm effects against you by $s1%.", "hash": "7e411fc29be68a2d", "src": "db2@1.60.1.71542"}
+{"id": 278966, "field": "name", "en": "Footpads of Secret Trysts", "hash": "10a3c73205a042dc", "src": "db2@1.60.1.71542"}
+{"id": 278967, "field": "name", "en": "Kilt of Eternal Devotion", "hash": "b0bbc0b359616fd3", "src": "db2@1.60.1.71542"}
+{"id": 278968, "field": "name", "en": "Mantle of Desire", "hash": "1c3eea45df918834", "src": "db2@1.60.1.71542"}
+{"id": 278969, "field": "name", "en": "Idol of Primal Attraction", "hash": "1a4f9a09cc09595f", "src": "db2@1.60.1.71542"}
+{"id": 278969, "field": "description", "en": "Shred damage extends the duration of your Rake on the target by ${$s1/1000} sec. Against Demons, this duration is extended by an additional ${$s2/1000} sec.", "hash": "53dfa6710b98a5e7", "src": "db2@1.60.1.71542"}
+{"id": 278970, "field": "name", "en": "Legwraps of Gathering Flame", "hash": "d6cf9a219e9aa443", "src": "db2@1.60.1.71542"}
+{"id": 278970, "field": "description", "en": "Increases healing done by up to $s1 and damage done by up to $s2 for all magical spells and effects. When you have not moved for $s3 sec, this effect is doubled.", "hash": "088bce8de7774246", "src": "db2@1.60.1.71542"}
+{"id": 278971, "field": "name", "en": "Gloves of Distant Self", "hash": "1f8d111640270067", "src": "db2@1.60.1.71542"}
+{"id": 278974, "field": "name", "en": "Dreadbound Sabatons", "hash": "84467c8a1d3377c1", "src": "db2@1.60.1.71542"}
+{"id": 278975, "field": "name", "en": "Inverted Stopwatch", "hash": "d66647b858e82935", "src": "db2@1.60.1.71542"}
+{"id": 278975, "field": "description", "en": "Increases movement speed while walking backwards by $s1% for $d1.\nBest kept in your back pocket.", "hash": "1b21ba62f68667a8", "src": "db2@1.60.1.71542"}
+{"id": 278976, "field": "name", "en": "Footpads of Final Judgment", "hash": "ba753a4aea697b94", "src": "db2@1.60.1.71542"}
+{"id": 278977, "field": "name", "en": "Nightwarden Bindings", "hash": "1475f43eeeb626f1", "src": "db2@1.60.1.71542"}
+{"id": 278978, "field": "name", "en": "Bracers of Unending Watch", "hash": "531330d25e4843fe", "src": "db2@1.60.1.71542"}
+{"id": 278979, "field": "name", "en": "Warden's Resolve", "hash": "d3115f16f9da0fce", "src": "db2@1.60.1.71542"}
+{"id": 278980, "field": "name", "en": "Hunter's Trophy", "hash": "5f608f12cafc4f85", "src": "db2@1.60.1.71542"}
+{"id": 278981, "field": "name", "en": "Signet of Darkhallow", "hash": "fad8142f68980b07", "src": "db2@1.60.1.71542"}
+{"id": 278985, "field": "name", "en": "Felbrand", "hash": "d6fa2f6a14631010", "src": "db2@1.60.1.71542"}
+{"id": 278986, "field": "name", "en": "Defiance Waistcord", "hash": "8a3ff7221176713e", "src": "db2@1.60.1.71542"}
+{"id": 278988, "field": "name", "en": "Legionmaster's Handgrips", "hash": "31fb659c60d784fb", "src": "db2@1.60.1.71542"}
+{"id": 278989, "field": "name", "en": "Worldbreaker Belt", "hash": "d07e12c0783c9598", "src": "db2@1.60.1.71542"}
+{"id": 278990, "field": "name", "en": "Left Tusk of Umbrinoth", "hash": "3e4829af6f76a3be", "src": "db2@1.60.1.71542"}
+{"id": 278990, "field": "description", "en": "Harmful spell casts against Demons have a chance to deal $1309321s1 Shadowflame damage.", "hash": "e5ce57b86fb88f86", "src": "db2@1.60.1.71542"}
+{"id": 278991, "field": "name", "en": "Ancient Verdict", "hash": "d44f196688aa0aa7", "src": "db2@1.60.1.71542"}
+{"id": 278992, "field": "name", "en": "Barrow Bastion", "hash": "ad029799b6c2cf2c", "src": "db2@1.60.1.71542"}
