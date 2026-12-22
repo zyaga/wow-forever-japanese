@@ -687,7 +687,7 @@ end
 function VoicePlayer.staleNotice(folder)
   if type(folder) ~= "string" then return end
   notice(("WFJ: the voice pack %s is older than this line's Japanese, so the line stays quiet."
-    .. " Update all in the CurseForge app."):format(WFJ.Voice.packName(folder)))
+    .. " Update all in the CurseForge app."):format(WFJ.Voice.buildName(folder)))
 end
 
 -- → the window's button, or nil (for /wfj debug and the specs)

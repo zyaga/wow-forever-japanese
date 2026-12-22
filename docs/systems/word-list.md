@@ -157,7 +157,7 @@ Saving a word moves its [word status](word-status.md) up: a saved word with no s
 ### Where to find it
 - **The word card** shows a grey hint, `Ctrl+click: save word ・ Ctrl+clickで単語を保存` (naming the chosen click), until the first save ever; nothing while the save click is `off`.
 - **The About page line and the word list window's empty state** say how to save a word, naming the save click as set. With the save click off, the empty window has its own sentence, which says to turn it on in the Words settings.
-- **The About page**'s readings line names the save click (or, with it off, only the word cards) and `/wfj study`; its command list names `/wfj words`.
+- **The About page**'s readings line names the save click (or, with it off, says to turn one on under Words); its command list names `/wfj words`.
 - **The Words settings page** (単語帳): what the list is, the save click, the screenshot setting, how many words are saved, and the export button ([Settings → Settings pages](settings.md#settings-pages)).
 - **The minimap button**'s right-click menu: **Export words (N)**.
 

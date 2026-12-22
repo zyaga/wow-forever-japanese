@@ -219,8 +219,9 @@ end
 -- "Levels 1-10 (part 2)", …VoiceOther → "Other". → en, ja, and a level pack's first and last level
 function Voice.packTitle(folder)
   local rest = folder:sub(#Voice.FOLDER + 1)
-  local lo, hi, part = rest:match("^Levels(%d+)to(%d+)P?a?r?t?(%d*)$")
-  if lo then
+  local lo, hi, tail = rest:match("^Levels(%d+)to(%d+)(.*)$")
+  local part = tail and (tail == "" and "" or tail:match("^Part(%d+)$"))
+  if part then
     local en, ja = ("Levels %s-%s"):format(lo, hi), ("レベル%s-%s"):format(lo, hi)
     if part ~= "" then en, ja = ("%s (part %s)"):format(en, part), ("%s（パート%s）"):format(ja, part) end
     return en, ja, tonumber(lo), tonumber(hi)
@@ -230,7 +231,12 @@ function Voice.packTitle(folder)
   return rest, rest
 end
 
--- A pack folder for the log and the notices that name its build: its name after the common prefix, and its version.
+-- A pack's build as a notice names it: its title and its version.
+function Voice.buildName(folder)
+  return (Voice.packTitle(folder)) .. " " .. versionOf(folder)
+end
+
+-- A pack folder for the log: its name after the common prefix, and its version.
 function Voice.packName(folder)
   local short = type(folder) == "string" and folder:gsub("^" .. Voice.FOLDER, "") or "?"
   return (short == "" and folder or short) .. " " .. versionOf(folder)
@@ -246,12 +252,12 @@ function Voice.packList()
   return out
 end
 
--- → the registered packs built in an older format than this addon reads best, sorted ("Levels1to10 2026.10.11-…")
+-- → the registered packs built in an older format than this addon reads best, sorted ("Levels 1-10 2026.10.11-…")
 function Voice.outdated()
   local out = {}
   for folder, n in pairs(packs) do
     if n > 0 and type(formats[folder]) == "number" and formats[folder] < Voice.CURRENT then
-      out[#out + 1] = Voice.packName(folder)
+      out[#out + 1] = Voice.buildName(folder)
     end
   end
   table.sort(out)

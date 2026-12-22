@@ -19,6 +19,9 @@
 -- asked for in combat waits for PLAYER_REGEN_ENABLED (Main routes it to flush). It waits in the saved settings
 -- (namePlatesPending), so a reload during the fight does not lose it and a setting found at its earlier value at
 -- login is known to be the player's own doing.
+-- The client keeps the range for each character and the other settings for the account [likely: the CVar list
+-- players publish from the client], while the saved settings are the account's. So the range is noted under the
+-- character it belongs to (slot), and each character's own login sets it or puts it back.
 --   NamePlateSetting.start(db)   after the saved settings applied: follows the names choice from here on, and says
 --                                the login line when it is owed
 --   NamePlateSetting.flush()     combat ended
@@ -41,7 +44,8 @@ NamePlateSetting.CVAR = NamePlateSetting.CVARS[1]
 NamePlateSetting.WANT = { nameplateMaxDistance = "60", UnitNameNPC = "0", UnitNameHostleNPC = "0",
   UnitNameInteractiveNPC = "0", UnitNameFriendlySpecialNPCName = "0" }
 local function want(cvar) return NamePlateSetting.WANT[cvar] or "1" end
-local API = { inCombat = { "InCombatLockdown" }, cvars = { "C_CVar" } }
+local PER_CHARACTER = { nameplateMaxDistance = true }
+local API = { inCombat = { "InCombatLockdown" }, cvars = { "C_CVar" }, guid = { "UnitGUID" } }
 for key, cands in pairs(API) do Compat.declare(NAMESPACE, key, cands) end
 NamePlateSetting.API = API
 
@@ -83,18 +87,37 @@ local function allOn()
   return on
 end
 
+-- → the name a setting is noted under in the saved tables: its own, and for a setting of each character also a
+-- hash of the character's id (the id itself is not saved)
+local function slot(cvar)
+  if not PER_CHARACTER[cvar] then return cvar end
+  local fn = Compat.resolve("UnitGUID")
+  local guid = type(fn) == "function" and fn("player") or nil
+  return type(guid) == "string" and cvar .. "@" .. WFJ.Hash.key(guid) or cvar
+end
+
+-- → whether a write for this character waits for combat to end
+local function isWaiting()
+  local waiting = db.namePlatesPending
+  if not waiting then return false end
+  for _, cvar in ipairs(NamePlateSetting.CVARS) do
+    if waiting[slot(cvar)] ~= nil then return true end
+  end
+  return false
+end
+
 local function write(cvar, value)
   local C = cvars()
   if not C then return end
   local waiting = db.namePlatesPending
   if inCombat() then
     waiting = waiting or {}
-    waiting[cvar] = value
+    waiting[slot(cvar)] = value
     db.namePlatesPending = waiting
     return
   end
   if waiting then
-    waiting[cvar] = nil
+    waiting[slot(cvar)] = nil
     if next(waiting) == nil then db.namePlatesPending = nil end
   end
   pcall(C.SetCVar, cvar, value) -- a value past the client's limit is never worth an error
@@ -102,7 +125,8 @@ end
 
 local function current(cvar)
   local waiting = db.namePlatesPending
-  if waiting and waiting[cvar] ~= nil then return waiting[cvar] end -- a waiting write is what the setting will be
+  local key = slot(cvar)
+  if waiting and waiting[key] ~= nil then return waiting[key] end -- a waiting write is what the setting will be
   local C = cvars()
   return C and C.GetCVar(cvar)
 end
@@ -126,12 +150,16 @@ local function turnOn()
   local was = kept() or {}
   local asked = type(db.namePlatesAsked) == "table" and db.namePlatesAsked or {}
   for _, cvar in ipairs(NamePlateSetting.CVARS) do
-    local value = current(cvar)
-    if value ~= nil and not asked[cvar] then
-      asked[cvar] = true
-      if value ~= want(cvar) then
+    local value, key = current(cvar), slot(cvar)
+    if value ~= nil and not asked[key] then
+      asked[key] = true
+      -- a range an earlier version noted for the whole account: a character it was not set on still has that value
+      local shared = key ~= cvar and was[cvar] or nil
+      if shared ~= nil and value ~= shared then
+        was[key] = shared
+      elseif value ~= want(cvar) then
         -- what choosing English names puts back; a value kept from a choice reversed in the same fight stays
-        if was[cvar] == nil then was[cvar] = value end
+        if was[key] == nil then was[key] = value end
         write(cvar, want(cvar))
       end
     end
@@ -140,30 +168,42 @@ local function turnOn()
   db.namePlatesWas = next(was) and was or nil
 end
 
+-- Puts back what was kept. Another character's range stays noted until that character logs in.
 local function putBack()
-  local was = kept()
-  db.namePlatesWas, db.namePlatesAsked = nil, nil
-  for cvar, value in pairs(was or {}) do write(cvar, value) end
+  local was = kept() or {}
+  db.namePlatesAsked = nil
+  for _, cvar in ipairs(NamePlateSetting.CVARS) do
+    local key = slot(cvar)
+    local value = was[key]
+    if value == nil then value = was[cvar] end
+    was[key], was[cvar] = nil, nil
+    if value ~= nil then write(cvar, value) end
+  end
+  db.namePlatesWas = next(was) and was or nil
 end
 
 -- The names choice changed, by the welcome window's Confirm or the settings page.
 local function onNames(japanese)
   if type(db) ~= "table" or allOn() == nil then return end
   if japanese then turnOn() else putBack() end
-  if not db.namePlatesPending then wasOn = allOn() end
+  if not isWaiting() then wasOn = allOn() end
 end
 
 -- The client's setting may have changed under us (its own options page, another addon, a slash command).
 local function onChanged()
   local on = allOn()
   if on == nil then return end
-  if wasOn and not on and WFJ.State.names and not db.namePlatesPending then warn() end
+  if wasOn and not on and WFJ.State.names and not isWaiting() then warn() end
   wasOn = on
 end
 
 function NamePlateSetting.flush()
   if type(db) ~= "table" or inCombat() then return end
-  for cvar, value in pairs(db.namePlatesPending or {}) do write(cvar, value) end
+  for _, cvar in ipairs(NamePlateSetting.CVARS) do
+    local waiting = db.namePlatesPending
+    local value = waiting and waiting[slot(cvar)]
+    if value ~= nil then write(cvar, value) end
+  end
   wasOn = allOn()
 end
 
@@ -187,10 +227,12 @@ function NamePlateSetting.start(saved)
       db.namePlatesAsked = { [NamePlateSetting.CVAR] = true }
     end
     turnOn()
-    if not db.namePlatesPending then
+    if not isWaiting() then
       wasOn = allOn()
       if not wasOn then warn() end
     end
+  elseif kept() then
+    putBack() -- English names were chosen on another character: this one's range is still to put back
   end
   return true
 end

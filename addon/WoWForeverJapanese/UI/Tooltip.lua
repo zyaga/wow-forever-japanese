@@ -2161,7 +2161,7 @@ function Tooltip.init()
       end
     end
   end
-  for _, event in ipairs({ "enabled", "area", "language" }) do
+  for _, event in ipairs({ "enabled", "area", "language", "names" }) do
     WFJ.State.on(event, function() pcall(Tooltip.restoreHidden) end)
   end
   -- Latched last, not first: if a registration or a hook raises, Main's guard records the failure and the

@@ -209,7 +209,11 @@ describe("UI/NamePlateSetting", function()
       S.set("names.japanese", true)
       assert.are.equal("60", cvar.nameplateMaxDistance)
       for _, name in ipairs(OVERHEAD) do assert.are.equal("0", cvar[name], name) end
-      assert.are.equal("20", _G.WFJ_DB.namePlatesWas.nameplateMaxDistance)
+      local was
+      for key, value in pairs(_G.WFJ_DB.namePlatesWas) do
+        if key:find("^nameplateMaxDistance") then was = value end
+      end
+      assert.are.equal("20", was)
       assert.are.equal("1", _G.WFJ_DB.namePlatesWas.UnitNameNPC)
       assert.is_nil(_G.WFJ_DB.namePlatesWas.UnitNameFriendlySpecialNPCName)
       S.set("names.japanese", false)
@@ -220,6 +224,51 @@ describe("UI/NamePlateSetting", function()
       assert.are.equal("0", cvar.UnitNameFriendlySpecialNPCName)
       assert.are.equal(0, lines())
     end)
+
+  -- the client keeps the range for each character and the other settings for the account
+  it("the range follows each character of the account, both ways, and a value set by hand stays", function()
+    local range = { A = "45", B = "45" }
+    local function play(who, saved)
+      if realPrint then _G.print = realPrint end
+      boot("1", saved)
+      every("1")
+      cvar.nameplateMaxDistance = range[who]
+      local guid = _G.UnitGUID
+      _G.UnitGUID = function(unit) return unit == "player" and "Player-1-" .. who or guid(unit) end
+      login()
+    end
+    play("A", { schema = 1, settings = {}, intro = true, asked = true, askedNames = true })
+    S.set("names.japanese", true)
+    assert.are.equal("60", cvar.nameplateMaxDistance)
+    range.A = cvar.nameplateMaxDistance
+
+    play("B", _G.WFJ_DB)
+    assert.are.equal("60", cvar.nameplateMaxDistance) -- the second character gets it at its first login
+    play("B", _G.WFJ_DB) -- put back by hand (range.B is still 45)
+    assert.are.equal("45", cvar.nameplateMaxDistance)
+    range.B = "60"
+
+    play("B", _G.WFJ_DB)
+    S.set("names.japanese", false)
+    assert.are.equal("45", cvar.nameplateMaxDistance)
+    play("A", _G.WFJ_DB) -- English names chosen on the other character: this one's own value comes back
+    assert.are.equal("45", cvar.nameplateMaxDistance)
+    assert.is_nil(_G.WFJ_DB.namePlatesWas)
+    for key in pairs(_G.WFJ_DB.namePlatesAsked or {}) do assert.is_nil(key:find("Player", 1, true)) end
+  end)
+
+  it("a range noted for the whole account by an earlier version is put back on the character it was set on", function()
+    boot("1", { schema = 1, settings = { ["names.japanese"] = true }, intro = true, asked = true, askedNames = true,
+      namePlatesAsked = { nameplateShowFriendlyNpcs = true, nameplateMaxDistance = true },
+      namePlatesWas = { nameplateMaxDistance = "20" } })
+    every("1")
+    cvar.nameplateMaxDistance = "41" -- set by that version, held to the client's limit
+    login()
+    assert.are.same({}, writes)
+    S.set("names.japanese", false)
+    assert.are.equal("20", cvar.nameplateMaxDistance)
+    assert.is_nil(_G.WFJ_DB.namePlatesWas)
+  end)
 
   it("a client that holds the range to its own limit is not written again at each login", function()
     boot("1", { schema = 1, settings = {}, intro = true, asked = true, askedNames = true })

@@ -966,7 +966,7 @@ describe("UI/VoiceErrors: the character's own error lines in Japanese", function
     assert.are.equal(0, writes)
   end)
 
-  it("while English shows the English recordings are heard: the mute goes with the key and with the direction", function()
+  it("while English shows the English recordings are heard, by the key and by the direction", function()
     WFJ.VoiceErrors.init(db)
     assert.are.same({ 901, 902 }, muted)
     WFJ.State.setModifierHeld(true) -- Japanese first, the key held: the screen shows English

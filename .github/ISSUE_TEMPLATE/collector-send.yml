@@ -22,9 +22,11 @@ body:
         shows it.
 
         **A zipped saved file holds everything the addon keeps, so it holds more:** the addon's settings; the words you
-        saved, with the sentence, the quest and the time of each; your study progress; the words you marked as known
+        saved, with the sentence, the quest and the time of each (a sentence can hold your character's name, and one
+        saved from chat what another player typed); your study progress; the words you marked as known
         or ignored; the chat words you added yourself; translation reports you wrote and have not sent; what was sent to
-        Anki; the names and titles of quest NPCs you met (for the voice panel, with the voice installed); and the
+        Anki; which lines were already read aloud to you; the names and titles of quest NPCs you met (for the voice
+        panel, with the voice installed); and the
         problem log (`WFJ_Log`: times, Lua memory, the names of game functions and frames that failed, and the
         addon's own error messages). If you do not want those to be public, send the text from the window instead.
         This issue is public.
@@ -45,8 +47,9 @@ body:
         キャラクターの性別で変わる言い回し（"sir" / "madam"）はゲームの表示どおりに残ります。
 
         **zip にした保存ファイルには、アドオンが保存しているものがすべて入るため、内容が増えます。**
-        アドオンの設定、保存した単語（文、クエスト、保存した時刻つき）、学習の進み具合、「知っている」「無視」にした単語、
-        自分で追加したチャットの単語、書いたまま送っていない翻訳の報告、Anki に送った内容、
+        アドオンの設定、保存した単語（文、クエスト、保存した時刻つき。文にはキャラクター名が、チャットから保存した文には
+        ほかのプレイヤーが入力した内容が入ることがあります）、学習の進み具合、「知っている」「無視」にした単語、
+        自分で追加したチャットの単語、書いたまま送っていない翻訳の報告、Anki に送った内容、読み上げ済みのセリフの記録、
         出会ったクエストNPCの名前と肩書き（音声パネル用、音声を入れている場合）、
         問題ログ（`WFJ_Log`：時刻、Lua のメモリ量、失敗したゲームの関数やフレームの名前、アドオン自身のエラーメッセージ）です。
         これらを公開したくない場合は、ウィンドウの文字列を貼り付けて送ってください。

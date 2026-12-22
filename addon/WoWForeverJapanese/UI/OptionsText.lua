@@ -246,7 +246,7 @@ Text.T = {
   ["binding.reveal"] = { en = "Hold to show the other language (set in WoW Forever Japanese settings)",
     ja = "押している間、もう一方の言語を表示（WoW Forever Japaneseの設定で変更）" },
   ["binding.study"] = { en = "Study words: open / collapse the card", ja = "単語学習：カードを開く／たたむ" },
-  ["binding.voicePause"] = { en = "Voice: pause / resume", ja = "音声：一時停止／再開" },
+  ["binding.voicePause"] = { en = "Voice: pause / resume / play again", ja = "音声：一時停止／再開／もう一度再生" },
   ["binding.voiceReplay"] = { en = "Voice: play the line again", ja = "音声：もう一度再生" },
   ["binding.freezeTooltip"] = { en = "Freeze the tooltip (word cards)", ja = "ツールチップを固定（単語カード）" },
 

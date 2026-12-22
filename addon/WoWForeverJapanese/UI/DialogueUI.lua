@@ -776,9 +776,9 @@ local function release()
 end
 
 -- The tags over a quest page's title ("Dungeon", "Elite") are buttons Dialogue UI makes as needed; one holding a
--- string of the dictionary gets its Japanese on its text and is laid out again by its own Layout. A tag Dialogue UI fills in after
--- the page drew (its quest data came late) is written by the button's own SetQuestTagNameAndIcon [read: Dialogue UI
--- 1.0.7 b, QuestHeaderWidget.lua]: each tag button found is followed there too, once.
+-- string of the dictionary gets its Japanese on its text and is laid out again by its own Layout. A tag Dialogue UI
+-- fills in after the page drew (its quest data came late) is written by the button's own SetQuestTagNameAndIcon
+-- [read: Dialogue UI 1.0.7 b, QuestHeaderWidget.lua]: each tag button found is followed there too, once.
 local tagFollowed = setmetatable({}, { __mode = "k" })
 
 -- A tag's Japanese can end up in Dialogue UI's own face, which has no Japanese letters (empty boxes). The one known

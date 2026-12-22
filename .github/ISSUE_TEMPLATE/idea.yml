@@ -10,8 +10,9 @@ body:
         that cannot go in. Some ideas are declined because they do not fit the project's
         [principles](https://github.com/zyaga/wow-forever-japanese/blob/main/docs/architecture/principles.md)
         (for example anything that adds a dependency, shows both languages at once, or puts stored English text
-        in the addon). Whether names show in English or in Japanese is each player's choice, in the settings. For a wrong or awkward translation, use the translation report. This issue is public. English or
-        Japanese, either is fine.
+        in the addon). Whether names show in English or in Japanese is each player's choice, in the settings.
+        For a wrong or awkward translation, use the translation report. This issue is public. English or Japanese,
+        either is fine.
 
         ありがとうございます。コードの変更はここから始めます。書き始める前に内容を説明してください。
         プロジェクトの[原則](https://github.com/zyaga/wow-forever-japanese/blob/main/docs/architecture/principles.md)（英語）に合わない提案

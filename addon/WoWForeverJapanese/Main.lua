@@ -706,7 +706,7 @@ local function onEvent(self, event, name, ...)
     WFJ.IntroWindow.bindingsChanged() -- the welcome window names the freeze key as it is now
   elseif event == "PLAYER_REGEN_DISABLED" then
     WFJ.Options.setCombat(true)
-    WFJ.IntroWindow.setCombat(true)
+    step("introcombat", function() WFJ.IntroWindow.setCombat(true) end)
     WFJ.StudyWindow.setCombat(true)
   elseif event == "PLAYER_REGEN_ENABLED" then
     WFJ.RevealBinding.flush() -- a modifier change made in combat
@@ -714,7 +714,7 @@ local function onEvent(self, event, name, ...)
     WFJ.QuestMap.onCombatEnded() -- the map's quest list keeps the client's English in combat
     WFJ.ChatUnlisted.flush() -- chat lines that waited for combat to end
     WFJ.Options.setCombat(false)
-    WFJ.IntroWindow.setCombat(false)
+    step("introcombat", function() WFJ.IntroWindow.setCombat(false) end)
     WFJ.StudyWindow.setCombat(false)
     step("worddata.combat", WFJ.WordData.combatEnded) -- a load asked for in combat
     -- a change of the lent freeze key that waited for combat to end; last and guarded

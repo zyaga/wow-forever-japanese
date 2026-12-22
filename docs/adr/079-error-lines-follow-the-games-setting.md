@@ -3,6 +3,7 @@
 - **Status:** Accepted
 - **Date:** 2026-11-11
 - **Deciders:** the maintainer
+- **Updated:** 2026-12-22: the mute also needs the screen to show Japanese (the end of this record)
 - **Related:** [ADR-061](061-voice-over-from-a-separate-pack.md) (the voice packs) · [ADR-062](062-voice-cast-per-speaker-in-step-with-the-text.md) (the voice cast) · [ADR-075](075-mute-the-english-voice-as-the-window-opens.md) (the dialog channel) · [Voice over](../systems/voice.md#the-characters-error-lines-uivoiceerrorslua) · [Data model](../architecture/data-model.md#voice-over-tables)
 
 ## Context
@@ -37,3 +38,7 @@ Two things were wrong with that. A player who turned Error Speech off still hear
 
 ## Alternatives considered
 - **Keep turning the setting off** (the addon before). Rejected: the checkbox stopped showing the player's choice, and the Japanese line played for a player who had asked for no error speech.
+
+## Update: no mute while the screen shows English
+
+The mute was held whenever Japanese error lines were on, also while the reveal key was held and in English first. No Japanese line starts while English shows, so the character said nothing at all there. The mute now also needs the screen to show Japanese: `UI/VoiceErrors` takes it off and puts it back as the language on screen changes. A player with Error Speech on hears the Japanese line while Japanese shows, and the game's own line while English shows.

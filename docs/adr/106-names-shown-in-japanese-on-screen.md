@@ -63,7 +63,8 @@ text and the name over a creature's head disagreeing.
    its earlier value saved (`namePlatesWas`), and put back when the player chooses English names. Each setting is
    turned on once (`namePlatesAsked`): a value the player sets by hand afterwards is left alone, at later logins too, and while one of the
    first three is off one chat line says names over those heads show in English. In combat the write waits for the
-   fight to end, and one a reload cuts off is made at the next load (`namePlatesPending`). Creature
+   fight to end, and one a reload cuts off is made at the next load (`namePlatesPending`). The client keeps the nameplate
+   range for each character, so it is noted, set and put back for each one at its own login. Creature
    nameplates and the target, focus, target-of-target, boss and party frames show the Japanese name. A nameplate
    measures its name and anchors its clickable area to it with a restricted call, so the nameplate name is kept
    only while a run in combat records no blocked action ([Client limits](../architecture/client-limits.md)).

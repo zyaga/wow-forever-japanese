@@ -57,6 +57,10 @@ describe("quest titles inside system lines", function()
       "The Balance of Nature", "The Balance of Nature")
     assert.are.equal("「自然界のバランス」を破棄してThe Balance of Natureを失いますか？",
       index:fill(index.rows.ABANDON_QUEST_CONFIRM_WITH_ITEMS[1], args))
+    -- names in English: the resolver answers nothing, and the title stays the client's
+    WFJ.UIStrings.questTitle = function() return nil end
+    args = index:formatArgs("ABANDON_QUEST_CONFIRM", _G.ABANDON_QUEST_CONFIRM, "The Balance of Nature")
+    assert.are.equal("「The Balance of Nature」を破棄しますか？", index:fill(index.rows.ABANDON_QUEST_CONFIRM[1], args))
   end)
 
   it("with no resolver the title is kept as written", function()

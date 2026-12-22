@@ -210,7 +210,10 @@ describe("UI/Tooltip: hidden passes", function()
       spellPass(tt, HIDDEN, 5)
       assert.are.equal("Power Word: Shield ", text(1))
       WFJ.Names.item = function() return "パワー・ワード：シールド" end
-      WFJ.State.setNames(false)
+      spellPass(tt, HIDDEN, 5)
+      assert.are.equal("パワー・ワード：シールド", text(1))
+      WFJ.State.setNames(false) -- the tooltip is still up: the choice takes the Japanese name off it at once
+      assert.are.equal("Power Word: Shield ", text(1))
       spellPass(tt, HIDDEN, 5)
       assert.are.equal("Power Word: Shield ", text(1))
     end)
