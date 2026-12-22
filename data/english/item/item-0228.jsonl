@@ -39,6 +39,8 @@
 {"id": 228141, "field": "name", "en": "Necromancy 101", "hash": "aebf1ec4897e8522", "src": "db2@1.60.1.71346"}
 {"id": 228141, "field": "description", "en": "A beginner's guide to one's first foray into raising the dead. A fine addition to any library's collection.", "hash": "26a1bec9f22f60a4", "src": "db2@1.60.1.71346"}
 {"id": 228144, "field": "name", "en": "Strange Note", "hash": "7b0c0d0c922e6925", "src": "db2@1.60.1.71346"}
+{"id": 228162, "field": "description", "en": "Equip: Increases your chance to Dodge an attack by 1.0%.$B$BUse: Deceive enemies with a look-alike, causing nearby creatures to attack it for 15 sec.", "hash": "5ac44950a02e20b5", "src": "collector@1.60.1.71346"}
+{"id": 228166, "field": "description", "en": "Equip: Increases damage and healing done by magical spells and effects by up to 94.$B$BEquip: Your spells pierce 5 Magical Resistance.$B$BUse: Open a difficult lock.", "hash": "7b3bd87cded1595e", "src": "collector@1.60.1.71346"}
 {"id": 228175, "field": "name", "en": "Libram of Holy Alacrity", "hash": "22c21ceb448da7f8", "src": "db2@1.60.1.71346"}
 {"id": 228175, "field": "description", "en": "Causes Holy Shock to reduce the cast time of your next Holy Light cast within $449982d by ${$449982m1/-1000}.1 sec.", "hash": "c809364f87a9f862", "src": "db2@1.60.1.71346"}
 {"id": 228176, "field": "name", "en": "Totem of Thunder", "hash": "1e27eb5a2489c310", "src": "db2@1.60.1.71346"}

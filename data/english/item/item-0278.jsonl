@@ -49,10 +49,15 @@
 {"id": 278194, "field": "name", "en": "Crate of Radioactive Refuse", "hash": "7e076aa52db9991e", "src": "db2@1.60.1.71346"}
 {"id": 278194, "field": "description", "en": "Discard hazardous materials a safe distance away from Gadgetzan and other garbage.", "hash": "c144223edb527891", "src": "db2@1.60.1.71346"}
 {"id": 278201, "field": "name", "en": "Mirkweed Pods", "hash": "b2d93b95a16c18d5", "src": "db2@1.60.1.71346"}
+{"id": 278202, "field": "description", "en": "Chance on hit: Dispels a magic effect on the current foe.", "hash": "34fd4de4b5e4e490", "src": "collector@1.60.1.71346"}
+{"id": 278208, "field": "description", "en": "Equip: Increased Defense +10.$B$BUse: Increases healing received by up to 252 for 20 sec.", "hash": "2e6aa0035fbb8781", "src": "collector@1.60.1.71346"}
+{"id": 278211, "field": "description", "en": "Equip: Movement speed increased by 5% in Forest and Grassland areas.", "hash": "cfc8f9f6685eb84b", "src": "collector@1.60.1.71346"}
 {"id": 278225, "field": "name", "en": "Surgical Spidersilk", "hash": "da627ee4a102073e", "src": "db2@1.60.1.71346"}
+{"id": 278229, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 2.0%.$B$BEquip: Increases damage and healing done by magical spells and effects by up to 98.$B$BEquip: Chance on harmful spell cast to deal 82 to 114 Shadow damage to the target and drain 98 Mana. Deals 3 times as much damage to Undead.", "hash": "5c386ad1bb485e28", "src": "collector@1.60.1.71427"}
 {"id": 278242, "field": "name", "en": "Duskbat Wing Membrane", "hash": "1426213fec6bed5b", "src": "db2@1.60.1.71346"}
 {"id": 278243, "field": "name", "en": "Darkhound Hide", "hash": "19b007b673410620", "src": "db2@1.60.1.71346"}
 {"id": 278244, "field": "name", "en": "Vile Fin Murloc Skin", "hash": "76e53e9d8b096b1c", "src": "db2@1.60.1.71346"}
+{"id": 278259, "field": "description", "en": "Equip: +10 Attack Power.$B$BEquip: Reduces the hit chance of Fear effects against you by 5%.", "hash": "9d9f5a4e6d4c55f3", "src": "collector@1.60.1.71346"}
 {"id": 278265, "field": "name", "en": "Nutritious Slime Sludge", "hash": "99a68a338f01b72a", "src": "db2@1.60.1.71346"}
 {"id": 278265, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71346"}
 {"id": 278398, "field": "name", "en": "Excavation Tools", "hash": "417702d1ada17ac2", "src": "db2@1.60.1.71346"}
@@ -60,20 +65,40 @@
 {"id": 278403, "field": "name", "en": "Explorers' League Mining Helmet", "hash": "1657170eb33da642", "src": "db2@1.60.1.71346"}
 {"id": 278404, "field": "name", "en": "Pristine Mattock", "hash": "5922ac1d396c2770", "src": "db2@1.60.1.71346"}
 {"id": 278423, "field": "name", "en": "Monster - Mining Pick", "hash": "0a105a9662c8a768", "src": "db2@1.60.1.71346"}
+{"id": 278433, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%.$B$BEquip: +38 Attack Power. In Haunted areas, gain an additional 12 Attack Power.", "hash": "267341536b803491", "src": "collector@1.60.1.71427"}
+{"id": 278436, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%.$B$BEquip: +24 Ranged Attack Power.$B$BEquip: Reduces the hit chance of Charm effects against you by 5%.", "hash": "83013e3cc5e3c8fc", "src": "collector@1.60.1.71427"}
+{"id": 278440, "field": "description", "en": "Equip: Shock casts against Undead reduce the remaining cooldown on Stormstrike by 0.5 sec.", "hash": "8b34795e8da9cf7e", "src": "collector@1.60.1.71427"}
+{"id": 278450, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%.$B$BEquip: Increases healing done by up to 35 and damage done by up to 12 for all magical spells and effects.$B$BEquip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects while in Haunted areas.", "hash": "0fd8f81e42de5852", "src": "collector@1.60.1.71427"}
+{"id": 278461, "field": "description", "en": "Equip: Improves your chance to hit by 1.0%.$B$BChance on hit: Deal 51 to 71 Nature damage to the target. Deals 3 times as much damage to Dragonkin and Winged enemies.", "hash": "3cbea9eb9f42cf8e", "src": "collector@1.60.1.71346"}
 {"id": 278462, "field": "name", "en": "Packaged Tonics", "hash": "1b7b82ea7b03619e", "src": "db2@1.60.1.71346"}
 {"id": 278468, "field": "name", "en": "Premier Grand Marshal's Barricade", "hash": "a8cc8f55a37ae667", "src": "db2@1.60.1.71346"}
 {"id": 278469, "field": "name", "en": "Premier High Warlord's Barricade", "hash": "6638d4ae7652db41", "src": "db2@1.60.1.71346"}
+{"id": 278476, "field": "description", "en": "Equip: Restores 15 Health per 5 sec.$B$BEquip: Restores 235 Health when you kill a Dragonkin that gives experience. This effect cannot occur more than once every 10 sec.", "hash": "0821cc6c8f6bf253", "src": "collector@1.60.1.71346"}
+{"id": 278477, "field": "description", "en": "Equip: Increased Feral Combat +1.", "hash": "d3ffd891d175f020", "src": "collector@1.60.1.71346"}
+{"id": 278501, "field": "description", "en": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects.$B$BEquip: Improves your chance to get a critical strike or heal by 6.0% against targets below 25% Health.", "hash": "9636779b59774b16", "src": "collector@1.60.1.71346"}
+{"id": 278504, "field": "description", "en": "Equip: +51 Attack Power against Undead.$B$BEquip: Increases damage done to Undead by magical spells and effects by up to 30.$B$BEquip: Reduces the hit chance of Charm effects against you by 10%.", "hash": "d711539db7fcbb6a", "src": "collector@1.60.1.71427"}
 {"id": 278515, "field": "name", "en": "Mus'hale's Stolen Supplies", "hash": "dd04a7f325b95d86", "src": "db2@1.60.1.71346"}
 {"id": 278515, "field": "description", "en": "Contains a variety of useful adventuring resources, including those needed to take rubbings of rocks!", "hash": "7ee77e29580a5ed6", "src": "db2@1.60.1.71346"}
 {"id": 278543, "field": "name", "en": "Pouch of Tomb Dust", "hash": "c0ce9a5679fff241", "src": "db2@1.60.1.71346"}
 {"id": 278543, "field": "description", "en": "Throw the loosely tied pouch of tomb dust into The Great Sea.", "hash": "ce53b4ddf1e71a45", "src": "db2@1.60.1.71346"}
+{"id": 278545, "field": "description", "en": "Equip: Increases healing done by up to 18 and damage done by up to 6 for all magical spells and effects. This effect is doubled during the Day.", "hash": "e63eace72e1853ad", "src": "collector@1.60.1.71427"}
+{"id": 278551, "field": "description", "en": "Equip: Increases healing done by up to 176 and damage done by up to 58 for all magical spells and effects.$B$BEquip: Healing spells have a chance to call forth an Onyxia Whelpling to protect you in battle for 15 sec.", "hash": "c3a547318c3b84eb", "src": "collector@1.60.1.71346"}
 {"id": 278567, "field": "name", "en": "Stromgarde Hood", "hash": "9a94dd847febd1d6", "src": "db2@1.60.1.71139"}
 {"id": 278569, "field": "name", "en": "Yesterday's Leftovers", "hash": "c2b906a44ef728a6", "src": "db2@1.60.1.71346"}
 {"id": 278569, "field": "description", "en": "Restores $o1 health over $d.  Must remain seated while eating.", "hash": "e5e04206bc5e70df", "src": "db2@1.60.1.71346"}
 {"id": 278570, "field": "name", "en": "Mardenholde Armbands", "hash": "a75409f1918bdcea", "src": "db2@1.60.1.71139"}
+{"id": 278611, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%. This effect is doubled in Snowy areas.", "hash": "3bf1e07800c0a7d5", "src": "collector@1.60.1.71346"}
+{"id": 278656, "field": "description", "en": "Equip: Increases damage and healing done by up to 21 for all magical spells and effects. This effect is doubled in Snowy areas.", "hash": "18a809e57b9add9a", "src": "collector@1.60.1.71346"}
+{"id": 278661, "field": "description", "en": "Equip: Increases damage done by Holy spells and effects by up to 13.$B$BChance on hit: Increases damage and healing done by magical spells and effects by up to 50 for 10 sec.", "hash": "10baa27c79c16507", "src": "collector@1.60.1.71427"}
 {"id": 278744, "field": "name", "en": "Mirage Mirror", "hash": "6847d38af54cf414", "src": "db2@1.60.1.71346"}
 {"id": 278796, "field": "name", "en": "Condensed Elemental Fragment", "hash": "d7be45d78cd777dd", "src": "db2@1.60.1.71346"}
 {"id": 278797, "field": "name", "en": "Crystallized Elemental Shard", "hash": "e762fa5fb907b278", "src": "db2@1.60.1.71346"}
 {"id": 278836, "field": "name", "en": "Head of Rend Blackhand", "hash": "6789e0f839deb758", "src": "db2@1.60.1.71346"}
 {"id": 278836, "field": "description", "en": "Proof of demise of the Warchief of Blackrock Mountain", "hash": "2a47a693be130b2f", "src": "db2@1.60.1.71346"}
 {"id": 278868, "field": "name", "en": "Tremayne Family Blacksmithing Techniques", "hash": "1b38379721b4df5f", "src": "db2@1.60.1.71346"}
+{"id": 278920, "field": "description", "en": "Equip: Increased Defense +9.$B$BEquip: Increases your chance to Block attacks with a shield by 1.0%. This effect is doubled in Mountainous areas.", "hash": "b7e768a8c106cb16", "src": "collector@1.60.1.71346"}
+{"id": 278929, "field": "description", "en": "Equip: Increases healing done by up to 29 and damage done by up to 10 for all magical spells and effects.$B$BEquip: Decreases all threat generated by 2%.", "hash": "3379064d6786173b", "src": "collector@1.60.1.71427"}
+{"id": 278936, "field": "description", "en": "Equip: Increased Defense +10.$B$BEquip: Reduces the duration of all poison effects applied to you by 10%.", "hash": "09d267c9c0cbdb8d", "src": "collector@1.60.1.71427"}
+{"id": 278938, "field": "description", "en": "Equip: Improves your chance to get a critical strike by 1.0%.$B$BEquip: Increases healing done by up to 33 and damage done by up to 11 for all magical spells and effects.$B$BEquip: Your healing spells have a 7% chance to remove 1 Poison effect from the target.", "hash": "39a287397fc7655f", "src": "collector@1.60.1.71427"}
+{"id": 278939, "field": "description", "en": "Equip: +30 Attack Power.$B$BUse: Negates the next Knockback effect taken within 10 sec, but prevents jumping while active.", "hash": "275e1c3b53d6a412", "src": "collector@1.60.1.71427"}
+{"id": 278975, "field": "description", "en": "Equip: Increases your attack speed and casting speed by 1.5%.$B$BUse: Increases movement speed while walking backwards by 200% for 12 sec.", "hash": "8215d75ffc9fe97a", "src": "collector@1.60.1.71427"}

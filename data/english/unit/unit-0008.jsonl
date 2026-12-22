@@ -3,18 +3,23 @@
 {"id": 8026, "field": "name", "en": "Thyn'tel Bladeweaver", "hash": "d7f23f60799c5b0d", "src": "collector@1.60.1.71091"}
 {"id": 8115, "field": "name", "en": "Witch Doctor Uzer'i", "hash": "744c7c86d4faddd0", "src": "collector@1.60.1.71139"}
 {"id": 8125, "field": "name", "en": "Dirge Quikcleave", "hash": "55c3c2524b990987", "src": "collector@1.60.1.70888"}
+{"id": 8126, "field": "name", "en": "Nixx Sprocketspring", "hash": "02cc69ec4c06b78f", "src": "collector@1.60.1.71346"}
 {"id": 8256, "field": "name", "en": "Curator Thorius", "hash": "784a2448bf38166e", "src": "collector@1.60.1.71139"}
 {"id": 8284, "field": "name", "en": "Dorius Stonetender", "hash": "786db10caf41bc64", "src": "collector@1.60.1.71139"}
 {"id": 8305, "field": "name", "en": "Kixxle", "hash": "f315f3bb76aab576", "src": "collector@1.60.1.70938"}
 {"id": 8359, "field": "name", "en": "Ahanu", "hash": "830470c58ce4e069", "src": "collector@1.60.1.71037"}
+{"id": 8379, "field": "name", "en": "Archmage Xylem", "hash": "e9e4eb4420d94fb5", "src": "collector@1.60.1.71346"}
 {"id": 8385, "field": "name", "en": "Mura Runetotem", "hash": "6ec1c3d12eb8306b", "src": "collector@1.60.1.70862"}
 {"id": 8392, "field": "name", "en": "Pilot Xiggs Fuselighter", "hash": "2baba89919cc9007", "src": "collector@1.60.1.71139"}
+{"id": 8395, "field": "name", "en": "Sanath Lim-yo", "hash": "9f0a8794d746e659", "src": "collector@1.60.1.71346"}
 {"id": 8396, "field": "name", "en": "Sentinel Dalia Sunblade", "hash": "3141d5d78898064b", "src": "collector@1.60.1.70790"}
+{"id": 8399, "field": "name", "en": "Nyrill", "hash": "fdac7c8ecdf3fab3", "src": "collector@1.60.1.71427"}
 {"id": 8405, "field": "name", "en": "Ogtinc", "hash": "bd7e92aa8dd0d614", "src": "collector@1.60.1.70888"}
 {"id": 8416, "field": "name", "en": "Felix Whindlebolt", "hash": "7ab52f0350edd2f2", "src": "collector@1.60.1.70205"}
 {"id": 8417, "field": "name", "en": "Dying Archaeologist", "hash": "63f7a3668c5dc8ec", "src": "collector@1.60.1.71139"}
 {"id": 8418, "field": "name", "en": "Falla Sagewind", "hash": "25d4938b6c946d4f", "src": "collector@1.60.1.70862"}
 {"id": 8420, "field": "name", "en": "Kim'jael", "hash": "edc55df83c080c84", "src": "collector@1.60.1.71139"}
+{"id": 8436, "field": "name", "en": "Zamael Lunthistle", "hash": "9423fdd6fddcd097", "src": "collector@1.60.1.71346"}
 {"id": 8479, "field": "name", "en": "Velarok Windblade", "hash": "1fe38a1de44c42b1", "src": "collector@1.60.1.71139"}
 {"id": 8496, "field": "name", "en": "Liv Rizzlefix", "hash": "752393897377329a", "src": "collector@1.60.1.70888"}
 {"id": 8507, "field": "name", "en": "Tymor", "hash": "d2d34504abd6d7da", "src": "collector@1.60.1.71091"}

@@ -10,6 +10,7 @@
 {"id": 4088, "field": "name", "en": "Elanaria", "hash": "521e2628c7c074f7", "src": "collector@1.60.1.70862"}
 {"id": 4092, "field": "name", "en": "Lariia", "hash": "615acc1d44e45398", "src": "collector@1.60.1.70790"}
 {"id": 4146, "field": "name", "en": "Jocaste", "hash": "20efbdc1a9df8054", "src": "collector@1.60.1.71037"}
+{"id": 4155, "field": "name", "en": "Idriana", "hash": "a5e92cef06e631ed", "src": "collector@1.60.1.71542"}
 {"id": 4156, "field": "name", "en": "Astaia", "hash": "cee4e0e26b84c55b", "src": "collector@1.60.1.70959"}
 {"id": 4198, "field": "name", "en": "Braelyn Firehand", "hash": "cae8c4fb532bed3d", "src": "collector@1.60.1.70938"}
 {"id": 4200, "field": "name", "en": "Laird", "hash": "432d414b62e34bdf", "src": "collector@1.60.1.70840"}
@@ -39,6 +40,7 @@
 {"id": 4551, "field": "name", "en": "Michael Garrett", "hash": "30ec3f6acecb039b", "src": "collector@1.60.1.70790"}
 {"id": 4556, "field": "name", "en": "Gordon Wendham", "hash": "984a2132d9c82521", "src": "collector@1.60.1.70790"}
 {"id": 4568, "field": "name", "en": "Anastasia Hartwell", "hash": "30cac8340906d7d1", "src": "collector@1.60.1.70938"}
+{"id": 4595, "field": "name", "en": "Baltus Fowler", "hash": "9885cb506a1d7dc1", "src": "collector@1.60.1.71346"}
 {"id": 4605, "field": "name", "en": "Basil Frye", "hash": "c195455524eff2d8", "src": "collector@1.60.1.70862"}
 {"id": 4606, "field": "name", "en": "Aelthalyste", "hash": "ca8aeefc1a1ddc27", "src": "collector@1.60.1.70862"}
 {"id": 4607, "field": "name", "en": "Father Lankester", "hash": "fdea77baf2765a48", "src": "collector@1.60.1.70938"}
@@ -51,6 +53,8 @@
 {"id": 4709, "field": "name", "en": "Zamek", "hash": "38ee3f42a395b515", "src": "collector@1.60.1.70862"}
 {"id": 4721, "field": "name", "en": "Zangen Stonehoof", "hash": "c5038a062e651ff4", "src": "collector@1.60.1.70862"}
 {"id": 4722, "field": "name", "en": "Rau Cliffrunner", "hash": "163050ffa7732601", "src": "collector@1.60.1.70938"}
+{"id": 4732, "field": "name", "en": "Randal Hunter", "hash": "3e54dfb7ca2caf24", "src": "collector@1.60.1.71542"}
+{"id": 4753, "field": "name", "en": "Jartsam", "hash": "698d0295c2ca6a67", "src": "collector@1.60.1.71346"}
 {"id": 4772, "field": "name", "en": "Ultham Ironhorn", "hash": "2fc60d004d13bf28", "src": "collector@1.60.1.70888"}
 {"id": 4783, "field": "name", "en": "Dawnwatcher Selgorm", "hash": "0f77f926e930e026", "src": "collector@1.60.1.70938"}
 {"id": 4784, "field": "name", "en": "Argent Guard Manados", "hash": "5140ae2a45e8321d", "src": "collector@1.60.1.70938"}

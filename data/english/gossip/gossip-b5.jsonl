@@ -35,6 +35,7 @@
 {"id": "b5af214d71756a51", "field": "text", "en": "He must be overwhelmed with work at the Monastery. But still, he should have returned by now.", "hash": "b5af214d71756a51", "src": "vmangos@13b49dc"}
 {"id": "b5b169c245193fa0", "field": "text", "en": "You lack tact, Commander. This is not surprising. However, you are right in that the Horde will be forced to act. But not just the Horde. They already come - heroes from across the world.", "hash": "b5b169c245193fa0", "src": "vmangos@13b49dc"}
 {"id": "b5b33c9992d1fe0b", "field": "text", "en": "Oh, darn...", "hash": "b5b33c9992d1fe0b", "src": "vmangos@13b49dc"}
+{"id": "b5b38070adcb2d29", "field": "text", "en": "I could use some repairs.", "hash": "b5b38070adcb2d29", "src": "collector@1.60.1.71427", "npcs": [265866]}
 {"id": "b5bde38c28ccefcb", "field": "text", "en": "I'll finish you off for good this time!", "hash": "b5bde38c28ccefcb", "src": "vmangos@13b49dc"}
 {"id": "b5cc0825ce0a4622", "field": "text", "en": "This songflower plant stands out as a rock in the sea of corruption that is Felwood. Its petals have a powerful fragrance that bolsters your spirits and strengthens your resolve.", "hash": "b5cc0825ce0a4622", "src": "vmangos@13b49dc"}
 {"id": "b5cf805bfdedd91a", "field": "text", "en": "The barbershop", "hash": "b5cf805bfdedd91a", "src": "collector@1.60.1.70790", "npcs": [3296, 5624]}

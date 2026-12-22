@@ -25,6 +25,7 @@
 {"id": "8b7637dab55827b6", "field": "text", "en": "Hurray!  My doll!", "hash": "8b7637dab55827b6", "src": "vmangos@13b49dc"}
 {"id": "8b7d127f3ee11bb1", "field": "text", "en": "We must hurry.", "hash": "8b7d127f3ee11bb1", "src": "vmangos@13b49dc"}
 {"id": "8b7f2078fedca5fb", "field": "text", "en": "We've done it! Meet me back by Jer'kai above the Grim Totem camp.", "hash": "8b7f2078fedca5fb", "src": "vmangos@13b49dc"}
+{"id": "8b8291ee6b098de5", "field": "text", "en": "You are incredibly disrespectful.", "hash": "8b8291ee6b098de5", "src": "collector@1.60.1.71346"}
 {"id": "8b884d15f2365b9b", "field": "text", "en": "My brother, no!", "hash": "8b884d15f2365b9b", "src": "vmangos@13b49dc"}
 {"id": "8b8e352e7ce27002", "field": "text", "en": "We elves have a long history.  Let us hope this history does not return to haunt us.", "hash": "8b8e352e7ce27002", "src": "vmangos@13b49dc"}
 {"id": "8b922b6cf401e29c", "field": "text", "en": "Hello dirtwalker!", "hash": "8b922b6cf401e29c", "src": "collector@1.60.1.71139", "npcs": [257753]}

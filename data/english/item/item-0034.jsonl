@@ -1,5 +1,6 @@
 {"id": 34085, "field": "name", "en": "Red Winter Clothes", "hash": "329bc3f081df5f14", "src": "db2@1.60.1.71346"}
 {"id": 34086, "field": "name", "en": "Winter Boots", "hash": "931b3fc4415962ca", "src": "db2@1.60.1.71346"}
+{"id": 34086, "field": "description", "en": "Use: Add this appearance to your Account collection.", "hash": "e0037bc6426a5db2", "src": "collector@1.60.1.71427"}
 {"id": 34087, "field": "name", "en": "Green Winter Clothes", "hash": "8f3396e284d3c9ac", "src": "db2@1.60.1.71346"}
 {"id": 34261, "field": "name", "en": "Pattern: Green Winter Clothes", "hash": "30f381fac0acdfaf", "src": "db2@1.60.1.71346"}
 {"id": 34261, "field": "description", "en": "Teaches you how to sew Green Winter Clothes.", "hash": "014987cd6fc2fcf0", "src": "db2@1.60.1.71346"}

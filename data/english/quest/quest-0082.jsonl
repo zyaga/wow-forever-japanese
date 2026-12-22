@@ -12,6 +12,8 @@
 {"id": 82084, "field": "title", "en": "A Lesson in Literacy", "hash": "d7b2b1faa2b23741", "src": "wdb@1.60.1.71346"}
 {"id": 82084, "field": "objectives", "en": "Track down and collect the spellbook materials requested by the librarian.", "hash": "821a8de0b807ad8f", "src": "wdb@1.60.1.71346"}
 {"id": 82084, "field": "description", "en": "Your progress in the arcane arts has been exemplary, $n. I think you are ready to author a spellbook of your own.\r\n\r\nLet's see... a quill from the Owlbeasts of the Hinterlands, and ink derived from silithid resin... yes, that will do. And for the pages, the finest Farraki Papyrus!", "hash": "9a46966a31c1ead9", "src": "wdb@1.60.1.71346"}
+{"id": 82084, "field": "progress", "en": "Those spellbook materials will take you on quite a journey!", "hash": "58083f190e14c087", "src": "collector@1.60.1.71346"}
+{"id": 82084, "field": "completion", "en": "Your spellbook is ready, $N. May you fill its pages with arcane secrets to rival the ancient libraries of Elun'dris and Zuldazar.", "hash": "00b59dc0981dbff2", "src": "collector@1.60.1.71346"}
 {"id": 82093, "field": "title", "en": "Jungle Durian", "hash": "a56a2f6b42acd17c", "src": "wdb@1.60.1.71346"}
 {"id": 82094, "field": "title", "en": "Signets of the Lost Temple", "hash": "8d881211da3f139e", "src": "wdb@1.60.1.71346"}
 {"id": 82135, "field": "title", "en": "The Price of Hope", "hash": "7f9da2aa22b49dd7", "src": "wdb@1.60.1.71346"}

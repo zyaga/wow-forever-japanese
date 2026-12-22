@@ -76,6 +76,7 @@
 {"id": 18173, "field": "description", "en": "Permanently adds 5 shadow resistance to a shoulder slot item.", "hash": "631f5035af3aa68e", "src": "db2@1.60.1.71346"}
 {"id": 18182, "field": "name", "en": "Chromatic Mantle of the Dawn", "hash": "89e9f7f2f3c8253a", "src": "db2@1.60.1.71346"}
 {"id": 18182, "field": "description", "en": "Permanently adds 5 resistance to all magic schools to a shoulder slot item.", "hash": "d092f3b9a6c2c67b", "src": "db2@1.60.1.71346"}
+{"id": 18202, "field": "description", "en": "Chance on hit: Slows enemy's movement by 60% and causes them to bleed for 105 damage over 5 sec.", "hash": "d19d8ebbc8ea2e09", "src": "collector@1.60.1.71346"}
 {"id": 18206, "field": "name", "en": "Dwarf Spine", "hash": "56ae93262f8484f3", "src": "db2@1.60.1.71346"}
 {"id": 18207, "field": "name", "en": "Orc Tooth", "hash": "eb707d74a9f9c3f9", "src": "db2@1.60.1.71346"}
 {"id": 18209, "field": "name", "en": "Energized Sparkplug", "hash": "b1cfe040ac34aae7", "src": "db2@1.60.1.71346"}

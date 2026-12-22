@@ -50,6 +50,7 @@
 {"id": 2317, "field": "name", "en": "Elysa", "hash": "c9cacbc89d75a7dc", "src": "collector@1.60.1.71139"}
 {"id": 2326, "field": "name", "en": "Thamner Pol", "hash": "27ac87c4019b780a", "src": "collector@1.60.1.70862"}
 {"id": 2329, "field": "name", "en": "Michelle Belle", "hash": "5a361ebc72d9fea1", "src": "collector@1.60.1.70862"}
+{"id": 2333, "field": "name", "en": "Henchman Valik", "hash": "cda4b1f1e23c4968", "src": "collector@1.60.1.71139"}
 {"id": 2366, "field": "name", "en": "Barkeep Kelly", "hash": "934db948dd0b38b9", "src": "collector@1.60.1.70888"}
 {"id": 2378, "field": "name", "en": "Kundric Zanden", "hash": "8b91f054ec751dc6", "src": "collector@1.60.1.70862"}
 {"id": 2382, "field": "name", "en": "Darren Malvew", "hash": "7bdcedd0889922bb", "src": "collector@1.60.1.70888"}
@@ -87,6 +88,7 @@
 {"id": 2543, "field": "name", "en": "Archmage Ansirem Runeweaver", "hash": "219cbbe1c8cfa7a2", "src": "collector@1.60.1.70862"}
 {"id": 2594, "field": "name", "en": "Sprogger", "hash": "733fc240f7ac36f0", "src": "collector@1.60.1.71139"}
 {"id": 2610, "field": "name", "en": "Shakes O'Breen", "hash": "16963578390d786b", "src": "collector@1.60.1.71139"}
+{"id": 2614, "field": "name", "en": "Argent Medic", "hash": "8eae149a61e8a7b7", "src": "collector@1.60.1.71542"}
 {"id": 2616, "field": "name", "en": "Privateer Groy", "hash": "281d8b6c1e976e8a", "src": "collector@1.60.1.70888"}
 {"id": 2634, "field": "name", "en": "Princess Poobah", "hash": "0bf80b3ff78551d8", "src": "collector@1.60.1.70888"}
 {"id": 2670, "field": "name", "en": "Xizk Goodstitch", "hash": "3f797107c8126062", "src": "collector@1.60.1.71037"}

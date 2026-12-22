@@ -1,8 +1,11 @@
+{"id": 14183, "field": "name", "en": "Artilleryman Sheldonore", "hash": "949ec42ba7801b67", "src": "collector@1.60.1.71542"}
 {"id": 14242, "field": "name", "en": "Sulhasa", "hash": "ff389de50205ff34", "src": "collector@1.60.1.70862"}
 {"id": 14374, "field": "name", "en": "Scholar Runethorn", "hash": "49e16c2af70947d4", "src": "collector@1.60.1.71309"}
 {"id": 14450, "field": "name", "en": "Orphan Matron Nightingale", "hash": "8444e0f90f0c36a8", "src": "collector@1.60.1.70959"}
 {"id": 14469, "field": "name", "en": "Niby the Almighty", "hash": "04d42be12765a2f3", "src": "collector@1.60.1.71139"}
 {"id": 14470, "field": "name", "en": "Impsy", "hash": "1021977382cd3816", "src": "collector@1.60.1.71139"}
+{"id": 14508, "field": "name", "en": "Short John Mithril", "hash": "abc623c077c87d0c", "src": "collector@1.60.1.71346"}
+{"id": 14567, "field": "name", "en": "Derotain Mudsipper", "hash": "faf5afaa3feea975", "src": "collector@1.60.1.71542"}
 {"id": 14624, "field": "name", "en": "Master Smith Burninate", "hash": "82d847c8be9e1f8d", "src": "collector@1.60.1.71139"}
 {"id": 14626, "field": "name", "en": "Taskmaster Scrange", "hash": "8c36fef56f8096a8", "src": "collector@1.60.1.71139"}
 {"id": 14627, "field": "name", "en": "Hansel Heavyhands", "hash": "f5b921050e42e436", "src": "collector@1.60.1.71139"}
@@ -16,6 +19,13 @@
 {"id": 14727, "field": "name", "en": "Vehena", "hash": "796487fe59fefe34", "src": "collector@1.60.1.70938"}
 {"id": 14728, "field": "name", "en": "Rumstag Proudstrider", "hash": "3e92445b1884bb4a", "src": "collector@1.60.1.70790"}
 {"id": 14729, "field": "name", "en": "Ralston Farnsley", "hash": "344b4822226a58e1", "src": "collector@1.60.1.70862"}
+{"id": 14731, "field": "name", "en": "Lard", "hash": "0a48ab277bfc5146", "src": "collector@1.60.1.71346"}
+{"id": 14736, "field": "name", "en": "Primal Torntusk", "hash": "f3f862adab751c64", "src": "collector@1.60.1.71346"}
+{"id": 14737, "field": "name", "en": "Smith Slagtree", "hash": "80d173bc57c49e63", "src": "collector@1.60.1.71346"}
+{"id": 14738, "field": "name", "en": "Otho Moji'ko", "hash": "e3000589583245f8", "src": "collector@1.60.1.71346"}
+{"id": 14739, "field": "name", "en": "Mystic Yayo'jin", "hash": "bb7b3b2cfc401b22", "src": "collector@1.60.1.71346"}
+{"id": 14740, "field": "name", "en": "Katoom the Angler", "hash": "d311938328633f25", "src": "collector@1.60.1.71346"}
+{"id": 14741, "field": "name", "en": "Huntsman Markhor", "hash": "1a28be89f72c5909", "src": "collector@1.60.1.71346"}
 {"id": 14743, "field": "name", "en": "Jhordy Lapforge", "hash": "27a4f59ff20f1434", "src": "collector@1.60.1.70888"}
 {"id": 14828, "field": "name", "en": "Gelvas Grimegate", "hash": "fe5b465fb2e44502", "src": "collector@1.60.1.70862"}
 {"id": 14829, "field": "name", "en": "Yebb Neblegear", "hash": "cd6a85118ca9486d", "src": "collector@1.60.1.70862"}

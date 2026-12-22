@@ -69,7 +69,7 @@
 {"id": 11116, "field": "name", "en": "A Mangled Journal", "hash": "a637c2eb5e9c230f", "src": "db2@1.60.1.71346"}
 {"id": 11116, "field": "description", "en": "Property of Williden Marshal", "hash": "23615d727c8ce93b", "src": "db2@1.60.1.71346"}
 {"id": 11118, "field": "name", "en": "Archaedic Stone", "hash": "9096189da07a19e6", "src": "db2@1.60.1.71139"}
-{"id": 11118, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71091"}
+{"id": 11118, "field": "description", "en": "Equip: Increases healing done by up to 8 and damage done by up to 3 for all magical spells and effects.", "hash": "c69bbfb9d7ea26ae", "src": "collector@1.60.1.71309"}
 {"id": 11119, "field": "name", "en": "Milly's Harvest", "hash": "b7c26a3d3f9af590", "src": "db2@1.60.1.71346"}
 {"id": 11120, "field": "name", "en": "Belgrom's Hammer", "hash": "561c34a686d7eb33", "src": "db2@1.60.1.71346"}
 {"id": 11121, "field": "name", "en": "Darkwater Talwar", "hash": "634bbb3663c1932c", "src": "db2@1.60.1.71139"}
@@ -707,24 +707,26 @@
 {"id": 11963, "field": "name", "en": "Penance Spaulders", "hash": "ea0da981d7f3cf28", "src": "db2@1.60.1.71139"}
 {"id": 11964, "field": "name", "en": "Swiftstrike Cudgel", "hash": "30258e239f68842a", "src": "db2@1.60.1.71139"}
 {"id": 11965, "field": "name", "en": "Quartz Ring", "hash": "11d16a4e3f620f5e", "src": "db2@1.60.1.71139"}
-{"id": 11965, "field": "description", "en": "Equip: Restores 2 Health per 5 sec.", "hash": "bfd23e85dfb12490", "src": "collector@1.60.1.71309"}
+{"id": 11965, "field": "description", "en": "Equip: +6 Attack Power.", "hash": "888769328c82e856", "src": "collector@1.60.1.71427"}
 {"id": 11966, "field": "name", "en": "Small Sack of Coins", "hash": "29d5be39e419b2b9", "src": "db2@1.60.1.71346"}
 {"id": 11967, "field": "name", "en": "Zircon Band", "hash": "5dd59f98eca3ef79", "src": "db2@1.60.1.71139"}
-{"id": 11967, "field": "description", "en": "Equip: Restores 3 Health per 5 sec.", "hash": "17a5d3921c6c29f6", "src": "collector@1.60.1.71309"}
+{"id": 11967, "field": "description", "en": "Equip: +8 Attack Power.", "hash": "389bc117052c991d", "src": "collector@1.60.1.71346"}
 {"id": 11968, "field": "name", "en": "Amber Hoop", "hash": "726f170b4ab61378", "src": "db2@1.60.1.71139"}
-{"id": 11968, "field": "description", "en": "Equip: Restores 4 Health per 5 sec.", "hash": "6f79689a59272f4b", "src": "collector@1.60.1.71139"}
+{"id": 11968, "field": "description", "en": "Equip: Increases healing done by up to 4 and damage done by up to 1 for all magical spells and effects.", "hash": "dbe9b5812a9cabf1", "src": "collector@1.60.1.71309"}
 {"id": 11969, "field": "name", "en": "Jacinth Circle", "hash": "85040b0c6207364b", "src": "db2@1.60.1.71139"}
+{"id": 11969, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71427"}
 {"id": 11970, "field": "name", "en": "Spinel Ring", "hash": "f36e5529b182d8e6", "src": "db2@1.60.1.71139"}
-{"id": 11970, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.70938"}
+{"id": 11970, "field": "description", "en": "Equip: Increases healing done by up to 5 and damage done by up to 2 for all magical spells and effects.", "hash": "5ae31b9de18af451", "src": "collector@1.60.1.71427"}
 {"id": 11971, "field": "name", "en": "Amethyst Band", "hash": "fbbd10695ae2f2c9", "src": "db2@1.60.1.71139"}
 {"id": 11972, "field": "name", "en": "Carnelian Loop", "hash": "4160af1b887f0eae", "src": "db2@1.60.1.71139"}
+{"id": 11972, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71427"}
 {"id": 11973, "field": "name", "en": "Hematite Link", "hash": "69968c90c55d8136", "src": "db2@1.60.1.71139"}
 {"id": 11974, "field": "name", "en": "Aquamarine Ring", "hash": "cf28e0aac4e4fd2b", "src": "db2@1.60.1.71139"}
 {"id": 11974, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71037"}
 {"id": 11975, "field": "name", "en": "Topaz Ring", "hash": "7f82ce59c70bf1cf", "src": "db2@1.60.1.71139"}
 {"id": 11976, "field": "name", "en": "Sardonyx Knuckle", "hash": "1d78bce21186fe94", "src": "db2@1.60.1.71139"}
 {"id": 11977, "field": "name", "en": "Serpentine Loop", "hash": "76652012e353586b", "src": "db2@1.60.1.71139"}
-{"id": 11977, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71139"}
+{"id": 11977, "field": "description", "en": "Equip: Increases healing done by up to 9 and damage done by up to 3 for all magical spells and effects.", "hash": "3cfb5ebef7a29ba4", "src": "collector@1.60.1.71542"}
 {"id": 11978, "field": "name", "en": "Jasper Link", "hash": "f0b2bd0648bcc73a", "src": "db2@1.60.1.71139"}
 {"id": 11978, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71309"}
 {"id": 11979, "field": "name", "en": "Peridot Circle", "hash": "9ebd241a7a834f9b", "src": "db2@1.60.1.71139"}
@@ -732,26 +734,30 @@
 {"id": 11981, "field": "name", "en": "Lead Band", "hash": "4c5575529b7857cc", "src": "db2@1.60.1.71139"}
 {"id": 11981, "field": "description", "en": "Equip: Restores 1 Mana per 5 sec.", "hash": "9afbc6eb18fdd7ea", "src": "collector@1.60.1.71309"}
 {"id": 11982, "field": "name", "en": "Viridian Band", "hash": "6786d2ca1bc8d9ce", "src": "db2@1.60.1.71139"}
-{"id": 11982, "field": "description", "en": "Equip: Restores 3 Health per 5 sec.", "hash": "17a5d3921c6c29f6", "src": "collector@1.60.1.71139"}
+{"id": 11982, "field": "description", "en": "Equip: +8 Attack Power.", "hash": "389bc117052c991d", "src": "collector@1.60.1.71346"}
 {"id": 11983, "field": "name", "en": "Chrome Ring", "hash": "ca30cbb5b2bef9b6", "src": "db2@1.60.1.71139"}
+{"id": 11983, "field": "description", "en": "Equip: Increased Defense +1 (+0.04% Block Chance, Crit Avoid, Avoid).", "hash": "e7c2fa4539409f05", "src": "collector@1.60.1.71139"}
 {"id": 11984, "field": "name", "en": "Cobalt Ring", "hash": "b22630766e67d34c", "src": "db2@1.60.1.71139"}
+{"id": 11984, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71427"}
 {"id": 11985, "field": "name", "en": "Cerulean Ring", "hash": "86d97181410840d6", "src": "db2@1.60.1.71139"}
+{"id": 11985, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71427"}
 {"id": 11986, "field": "name", "en": "Thallium Hoop", "hash": "b91524f2f2524f6f", "src": "db2@1.60.1.71139"}
-{"id": 11986, "field": "description", "en": "Equip: Increases healing done by up to 6 and damage done by up to 2 for all magical spells and effects.", "hash": "d142ba9d01436958", "src": "collector@1.60.1.71139"}
+{"id": 11986, "field": "description", "en": "Equip: +18 Attack Power.", "hash": "1a01ce50abd91ca9", "src": "collector@1.60.1.71427"}
 {"id": 11987, "field": "name", "en": "Iridium Circle", "hash": "7a6e379aef8f4425", "src": "db2@1.60.1.71139"}
-{"id": 11987, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71091"}
+{"id": 11987, "field": "description", "en": "Equip: Increases healing done by up to 7 and damage done by up to 2 for all magical spells and effects.", "hash": "47a259a220fbde4e", "src": "collector@1.60.1.71346"}
 {"id": 11988, "field": "name", "en": "Tellurium Band", "hash": "11bb81ff6aa5da73", "src": "db2@1.60.1.71139"}
 {"id": 11989, "field": "name", "en": "Vanadium Loop", "hash": "328f87aaa5c974ed", "src": "db2@1.60.1.71139"}
 {"id": 11990, "field": "name", "en": "Selenium Loop", "hash": "1f0b434dbac5185e", "src": "db2@1.60.1.71139"}
-{"id": 11990, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71139"}
+{"id": 11990, "field": "description", "en": "Equip: Increases healing done by up to 9 and damage done by up to 3 for all magical spells and effects.", "hash": "3cfb5ebef7a29ba4", "src": "collector@1.60.1.71542"}
 {"id": 11991, "field": "name", "en": "Quicksilver Ring", "hash": "0c64fd3eaeca1ca3", "src": "db2@1.60.1.71139"}
 {"id": 11992, "field": "name", "en": "Vermilion Band", "hash": "b3b516537ceb2268", "src": "db2@1.60.1.71139"}
 {"id": 11993, "field": "name", "en": "Clay Ring", "hash": "1cabfe5246a8299a", "src": "db2@1.60.1.71139"}
 {"id": 11994, "field": "name", "en": "Coral Band", "hash": "3f696b71e466f17e", "src": "db2@1.60.1.71139"}
 {"id": 11994, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.70938"}
 {"id": 11995, "field": "name", "en": "Ivory Band", "hash": "e98925856059213c", "src": "db2@1.60.1.71139"}
+{"id": 11995, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71427"}
 {"id": 11996, "field": "name", "en": "Basalt Ring", "hash": "3be847da97dffa61", "src": "db2@1.60.1.71139"}
-{"id": 11996, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71139"}
+{"id": 11996, "field": "description", "en": "Equip: Restores 3 Mana per 5 sec.", "hash": "1eb36457ec4acac4", "src": "collector@1.60.1.71427"}
 {"id": 11997, "field": "name", "en": "Greenstone Circle", "hash": "6aca9c73f247baa3", "src": "db2@1.60.1.71139"}
 {"id": 11998, "field": "name", "en": "Jet Loop", "hash": "0545bc853805367f", "src": "db2@1.60.1.71139"}
 {"id": 11998, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71139"}

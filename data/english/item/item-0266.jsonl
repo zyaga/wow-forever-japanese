@@ -1,4 +1,6 @@
+{"id": 266147, "field": "description", "en": "\"The Vessel of Convergence, one of six ritual components requested by Elaren Stargrove.\"", "hash": "5d5f02fc614752c4", "src": "collector@1.60.1.71346"}
 {"id": 266148, "field": "name", "en": "Farmers' Mementos", "hash": "2ac651950e148924", "src": "db2@1.60.1.71346"}
+{"id": 266153, "field": "description", "en": "Equip: Increases healing done by up to 176 and damage done by up to 58 for all magical spells and effects.$B$BEquip: Your healing spells have a chance to bestow a wisp onto your target which heals them for 720 health over 18 sec.$B$BIf brought below 20% health, it flourishes to instantly heal for its remaining potential.", "hash": "16181323f980e772", "src": "collector@1.60.1.71346"}
 {"id": 266154, "field": "name", "en": "Lumber Tree Seed", "hash": "ba1d391627e408e9", "src": "db2@1.60.1.71346"}
 {"id": 266156, "field": "name", "en": "Fresh Manure", "hash": "adcba42692a87c02", "src": "db2@1.60.1.71346"}
 {"id": 266156, "field": "description", "en": "Handle with care.", "hash": "50bc26a86a920dda", "src": "db2@1.60.1.71346"}

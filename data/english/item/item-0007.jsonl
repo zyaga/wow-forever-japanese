@@ -333,6 +333,7 @@
 {"id": 7460, "field": "name", "en": "Knight's Cloak", "hash": "3d15422c89fbc924", "src": "db2@1.60.1.71139"}
 {"id": 7461, "field": "name", "en": "Knight's Bracers", "hash": "f0fb85c2bd94036b", "src": "db2@1.60.1.71139"}
 {"id": 7462, "field": "name", "en": "Knight's Girdle", "hash": "fbb09b7b21303a3b", "src": "db2@1.60.1.71139"}
+{"id": 7462, "field": "description", "en": "Equip: Increased Defense +2 (+0.08% Block Chance, Crit Avoid, Avoid).", "hash": "65660f68dd87a23f", "src": "collector@1.60.1.71346"}
 {"id": 7463, "field": "name", "en": "Sentinel Buckler", "hash": "c25f149187d5eefa", "src": "db2@1.60.1.71139"}
 {"id": 7464, "field": "name", "en": "Glyphs of Summoning", "hash": "eb87c818ccd8a3f5", "src": "db2@1.60.1.71346"}
 {"id": 7464, "field": "description", "en": "Call forth a voidwalker using the summoning circle.", "hash": "9c46052bcc5b1979", "src": "db2@1.60.1.71346"}

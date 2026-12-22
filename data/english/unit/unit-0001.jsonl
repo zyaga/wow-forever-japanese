@@ -17,6 +17,7 @@
 {"id": 1105, "field": "name", "en": "Jern Hornhelm", "hash": "73e2c2e1392343e2", "src": "collector@1.60.1.70862"}
 {"id": 1139, "field": "name", "en": "Magistrate Bluntnose", "hash": "c47d47a77a6d833e", "src": "collector@1.60.1.70862"}
 {"id": 1141, "field": "name", "en": "Angus Stern", "hash": "00072612bb69c29a", "src": "collector@1.60.1.70888"}
+{"id": 1148, "field": "name", "en": "Nerrist", "hash": "2a21cc151ccb1796", "src": "collector@1.60.1.71427"}
 {"id": 1154, "field": "name", "en": "Marek Ironheart", "hash": "16f9d435068a80d3", "src": "collector@1.60.1.70862"}
 {"id": 1156, "field": "name", "en": "Vyrin Swiftwind", "hash": "5dc601ad576549f8", "src": "collector@1.60.1.70862"}
 {"id": 1182, "field": "name", "en": "Brother Anton", "hash": "43a2f68dd3f9946a", "src": "collector@1.60.1.70862"}
@@ -24,6 +25,7 @@
 {"id": 1212, "field": "name", "en": "Bishop Farthing", "hash": "7b83c7854527d712", "src": "collector@1.60.1.70938"}
 {"id": 1215, "field": "name", "en": "Alchemist Mallory", "hash": "350a1bd68168af3a", "src": "collector@1.60.1.70938"}
 {"id": 1217, "field": "name", "en": "Glorin Steelbrow", "hash": "e70423fe8e28b453", "src": "collector@1.60.1.70938"}
+{"id": 1218, "field": "name", "en": "Herbalist Pomeroy", "hash": "ee744613f34d9910", "src": "collector@1.60.1.71542"}
 {"id": 1226, "field": "name", "en": "Maxan Anvol", "hash": "196ad0deda6e3830", "src": "collector@1.60.1.70959"}
 {"id": 1231, "field": "name", "en": "Grif Wildheart", "hash": "d00b8f3c04074cc4", "src": "collector@1.60.1.70790"}
 {"id": 1234, "field": "name", "en": "Hogral Bakkan", "hash": "3c14e95b3862ffc6", "src": "collector@1.60.1.71037"}
@@ -53,6 +55,7 @@
 {"id": 1344, "field": "name", "en": "Prospector Ironband", "hash": "af0ce9052540fc02", "src": "collector@1.60.1.70862"}
 {"id": 1345, "field": "name", "en": "Magmar Fellhew", "hash": "e5ebe6d4387f3aab", "src": "collector@1.60.1.70862"}
 {"id": 1356, "field": "name", "en": "Prospector Stormpike", "hash": "6a82a302b12f5d28", "src": "collector@1.60.1.70862"}
+{"id": 1365, "field": "name", "en": "Goli Krumn", "hash": "0729af70516384ee", "src": "collector@1.60.1.71542"}
 {"id": 1373, "field": "name", "en": "Jarven Thunderbrew", "hash": "3762404f034be5e7", "src": "collector@1.60.1.70959"}
 {"id": 1374, "field": "name", "en": "Rejold Barleybrew", "hash": "bc2ee86ea3c63707", "src": "collector@1.60.1.70862"}
 {"id": 1375, "field": "name", "en": "Marleth Barleybrew", "hash": "d0af05bf6ea5a09d", "src": "collector@1.60.1.70862"}
@@ -115,6 +118,7 @@
 {"id": 1749, "field": "name", "en": "Lady Katrana Prestor", "hash": "4e5ba1ebae675c5e", "src": "collector@1.60.1.70938"}
 {"id": 1776, "field": "name", "en": "Magtoor", "hash": "c68d409d1f9b5f09", "src": "collector@1.60.1.70938"}
 {"id": 1842, "field": "name", "en": "Highlord Taelan Fordring", "hash": "2da8a5a8c174bf04", "src": "collector@1.60.1.71309"}
+{"id": 1854, "field": "name", "en": "High Priest Thel'danis", "hash": "82d267074a20f822", "src": "collector@1.60.1.71427"}
 {"id": 1855, "field": "name", "en": "Tirion Fordring", "hash": "71ce1f0103ffb96c", "src": "collector@1.60.1.71309"}
 {"id": 1872, "field": "name", "en": "Tharek Blackstone", "hash": "4d76b9690b560f6d", "src": "collector@1.60.1.70959"}
 {"id": 1931, "field": "name", "en": "Captured Scarlet Zealot", "hash": "842198be2dfa7356", "src": "collector@1.60.1.70790"}

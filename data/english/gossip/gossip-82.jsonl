@@ -1,3 +1,4 @@
+{"id": "8200a687c11a4eca", "field": "text", "en": "STONE SLEEPS...", "hash": "8200a687c11a4eca", "src": "collector@1.60.1.71542"}
 {"id": "820416bc52658acb", "field": "text", "en": "I'm going to have to kill something, aren't I?", "hash": "820416bc52658acb", "src": "vmangos@13b49dc"}
 {"id": "8204cbeafc364eac", "field": "text", "en": "I know these forests as if they were a part of me... but know that there is still much to be learned from them, and much danger still hidden.", "hash": "8204cbeafc364eac", "src": "vmangos@13b49dc"}
 {"id": "820a964421c70800", "field": "text", "en": "Unfortunately, we're here to deal with the ancient. Drop the barrier.", "hash": "820a964421c70800", "src": "collector@1.60.1.70938"}
@@ -27,6 +28,7 @@
 {"id": "82997d78eae23952", "field": "text", "en": "This hide isn't ready to work with yet. I wish it didn't take so long to make leather. There has to be some way to cut down on all this waiting. It can't be good for my health, you know?", "hash": "82997d78eae23952", "src": "vmangos@13b49dc"}
 {"id": "829cdb307f8e9e7a", "field": "text", "en": "Drink up!  There's more where that came from!", "hash": "829cdb307f8e9e7a", "src": "vmangos@13b49dc"}
 {"id": "82a4f7d115bdd829", "field": "text", "en": "Um, hello!  If you are here about fee collection and/or a summons, then you must have me mistaken for someone else.  Terribly sorry!", "hash": "82a4f7d115bdd829", "src": "vmangos@13b49dc"}
+{"id": "82a66bc9be6700f9", "field": "text", "en": "Me no like face! Smash it in!", "hash": "82a66bc9be6700f9", "src": "collector@1.60.1.71346"}
 {"id": "82a9e9692b1c8b02", "field": "text", "en": "Well hello again, $n!  I don't know how much longer I'm going to keep on trying to set up a shop out in the middle of nowhere.  Still, since you've helped me out in the past, I'll show you some stuff you may find interesting!", "hash": "82a9e9692b1c8b02", "src": "vmangos@13b49dc"}
 {"id": "82aadc52e64e93ff", "field": "text", "en": "The Scourge will not prevail!", "hash": "82aadc52e64e93ff", "src": "vmangos@13b49dc"}
 {"id": "82b4c66d8932a498", "field": "text", "en": "Nothing like a soft breeze and good company for fishing.", "hash": "82b4c66d8932a498", "src": "collector@1.60.1.71037", "npcs": [270545]}

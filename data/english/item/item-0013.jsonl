@@ -608,6 +608,7 @@
 {"id": 13523, "field": "name", "en": "Blood of Innocents", "hash": "9992691763b40c98", "src": "db2@1.60.1.71346"}
 {"id": 13523, "field": "description", "en": "The blood is still fresh.", "hash": "82b83aed89b05346", "src": "db2@1.60.1.71346"}
 {"id": 13524, "field": "name", "en": "Skull of Burning Shadows", "hash": "6871f59ae6593237", "src": "db2@1.60.1.71139"}
+{"id": 13524, "field": "description", "en": "Equip: Improves your chance to hit by 1.0%.", "hash": "76a10ce633557145", "src": "collector@1.60.1.71427"}
 {"id": 13525, "field": "name", "en": "Darkbind Fingers", "hash": "38f756fe323238e4", "src": "db2@1.60.1.71139"}
 {"id": 13526, "field": "name", "en": "Flamescarred Girdle", "hash": "c97a3139e9ccd63b", "src": "db2@1.60.1.71139"}
 {"id": 13527, "field": "name", "en": "Lavawalker Greaves", "hash": "146179286ee2dfb6", "src": "db2@1.60.1.71139"}

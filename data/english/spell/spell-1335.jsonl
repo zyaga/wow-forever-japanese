@@ -3,3 +3,5 @@
 {"id": 1335330, "field": "description", "en": "Inflicts $s1 Fire damage to all enemies in a selected area.", "hash": "ee6c0689890eac39", "src": "db2@1.60.1.71346"}
 {"id": 1335338, "field": "name", "en": "Breath", "hash": "b6d8efc4950e0225", "src": "db2@1.60.1.71346"}
 {"id": 1335423, "field": "name", "en": "(DNT) Wild King Portal Cosmetic Aura", "hash": "5449bf72d17e19e6", "src": "db2@1.60.1.71346"}
+{"id": 1335843, "field": "description", "en": "+24 Attack Power.", "hash": "548ac17909236a76", "src": "collector@1.60.1.71346"}
+{"id": 1335846, "field": "description", "en": "Increases damage and healing done by magical spells and effects by up to 14.", "hash": "8baaf1342a89532e", "src": "collector@1.60.1.71346"}

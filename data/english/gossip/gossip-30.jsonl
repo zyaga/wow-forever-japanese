@@ -26,6 +26,7 @@
 {"id": "30570c5700a68bd3", "field": "text", "en": "I'm done, $g brotha:sista;. Finish up yerself. I'll be restin' meself back on the rock.", "hash": "30570c5700a68bd3", "src": "vmangos@13b49dc"}
 {"id": "305c0adcfe46e30d", "field": "text", "en": "Elder Silvervein can be found near Thelsamar in Loch Modan.", "hash": "305c0adcfe46e30d", "src": "vmangos@13b49dc"}
 {"id": "305c9aaf4a310e23", "field": "text", "en": "%s explodes, lighting the sky up in a brilliant fireworks display! It seems to be beckoning to you, rogue.", "hash": "305c9aaf4a310e23", "src": "vmangos@13b49dc"}
+{"id": "305f83f53930039f", "field": "text", "en": "Your progress is quite impressive. Shall we continue your training?", "hash": "305f83f53930039f", "src": "collector@1.60.1.71427", "npcs": [259287]}
 {"id": "3060fa3df14a5928", "field": "text", "en": "'Bout time fer me to make mah rounds.", "hash": "3060fa3df14a5928", "src": "vmangos@13b49dc"}
 {"id": "30677153be5b3e04", "field": "text", "en": "The Stonehearth Graveyard was taken by the Horde!", "hash": "30677153be5b3e04", "src": "vmangos@13b49dc"}
 {"id": "306a18e99cf65382", "field": "text", "en": "Kill the intruders!", "hash": "306a18e99cf65382", "src": "vmangos@13b49dc"}

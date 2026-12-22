@@ -19,6 +19,7 @@
 {"id": "7844ae0217eb2979", "field": "text", "en": "Smear the ash on my face like war paint!", "hash": "7844ae0217eb2979", "src": "vmangos@13b49dc"}
 {"id": "78465e7dd913366e", "field": "text", "en": "There are no words to describe what happened. Banon twisted and contorted horribly. It sounded like every bone in his body was breaking. His mouth filled with razors and his hands became deadly claws. It took twenty gnolls to fell him, and he killed half of them before it was done.", "hash": "78465e7dd913366e", "src": "collector@1.60.1.70888", "npcs": [259620]}
 {"id": "7846f8f039762a5a", "field": "text", "en": "No!  It can't be...", "hash": "7846f8f039762a5a", "src": "vmangos@13b49dc"}
+{"id": "7853b100da699305", "field": "text", "en": "See him over there? That's $N. They helped quell that disturbance with the constructs before it got out of hand!", "hash": "7853b100da699305", "src": "collector@1.60.1.71346"}
 {"id": "785a78c7e3099649", "field": "text", "en": "I lost my transponder and need another one, Scooty.", "hash": "785a78c7e3099649", "src": "vmangos@13b49dc"}
 {"id": "785b492612a1073f", "field": "text", "en": "To me, my servants!", "hash": "785b492612a1073f", "src": "vmangos@13b49dc"}
 {"id": "785c39bc98e580f2", "field": "text", "en": "The Stormpike Graveyard is cut into the mountains, across the bridge east of Dun Baldar.$B$BNeither side currently controls it.", "hash": "785c39bc98e580f2", "src": "vmangos@13b49dc"}
@@ -47,6 +48,7 @@
 {"id": "78d13ad5323eb683", "field": "text", "en": "Forgive me.", "hash": "78d13ad5323eb683", "src": "vmangos@13b49dc"}
 {"id": "78ddc793e7280802", "field": "text", "en": "The Wailing Caverns has its entrance at the Lushwater Oasis southwest of Crossroads in the Barrens.   ", "hash": "78ddc793e7280802", "src": "vmangos@13b49dc"}
 {"id": "78e678eb738b9156", "field": "text", "en": "Another glorious day of fishin' is ahead of me, Khara. I best get movin'.", "hash": "78e678eb738b9156", "src": "vmangos@13b49dc"}
+{"id": "78e67edd8ea6a360", "field": "text", "en": "Boy, I tell ya. Where do they find these guys?", "hash": "78e67edd8ea6a360", "src": "collector@1.60.1.71346"}
 {"id": "78ec493e99e78248", "field": "text", "en": "These heroics mean nothing, $c.  Your future is sealed and your soul is doomed to servitude!", "hash": "78ec493e99e78248", "src": "vmangos@13b49dc"}
 {"id": "78eeb473e532efbe", "field": "text", "en": "Look above you; thara dormil dorah... ", "hash": "78eeb473e532efbe", "src": "vmangos@13b49dc"}
 {"id": "78f1cfc141ced234", "field": "text", "en": "What is happening to everyone?  I feel... cold...", "hash": "78f1cfc141ced234", "src": "vmangos@13b49dc"}

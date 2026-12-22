@@ -19,6 +19,7 @@
 {"id": "036a13f5e0a55935", "field": "text", "en": "The Horde stands ready now that we have finished with all of our resource gathering. We only wait for the sluggish Alliance to finish with theirs, and then on to glorious battle!", "hash": "036a13f5e0a55935", "src": "vmangos@13b49dc"}
 {"id": "037e8f0a74c325b3", "field": "text", "en": "Skinning", "hash": "037e8f0a74c325b3", "src": "vmangos@13b49dc"}
 {"id": "037f14884e19ee4d", "field": "text", "en": "I don't need a reason to leave you in the dust! Race you there!", "hash": "037f14884e19ee4d", "src": "collector@1.60.1.71037"}
+{"id": "0381094c9d7339ac", "field": "text", "en": "I require flight services out of Hyjal.", "hash": "0381094c9d7339ac", "src": "collector@1.60.1.71346", "npcs": [41861]}
 {"id": "038bccd447dce093", "field": "text", "en": "Gimme my dolly!!", "hash": "038bccd447dce093", "src": "vmangos@13b49dc"}
 {"id": "039ca46f29d1762f", "field": "text", "en": "Uldaman", "hash": "039ca46f29d1762f", "src": "vmangos@13b49dc"}
 {"id": "03a4ea8cdbea3c0d", "field": "text", "en": "That would be Shelene Rhobart.  Take the road southeast out of Brill then head east at the intersection.  She's at a camp along the side of the road.", "hash": "03a4ea8cdbea3c0d", "src": "vmangos@13b49dc"}

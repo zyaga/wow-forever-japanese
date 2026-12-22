@@ -14,9 +14,13 @@
 {"id": 7406, "field": "name", "en": "Oglethorpe Obnoticus", "hash": "ad1b4d1dbd970581", "src": "collector@1.60.1.71037"}
 {"id": 7407, "field": "name", "en": "Chief Engineer Bilgewhizzle", "hash": "1fff9613c58dff5e", "src": "collector@1.60.1.70888"}
 {"id": 7408, "field": "name", "en": "Spigot Operator Luglunket", "hash": "be47bb7e664157dd", "src": "collector@1.60.1.70888"}
+{"id": 7505, "field": "name", "en": "Bloodmage Drazial", "hash": "de37a278d7417592", "src": "collector@1.60.1.71427"}
+{"id": 7506, "field": "name", "en": "Bloodmage Lynnore", "hash": "4703843e87968286", "src": "collector@1.60.1.71346"}
 {"id": 7564, "field": "name", "en": "Marin Noggenfogger", "hash": "4bfaae600f82a81d", "src": "collector@1.60.1.70888"}
 {"id": 7572, "field": "name", "en": "Fallen Hero of the Horde", "hash": "ac2884b660047b2b", "src": "collector@1.60.1.71139"}
 {"id": 7583, "field": "name", "en": "Sprinkle", "hash": "0adeab43abe6d47a", "src": "collector@1.60.1.70888"}
+{"id": 7623, "field": "name", "en": "Dispatch Commander Ruag", "hash": "5cc5e09312653cc4", "src": "collector@1.60.1.71542"}
+{"id": 7643, "field": "name", "en": "Bengor", "hash": "d3dcf7c6539e147f", "src": "collector@1.60.1.71542"}
 {"id": 7683, "field": "name", "en": "Alessandro Luca", "hash": "906ea0490e602b9d", "src": "collector@1.60.1.70790"}
 {"id": 7724, "field": "name", "en": "Senior Surveyor Fizzledowser", "hash": "385a52c9bc8f480f", "src": "collector@1.60.1.71037"}
 {"id": 7733, "field": "name", "en": "Innkeeper Fizzgrimble", "hash": "59f2931b77ded4d2", "src": "collector@1.60.1.70888"}
@@ -31,12 +35,16 @@
 {"id": 7774, "field": "name", "en": "Shay Leafrunner", "hash": "98d25e9f50ec9be4", "src": "collector@1.60.1.71139"}
 {"id": 7775, "field": "name", "en": "Gregan Brewspewer", "hash": "52f016ff662aaa7e", "src": "collector@1.60.1.70938"}
 {"id": 7777, "field": "name", "en": "Rok Orhan", "hash": "3093c0ece35e6573", "src": "collector@1.60.1.71139"}
+{"id": 7780, "field": "name", "en": "Rin'ji", "hash": "d247c632e9d123b0", "src": "collector@1.60.1.71427"}
 {"id": 7784, "field": "name", "en": "Homing Robot OOX-17/TN", "hash": "51d0f8d63d48c875", "src": "collector@1.60.1.71139"}
 {"id": 7794, "field": "name", "en": "McGavan", "hash": "89551943826fc363", "src": "collector@1.60.1.71139"}
+{"id": 7798, "field": "name", "en": "Hank the Hammer", "hash": "89e924e266330982", "src": "collector@1.60.1.71309"}
+{"id": 7801, "field": "name", "en": "Gilveradin Sunchaser", "hash": "47f92ee64e0dcabd", "src": "collector@1.60.1.71346"}
 {"id": 7802, "field": "name", "en": "Galvan the Ancient", "hash": "60544a7fe30b8fb1", "src": "collector@1.60.1.71139"}
 {"id": 7804, "field": "name", "en": "Trenton Lighthammer", "hash": "031c4962ddc3814e", "src": "collector@1.60.1.70888"}
 {"id": 7807, "field": "name", "en": "Homing Robot OOX-22/FE", "hash": "62b323ed5929c56b", "src": "collector@1.60.1.71037"}
 {"id": 7825, "field": "name", "en": "Oran Snakewrithe", "hash": "b5fb53c68af73749", "src": "collector@1.60.1.70862"}
+{"id": 7826, "field": "name", "en": "Ambassador Ardalan", "hash": "d68fed079b5ba3e1", "src": "collector@1.60.1.71346"}
 {"id": 7852, "field": "name", "en": "Pratt McGrubben", "hash": "72c22cedff12810c", "src": "collector@1.60.1.70938"}
 {"id": 7853, "field": "name", "en": "Scooty", "hash": "64aef93dad18122e", "src": "collector@1.60.1.70888"}
 {"id": 7854, "field": "name", "en": "Jangdor Swiftstrider", "hash": "8bd57396c28b3210", "src": "collector@1.60.1.71139"}
@@ -54,6 +62,7 @@
 {"id": 7907, "field": "name", "en": "Daryn Lightwind", "hash": "e2cef1c2cefec14e", "src": "collector@1.60.1.71139"}
 {"id": 7916, "field": "name", "en": "Erelas Ambersky", "hash": "598f2b5930f09413", "src": "collector@1.60.1.71139"}
 {"id": 7917, "field": "name", "en": "Brother Sarno", "hash": "7ddb50d14a3e7f22", "src": "collector@1.60.1.70888"}
+{"id": 7918, "field": "name", "en": "Stone Watcher of Norgannon", "hash": "d66f34635911c156", "src": "collector@1.60.1.71427"}
 {"id": 7937, "field": "name", "en": "High Tinker Mekkatorque", "hash": "6ce2297ad1b39aa6", "src": "collector@1.60.1.70862"}
 {"id": 7941, "field": "name", "en": "Mardrack Greenwell", "hash": "fe8d60aa294f06de", "src": "collector@1.60.1.71139"}
 {"id": 7944, "field": "name", "en": "Tinkmaster Overspark", "hash": "50a40f08f8d87974", "src": "collector@1.60.1.70862"}

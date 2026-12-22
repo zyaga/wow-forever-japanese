@@ -10,6 +10,7 @@
 {"id": "2d21d3b171390cc7", "field": "text", "en": "I heard that there are these huge fish that can walk on land to hunt, and eat people!", "hash": "2d21d3b171390cc7", "src": "vmangos@13b49dc"}
 {"id": "2d228add02bd838c", "field": "text", "en": "You will listen to this, vile duke!  I am not your Twilight's Hammer lapdog!  I am here to challenge you!  Come!  Come, and meet your death...", "hash": "2d228add02bd838c", "src": "vmangos@13b49dc"}
 {"id": "2d2f6cb8b932efa2", "field": "text", "en": "%s calls for help!", "hash": "2d2f6cb8b932efa2", "src": "vmangos@13b49dc"}
+{"id": "2d31a5d35294007f", "field": "text", "en": "Someone! Help me!", "hash": "2d31a5d35294007f", "src": "collector@1.60.1.71139"}
 {"id": "2d379281255d120f", "field": "text", "en": "I have little time to sit and have idle banter with you. If you desire one of my steeds, seek Velma over there and she will teach you how to ride a skeletal steed.\r\n\r\nI would not have you harming one of my beautiful horses with your ignorance.", "hash": "2d379281255d120f", "src": "forever-vo@025070f", "npcs": [4731]}
 {"id": "2d3ccfb27940744c", "field": "text", "en": "At last, the serum is complete, $n. Now, come closer. We must talk.", "hash": "2d3ccfb27940744c", "src": "vmangos@13b49dc"}
 {"id": "2d4b0e0f80304739", "field": "text", "en": "I will hurry back to Vahlarriel. Finish off those that you can--I should be fine on my own from here.", "hash": "2d4b0e0f80304739", "src": "vmangos@13b49dc"}

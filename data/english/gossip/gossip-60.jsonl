@@ -32,6 +32,7 @@
 {"id": "60935615b096cc27", "field": "text", "en": "Greetings young $c. It is here that your Warchief challenged Orgrim Doomhammer! Although it happened so many years ago, it is an image still fresh in my mind.", "hash": "60935615b096cc27", "src": "vmangos@13b49dc"}
 {"id": "60941e4970c33522", "field": "text", "en": "ROOKERY MINION SPAWN DEBUG", "hash": "60941e4970c33522", "src": "vmangos@13b49dc"}
 {"id": "609c847e30ed4a5c", "field": "text", "en": "I can teach you the finer points of Mechanostrider Piloting, provided you have enough gold to cover the lesson!", "hash": "609c847e30ed4a5c", "src": "vmangos@13b49dc"}
+{"id": "609db254f5347f9f", "field": "text", "en": "I have regrets about the items you gave me. Maybe I could buy replacements?", "hash": "609db254f5347f9f", "src": "collector@1.60.1.71542", "npcs": [230319]}
 {"id": "60a05a906b9dad68", "field": "text", "en": "Call me \"Boss\".  What have you got for me!", "hash": "60a05a906b9dad68", "src": "vmangos@13b49dc"}
 {"id": "60a8da6e9650954f", "field": "text", "en": "Whoa! This is way more than what I bargained for, you're on your own, Slim!", "hash": "60a8da6e9650954f", "src": "vmangos@13b49dc"}
 {"id": "60aa0093f4e0caae", "field": "text", "en": "%s misses...", "hash": "60aa0093f4e0caae", "src": "vmangos@13b49dc"}

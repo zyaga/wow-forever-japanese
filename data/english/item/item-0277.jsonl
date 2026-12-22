@@ -132,8 +132,10 @@
 {"id": 277172, "field": "name", "en": "Corrupted Chillhowl Shard", "hash": "67fca80b08e33f25", "src": "db2@1.60.1.71346"}
 {"id": 277174, "field": "name", "en": "Corrupted Dreadspinner Shard", "hash": "5053d76467451095", "src": "db2@1.60.1.71346"}
 {"id": 277175, "field": "name", "en": "Corrupted Tangleclaw Shard", "hash": "6ae5006768b1f92e", "src": "db2@1.60.1.71346"}
+{"id": 277175, "field": "description", "en": "Use: Combine all shards found within the Barrow Deeps into something new.", "hash": "7f1df2b41a9103cb", "src": "collector@1.60.1.71427"}
 {"id": 277178, "field": "name", "en": "Corrupted Sorrowful Shard", "hash": "126f17789853f54e", "src": "db2@1.60.1.71346"}
 {"id": 277179, "field": "name", "en": "Corrupted Amethrax Shard", "hash": "2965b577ca02c06e", "src": "db2@1.60.1.71346"}
+{"id": 277179, "field": "description", "en": "Use: Combine all shards found within the Barrow Deeps into something new.", "hash": "7f1df2b41a9103cb", "src": "collector@1.60.1.71427"}
 {"id": 277190, "field": "name", "en": "Fang of Githyiss", "hash": "c0cb6394dcf78856", "src": "db2@1.60.1.71346"}
 {"id": 277194, "field": "name", "en": "Trollbane Conquests", "hash": "3401d39665c9f9b6", "src": "db2@1.60.1.71346"}
 {"id": 277195, "field": "name", "en": "The Forsaken Ally", "hash": "32ee1f1c31cbe887", "src": "db2@1.60.1.71346"}

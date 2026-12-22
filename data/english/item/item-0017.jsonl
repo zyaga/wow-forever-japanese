@@ -76,10 +76,14 @@
 {"id": 17061, "field": "name", "en": "Juno's Shadow", "hash": "e4aedb71bfb7d7c2", "src": "db2@1.60.1.71139"}
 {"id": 17062, "field": "name", "en": "Recipe: Mithril Head Trout", "hash": "fa780dda0409538e", "src": "db2@1.60.1.71346"}
 {"id": 17062, "field": "description", "en": "Teaches you how to cook Mithril Head Trout.", "hash": "cf95cae9fc4c09a6", "src": "db2@1.60.1.71346"}
+{"id": 17064, "field": "description", "en": "Equip: Restores 10 Mana per 5 sec.$B$BEquip: Restores 235 Mana when you kill a Dragonkin that gives experience. This effect cannot occur more than once every 10 sec.", "hash": "77fb760e536a3b6f", "src": "collector@1.60.1.71346"}
+{"id": 17067, "field": "description", "en": "Equip: Increases damage and healing done by magical spells and effects by up to 20.$B$BUse: Summons a Skeleton that will protect you for 1 min.", "hash": "b9cd687cfe118cd6", "src": "collector@1.60.1.71346"}
+{"id": 17068, "field": "description", "en": "Chance on hit: Sends a shadowy bolt at the enemy, causing 115 to 193 Shadow damage.", "hash": "4ee39ab1bca69a3e", "src": "collector@1.60.1.71346"}
 {"id": 17073, "field": "name", "en": "Earthshaker", "hash": "990139fc0a9bd242", "src": "db2@1.60.1.71346"}
 {"id": 17073, "field": "description", "en": "Knocks down all nearby enemies for $d.", "hash": "2c47ce6ca40fb222", "src": "db2@1.60.1.71346"}
 {"id": 17074, "field": "name", "en": "Shadowstrike", "hash": "cb12c7cbf8292281", "src": "db2@1.60.1.70532"}
 {"id": 17074, "field": "description", "en": "Steals $s1 life from target enemy.\nTransforms Shadowstrike into Thunderstrike.", "hash": "477ef2c18ddef5ca", "src": "db2@1.60.1.70532"}
+{"id": 17075, "field": "description", "en": "Chance on hit: Delivers a fatal wound for 216 to 303 Physical damage. Deals 75% increased damage to targets below 25% health.", "hash": "341cdfdf67661a30", "src": "collector@1.60.1.71346"}
 {"id": 17111, "field": "name", "en": "Blazefury Medallion", "hash": "d4e23277fa799a48", "src": "db2@1.60.1.71346"}
 {"id": 17111, "field": "description", "en": "Adds 2 fire damage to your melee attacks.", "hash": "ba4c80eb6af95fea", "src": "db2@1.60.1.71346"}
 {"id": 17114, "field": "name", "en": "Araj's Phylactery Shard", "hash": "2c125704d2e3ce36", "src": "db2@1.60.1.71346"}
@@ -401,6 +405,7 @@
 {"id": 17709, "field": "description", "en": "Teaches you how to make an Elixir of Frost Power.", "hash": "5ac7ed64eb140641", "src": "db2@1.60.1.71346"}
 {"id": 17710, "field": "name", "en": "Charstone Dirk", "hash": "5096b70cece2560d", "src": "db2@1.60.1.71139"}
 {"id": 17711, "field": "name", "en": "Elemental Rockridge Leggings", "hash": "0643da66eea466eb", "src": "db2@1.60.1.71139"}
+{"id": 17712, "field": "description", "en": "Use: Adds this toy to your Toy Box.", "hash": "2a954a39d838053c", "src": "collector@1.60.1.71542"}
 {"id": 17713, "field": "name", "en": "Blackstone Ring", "hash": "104445b305b3ef22", "src": "db2@1.60.1.71139"}
 {"id": 17713, "field": "description", "en": "Equip: Improves your chance to hit by 1.0%.$B$BEquip: +20 Attack Power.", "hash": "1250b3ea3bd78ea2", "src": "collector@1.60.1.70862"}
 {"id": 17714, "field": "name", "en": "Bracers of the Stone Princess", "hash": "e5a0f0a46b2ced25", "src": "db2@1.60.1.71139"}

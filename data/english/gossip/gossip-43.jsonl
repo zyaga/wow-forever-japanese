@@ -26,6 +26,7 @@
 {"id": "436f10e2dec37751", "field": "text", "en": "Ooh, looks like somebody ruffled old Buzzbeak's feathers.", "hash": "436f10e2dec37751", "src": "collector@1.60.1.71139"}
 {"id": "437280c13549b9b1", "field": "text", "en": "We need more wolves! Come to the stables and help!", "hash": "437280c13549b9b1", "src": "vmangos@13b49dc"}
 {"id": "43740eb78425d500", "field": "text", "en": "The village of Dolanaar atop Teldrassil is home to Elder Bladeleaf.", "hash": "43740eb78425d500", "src": "vmangos@13b49dc"}
+{"id": "4374845a6f9757f3", "field": "text", "en": "Uhh, on second thought, that cliff is pretty steep. Imagine if I slipped and broke my ankle! I couldn't ask you to carry me.", "hash": "4374845a6f9757f3", "src": "collector@1.60.1.71346"}
 {"id": "437500bc404c8a7d", "field": "text", "en": "%s emerges from the log hovel and catches you tampering with the grain stores!", "hash": "437500bc404c8a7d", "src": "vmangos@13b49dc"}
 {"id": "437a3090fcce0fd0", "field": "text", "en": "Greetings, High Priestess. I am a Skyborne of the High Order. I've been sent by Highlord Bolvar Fordragon to meet you.", "hash": "437a3090fcce0fd0", "src": "collector@1.60.1.70790", "npcs": [7999]}
 {"id": "438105ede1ec715b", "field": "text", "en": "Now we must wait, $N. It won't be long before the naga realize what we have done.", "hash": "438105ede1ec715b", "src": "vmangos@13b49dc"}

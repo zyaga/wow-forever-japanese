@@ -718,6 +718,7 @@
 {"id": 9486, "field": "name", "en": "Supercharger Battle Axe", "hash": "5a1190e683eb5787", "src": "db2@1.60.1.71139"}
 {"id": 9486, "field": "description", "en": "Blasts a target for $s1 Nature damage.", "hash": "37bddcc4fb608d30", "src": "db2@1.60.1.71139"}
 {"id": 9487, "field": "name", "en": "Hi-Tech Supergun", "hash": "e89cba1db8cc2df0", "src": "db2@1.60.1.71139"}
+{"id": 9487, "field": "description", "en": "Equip: Increased Defense +3 (+0.12% Block Chance, Crit Avoid, Avoid).", "hash": "db58a5b391299c25", "src": "collector@1.60.1.71139"}
 {"id": 9488, "field": "name", "en": "Oscillating Power Hammer", "hash": "1e62db0af3bfc20a", "src": "db2@1.60.1.71139"}
 {"id": 9489, "field": "name", "en": "Gyromatic Icemaker", "hash": "f4aa49909e6e4d26", "src": "db2@1.60.1.71139"}
 {"id": 9490, "field": "name", "en": "Gizmotron Megachopper", "hash": "f0e4ad73ed123dc0", "src": "db2@1.60.1.71139"}
@@ -803,6 +804,7 @@
 {"id": 9581, "field": "name", "en": "Verdant Note", "hash": "183c3d84207b98d8", "src": "db2@1.60.1.71346"}
 {"id": 9587, "field": "name", "en": "Thawpelt Sack", "hash": "d9c651a88cd07eb3", "src": "db2@1.60.1.71346"}
 {"id": 9588, "field": "name", "en": "Nogg's Gold Ring", "hash": "048565255871a0b4", "src": "db2@1.60.1.71139"}
+{"id": 9588, "field": "description", "en": "Equip: Increased Defense +3 (+0.12% Block Chance, Crit Avoid, Avoid).", "hash": "db58a5b391299c25", "src": "collector@1.60.1.71139"}
 {"id": 9589, "field": "name", "en": "Encrusted Minerals", "hash": "c26d4a0b8f693a13", "src": "db2@1.60.1.71346"}
 {"id": 9590, "field": "name", "en": "Splintered Log", "hash": "0f5f1247e0e39065", "src": "db2@1.60.1.71346"}
 {"id": 9591, "field": "name", "en": "Resilient Sinew", "hash": "f52915b2578d873d", "src": "db2@1.60.1.71346"}

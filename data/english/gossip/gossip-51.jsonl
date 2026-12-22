@@ -24,6 +24,7 @@
 {"id": "5197f79654486d36", "field": "text", "en": "Well now, I haven't seen blades this fine since I left Lordaron with Proudmore and her people. I can't teach ye much more it seems, but if ye were to find Borgus Steelhand I bet he could show ye some things. Finest weaponsmith I ever met.", "hash": "5197f79654486d36", "src": "vmangos@13b49dc"}
 {"id": "519fd7700cf36199", "field": "text", "en": "Wind's greetings, friend. I've been authorized to offer fellow $R quick passage to the city of Stormwind. Please feel free to utilize this portal at your leisure.", "hash": "519fd7700cf36199", "src": "forever-vo@025070f", "npcs": [259084]}
 {"id": "51a1dbef0b134bbb", "field": "text", "en": "You are constantly surprising me with what a person can live through.", "hash": "51a1dbef0b134bbb", "src": "vmangos@13b49dc"}
+{"id": "51a30f1e31912aea", "field": "text", "en": "Close enough. I can make the rest of my way from here. I'm fast on my feet now that I've had a good stretch. Hey, tell Wharfmaster Lozgil you rescued me. I'm sure he'll be thrilled to hear I'm still alive!", "hash": "51a30f1e31912aea", "src": "collector@1.60.1.71346"}
 {"id": "51a32ae824f9c865", "field": "text", "en": "Release your rage!", "hash": "51a32ae824f9c865", "src": "vmangos@13b49dc"}
 {"id": "51a4315366faa2e4", "field": "text", "en": "Fascinating, Lorekeeper. Continue please.", "hash": "51a4315366faa2e4", "src": "vmangos@13b49dc"}
 {"id": "51a6902c9903c685", "field": "text", "en": "%s continues searching, placing more skulls in his crate.", "hash": "51a6902c9903c685", "src": "vmangos@13b49dc"}

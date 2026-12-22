@@ -47,6 +47,7 @@
 {"id": 274023, "field": "name", "en": "Stolen Wastewander Cowl", "hash": "cbdd81e4864978b1", "src": "db2@1.60.1.71346"}
 {"id": 274023, "field": "description", "en": "Use: Add this appearance to your Account collection.", "hash": "e0037bc6426a5db2", "src": "collector@1.60.1.70959"}
 {"id": 274024, "field": "name", "en": "Fizzbolt's Fashionable Fedora", "hash": "8ac7d21a998fc275", "src": "db2@1.60.1.71346"}
+{"id": 274024, "field": "description", "en": "Use: Add this appearance to your Account collection.", "hash": "e0037bc6426a5db2", "src": "collector@1.60.1.71346"}
 {"id": 274025, "field": "name", "en": "Guardians of Hyjal Tabard", "hash": "c468e0a363313353", "src": "db2@1.60.1.71346"}
 {"id": 274026, "field": "name", "en": "Extravagant Extravaganza Coin", "hash": "1f26d0cb94cb9976", "src": "db2@1.60.1.71346"}
 {"id": 274026, "field": "description", "en": "Awarded to the winners of the Stranglethorn Fishing Extravaganza. Exchange for a prize of your choosing from Jang.", "hash": "60a0554de3fb5380", "src": "db2@1.60.1.71346"}
@@ -335,6 +336,7 @@
 {"id": 274598, "field": "name", "en": "Bloodslash Axe", "hash": "fc5bfbde13460201", "src": "db2@1.60.1.71139"}
 {"id": 274599, "field": "name", "en": "Oathbound Bracers", "hash": "c0dc793836c904dd", "src": "db2@1.60.1.71139"}
 {"id": 274600, "field": "name", "en": "Berserker Shackles", "hash": "f936b454d85f127f", "src": "db2@1.60.1.71139"}
+{"id": 274600, "field": "description", "en": "Equip: Increased Defense +6 (+0.24% Block Chance, Crit Avoid, Avoid).", "hash": "4c9166448d599c90", "src": "collector@1.60.1.71427"}
 {"id": 274601, "field": "name", "en": "Harpoon of Command", "hash": "ac73737555876320", "src": "db2@1.60.1.71139"}
 {"id": 274602, "field": "name", "en": "Brinebelly Leggings", "hash": "7ef61351b9a34462", "src": "db2@1.60.1.71139"}
 {"id": 274603, "field": "name", "en": "Dreadfrost Saber", "hash": "8ad89652f0da81be", "src": "db2@1.60.1.71139"}

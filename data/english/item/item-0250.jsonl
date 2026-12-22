@@ -206,6 +206,7 @@
 {"id": 250508, "field": "name", "en": "Veteran's Gloves", "hash": "b4ea35f0b36601b4", "src": "db2@1.60.1.71346"}
 {"id": 250509, "field": "name", "en": "Guard's Gloves", "hash": "45c8bcb865ec50d5", "src": "db2@1.60.1.71346"}
 {"id": 250510, "field": "name", "en": "Protector's Gloves", "hash": "fa81da50dbb442d8", "src": "db2@1.60.1.71346"}
+{"id": 250510, "field": "description", "en": "Equip: Increased Defense +3 (+0.12% Block Chance, Crit Avoid, Avoid).$B$BEquip: Increases damage and healing done by magical spells and effects by up to 5.", "hash": "46e02c167075ffc9", "src": "collector@1.60.1.71309"}
 {"id": 250511, "field": "name", "en": "Acolyte's Gloves", "hash": "51ef29f937340489", "src": "db2@1.60.1.71346"}
 {"id": 250512, "field": "name", "en": "Crusader's Gloves", "hash": "f553718cdeab1b5d", "src": "db2@1.60.1.71346"}
 {"id": 250513, "field": "name", "en": "Veteran's Chain Belt", "hash": "00d8c30cad088aeb", "src": "db2@1.60.1.71346"}
@@ -244,7 +245,9 @@
 {"id": 250545, "field": "name", "en": "Shining Mithril Gauntlet", "hash": "1fe6a3f95d71b8fa", "src": "db2@1.60.1.71346"}
 {"id": 250546, "field": "name", "en": "Officer's Boots", "hash": "8e4a9618cd5da456", "src": "db2@1.60.1.71346"}
 {"id": 250547, "field": "name", "en": "Sentinel's Boots", "hash": "d7064d28922238a1", "src": "db2@1.60.1.71346"}
+{"id": 250547, "field": "description", "en": "Equip: Increased Defense +9 (+0.36% Crit Avoid, Block Chance, Avoid).", "hash": "0d70729a0bd814b8", "src": "collector@1.60.1.71346"}
 {"id": 250548, "field": "name", "en": "Warder's Boots", "hash": "31b23a0ed1dcb228", "src": "db2@1.60.1.71346"}
+{"id": 250548, "field": "description", "en": "Equip: Increased Defense +9 (+0.36% Crit Avoid, Block Chance, Avoid).$B$BEquip: Increases damage and healing done by magical spells and effects by up to 9.", "hash": "5837d6509966af46", "src": "collector@1.60.1.71346"}
 {"id": 250549, "field": "name", "en": "Prefect's Boots", "hash": "e665c9b32a493c87", "src": "db2@1.60.1.71346"}
 {"id": 250550, "field": "name", "en": "Justicar's Boots", "hash": "5813c885ac247488", "src": "db2@1.60.1.71346"}
 {"id": 250551, "field": "name", "en": "Officer's Gloves", "hash": "8517a638d91529dc", "src": "db2@1.60.1.71346"}

@@ -75,6 +75,8 @@
 {"id": 280180, "field": "name", "en": "Shipping Label", "hash": "e6d6b8f11fa6869a", "src": "db2@1.60.1.71346"}
 {"id": 280181, "field": "name", "en": "Redstone Basilisk Scale", "hash": "01373ae6287a0678", "src": "db2@1.60.1.71346"}
 {"id": 280203, "field": "name", "en": "Jameson's Training Sword", "hash": "4afdf669afc9a373", "src": "db2@1.60.1.71346"}
+{"id": 280206, "field": "description", "en": "Equip: +36 Attack Power against Undead.$B$BChance on hit: Deal 151 to 185 Holy damage to the target. Deals 3 times as much damage to Undead and Demons.", "hash": "46c9fd037d764173", "src": "collector@1.60.1.71427"}
+{"id": 280213, "field": "description", "en": "Equip: Increases healing done by up to 37 and damage done by up to 12 for all magical spells and effects.$B$BEquip: Reduces the hit chance of Fear effects against you by 5%.", "hash": "6e9d5cdba92aea84", "src": "collector@1.60.1.71346"}
 {"id": 280304, "field": "name", "en": "Invisible Dagger", "hash": "24e1060e2b7cae8c", "src": "db2@1.60.1.71139"}
 {"id": 280306, "field": "name", "en": "Whimsical Waistwrap", "hash": "d4e6cc45e2656be1", "src": "db2@1.60.1.71346"}
 {"id": 280307, "field": "name", "en": "Gizmo Girdle", "hash": "d31940a6fc403fd3", "src": "db2@1.60.1.71346"}
@@ -143,6 +145,7 @@
 {"id": 280544, "field": "name", "en": "Cerulean Prideclaw", "hash": "66edc0264cad6ccb", "src": "db2@1.60.1.71346"}
 {"id": 280544, "field": "description", "en": "Teaches you how to summon this mount.", "hash": "720161a49ee51ea5", "src": "db2@1.60.1.71346"}
 {"id": 280567, "field": "name", "en": "Small Sack of Gems", "hash": "41556cae629ed688", "src": "db2@1.60.1.71346"}
+{"id": 280579, "field": "description", "en": "Use: Teaches you how to summon this mount.", "hash": "af69964ad50f2609", "src": "collector@1.60.1.71346"}
 {"id": 280604, "field": "name", "en": "Rage of the Storm", "hash": "d26761d267ee0bf7", "src": "db2@1.60.1.71346"}
 {"id": 280604, "field": "description", "en": "Increases the damage dealt by your Stormstrike ability by $m1%.", "hash": "631b983b0a3ba79b", "src": "db2@1.60.1.71346"}
 {"id": 280605, "field": "name", "en": "Tidebringer's Claw", "hash": "026c91b1c547f392", "src": "db2@1.60.1.71346"}
@@ -195,3 +198,4 @@
 {"id": 280841, "field": "name", "en": "Stolen Weapon", "hash": "89bd77773a76d4fb", "src": "db2@1.60.1.71346"}
 {"id": 280911, "field": "name", "en": "Spiked Collar", "hash": "a74c0964fd3ff81a", "src": "db2@1.60.1.71346"}
 {"id": 280943, "field": "name", "en": "Tome of Tremayne Family Blacksmithing Techniques", "hash": "d175937690cb7a8f", "src": "db2@1.60.1.71346"}
+{"id": 280988, "field": "description", "en": "Equip: Increased Defense +8.$B$BEquip: Increased Feral Combat +1.", "hash": "d9f091b19a4cf46e", "src": "collector@1.60.1.71346"}

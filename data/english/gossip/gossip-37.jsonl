@@ -12,6 +12,7 @@
 {"id": "373814e9bca34b13", "field": "text", "en": "RUN! RUN FOR HILLS!", "hash": "373814e9bca34b13", "src": "vmangos@13b49dc"}
 {"id": "373c11fe7bd9a723", "field": "text", "en": "You get down from there right now!  I don't want you climbing that thing.  It's not safe.", "hash": "373c11fe7bd9a723", "src": "vmangos@13b49dc"}
 {"id": "373ee341c4e64826", "field": "text", "en": "Come get yer fresh bread!", "hash": "373ee341c4e64826", "src": "vmangos@13b49dc"}
+{"id": "373f23e54cde1d06", "field": "text", "en": "<Upon walking up to this horse, its ears swivel towards you and it looks alert. Its stance is relaxed as it keeps a watchful eye on you.$B$BExamining the horse, you can see it has seen some action, as it has a few small scars. Perhaps it was already used by the Stormwind guard? It seems to be a bit impatient, as if ready to once again be out in the world adventuring. It paws one hoof at the ground and watches you.$B$BIt seems you have impressed it and it is willing to accept you as its adventuring rider and companion.>", "hash": "373f23e54cde1d06", "src": "collector@1.60.1.71542", "npcs": [267674]}
 {"id": "37403fa69a78325e", "field": "text", "en": "Warsong Gulch", "hash": "37403fa69a78325e", "src": "vmangos@13b49dc"}
 {"id": "3743095dd5fd0cb0", "field": "text", "en": "I can't handle this $n alone! Help!", "hash": "3743095dd5fd0cb0", "src": "vmangos@13b49dc"}
 {"id": "37455bce1587b1c1", "field": "text", "en": "Toil not in matters of the past, $n!", "hash": "37455bce1587b1c1", "src": "vmangos@13b49dc"}

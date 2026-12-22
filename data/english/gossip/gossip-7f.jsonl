@@ -46,3 +46,4 @@
 {"id": "7fdfc75ee6e59938", "field": "text", "en": "Ahh... food It's 'bout time.", "hash": "7fdfc75ee6e59938", "src": "vmangos@13b49dc"}
 {"id": "7fe14bc086538afb", "field": "text", "en": "Priest trainer?  You go to outer ring of War Quarter and look for them there.", "hash": "7fe14bc086538afb", "src": "vmangos@13b49dc"}
 {"id": "7fe9dec311167360", "field": "text", "en": "I have lost my Cape of Eternal Justice. Are you able to replace it for me?", "hash": "7fe9dec311167360", "src": "vmangos@13b49dc"}
+{"id": "7ffb885185063ace", "field": "text", "en": "I'm afraid we're not up and running just yet. Please do check back later!", "hash": "7ffb885185063ace", "src": "collector@1.60.1.71542", "npcs": [275212]}

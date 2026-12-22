@@ -22,6 +22,8 @@
 {"id": 84149, "field": "title", "en": "An Earnest Proposition", "hash": "5744ae45ee77e6f7", "src": "wdb@1.60.1.71346"}
 {"id": 84149, "field": "objectives", "en": "Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Magister's Bindings to Deliana in Ironforge.", "hash": "cd8de600f18631d5", "src": "wdb@1.60.1.71346"}
 {"id": 84149, "field": "description", "en": "Well met, $c.  I've something that might interest you.$B$BI have in my possession a set of armor much like the one worn by those of your profession, but of much higher quality.  I'd be willing to trade the bracers for ordinary ones in exchange for a small favor.$B$BThe blood of the frostsabers and bears that inhabit Winterspring has properties I'm in need of at the moment.  Bring me a sizeable sample of it along with the bracers and a small amount of gold.  You shall find the effort worth your while.", "hash": "9df430b97a8119e0", "src": "wdb@1.60.1.71346"}
+{"id": 84149, "field": "progress", "en": "Have you brought me what I requested of you, $N?", "hash": "bb2381b8567feef6", "src": "collector@1.60.1.71542"}
+{"id": 84149, "field": "completion", "en": "Excellent! Let's perform the trade then. It's hard to part with this excellent armor, but I'm afraid I won't be needing it any time soon.$B$BIf you're interested in performing more work for me, I might be willing to give up the rest of the pieces.", "hash": "36250d2f60423ea9", "src": "collector@1.60.1.71542"}
 {"id": 84150, "field": "title", "en": "An Earnest Proposition", "hash": "5744ae45ee77e6f7", "src": "wdb@1.60.1.71346"}
 {"id": 84150, "field": "objectives", "en": "Acquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Lightforge Bracers to Deliana in Ironforge.", "hash": "6b9021b20566c40d", "src": "wdb@1.60.1.71346"}
 {"id": 84150, "field": "description", "en": "Well met, $c.  I've something that might interest you.$B$BI have in my possession a set of armor much like the one worn by those of your profession, but of much higher quality.  I'd be willing to trade the bracers for ordinary ones in exchange for a small favor.$B$BThe blood of the frostsabers and bears that inhabit Winterspring has properties I'm in need of at the moment.  Bring me a sizeable sample of it along with the bracers and a small amount of gold.  You shall find the effort worth your while.", "hash": "9df430b97a8119e0", "src": "wdb@1.60.1.71346"}
@@ -70,6 +72,8 @@
 {"id": 84165, "field": "title", "en": "Just Compensation", "hash": "467758ec92279ae5", "src": "wdb@1.60.1.71346"}
 {"id": 84165, "field": "objectives", "en": "Bring a Magister's Belt and a set of Magister's Gloves to Deliana in Ironforge.\r\n", "hash": "6d622b41b1f66d4c", "src": "wdb@1.60.1.71346"}
 {"id": 84165, "field": "description", "en": "You kept your word and brought the device built by Mux.  I believe a reward is in order if I'm to keep you interested in saving my skin.  Bring me an ordinary belt and a set of gloves that you wish to upgrade.", "hash": "6a914bc9309ec29a", "src": "wdb@1.60.1.71346"}
+{"id": 84165, "field": "progress", "en": "You're ready to perform the trade?", "hash": "6608fbe7a3784aee", "src": "collector@1.60.1.71542"}
+{"id": 84165, "field": "completion", "en": "You've kept your end of the bargain, I shall keep mine.$B$BJust remember that I'm holding on to the best pieces until your work is finished.", "hash": "86434e096ae72f30", "src": "collector@1.60.1.71542"}
 {"id": 84166, "field": "title", "en": "Just Compensation", "hash": "467758ec92279ae5", "src": "wdb@1.60.1.71346"}
 {"id": 84166, "field": "objectives", "en": "Bring a Lightforge Belt and a set of Lightforge Gauntlets to Deliana in Ironforge.\r\n", "hash": "7329ffd8751a4ce5", "src": "wdb@1.60.1.71346"}
 {"id": 84166, "field": "description", "en": "You kept your word and brought the device built by Mux.  I believe a reward is in order if I'm to keep you interested in saving my skin.  Bring me the belt and set of gauntlets that you wish to upgrade.  I promise the ones I give you in return will be far superior.", "hash": "35c57e0be1d20782", "src": "wdb@1.60.1.71346"}
@@ -237,8 +241,14 @@
 {"id": 84396, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71309"}
 {"id": 84396, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71309"}
 {"id": 84397, "field": "title", "en": "Northern Kalimdor - A Comprehensive Guide", "hash": "1b1a6b97146fe621", "src": "wdb@1.60.1.71346"}
+{"id": 84397, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71346"}
+{"id": 84397, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71346"}
 {"id": 84398, "field": "title", "en": "A Study of the Light", "hash": "ddb1ac8377b3c3f5", "src": "wdb@1.60.1.71346"}
+{"id": 84398, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71542"}
+{"id": 84398, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71542"}
 {"id": 84399, "field": "title", "en": "Ka-Boom!", "hash": "41be4c43aa40c813", "src": "wdb@1.60.1.71346"}
+{"id": 84399, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71346"}
+{"id": 84399, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71346"}
 {"id": 84400, "field": "title", "en": "The Knight and the Lady", "hash": "ec2c7ac866b88b9c", "src": "wdb@1.60.1.71346"}
 {"id": 84401, "field": "title", "en": "Scourge: Undead Menace or Misunderstood?", "hash": "d1d7a21a1478ee64", "src": "wdb@1.60.1.71346"}
 {"id": 84402, "field": "title", "en": "Necromancy 101", "hash": "aebf1ec4897e8522", "src": "wdb@1.60.1.71346"}

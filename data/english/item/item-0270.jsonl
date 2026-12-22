@@ -108,6 +108,7 @@
 {"id": 270114, "field": "name", "en": "Dragonscale Pants", "hash": "bccc09d046930065", "src": "db2@1.60.1.71346"}
 {"id": 270115, "field": "name", "en": "Leggings of Freedom and Sorrow", "hash": "0f6736accb424414", "src": "db2@1.60.1.71139"}
 {"id": 270117, "field": "name", "en": "Shapeshifter's Helm", "hash": "b3da16fad100a442", "src": "db2@1.60.1.71139"}
+{"id": 270117, "field": "description", "en": "Equip: Increased Defense +7 (+0.28% Crit Avoid, Block Chance, Avoid).", "hash": "19dac72cb3ef1787", "src": "collector@1.60.1.71346"}
 {"id": 270118, "field": "name", "en": "Cindercloth Gown", "hash": "599a80bc4b849ae8", "src": "db2@1.60.1.71346"}
 {"id": 270119, "field": "name", "en": "Dark Iron Signet", "hash": "6215fb799dc2c31d", "src": "db2@1.60.1.71139"}
 {"id": 270120, "field": "name", "en": "Boots of Requite", "hash": "75cef5d42c898bc7", "src": "db2@1.60.1.71139"}

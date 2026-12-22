@@ -9,6 +9,7 @@
 {"id": 5144, "field": "name", "en": "Bink", "hash": "08f3b95c15ae6786", "src": "collector@1.60.1.70938"}
 {"id": 5149, "field": "name", "en": "Brandur Ironhammer", "hash": "c1d9f9d9c20576a0", "src": "collector@1.60.1.70862"}
 {"id": 5150, "field": "name", "en": "Nissa Firestone", "hash": "65f723625835cc6a", "src": "collector@1.60.1.70888"}
+{"id": 5159, "field": "name", "en": "Daryl Riknussun", "hash": "bec6d428cf2367ff", "src": "collector@1.60.1.71309"}
 {"id": 5164, "field": "name", "en": "Grumnus Steelshaper", "hash": "d3f33358d099aad3", "src": "collector@1.60.1.71139"}
 {"id": 5165, "field": "name", "en": "Hulfdan Blackbeard", "hash": "42d34d110bf624b9", "src": "collector@1.60.1.71037"}
 {"id": 5172, "field": "name", "en": "Briarthorn", "hash": "2e2c255e25a24f7e", "src": "collector@1.60.1.70959"}
@@ -25,6 +26,7 @@
 {"id": 5396, "field": "name", "en": "Captain Pentigast", "hash": "f6259add233a10d9", "src": "collector@1.60.1.70862"}
 {"id": 5397, "field": "name", "en": "Uthek the Wise", "hash": "89ef199f6ffab962", "src": "collector@1.60.1.71037"}
 {"id": 5398, "field": "name", "en": "Warug", "hash": "044673a81ab18786", "src": "collector@1.60.1.70862"}
+{"id": 5411, "field": "name", "en": "Krinkle Goodsteel", "hash": "1a34f3b68c203216", "src": "collector@1.60.1.71346"}
 {"id": 5412, "field": "name", "en": "Gurda Wildmane", "hash": "4c8741a76fc9989f", "src": "collector@1.60.1.71037"}
 {"id": 5413, "field": "name", "en": "Furen Longbeard", "hash": "fcd17e39d74daf00", "src": "collector@1.60.1.70862"}
 {"id": 5464, "field": "name", "en": "Watchmaster Sorigal", "hash": "5588e279bf456bb3", "src": "collector@1.60.1.71139"}
@@ -63,6 +65,7 @@
 {"id": 5768, "field": "name", "en": "Ebru", "hash": "0958cf04a21ce8db", "src": "collector@1.60.1.70862"}
 {"id": 5769, "field": "name", "en": "Arch Druid Hamuul Runetotem", "hash": "68a649d6f06afbd3", "src": "collector@1.60.1.70790"}
 {"id": 5770, "field": "name", "en": "Nara Wildmane", "hash": "a9a75b816d8ebbbc", "src": "collector@1.60.1.70862"}
+{"id": 5810, "field": "name", "en": "Uzzek", "hash": "e486ab404bc37d61", "src": "collector@1.60.1.71427"}
 {"id": 5811, "field": "name", "en": "Kamari", "hash": "6528e8d11091e647", "src": "collector@1.60.1.71309"}
 {"id": 5819, "field": "name", "en": "Mirelle Tremayne", "hash": "fb7f53469e755c1d", "src": "collector@1.60.1.70959"}
 {"id": 5875, "field": "name", "en": "Gan'rul Bloodeye", "hash": "bee30b139b1688d3", "src": "collector@1.60.1.70938"}
@@ -81,6 +84,7 @@
 {"id": 5907, "field": "name", "en": "Kranal Fiss", "hash": "58e7ed66906930f5", "src": "collector@1.60.1.70938"}
 {"id": 5911, "field": "name", "en": "Grunt Logmar", "hash": "81613893e1ba791c", "src": "collector@1.60.1.70862"}
 {"id": 5938, "field": "name", "en": "Uthan Stillwater", "hash": "e124201b2f671893", "src": "collector@1.60.1.71309"}
+{"id": 5939, "field": "name", "en": "Vira Younghoof", "hash": "622fbf5440f166cb", "src": "collector@1.60.1.71427"}
 {"id": 5941, "field": "name", "en": "Lau'Tiki", "hash": "98d3171b89dd9e4c", "src": "collector@1.60.1.70959"}
 {"id": 5943, "field": "name", "en": "Rawrk", "hash": "ac8331b6d3f5fd45", "src": "collector@1.60.1.71037"}
 {"id": 5955, "field": "name", "en": "Tooga", "hash": "d17cbedf2db6d7f8", "src": "collector@1.60.1.70888"}

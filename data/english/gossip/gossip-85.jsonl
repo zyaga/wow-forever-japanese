@@ -33,6 +33,7 @@
 {"id": "85be39641a49b9d5", "field": "text", "en": "What... happened to you?", "hash": "85be39641a49b9d5", "src": "collector@1.60.1.70959"}
 {"id": "85be89d98dc58094", "field": "text", "en": "I love you too :).", "hash": "85be89d98dc58094", "src": "vmangos@13b49dc"}
 {"id": "85c82867611e0e77", "field": "text", "en": "The cradle of our people is now part of an even larger world known as \"Azeroth\". There are those on Azeroth possessing a skysight so strong that they can pierce the heavens themselves to see beyond.", "hash": "85c82867611e0e77", "src": "collector@1.60.1.70790"}
+{"id": "85ca48a1bae049d0", "field": "text", "en": "I see you and I have much to discuss, but for now I need to speak about something else.", "hash": "85ca48a1bae049d0", "src": "collector@1.60.1.71309", "npcs": [253471]}
 {"id": "85cf09aa02268fb9", "field": "text", "en": "Your life is forfeit!", "hash": "85cf09aa02268fb9", "src": "vmangos@13b49dc"}
 {"id": "85d1c56c1b1479ab", "field": "text", "en": "Hail, $c.  The Ironforge Brigade is stationed here to keep an eye on Hive'Zora.  The Cenarion Circle druids have been monitoring silithid movement and they're anticipating something major in this area.", "hash": "85d1c56c1b1479ab", "src": "vmangos@13b49dc"}
 {"id": "85d5cd356d54be57", "field": "text", "en": "Face me, if you dare!", "hash": "85d5cd356d54be57", "src": "vmangos@13b49dc"}
