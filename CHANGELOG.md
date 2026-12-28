@@ -16,6 +16,7 @@ an old setting stops working). A release moves those lines under its version num
 - The spell and item tooltips the game reworded on 1.60.1.71542 follow the new wording, Mortal Strike, Power Infusion and Infusion of Light among them, and so do the character window's Health tooltips. 14 quest texts the game or a player's send corrected are written again from the new English, and two quest offers by women no longer read as a man's.
 
 ### Fixed
+- Opening the Words settings page no longer raises "script ran too long". The page counted every word of the game (about 31,000 in Japanese) the moment it opened, the game ended the script, and every later opening failed the same way, leaving the rest of the page not updated. The words are now counted a little each frame: the counts line says "Counting the game's words…" for a moment, then fills. The first word card of a session, a status click on a word and a word list import no longer cause a hitch for the same reason. An import shows how many words it has read while it runs.
 - Word cards and word status marks in chat find the right Japanese words. A particle could take the first characters of the next word, so はあなたに感謝した showed はあ ("huh") and never あなた, and のささやき showed のさ and さや. The addon now compares the ways a line can be cut and takes the most likely one. Cutting the game's own Japanese the same way, about 1 stretch of Japanese in 130 has a wrong cut, where it was 1 in 9. A word that is in none of the lists still has no card.
 
 ## 0.18.1 - 2026-12-20

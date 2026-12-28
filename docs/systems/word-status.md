@@ -21,7 +21,7 @@ sequenceDiagram
   M->>S: keyOf(word) for each word
   M->>P: plan(text, words, settings)
   P->>S: get(lang, key), learnNext(lang, key)
-  S->>F: rank, grammar list
+  S->>F: rank, grammar list (one row read, nothing built)
   P-->>M: underline and highlight per word
   M->>C: text(lang, kind, id) for the score tag
   M->>U: textures on the cover, the tag over its top right
@@ -82,7 +82,7 @@ The marks are textures on the word-card cover that `UI/Readings` already lays ov
 
 Sentences are cut after 。！？!? and at a line break; an English text after a full stop too.
 
-**The words to learn next** are the 300 most used words of the game (`Core/WordFrequency`'s order) whose status is Unknown (`WordStatus.LEARN_NEXT`). The set is worked out again after any change, so marking one of them Learning, Known or Ignored lets the next one in.
+**The words to learn next** are the 300 most used words of the game (`Core/WordFrequency`'s order) whose status is Unknown (`WordStatus.LEARN_NEXT`). `Core/WordTally` finds the set by walking down the ranks a little each frame ([Counting in slices](#counting-in-slices)); until the first walk is done no word is highlighted for it, and the State event `wordTally` then draws the marks again. After a change the set is found again the same way. Until that is done the old set answers, less the words that are no longer Unknown, so marking one of them Learning, Known or Ignored lets the next one in a moment later.
 
 **Where marks never show:** while English is showing in Japanese first (the reveal key), with translation off, with word cards off (`readings.enabled`), on a name, on a class or race word, on a live tooltip, a button, a tab, a menu, the HUD or a plain window label. They live on the cover, so they show only where a word card would.
 
@@ -174,20 +174,32 @@ WFJ_Known = {
 ### The frequency data
 `make generate` builds the frequency lists from the shipped readings ([Pipeline → Generate + validate](pipeline.md#generate--validate)):
 
-- **`Data/Freq/Freq_ja_NN.lua`** (4 files, `WFJ.Data.freqJa`): every distinct Japanese word key of the shipped reading rows, `["dictionary form<TAB>reading"] = "q,g,b,u,i,s"`: how many times it is used in quest, NPC talk, book, window, item and spell text. A line shipped under two keys (a female variant, a repeated quest's text) is counted once. Today: 30,495 words, 787,821 uses.
-- **`Data/Freq/Freq_en_NN.lua`** (2 files, `WFJ.Data.freqEn`): every English word of the shipped English word card rows and of the common word list, `["word"] = "q,g,b,u,i,s"`: how many lines of each kind list it.
+- **`Data/Freq/Freq_ja_NN.lua`** (4 files, `WFJ.Data.freqJa`): every distinct Japanese word key of the shipped reading rows, `["dictionary form<TAB>reading"] = "q,g,b,u,i,s,r"`: how many times it is used in quest, NPC talk, book, window, item and spell text, then its place among the words (1 is the most used). A line shipped under two keys (a female variant, a repeated quest's text) is counted once. Today: 30,495 words, 787,821 uses.
+- **`Data/Freq/Freq_en_NN.lua`** (2 files, `WFJ.Data.freqEn`): every English word of the shipped English word card rows and of the common word list, `["word"] = "q,g,b,u,i,s,r"`: how many lines of each kind list it, then its place among the words.
 - **`Data/Freq/Freq_grammar.lua`** (`WFJ.Data.grammar`, `[key] = "1"`): the grammar list, from `pipeline/grammar_words.txt`.
 
-A word's file is the CRC-32 of its key modulo the file count. The files hold counts, never ranks: `Core/WordFrequency` sorts each list on first use (most used first, equal totals by key), so a new word changes one file. The frequency files total about 2.1 MB; a test fails above 3 MB.
+A word's file is the CRC-32 of its key modulo the file count. Each row ends with the word's rank, worked out by `generate` (most used first, equal totals by key): the addon never sorts the list ([ADR-121](../adr/121-word-ranks-ship-and-the-counts-run-in-slices.md)). A new word moves the rank of every word after it, so one new word can rewrite all the files of its language. The frequency files total about 2.4 MB; a test fails above 3 MB.
 
-**In memory** `Core/WordFrequency` holds no table per word ([ADR-119](../adr/119-the-word-data-loads-on-demand.md)). Per language it keeps the sorted keys, each key's rank, and one number list per kind of text indexed by rank. `Frequency.usesAt(lang, rank, kind)` reads one count without making a table, and `Core/WordScore` reads that way; `Frequency.uses` builds a fresh `{ n, … }` per call. The Japanese dictionary-form and reading indexes (`forms`, `read`) are built on their first call. Before this the built lists held about 30 MB from 2.2 MB of rows, because tens of thousands of small tables cost far more than their numbers.
+**In memory** `Core/WordFrequency` holds no table per word ([ADR-119](../adr/119-the-word-data-loads-on-demand.md)). `Frequency.rank` and `Frequency.uses` read one row and build nothing (`uses` makes a fresh `{ n, … }` per call). `Frequency.walk(lang, cursor, over, fn)` hands the rows to `fn` until `over()` says the slice's time is up (asked every 64 rows) and gives back the cursor to go on from; a walk that reaches the end leaves one list of keys by rank, so `Frequency.at(lang, rank)` answers after it. The Japanese dictionary-form and reading indexes (`forms`, `read`) are built by `Frequency.index(over)`, in slices by an import, or in one go by a first `forms` or `read` call that comes before that. Tens of thousands of small tables cost far more than their numbers: lists built that way once held about 30 MB from 2.2 MB of rows.
+
+### Counting in slices
+
+The Japanese list holds about 31,000 words. Walking it in one script run took about a third of a second, and the client ends a script that runs too long with the error "script ran too long" ([Client limits](../architecture/client-limits.md)). So nothing walks it in one run:
+
+- **`Core/Slices`** runs long work a little each frame: a job is a function called with `over()`, which turns true once 2 ms of the frame are used (`Slices.BUDGET_MS`), and which returns true while it has work left. Jobs run one after another on a timer with no delay. Nothing runs in combat; the work goes on when combat ends. A job that raises is dropped and logged, and the next one runs.
+- **`Core/WordTally`** holds, per language, the counts (Known, Learning, Ignored), the whole game's score and the words to learn next. The first question (`WordStatus.counts`, `WordScore.game`, `WordStatus.learnNext`) starts one walk of the list in slices and answers nil (for `learnNext`, false) until it is done. Then it fires the State event `wordTally` with the language, and the settings page, the known words window and the marks draw again. Where a line would show the counts it says **Counting the game's words…** (ゲームの単語を集計中…) until then.
+- **After the first count a status change moves the numbers, it does not count again.** `WordStatus` tells the tally which word moved from which status to which (and the same for the する verb that follows a noun), and the tally takes the word's uses out of one figure and adds them to the other. Only a load of the word data after login starts a new walk.
+- **The import** runs the same way (`WordImport.job`): the known words window shows **Importing… N words read so far.** and ignores a second click until it is done. The statuses change as it goes and are announced once, at the end.
+- **The export** is one run: it walks only the words the player set a status on, never the list (about 15 ms for 10,000 words outside the game).
+
+`tests/python/test_word_list_walkers.py` fails when a file other than `Core/WordFrequency`, `Core/WordTally` and `Core/WordImport` walks the list or builds its indexes. `tests/lua/spec/word_tally_shipped_spec.lua` counts the shipped lists and fails on a slice over 4 ms.
 
 **Where it loads.** The frequency files ship in the word data folder, `WoWForeverJapanese_Words`, which loads at login while `marks.enabled`, `readings.enabled` or `chat.cards` is on, or when a word window (the known words window among them) opens ([Readings → When the word data loads](readings.md#when-the-word-data-loads)). Until it loads the lists are empty: no mark, no score and no words to learn next. When it arrives, `Frequency.reset` throws the empty lists away, `WordStatus.refresh` works out the counts and the words to learn next again, and the State event `wordData` syncs the statuses with the word list and redraws the open text. An import pasted into the known words window before the data is there (the window was opened in a fight) is refused with a note to try again in a moment, so no word is reported missing for want of the lists.
 
 **The grammar list** (`pipeline/grammar_words.txt`, 94 words, `word<TAB>reading` a line, `#` starts a comment) holds sentence endings, particles and set grammar patterns the readings list as words (だろう, について, ことができる, から, が). They start as Ignored, so they take no mark and are left out of the score until the player gives one a status. Content words never belong there: an adverb, a pronoun or a conjunction is vocabulary. `generate` (and so `validate`) refuses a line that is not `word<TAB>reading`, a word that is not a word of the Japanese frequency list, and a word listed twice.
 
 ### The window test
-The window test's `marks` part runs after `chat` and before `bagclick` ([Testing → Window test](../testing/strategy.md)). It opens the known words window with `/wfj known`, reads its text and hides it again (a window the player had open is left open). Then it looks at every frame carrying marks: the word-card covers and the chat overlays, wherever the run left them. It fails on:
+The window test's `settings` part shows the Words settings page, fails when showing it takes over 50 ms or its counts line never fills, and opens the phrase book from the page ([Testing → Window test](../testing/strategy.md)). The window test's `marks` part runs after `chat` and before `bagclick` ([Testing → Window test](../testing/strategy.md)). It opens the known words window with `/wfj known`, reads its text and hides it again (a window the player had open is left open). Then it looks at every frame carrying marks: the word-card covers and the chat overlays, wherever the run left them. It fails on:
 
 - English left in the known words window while Japanese shows;
 - marks showing on a frame whose text is gone;
@@ -196,11 +208,13 @@ The window test's `marks` part runs after `chat` and before `bagclick` ([Testing
 It clicks nothing and imports nothing. A run with no marked text on screen is not a fault. Another addon cannot ask the addon's plan, so the test cannot check which word takes which mark; the Lua specs hold that.
 
 ## Key files
-- `addon/WoWForeverJapanese/Core/WordFrequency.lua`: `count`, `rank`, `at`, `uses`, `usesAt`, `reset`, `grammar`, `forms`, `read`; `KINDS` (pure)
-- `addon/WoWForeverJapanese/Core/WordStatus.lua`: `load`, `keyOf`, `englishKey`, `get`, `own`, `entries`, `set`, `step`, `ignore`, `learnNext`, `counts`, `sync`, `batch`, `version`, `readonly`, `noteImport`, `lastImport`, `refresh`; `LEARN_NEXT`, `KNOWN_AT` (pure)
+- `addon/WoWForeverJapanese/Core/WordFrequency.lua`: `count`, `rank`, `uses`, `grammar`, `walk`, `ordered`, `at`, `index`, `forms`, `read`, `reset`, `generation`; `KINDS`, `CHECK_EVERY` (pure)
+- `addon/WoWForeverJapanese/Core/WordTally.lua`: `counts`, `score`, `learnNext`, `whenDone`, `moved`, `reset` (pure)
+- `addon/WoWForeverJapanese/Core/Slices.lua`: `setDeps`, `add`, `step`, `flush`, `deferred`, `pending`; `BUDGET_MS` (pure)
+- `addon/WoWForeverJapanese/Core/WordStatus.lua`: `load`, `keyOf`, `englishKey`, `get`, `own`, `entries`, `set`, `step`, `ignore`, `learnNext`, `counts`, `sync`, `batch`, `hold`, `release`, `version`, `readonly`, `noteImport`, `lastImport`, `refresh`; `LEARN_NEXT`, `KNOWN_AT` (pure)
 - `addon/WoWForeverJapanese/Core/WordScore.lua`: `line`, `text`, `game`, `percent` (pure)
 - `addon/WoWForeverJapanese/Core/WordMarks.lua`: `sentences`, `plan` (pure; `WFJ.WordMarksPlan`)
-- `addon/WoWForeverJapanese/Core/WordImport.lua`: `match`, `apply`, `export` (pure)
+- `addon/WoWForeverJapanese/Core/WordImport.lua`: `match`, `job`, `export` (pure)
 - `addon/WoWForeverJapanese/UI/WordMarks.lua`: `PLACE`, `active`, `gap`, `line`, `paint`, `laid`, `clear`, `entered`, `moved`, `redraw`, `report`, `statusLine`, `click`, `pollRight`, `arrived`
 - `addon/WoWForeverJapanese/UI/ChatMarks.lua`: `words`, `look`, `init`; `EVERY`, `BUDGET_MS`
 - `addon/WoWForeverJapanese/UI/KnownWordsWindow.lua`: `open`, `import`, `export`, `studied`, `countsText`, `scoreText`

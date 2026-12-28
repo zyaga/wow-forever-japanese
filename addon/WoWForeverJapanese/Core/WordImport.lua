@@ -2,7 +2,6 @@
 -- word-status.md). Pure: no globals, no frames. The window is UI/KnownWordsWindow.
 --   Import.match(lang, piece)        → the word keys a pasted piece stands for | nil
 --   Import.job(lang, text, status)   → { step(over) → true while work is left, result, done, handled }
---   Import.apply(lang, text, status) → { marked, already, kept, missing = { piece, … } }: the job run to its end
 --   Import.export(lang)              → one line per word the player set a status on
 -- A pasted text is words in any mix of commas, spaces, tabs, new lines and Japanese punctuation. Furigana brackets
 -- and HTML tags are dropped, and so is everything not of the language. A Japanese piece is matched as a dictionary
@@ -84,8 +83,6 @@ local function exact(lang, line)
   if WFJ.WordFrequency.rank("ja", key) then return key, nil end
   return nil
 end
-
-local function never() return false end
 
 -- The import as work for Core/Slices: a pasted list is thousands of words, and matching the first Japanese one
 -- needs the dictionary-form index of the whole frequency list. `job.result` is the import's numbers once
@@ -169,12 +166,6 @@ function Import.job(lang, text, status)
     return false
   end
   return job
-end
-
-function Import.apply(lang, text, status)
-  local job = Import.job(lang, text, status)
-  while job.step(never) do end
-  return job.result
 end
 
 -- One line per word the player set a status on: "word<TAB>reading<TAB>status" (English: "word<TAB>status"),

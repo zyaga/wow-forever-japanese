@@ -3643,6 +3643,133 @@ local function WFJScanMarksRead(done)
   end)
 end
 
+-- The settings read. The addon's settings pages are shown by the client's Settings panel, which no sweep opens:
+-- this opens the panel the addon's own way (its slash command), shows each page in turn and times the call that
+-- shows it, since a page that works something long out as it shows is ended by the client ("script ran too long").
+-- The Words page is last: its counts line is filled a little each frame, so the read waits for it, then opens the
+-- phrase book from the page's own button. The panel is closed again when the read opened it. Into `probe.settings`:
+--   pages    each page shown and the milliseconds its show took (the panel's own first opening is not timed)
+--   counts   the Words page's counts line once filled; waited  the seconds it took
+--   counting the line still said the words were being counted when the wait ran out: a failure
+--   button   the page's phrase book button was found; card  the phrase card showed after its click
+--   had      the phrase book's chat button was showing before the read; kept  and after the card was closed
+-- It changes no setting and no word's status.
+local SETTINGS_PAGES = { "about", "collector", "main", "words" }
+local SETTINGS_WAIT = 15 -- seconds the counts line may take
+local COUNTING = { "集計中", "Counting the game" }
+local COUNTED = { "ゲームの単語", "words in the game" }
+local BOOK_BUTTON = { ["定型文を開く"] = true, ["Open the phrase book"] = true }
+local settingsReader = CreateFrame("Frame")
+local function WFJScanSettingsRead(done)
+  local db = probeDb()
+  local record = { pages = {}, waited = 0 }
+  db.settings = record
+  local slash = type(SlashCmdList) == "table" and SlashCmdList.WFJ or nil
+  local panel = _G.SettingsPanel
+  if type(slash) ~= "function" or not panel then
+    record.refused = type(slash) ~= "function" and "the addon has no slash command to run"
+      or "this client has no Settings panel"
+    return done()
+  end
+  local wasOpen = panel:IsShown()
+  local chatButton = _G.WFJPhraseButton
+  record.had = chatButton and chatButton:IsShown() or false
+  -- The Words page's phrase book button, looked for among every frame once: the page is the addon's own frame
+  -- with no name [unverified: whether the panel makes a page it shows its child]. The page's rows are its siblings.
+  local book
+  local function findBook()
+    local frame = EnumerateFrames()
+    while frame and not book do
+      pcall(function()
+        if not frame:IsForbidden() and frame:GetObjectType() == "Button" and frame:IsVisible() then
+          for _, shown in ipairs(shownTexts(frame, {})) do
+            if BOOK_BUTTON[shown.text] then book = frame end
+          end
+        end
+      end)
+      frame = EnumerateFrames(frame)
+    end
+  end
+  -- every text showing on the Words page (under the panel, until the page's button is found)
+  local function look()
+    local seen = { texts = {}, book = book }
+    local function walk(frame, depth)
+      if depth > 12 or frame:IsForbidden() or not frame:IsVisible() then return end
+      for _, shown in ipairs(shownTexts(frame, {})) do seen.texts[#seen.texts + 1] = shown.text end
+      for _, child in ipairs({ frame:GetChildren() }) do walk(child, depth + 1) end
+    end
+    walk(book and book:GetParent() or panel, 0)
+    return seen
+  end
+  local function holds(texts, any)
+    for _, text in ipairs(texts) do
+      for _, piece in ipairs(any) do
+        if text:find(piece, 1, true) then return text end
+      end
+    end
+  end
+  local function finish()
+    local ok, err = pcall(function()
+      local seen = look()
+      record.counting = holds(seen.texts, COUNTING) ~= nil
+      record.counts = holds(seen.texts, COUNTED)
+      record.button = seen.book ~= nil
+      if not seen.book then return end
+      local cardWasOpen = _G.WFJPhraseCard and _G.WFJPhraseCard:IsShown() or false
+      seen.book:GetScript("OnClick")(seen.book)
+      local card = _G.WFJPhraseCard
+      record.card = card and card:IsShown() or false
+      if card and not cardWasOpen and card:IsShown() then slash("phrases") end -- the same command closes it
+      chatButton = _G.WFJPhraseButton
+      record.kept = chatButton and chatButton:IsShown() or false
+    end)
+    if not ok then record.refused = tostring(err) end
+    if not wasOpen then pcall(HideUIPanel, panel) end
+    done()
+  end
+  local i = 0
+  local function nextPage()
+    i = i + 1
+    local id = SETTINGS_PAGES[i]
+    local started = debugprofilestop()
+    local ok, err = pcall(slash, "config " .. id)
+    local took = math.floor((debugprofilestop() - started) * 10 + 0.5) / 10
+    if not ok then
+      record.refused = tostring(err)
+      return finish()
+    end
+    if not panel:IsShown() then
+      record.refused = "the Settings panel did not open"
+      return finish()
+    end
+    record.pages[#record.pages + 1] = id .. "\t" .. took
+    local since, frames = GetTime(), 0
+    settingsReader:SetScript("OnUpdate", function()
+      frames = frames + 1
+      if frames < 3 then return end
+      if SETTINGS_PAGES[i + 1] then
+        settingsReader:SetScript("OnUpdate", nil)
+        return nextPage()
+      end
+      -- the last page: until its counts line is filled, or the wait runs out
+      if not book then findBook() end
+      local counting = false
+      pcall(function() counting = holds(look().texts, COUNTING) ~= nil end)
+      record.waited = math.floor((GetTime() - since) * 10 + 0.5) / 10
+      if counting and record.waited < SETTINGS_WAIT then return end
+      settingsReader:SetScript("OnUpdate", nil)
+      finish()
+    end)
+  end
+  -- the panel's own first opening builds the client's pages: it is opened on a page first and that call not timed
+  local opened, why = pcall(slash, "config main")
+  if not opened or not panel:IsShown() then
+    record.refused = opened and "the Settings panel did not open" or tostring(why)
+    return finish()
+  end
+  nextPage()
+end
+
 -- The chat tools read. The phrase book's card and the player's own chat words window are the addon's own windows:
 -- no sweep above opens them. This opens each the addon's own way (its slash command), reads it and closes it
 -- again, into `probe.chat`:
@@ -5003,7 +5130,7 @@ end)()
 SLASH_WFJTEST1 = "/wfjtest"
 -- the names `/wfjtest <part>` takes, in run order (the parts are built in the handler)
 -- (a test holds this list to the parts table)
-local TEST_PART_NAMES = "craft, walk, live, closed, tooltips, novoice, names, plates, load, chat, marks, bagclick, touch, send, covers, open, watch, isolate, freeze"
+local TEST_PART_NAMES = "craft, walk, live, closed, tooltips, novoice, names, plates, load, chat, marks, bagclick, touch, send, covers, open, watch, isolate, freeze, settings"
 local TEST_PARTS = {}
 for name in TEST_PART_NAMES:gmatch("[^, ]+") do TEST_PARTS[name] = true end
 local testRunning = false
@@ -5194,6 +5321,8 @@ SlashCmdList.WFJTEST = function(how)
     { "isolate", function(nxt) outOfCombat(function() WFJScanTaint.isolate(nxt) end) end, only = true },
     -- in a fight the copy takes no cards and the client hides a tooltip's rows from addons
     { "freeze", function(nxt) outOfCombat(function() WFJScanFreezeRead(nxt) end) end },
+    -- the client refuses to open its Settings panel in a fight. Last: the panel covers the screen while it is read
+    { "settings", function(nxt) outOfCombat(function() WFJScanSettingsRead(nxt) end) end },
   }
   local byName = {}
   for _, part in ipairs(parts) do byName[part[1]] = part end
@@ -6609,6 +6738,60 @@ def marks_problems(record: dict[str, Any] | None) -> list[str]:
     return out
 
 
+SETTINGS_SHOW_MS = 50.0  # a settings page that takes longer to show is working something long out as it shows
+
+
+def read_settings(text: str) -> dict[str, Any] | None:
+    """The window test's settings read out of a saved-variables file, or None when the run had none: each settings
+    page shown with the milliseconds its show took (`pages`), the Words page's counts line once it was filled
+    (`counts`) and the seconds that took (`waited`), whether the line still said the words were being counted when
+    the wait ran out (`counting`), whether the page's phrase book button was found (`button`) and opened the
+    phrase card (`card`), whether the phrase book's chat button showed before the read (`had`) and after it
+    (`kept`), and why it could not read (`refused`)."""
+    from wfj.io import lua_reader
+
+    db = lua_reader.parse_assignments(text).get("WFJScanDB")
+    probe = db.get("probe") if db is not None else None
+    record = probe.get("settings") if probe is not None else None
+    if record is None:
+        return None
+    rows = record.get("pages")
+    pages = []
+    for row in (rows.positional() if rows is not None else []):
+        name, _, took = str(row).partition("\t")
+        pages.append((name, float(took or 0)))
+    out: dict[str, Any] = {"pages": pages, "counts": str(record.get("counts") or ""),
+                           "waited": float(record.get("waited") or 0), "refused": str(record.get("refused") or "")}
+    for flag in ("counting", "button", "card", "had", "kept"):
+        out[flag] = bool(record.get(flag))
+    return out
+
+
+def settings_problems(record: dict[str, Any] | None) -> list[str]:
+    """What the settings read found wrong, one line each. A run whose test addon had no such read, or one that
+    could not open the Settings panel, proves nothing about the pages and says so."""
+    if record is None:
+        return ["settings pages not read: this run's test addon has no such read (make scan-install, then run it "
+                "again)"]
+    if record["refused"]:
+        return [f"settings pages not read: {record['refused']}"]
+    out = [f"settings page {name} took {took:g} ms to show (over {SETTINGS_SHOW_MS:g} ms)"
+           for name, took in record["pages"] if took > SETTINGS_SHOW_MS]
+    if not any(name == "words" for name, _ in record["pages"]):
+        out.append("Words settings page not shown")
+    elif record["counting"]:
+        out.append(f"Words settings page still counting the game's words after {record['waited']:g} s")
+    elif not record["counts"]:
+        out.append("Words settings page shows no counts line")
+    if not record["button"]:
+        out.append("Words settings page shows no phrase book button")
+    elif not record["card"]:
+        out.append("phrase card did not open from the Words settings page's button")
+    if record["had"] and not record["kept"]:
+        out.append("phrase book's chat button gone after the settings pages were shown")
+    return out
+
+
 def _marks_read(saved: str) -> dict[str, Any] | None:
     """The word status read, with its line of the result printed when it read anything."""
     marks = read_marks(saved)
@@ -7188,6 +7371,11 @@ def _own_reads(saved: str, section: str | None = None, ui: Path | None = None) -
         print(f"chat tools: {chat['topics']} topics and {chat['phrases']} phrases on the phrase card, "
               f"{chat['words']} text regions in the chat words window; {secret_lines_note(chat)}")
     marks = _marks_read(saved) if part("marks") else None
+    settings = read_settings(saved) if part("settings") else None
+    if settings is not None and not settings["refused"]:
+        print("settings pages: " + ", ".join(f"{name} {took:g} ms" for name, took in settings["pages"])
+              + f"; counts line filled after {settings['waited']:g} s: {settings['counts'] or 'nothing'}; "
+              f"phrase card {'opened' if settings['card'] else 'did not open'} from the page")
     bagclick = read_bagclick(saved) if part("bagclick") else None
     if bagclick is not None:
         print(f"bag click: {bagclick['checked']} values read, {bagclick['pointed']} bag item buttons pointed at, "
@@ -7209,6 +7397,7 @@ def _own_reads(saved: str, section: str | None = None, ui: Path | None = None) -
     out += chat_problems(chat) if part("chat") else []
     out += marks_problems(marks) if part("marks") else []
     out += freeze_problems(freeze) if part("freeze") else []
+    out += settings_problems(settings) if part("settings") else []
     out += plates_problems(plates) if part("plates") else []
     out += bagclick_problems(bagclick) if part("bagclick") else []
     out += load_problems(load) if part("load") else []
