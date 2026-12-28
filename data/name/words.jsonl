@@ -294,6 +294,7 @@
 {"en": "Al'Aketh", "ja": "アルアケス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Al'Akir", "ja": "アラキア", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "Al'Ameth", "ja": "アルアメス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
+{"en": "al'aro", "ja": "アルアロ", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-r71619b@2026-12-28", "imported": "2026-12-28"}}
 {"en": "Al'tabim", "ja": "アルタビム", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Ala'ro", "ja": "アラロ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Alaana", "ja": "アラーナ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
@@ -1559,6 +1560,7 @@
 {"en": "Bat", "ja": "バット", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-review@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Bates", "ja": "ベイツ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Bath'rah", "ja": "バスラー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
+{"en": "bathel'daelune", "ja": "バセルデイルーン", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-r71619b@2026-12-28", "imported": "2026-12-28"}}
 {"en": "Bathran", "ja": "バスラン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Bathrilor", "ja": "バスリロール", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Batol", "ja": "バトル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
@@ -2853,6 +2855,7 @@
 {"en": "bruise", "ja": "ブルーズ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "bruised", "ja": "ブルーズド", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Bruiser", "ja": "ブルーザー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
+{"en": "bruisers", "ja": "ブルーザー", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-r71619b@2026-12-28", "imported": "2026-12-28"}}
 {"en": "bruises", "ja": "ブルーズ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Bruiseweed", "ja": "ブルーズウィード", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-001@2026-11-10", "imported": "2026-11-10"}}
 {"en": "bruising", "ja": "ブルージング", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-001@2026-11-11", "imported": "2026-11-11"}}
@@ -13888,6 +13891,7 @@
 {"en": "Moonsteel", "ja": "ムーンスチール", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names2-024@2026-11-10", "imported": "2026-11-10"}}
 {"en": "moonstep", "ja": "ムーンステップ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542@2026-12-22", "imported": "2026-12-22"}}
 {"en": "Moonstone", "ja": "ムーンストーン", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-005@2026-11-11", "imported": "2026-11-11"}}
+{"en": "moonstones", "ja": "ムーンストーン", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-r71619b@2026-12-28", "imported": "2026-12-28"}}
 {"en": "moonstrider", "ja": "ムーンストライダー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-001@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Moonstrike", "ja": "ムーンストライク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-007@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Moonsurge", "ja": "ムーンサージ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-005@2026-11-11", "imported": "2026-11-11"}}
@@ -14401,6 +14405,7 @@
 {"en": "Nazferiti", "ja": "ナズフェリティ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-008@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Nazgrel", "ja": "ナズグレル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-008@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Nazjak", "ja": "ナズジャク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-008@2026-11-10", "imported": "2026-11-10"}}
+{"en": "nazjatar", "ja": "ナズジャター", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-r71619b@2026-12-28", "imported": "2026-12-28"}}
 {"en": "Nazra", "ja": "ナズラ", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "Nazz", "ja": "ナズ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-008@2026-11-10", "imported": "2026-11-10"}}
 {"en": "nb", "ja": "エヌビー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-001@2026-11-24", "imported": "2026-11-24"}}
