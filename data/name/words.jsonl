@@ -5597,6 +5597,7 @@
 {"en": "doomspark", "ja": "ドゥームスパーク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-scan-names-words-000@2026-11-24", "imported": "2026-11-24"}}
 {"en": "Doomspike", "ja": "ドゥームスパイク", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Doomulus", "ja": "ドゥームラス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-003@2026-11-10", "imported": "2026-11-10"}}
+{"en": "doomwarden", "ja": "ドゥームウォーデン", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-r71619@2026-12-28", "imported": "2026-12-28"}}
 {"en": "Doomwarder", "ja": "ドゥームウォーダー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-names-006@2026-11-10", "imported": "2026-11-10"}}
 {"en": "doomweed", "ja": "ドゥームウィード", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Door", "ja": "ドア", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-002@2026-11-11", "imported": "2026-11-11"}}
@@ -9110,6 +9111,7 @@
 {"en": "Grovekeeper", "ja": "グローヴキーパー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-003@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Grovel", "ja": "グロヴェル", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Grovemender", "ja": "グローヴメンダー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
+{"en": "groverunner", "ja": "グローヴランナー", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-r71619@2026-12-28", "imported": "2026-12-28"}}
 {"en": "Grovewalker", "ja": "グローヴウォーカー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-004@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Grow", "ja": "グロウ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-003@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Growfin", "ja": "グローフィン", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
@@ -23162,6 +23164,7 @@
 {"en": "Warhammer", "ja": "ウォーハンマー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "warhammers", "ja": "ウォーハンマー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "warhelm", "ja": "ウォーヘルム", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-6", "source": "draft-names-r71542@2026-12-22", "imported": "2026-12-22"}}
+{"en": "warhide", "ja": "ウォーハイド", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-r71619@2026-12-28", "imported": "2026-12-28"}}
 {"en": "Warhorse", "ja": "ウォーホース", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-respell-009@2026-11-11", "imported": "2026-11-11"}}
 {"en": "Warleader", "ja": "ウォーリーダー", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-012@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Warlock", "ja": "ウォーロック", "check": false, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-vocabulary-002@2026-11-10", "imported": "2026-11-10"}}

@@ -186,6 +186,7 @@
 {"id": "PREFERRED_PLAY_SETTINGS", "field": "text", "en": "Preferred Play Settings", "hash": "4eb585499512cb7b", "src": "db2@1.60.1.71619"}
 {"id": "PREFERRED_PLAY_SETTINGS_LOCKED_REASON_FORMAT", "field": "text", "en": "Can be changed again in %s.", "hash": "a0ac90586379e1a4", "src": "db2@1.60.1.71619"}
 {"id": "PREFERRED_PLAY_SETTINGS_UNAVAILABLE_REASON", "field": "text", "en": "Available after account preferences are loaded.", "hash": "19252860af7637e9", "src": "db2@1.60.1.71619"}
+{"id": "PREFER_TCP", "field": "text", "en": "Prefer TCP", "hash": "985a146b76589681", "src": "db2@1.60.1.71619"}
 {"id": "PREMADE_GROUP_INSECURE_SEARCH", "field": "text", "en": "Your group has been delisted, search for|n%s?", "hash": "59acfe8f53eb2c80", "src": "db2@1.60.1.71619"}
 {"id": "PREMADE_GROUP_SEARCH_DELIST_WARNING_TEXT", "field": "text", "en": "You already have a group listed in Premade Groups. Would you like to delist it to start this search?", "hash": "460440edf3f31053", "src": "db2@1.60.1.71619"}
 {"id": "PRESET_LABEL", "field": "text", "en": "Preset", "hash": "7819c18552083491", "src": "db2@1.60.1.71619"}

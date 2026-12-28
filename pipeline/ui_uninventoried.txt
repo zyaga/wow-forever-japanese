@@ -131,6 +131,7 @@ CURRENCY_WEEKLY_CAP  # a currency tooltip's total line, which the C client write
 FEEDPET_LOG_THIRDPERSON  # a chat line the C client writes itself when a player feeds a pet; found by the English Collector, no scanned file names it
 GUILD_NEWS_FORMAT2  # a guild news chat line the C client writes itself; found by the English Collector, no scanned file names it
 IDLE_MESSAGE  # the idle logout warning the C client shows itself; found by the English Collector, no scanned file names it
+SPELLDISMISSPETSELF  # a chat line the C client writes itself when the player dismisses a pet; found by the English Collector, no scanned file names it
 SPELLDISMISSPETOTHER  # a chat line the C client writes itself when a player dismisses a pet; found by the English Collector, no scanned file names it
 FEEDPET_LOG_FIRSTPERSON  # a chat line the C client writes itself when the character feeds a pet; found by the English Collector, no scanned file names it
 FACTION_STANDING_CHANGED  # a reputation chat line the C client writes itself when a standing is reached; found by the English Collector, no scanned file names it
@@ -179,5 +180,6 @@ PVP_TOGGLE_OFF_VERBOSE  # PvP combat switched off, a line the C client writes in
 PVP_TOGGLE_ON_VERBOSE  # PvP combat switched on, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
 RESET_FAILED_NOTIFY  # the instance reset notice to players still inside, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
 TARGET_ICON_SET  # a raid target icon set by a player, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
+TRANSFER_ABORT_TOO_MANY_INSTANCES  # the refusal when a player has entered too many instances in a short time, a line the C client writes into chat itself; found by the English Collector, no scanned file names it
 TRANSMOGRIFIED_HEADER  # a line the C client writes into an item tooltip ("Transmogrified to:" over the appearance's name): no Lua names it; UI/Tooltip's structural pass matches it
 WILL_BE_TRANSMOGRIFIED_HEADER  # a line the C client writes into an item tooltip ("To be transmogrified to:" while a change is pending): no Lua names it; UI/Tooltip's structural pass matches it

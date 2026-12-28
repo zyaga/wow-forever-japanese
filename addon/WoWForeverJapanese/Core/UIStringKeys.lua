@@ -90,6 +90,7 @@ UIStrings.ARGS = {
   FEEDPET_LOG_THIRDPERSON = { [1] = "text", [2] = "name" },
   FEEDPET_LOG_FIRSTPERSON = { [1] = "name" },
   SPELLDISMISSPETOTHER = { [1] = "text", [2] = "text" },
+  SPELLDISMISSPETSELF = { [1] = "text" },
   GUILD_NEWS_FORMAT2 = { [1] = "text", [2] = "name" },
   -- the standing is a dictionary word; the faction a game name (a guild's name has none and stays as written)
   FACTION_STANDING_CHANGED = { [1] = "word", [2] = "name" },
@@ -750,7 +751,8 @@ UIStrings.CHAT_FAMILIES = { "^LOOT_ITEM$", "^LOOT_ITEM_", "^LOOT_ROLL_", "^CREAT
   "^LEVEL_UP_SKILL_POINTS$", "^DURABILITYDAMAGE_DEATH$", "^INSTANCE_RESET_", "^RANDOM_ROLL_RESULT$",
   "^ACHIEVEMENT_BROADCAST", "^DRUNK_MESSAGE_", "^DUEL_WINNER_",
   -- lines the C client writes itself that players' English Collectors found in chat
-  "^FEEDPET_LOG_", "^SPELLDISMISSPETOTHER$", "^GUILD_NEWS_FORMAT2$", "^FACTION_STANDING_CHANGED$",
+  "^FEEDPET_LOG_", "^SPELLDISMISSPETOTHER$", "^SPELLDISMISSPETSELF$",
+  "^GUILD_NEWS_FORMAT2$", "^FACTION_STANDING_CHANGED$",
   "^FACTION_STANDING_CHANGED_GUILDNAME$", "^WHO_LIST_FORMAT$", "^WHO_LIST_GUILD_FORMAT$", "^WHO_NUM_RESULTS$",
   "^BATTLE_PET_NEW_PET$", "^DUEL_COUNTDOWN$", "^GAMEPAD_CONNECTED$", "^GAMEPAD_DISCONNECTED$", "^TARGET_ICON_SET$",
   -- the lines Blizzard's Lua prints into chat (ui_inventory chat_call_keys), each by name

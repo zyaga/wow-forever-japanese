@@ -373,6 +373,7 @@
 {"id": "TRAINING_POINTS", "field": "text", "en": "Training Points: %s", "hash": "b9b47f3ba4c6c567", "src": "db2@1.60.1.71619"}
 {"id": "TRAINING_POINTS_ABBREV", "field": "text", "en": "%s TP", "hash": "98ecc2cc3ca9fa83", "src": "db2@1.60.1.71619"}
 {"id": "TRAINING_POINTS_TUTORIAL", "field": "text", "en": "Increase your pet's loyalty and level to gain Training Points.", "hash": "e31bdd9359377490", "src": "db2@1.60.1.71619"}
+{"id": "TRANSFER_ABORT_TOO_MANY_INSTANCES", "field": "text", "en": "You have entered too many instances recently.", "hash": "04ecc1823a1c850b", "src": "db2@1.60.1.71619"}
 {"id": "TRANSMOGRIFICATION", "field": "text", "en": "Transmogrification", "hash": "7e07cc018becc4ca", "src": "db2@1.60.1.71619"}
 {"id": "TRANSMOGRIFIED_ENCHANT", "field": "text", "en": "Illusion: %s", "hash": "47a61515c31cc1cd", "src": "db2@1.60.1.71619"}
 {"id": "TRANSMOGRIFIED_HEADER", "field": "text", "en": "Transmogrified to:", "hash": "9e7af087914e6db0", "src": "db2@1.60.1.71619"}

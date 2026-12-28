@@ -275,6 +275,7 @@
 {"id": "OPTION_TOOLTIP_PING_TARGET_KEYBIND", "field": "text", "en": "Set a keybind to toggle between \"Show All\" and \"Environment\" states in Options > Keybindings > Ping System.", "hash": "ebdaca4a405ef34f", "src": "db2@1.60.1.71619"}
 {"id": "OPTION_TOOLTIP_PING_TARGET_UNITS", "field": "text", "en": "Pings will only hit units in the world, ignoring all environmental objects or locations.", "hash": "24c1aa6937f20dcd", "src": "db2@1.60.1.71619"}
 {"id": "OPTION_TOOLTIP_PING_VOLUME", "field": "text", "en": "Adjusts ping sounds volume", "hash": "f4a2fc6cde46311d", "src": "db2@1.60.1.71619"}
+{"id": "OPTION_TOOLTIP_PREFER_TCP", "field": "text", "en": "Check this if UDP connections are not stable or have high latency.", "hash": "1b86eeccdfcf3bfd", "src": "db2@1.60.1.71619"}
 {"id": "OPTION_TOOLTIP_PRIMARY_MONITOR", "field": "text", "en": "Allows you to change the primary monitor used by the display.", "hash": "69334a133e904e24", "src": "db2@1.60.1.71619"}
 {"id": "OPTION_TOOLTIP_PROFANITY_FILTER", "field": "text", "en": "Enable mature language filtering.", "hash": "ebdf54d80f7c69da", "src": "db2@1.60.1.71619"}
 {"id": "OPTION_TOOLTIP_PROJECTED_TEXTURES", "field": "text", "en": "Enables the projecting of textures to the environment. Disabling this may improve performance.", "hash": "14dd7c45a0d78f75", "src": "db2@1.60.1.71619"}
