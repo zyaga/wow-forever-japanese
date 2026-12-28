@@ -640,7 +640,6 @@ WFJ.Data.add("gloss", {
   [73639] = "応募する\tおうぼする\tcouldn't apply",
   [73640] = "応募する\tおうぼする\thave applied",
   [73641] = "応募履歴\tおうぼりれき\tApplicant History",
-  [73642] = "応募書類\tおうぼしょるい\tapplications",
   [73643] = "応募者\tおうぼしゃ\tApplicants",
   [73644] = "応募者\tおうぼしゃ\tapplicant",
   [73645] = "応募者\tおうぼしゃ\tapplicants",

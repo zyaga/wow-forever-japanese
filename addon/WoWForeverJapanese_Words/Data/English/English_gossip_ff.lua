@@ -21,6 +21,7 @@ WFJ.Data.add("english", {
   ["gossip:ff597f7b055e1b8b"] = { text = "hyaa=5 mangy=3 take=1 you=2" },
   ["gossip:ff5e508221e424c3"] = { text = "barren=8 bloomed=15 fruit=14 lifeless=10 my=5 now=3 once=11 only=17 orchard=2 rot=4 rotting=4 shell=6 these=12 this=1 trees=13" },
   ["gossip:ff61af55b116b28e"] = { text = "flight=6 give=5 leading=1 pass=2 patrol=3 word=4" },
+  ["gossip:ff63265cdaefd791"] = { text = "bit=4 bowl=8 bright=11 crystals=18 number=17 panel=1 point=6 residue=3 shards=13 silvered=7 yellow=2" },
   ["gossip:ff636565097a5992"] = { text = "go=10 handy=7 healing=2 learn=11 make=3 may=5 pinch=6 recommend=15" },
   ["gossip:ff667c2486460146"] = { text = "assist=4 yes=1" },
   ["gossip:ff6a401012a6ffb0"] = { text = "best=19 daughters=7 great=11 guide=21 husband=5 learning=18 lives=9 she=4 skill=13 smiths=12 spirits=15 tell=22 there=3 travel=1 with=8 your=17" },

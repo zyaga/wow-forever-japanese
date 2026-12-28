@@ -12,6 +12,7 @@ WFJ.Data.add("english", {
   ["gossip:9c36330db5c578e9"] = { text = "feed=3 master=2 you=1" },
   ["gossip:9c3647dd1422d21c"] = { text = "blue=11 brother=23 come=1 crystal=10 day=22 enjoy=29 gorgeous=3 heat=20 here=27 i=17 jungle=5 jungles=5 look=24 looking=24 right=8 spending=15 stand=28 sunbathing=14 this=18 trip=6 tropical=4 unbearable=19 waters=12 while=16 wonderful=2 you=9" },
   ["gossip:9c3a511c3d1021a9"] = { text = "hello=1 pleasure=3" },
+  ["gossip:9c3bd0cc9f1fcdb4"] = { text = "air=76 await=60 blade=19 born=77 but=45 cast=80 containing=22 contend=36 dances=50 dark=73 day=52 digress=46 flames=78 fortunate=16 heart=62 high=69 i=24 interrupting=8 its=58 joy=44 kingdom=5 know=13 last=87 may=68 mortal=2 night=49 one=3 only=65 pair=59 passage=23 perfect=72 possess=26 punishment=11 pure=63 reads=48 realize=38 ritual=21 ruler=6 seeing=43 series=30 shift=41 silence=1 so=61 spirit=84 taken=32 talks=31 they=34 this=4 wake=54 well=14 who=35 wield=66 yield=75" },
   ["gossip:9c3ceeb06aa1d955"] = { text = "base=2 battlefield=5 living=8 push=3 soldier=6 them=1 this=4" },
   ["gossip:9c3e25df0c884bba"] = { text = "again=6 and=1 determined=4 find=3 help=8 know=12 more=2 my=7 need=9 so=5 where=10" },
   ["gossip:9c40841606dc6fc1"] = { text = "purchase=2" },

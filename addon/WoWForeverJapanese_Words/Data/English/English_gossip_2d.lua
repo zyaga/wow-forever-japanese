@@ -8,6 +8,7 @@ WFJ.Data.add("english", {
   ["gossip:2d112394cad929fb"] = { text = "abilities=10 abominations=26 act=29 banishment=1 before=2 breeds=16 complete=14 control=15 create=5 destroyed=36 dragonkin=34 exist=35 failed=18 father=17 forced=30 if=32 immune=11 impure=3 innate=7 least=22 may=21 natural=8 offspring=4 partially=23 powers=9 saw=27 succeeded=20 these=33 us=28 where=19" },
   ["gossip:2d11351a8fd85ced"] = { text = "half=2 needed=1" },
   ["gossip:2d1628cb3b09adc5"] = { text = "class=2 talents=3 unlearn=4 yes=1" },
+  ["gossip:2d17f0626cc48cd1"] = { text = "anything=5 find=3 him=2 if=1 know=9 me=8 or=4 please=7" },
   ["gossip:2d198d6b923749ff"] = { text = "get=3 orders=2 these=1" },
   ["gossip:2d1a39af5cfe7ca2"] = { text = "greatstaff=2 held=9 legendary=4 once=8 said=6 seeks=5 staff=12 very=10" },
   ["gossip:2d21d3b171390cc7"] = { text = "eat=6 fish=8 huge=7 hunt=3 land=1 people=5 walk=2" },

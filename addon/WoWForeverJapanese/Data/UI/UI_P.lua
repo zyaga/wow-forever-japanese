@@ -189,6 +189,7 @@ WFJ.Data.add("ui", {
   ["PREFERRED_PLAY_SETTINGS"] = { "プレイの希望設定", 0x4eb58549, "." },
   ["PREFERRED_PLAY_SETTINGS_LOCKED_REASON_FORMAT"] = { "あと%sで再び変更できます。", 0xa0ac9058, "." },
   ["PREFERRED_PLAY_SETTINGS_UNAVAILABLE_REASON"] = { "アカウント設定の読み込み後に利用できます。", 0x19252860, "." },
+  ["PREFER_TCP"] = { "TCPを優先する", 0x985a146b, "." },
   ["PREMADE_GROUP_INSECURE_SEARCH"] = { "グループの募集が取り下げられました。|n%sを検索しますか？", 0x59acfe8f, "." },
   ["PREMADE_GROUP_SEARCH_DELIST_WARNING_TEXT"] = { "募集グループにすでにグループを登録しています。この検索を始めるため、募集を取り下げますか？", 0x460440ed, "." },
   ["PRESET_LABEL"] = { "プリセット", 0x7819c185, "." },

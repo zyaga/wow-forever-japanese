@@ -471,6 +471,7 @@ Data\Spell\Spell_1331.lua
 Data\Spell\Spell_1334.lua
 Data\Spell\Spell_1335.lua
 Data\Spell\Spell_1336.lua
+Data\Spell\Spell_1337.lua
 Data\Objective\Objective_0380.lua
 Data\Objective\Objective_0381.lua
 Data\Objective\Objective_0382.lua

@@ -35,6 +35,7 @@ WFJ.Data.add("gossip", {
   ["eba5c4f5004a746f"] = { "Dark Ironには決して逆らうな、{class}。", "." },
   ["ebae512e479941b6"] = { "まあ、いいか。", "." },
   ["ebb2c1a1a3aae91c"] = { "ほかにDefias Brotherhoodの怒りを味わいたい奴はいるか？", "." },
+  ["ebc55b09e800b8e1"] = { "Green Power Crystalsを10個変成する。", "." },
   ["ebc66f7a1d7e7a2d"] = { "おっと待ちな、{class}、Pele'keikiが思うに、あんたはその品が全部Silithusへ向かってるのを知らないんだろう。Pele'keikiが言うにゃ、最後の分は一日もかからずにそこへ着く。その後は、どこかの見当違いな愚か者がAhn'Qirajの門の外で銅鑼を鳴らして門を開き、戦を始めることになるんだよ。", "." },
   ["ebc7fc5ae6bf2bbc"] = { "ごきげんよう、{class}。私はDarnassusのLeatherworkingのトレーナーです。何かお手伝いしましょうか？", "." },
   ["ebd1d03284ab9576"] = { "やめてくれたら、一年間毎日ニンジンをあげるから！", "." },

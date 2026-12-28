@@ -14,4 +14,5 @@ WFJ.Data.add("objective", {
   [478959] = { "Maerion Thaelemachesと話す", 0x8ec72709, "." },
   [478960] = { "少なくとも3つの拠点を支配した状態でDarkspear Islandsで勝利する", 0xc3101b1c, "." },
   [478961] = { "少なくとも3つの拠点を支配した状態でDarkspear Islandsで勝利する", 0xc3101b1c, "." },
+  [478995] = { "Sonyaのグレイブを調べてもらう", 0x94c47c71, "." },
 })

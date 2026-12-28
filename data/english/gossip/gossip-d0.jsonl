@@ -4,6 +4,7 @@
 {"id": "d010dcc39319e546", "field": "text", "en": "Oi, what do you want?", "hash": "d010dcc39319e546", "src": "forever-vo@025070f", "npcs": [259190]}
 {"id": "d01de45166da4d03", "field": "text", "en": "Are you so eager to die? I will be happy to accommodate you...", "hash": "d01de45166da4d03", "src": "vmangos@13b49dc"}
 {"id": "d02361ed268d1225", "field": "text", "en": "Understood.", "hash": "d02361ed268d1225", "src": "collector@1.60.1.70790", "npcs": [251968, 252475]}
+{"id": "d02436a4f309b800", "field": "text", "en": "Managed to scavenge some armor and a blade on my way out, just in case I hit any trouble topside.$B$BI can't thank you enough for saving me. I doubt we'll be seeing each other again, so I hope that the reward I promised you is enough. Just, uh, be careful once you get it. It's valuable, but it can also be trouble.$B$BJust remember... if anyone asks, Mason Connery is dead.", "hash": "d02436a4f309b800", "src": "collector@1.60.1.71619"}
 {"id": "d029618373c7816a", "field": "text", "en": "Narain, I need another special kit.", "hash": "d029618373c7816a", "src": "vmangos@13b49dc"}
 {"id": "d02a50fc0c9d6c3a", "field": "text", "en": "I am interested in tailor training.", "hash": "d02a50fc0c9d6c3a", "src": "vmangos@13b49dc"}
 {"id": "d02c969df99ba7ad", "field": "text", "en": "<Bibbly sniffs the air>$B$BCan you smell that? It's the smell of a successful Goblin$B$B<Bibbly sniffs the air again>$B$BOr is that the smell of these old bones?", "hash": "d02c969df99ba7ad", "src": "collector@1.60.1.71037", "npcs": [11438]}

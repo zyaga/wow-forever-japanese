@@ -473,7 +473,10 @@ def run_collector(a: argparse.Namespace) -> int:
     same client's own files (its tables or quest cache, `_same_client`), which are kept and listed as differs.
     A replaced stand-in (pfQuest, VMaNGOS, an older client) gets its literal class or race words back where
     they are the recording player's own (`_restore_literals`). An older client's item or spell template is
-    never replaced by a live line (listed as differs). A gossip line is keyed by its hash, so it is only ever
+    never replaced by a live line (listed as differs). A stored line that holds both forms of a gender choice
+    is kept when a dump records the woman's form (a dump with the man's form matches the stored hash; one
+    that recorded the recorder's own class word for the first form still replaces it). A gossip line is keyed
+    by its hash, so it is only ever
     added or unchanged; the NPC ids a dump names are unioned into its `npcs` (counted `npcs`). Invalid
     entries are counted by reason, never written."""
     path = Path(a.file)
@@ -519,6 +522,11 @@ def fills_name_slot(template: str, en: str) -> bool:
     return re.fullmatch(pattern, _spacing(en)) is not None
 
 
+def _is_female_wording(stored: str, recorded_hash: str) -> bool:
+    female = female_variant(stored)
+    return female is not None and hash_key(normalize_v1(female)) == recorded_hash
+
+
 def _merge_entry(
     type_: str,
     en: Any,
@@ -552,7 +560,9 @@ def _merge_entry(
         # it, so it would cost the drafts their codes and ship that player's numbers as the English
         c["differs"] += 1
         notes["differs"].append(f"  {type_} {en.id_} {en.field} (kept the template from {cur['src']})")
-    elif fills_name_slot(cur["en"], en.en):
+    elif fills_name_slot(cur["en"], en.en) or _is_female_wording(cur["en"], en.hash_):
+        # the stored line is the template: a name glued into a `$N` slot, or the woman's form of a line that
+        # holds both forms of a gender choice
         if not set(en.npcs) <= set(cur.get("npcs", [])):
             cur["npcs"] = sorted(set(cur.get("npcs", [])) | set(en.npcs))
         c["unchanged"] += 1

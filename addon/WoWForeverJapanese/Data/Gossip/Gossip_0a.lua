@@ -29,6 +29,7 @@ WFJ.Data.add("gossip", {
   ["0a990ce52140834e"] = { "主よ、この{race}をあなた方に捧げます！", "." },
   ["0aa002db1ea90525"] = { "ええ、Torta。君の望むものなら何でも……", "." },
   ["0aa60e6689ee983d"] = { "まあ、そろそろ仕事に戻らないとな。そういえば、あんたからくすねられそうな食べ物か貴重品は持ってないか？ windstonesとか？ windstonesはいくらあっても足りないだろ？", "." },
+  ["0aa7727554d5e76c"] = { "Yellow Power Crystalsを変成する。", "." },
   ["0aadf78c98110ff6"] = { "Aegwynnの子、最後のGuardian of Tirisfalとなるはずの者……Medivh。", "." },
   ["0ab28d67ff930cef"] = { "行け、我がしもべよ。StonetalonのことをApothecary Zamahに伝えよ。", "." },
   ["0ab47a722e45cc8b"] = { "はらわたが漏れてる！助けてくれ！", "." },

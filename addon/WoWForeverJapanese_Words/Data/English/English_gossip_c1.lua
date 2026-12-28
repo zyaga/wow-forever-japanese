@@ -39,5 +39,6 @@ WFJ.Data.add("english", {
   ["gossip:c1f0bd1bf109bef1"] = { text = "line=5 name=8 rep=1 see=11 speaking=14 start=6 talking=3 when=4 yet=12 you=2 your=7" },
   ["gossip:c1f184c0eb8dcda8"] = { text = "check=15 exactly=9 house=6 i=11 remember=10 talk=1 think=4" },
   ["gossip:c1fa2f35a4ae7816"] = { text = "axes=19 bows=18 crossbows=30 daggers=31 guns=12 handed=7 here=14 instruct=25 lower=4 maces=8 manner=22 master=3 me=15 next=16 polearms=34 rise=5 standing=17 staves=11 swords=32 tauren=1 teach=36 train=13 undead=27 use=24 weapon=2 weapons=2" },
+  ["gossip:c1fcdd525713f15d"] = { text = "battle=21 called=32 came=18 chaos=24 choice=11 commotion=15 fight=10 fighting=10 first=25 force=17 guards=14 half=28 just=7 keep=12 knew=19 lost=29 minute=27 noticed=16 remaining=13 retreat=31 surprised=6 total=23 turn=9 way=20 we=3" },
   ["gossip:c1ffd5933a17df9e"] = { text = "next=2 you=1" },
 })

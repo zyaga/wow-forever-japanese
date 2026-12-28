@@ -20,6 +20,7 @@ WFJ.Data.add("english", {
   ["gossip:f941b72266268d1e"] = { text = "and=1 car=6 crossing=4 gnome=5 gnomes=5 line=3 win=8" },
   ["gossip:f942cc351a1c711a"] = { text = "answering=1 worth=2" },
   ["gossip:f94ba3aced283379"] = { text = "attending=11 audience=10 battlemaster=7 debt=2 goddess=12 inside=8 our=6 shall=5 your=1" },
+  ["gossip:f94d946a7e7d810b"] = { text = "allies=4 behind=2 escape=13 fight=15 find=10 get=5 him=19 humans=18 keep=7 own=1 prisoner=20 taken=21 that=6 we=12 you=3" },
   ["gossip:f952964e1692d7f4"] = { text = "now=1 one=7 only=6 remains=4 rid=3 step=5 threat=2" },
   ["gossip:f954053dee41e01b"] = { text = "all=3 assistance=5 collected=8 help=12 here=7 materials=10 need=1 other=9 thank=6" },
   ["gossip:f958144a90778e7c"] = { text = "boss=3 trouble=1" },

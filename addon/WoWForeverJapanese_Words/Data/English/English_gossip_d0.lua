@@ -9,6 +9,7 @@ WFJ.Data.add("english", {
   ["gossip:d01b24f1447d91de"] = { text = "another=15 bolster=21 deface=11 earned=18 enemies=6 enhancement=16 eternal=8 hand=26 honor=4 its=19 kind=3 land=10 me=25 means=12 my=2 power=20 ring=24 show=13 signet=23 starlight=9 strike=7 you=1" },
   ["gossip:d01de45166da4d03"] = { text = "accommodate=5 die=2 happy=3 so=1" },
   ["gossip:d02361ed268d1225"] = { text = "understood=1" },
+  ["gossip:d02436a4f309b800"] = { text = "anyone=35 armor=3 blade=4 careful=29 case=11 dead=37 enough=16 get=1 hit=9 just=26 managed=5 other=18 promised=22 remember=34 reward=23 saving=12 seeing=32 topside=7 trouble=8 uh=27 valuable=30 way=2" },
   ["gossip:d029618373c7816a"] = { text = "another=3 kit=2 need=4 special=1" },
   ["gossip:d02a50fc0c9d6c3a"] = { text = "interested=3 tailor=1 training=2" },
   ["gossip:d02c969df99ba7ad"] = { text = "again=10 air=1 bones=17 old=16 smell=2 sniffs=3 successful=7 that=4" },

@@ -52,6 +52,7 @@
 {"id": "e0dea739929d8d5d", "field": "text", "en": "At ease, $R. This is no time for formalities. With the Alliance forces under attack, the protection of the Dwarven territories becomes even more critical. The recent Trogg uprising poses a dreadful threat to the King's land.", "hash": "e0dea739929d8d5d", "src": "collector@1.60.1.70862", "npcs": [1092]}
 {"id": "e0e528fb821d09a9", "field": "text", "en": "Sure, Paige. Just be gentle.", "hash": "e0e528fb821d09a9", "src": "vmangos@13b49dc"}
 {"id": "e0ee4195f9e25ebe", "field": "text", "en": "Pleased to make you acquaintance. May I help you?", "hash": "e0ee4195f9e25ebe", "src": "vmangos@13b49dc"}
+{"id": "e0f69fe67df91041", "field": "text", "en": "Insert yellow crystals.", "hash": "e0f69fe67df91041", "src": "collector@1.60.1.71427"}
 {"id": "e0f784d50a83186d", "field": "text", "en": "The what-bringer? Oh, ASHbringer? Never heard of it... What? Stop bothering me!", "hash": "e0f784d50a83186d", "src": "vmangos@13b49dc"}
 {"id": "e0f88a1ce02eed08", "field": "text", "en": "It looks like you've already found love. You can give me a love token, but I'm not giving you anything nice. I'm waiting for someone special.", "hash": "e0f88a1ce02eed08", "src": "vmangos@13b49dc"}
 {"id": "e0fc3c79cdb42f03", "field": "text", "en": "I train and guide young hunters in the traditions passed down many generations.", "hash": "e0fc3c79cdb42f03", "src": "vmangos@13b49dc"}

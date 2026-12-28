@@ -44,6 +44,7 @@ WFJ.Data.add("english", {
   ["gossip:6ed8c284491135c1"] = { text = "now=4 ours=5 prison=3 tell=1 this=2" },
   ["gossip:6edb42d5d7a22ac8"] = { text = "bubbly=5 east=17 her=1 just=16 kind=10 like=4 manner=11 potions=3 suitable=14 teaching=13 trade=12" },
   ["gossip:6eddabd2707bec3e"] = { text = "bah=11 boys=14 craft=17 craftsman=1 gone=10 goods=16 like=8 lines=13 night=2 one=19 only=20 poof=9 toot=7 vanished=4 wind=5" },
+  ["gossip:6ee783d56a9853cc"] = { text = "commander=1 now=2" },
   ["gossip:6ee81efe6788ba3d"] = { text = "against=1" },
   ["gossip:6eea63550b5d2185"] = { text = "ale=10 keep=7 man=4 me=11 proud=6" },
   ["gossip:6eec29471dc66aad"] = { text = "claims=2 control=5 mine=1 minute=4 unchallenged=3" },

@@ -37,6 +37,7 @@ WFJ.Data.add("english", {
   ["gossip:598ba850b545006e"] = { text = "area=6 believe=11 brought=2 globe=3 help=10 i=1 relating=7 something=8" },
   ["gossip:5991a2dcf1e262b1"] = { text = "assist=7 information=5 need=6 office=1 populace=3 welcome=2" },
   ["gossip:599379901fa08888"] = { text = "all=9 and=8 blessing=2 creatures=11 defend=12 good=10 justice=6 thank=4 this=1 used=14" },
+  ["gossip:5993a18011777d54"] = { text = "bring=23 but=14 disgust=3 fallen=12 far=11 gem=1 key=17 may=19 me=21 our=9 recoils=5 right=24 routing=16 shows=13 sight=2 sisters=10 them=15 this=6" },
   ["gossip:59962272ec22cd17"] = { text = "able=40 anew=38 begins=21 blade=4 build=39 but=12 chapter=16 deep=9 devout=27 ended=17 hatred=7 he=32 his=23 hold=2 hope=13 lose=14 meet=31 new=19 old=34 one=20 pious=28 requiring=37 rumored=41 saving=6 son=24 tainted=35 that=3 too=8 where=18 you=1" },
   ["gossip:599bcfdc037e4c94"] = { text = "ambush=7 canals=2 hey=1 riding=3 suits=4 tell=10 time=8" },
   ["gossip:599e15672f0676fa"] = { text = "parchment=1" },

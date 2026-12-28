@@ -8,6 +8,7 @@ WFJ.Data.add("objective", {
   [479025] = { "Vol'jinと話す", 0x3d2e07a1, "." },
   [479026] = { "Cairne Bloodhoofと話す", 0x607021a5, "." },
   [479027] = { "Lady Sylvanas Windrunnerと話す", 0x19e7ef9c, "." },
+  [479272] = { "火のそばでLoren Ravenlockを見守る", 0x16056a38, "." },
   [479385] = { "プレイヤーとの決闘に勝つか、Novice Warriorsを倒す", 0x9a5b34f1, "." },
   [479406] = { "Quel'shallaに力を与える", 0x20dfd947, "." },
   [479408] = { "Deathguardsを鼓舞する", 0xfc11df5d, "." },

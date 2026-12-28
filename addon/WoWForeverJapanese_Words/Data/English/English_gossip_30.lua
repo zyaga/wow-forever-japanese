@@ -43,6 +43,7 @@ WFJ.Data.add("english", {
   ["gossip:309fc09c1ebd9772"] = { text = "against=1 excellent=2 place=3" },
   ["gossip:30a1217e324f2317"] = { text = "go=3 here=2 hi=1 shop=5 trust=7 well=6 your=4" },
   ["gossip:30a2781ff447c9a2"] = { text = "advantage=7 all=4 come=3 deals=6 finally=1 reached=2 wonderful=5" },
+  ["gossip:30a290c2678f125f"] = { text = "accepted=55 adventures=28 appear=56 approach=2 armored=38 champion=48 choose=44 confident=51 evaluating=15 eyes=13 feel=16 fur=21 gentle=18 glowing=9 great=3 growl=37 grown=26 head=4 helm=8 how=25 if=45 inclines=41 long=33 low=36 moment=34 only=22 overcome=30 piercing=12 rider=52 rustling=20 sense=31 stalwart=47 still=17 this=46 trials=29 turns=5 visor=10 wind=19 you=1" },
   ["gossip:30a60c54f49f9495"] = { text = "exotic=5 here=3 prizes=6 redeem=2 tickets=1 waiting=7 wondrous=4" },
   ["gossip:30aa73e67de71b16"] = { text = "armies=31 avatars=4 betray=22 born=17 build=26 city=37 coming=33 create=5 created=5 creator=14 feverishly=28 force=25 god=21 great=36 growing=30 house=32 image=2 known=8 name=15 own=1 prepare=34 purpose=11 their=13 these=6 waste=24 with=12 worked=29 world=23 years=18" },
   ["gossip:30ab33241d3c3395"] = { text = "controls=1 who=2" },

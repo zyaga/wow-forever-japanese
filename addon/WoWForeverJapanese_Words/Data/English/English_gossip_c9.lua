@@ -38,6 +38,7 @@ WFJ.Data.add("english", {
   ["gossip:c9bd63c1d9142ff7"] = { text = "eternally=1 suffer=2" },
   ["gossip:c9bf695140460fa9"] = { text = "dies=1" },
   ["gossip:c9c1999f519214ff"] = { text = "cage=2 excessive=8 key=7 seem=9 wards=5 why=1" },
+  ["gossip:c9c6301aa7531e64"] = { text = "dragon=2 flight=1" },
   ["gossip:c9cd2aa8078e3c46"] = { text = "escape=1 protect=5 rest=3 while=4" },
   ["gossip:c9cdb855939ed829"] = { text = "alright=1" },
   ["gossip:c9d24e369ebe999f"] = { text = "fate=2 sealed=3 your=1" },

@@ -41,6 +41,7 @@ WFJ.Data.add("english", {
   ["gossip:b297a32b0ddc1e40"] = { text = "brew=6 business=3 talk=4 we'll=9 well=1" },
   ["gossip:b2a61f0ef906f540"] = { text = "and=2 beauty=9 he=5 her=7 ladies=13 many=14 place=11 searches=8 still=6 take=12 years=1" },
   ["gossip:b2aea9ea853107fa"] = { text = "anytime=3 interesting=2 life=1 thank=4" },
+  ["gossip:b2bbe7ce83bdbef8"] = { text = "enough=2 time=3" },
   ["gossip:b2c0a1099df3a769"] = { text = "evil=4 fool=5 hands=2 hold=3 repent=6 your=1" },
   ["gossip:b2c3d1286eca47bd"] = { text = "aptitude=1 armor=5 craft=6 fine=4 if=3 teach=7" },
   ["gossip:b2c947b43400c3c8"] = { text = "anything=2 doubt=7 he=1 say=3 stranger=8" },
@@ -52,5 +53,6 @@ WFJ.Data.add("english", {
   ["gossip:b2ede4467fcf0668"] = { text = "continue=1 drink=7 my=5 once=8 power=6 renewed=9 resolve=3 their=2 weakening=4" },
   ["gossip:b2f1c47cdfa5d54a"] = { text = "against=13 cult=1 foot=9 impunity=4 island=2 most=3 overconfidence=12 roughshod=5 that=11 thinks=10 undoubtedly=7 use=14 we=8" },
   ["gossip:b2f4edeed99afd0b"] = { text = "dangerous=1 enough=2 know=3 look=9 me=5 need=8 still=6 training=7" },
+  ["gossip:b2fd2fc8e67e7247"] = { text = "what=2" },
   ["gossip:b2fd9df242a87e34"] = { text = "here=5 hungry=9 lass=4 likes=12 my=7 pet=8 should=3 smell=11" },
 })

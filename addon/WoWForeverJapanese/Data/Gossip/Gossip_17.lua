@@ -53,6 +53,7 @@ WFJ.Data.add("gossip", {
   ["17ea41b3d100936c"] = { "ババ・ブーイ……", "." },
   ["17edb854d59e6e4a"] = { "この荒れ果てた野を見て、精霊の持つ力を知るのだ、{race}。", "." },
   ["17f1fe9f73a623df"] = { "さて、薬草を探そう。", "." },
+  ["17fa1a1134efa634"] = { "MulgoreはGalakのものだ！", "." },
   ["17fbaa9cce97c9e3"] = { "Plucky? 塔の上にいるrace master Kronkriderが居場所を知ってるって聞いたよ。", "." },
   ["17fe947a12981858"] = { "Earth Motherが呼び、そなたが応える。Hall of SpiritsはSpirit Riseにある。", "." },
 })

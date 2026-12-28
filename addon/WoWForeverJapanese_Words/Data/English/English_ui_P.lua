@@ -151,6 +151,7 @@ WFJ.Data.add("english", {
   ["ui:PREFERRED_PLAY_SETTINGS"] = { text = "preferred=2" },
   ["ui:PREFERRED_PLAY_SETTINGS_LOCKED_REASON_FORMAT"] = { text = "again=2 changed=3" },
   ["ui:PREFERRED_PLAY_SETTINGS_UNAVAILABLE_REASON"] = { text = "account=1 after=4 available=5 loaded=3 preferences=2" },
+  ["ui:PREFER_TCP"] = { text = "prefer=1" },
   ["ui:PREMADE_GROUP_SEARCH_DELIST_WARNING_TEXT"] = { text = "already=2 delist=10 group=3 listed=4 search=6 start=7 this=5" },
   ["ui:PRESET_LABEL"] = { text = "preset=1" },
   ["ui:PRESS_AND_HOLD_CASTING_OPTION_TOOLTIP"] = { text = "button=5 cast=11 clicking=18 continually=10 enabled=1 hold=4 hotkey=3 hotkeys=3 if=19 keyboard=2 mouse=16 only=15 press=7 repeatedly=6 spell=9 supports=12 time=20" },

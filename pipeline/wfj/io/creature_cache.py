@@ -42,6 +42,9 @@ four.
 1.60.1.71542: the same layout. All 15,874 records of the client's cache after a creature pass read this way,
 with up to 76 displays each; for the 10,131 creatures VMaNGOS also has, 10,054 first displays are one of
 VMaNGOS's four.
+
+1.60.1.71619: the same layout. All 10,396 records of the client's cache read this way, with up to 8 displays
+each; for the 10,108 creatures VMaNGOS also has, 10,032 first displays are one of VMaNGOS's four.
 """
 
 from __future__ import annotations
@@ -80,6 +83,7 @@ LAYOUTS: tuple[Layout, ...] = (
     Layout(build=71139, bits_bytes=15, head_bits=(11, 11, 6, 1), name_bits=11, fixed=26),
     Layout(build=71346, bits_bytes=15, head_bits=(11, 11, 6, 1), name_bits=11, fixed=26),
     Layout(build=71542, bits_bytes=15, head_bits=(11, 11, 6, 1), name_bits=11, fixed=26),
+    Layout(build=71619, bits_bytes=15, head_bits=(11, 11, 6, 1), name_bits=11, fixed=26),
 )
 
 

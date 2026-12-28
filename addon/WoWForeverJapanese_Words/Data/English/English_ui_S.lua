@@ -414,6 +414,7 @@ WFJ.Data.add("english", {
   ["ui:SPELLBOOK_TRAINABLE"] = { text = "trainer=1" },
   ["ui:SPELLBOOK_USE_FLYOUTS"] = { text = "group=4" },
   ["ui:SPELLDISMISSPETOTHER"] = { text = "dismissed=1" },
+  ["ui:SPELLDISMISSPETSELF"] = { text = "dismissed=2 your=1" },
   ["ui:SPELLS"] = { text = "spells=1" },
   ["ui:SPELLS_COMBATLOG_TOOLTIP"] = { text = "abilities=3 about=4 messages=5 shows=6 special=2 spells=1" },
   ["ui:SPELL_ALERT_OPACITY"] = { text = "spell=1" },

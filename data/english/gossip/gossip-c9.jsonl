@@ -35,6 +35,7 @@
 {"id": "c9bd63c1d9142ff7", "field": "text", "en": "You will suffer eternally, $r.", "hash": "c9bd63c1d9142ff7", "src": "vmangos@13b49dc"}
 {"id": "c9bf695140460fa9", "field": "text", "en": "%s dies.", "hash": "c9bf695140460fa9", "src": "vmangos@13b49dc"}
 {"id": "c9c1999f519214ff", "field": "text", "en": "Why are you in a cage? Four wards and a key seem excessive.", "hash": "c9c1999f519214ff", "src": "collector@1.60.1.71139", "npcs": [263757]}
+{"id": "c9c6301aa7531e64", "field": "text", "en": "A dragon of Ysera's flight... reduced to this?", "hash": "c9c6301aa7531e64", "src": "collector@1.60.1.71427"}
 {"id": "c9cd2aa8078e3c46", "field": "text", "en": "Escape make Jom-jom tired. Protect Jom-jom while rest.", "hash": "c9cd2aa8078e3c46", "src": "collector@1.60.1.71346"}
 {"id": "c9cdb855939ed829", "field": "text", "en": "Highlord Fordring, are you alright?", "hash": "c9cdb855939ed829", "src": "vmangos@13b49dc"}
 {"id": "c9d24e369ebe999f", "field": "text", "en": "Your fate is sealed!", "hash": "c9d24e369ebe999f", "src": "vmangos@13b49dc"}

@@ -45,6 +45,7 @@
 {"id": "6ed8c284491135c1", "field": "text", "en": "Tell the Warden this prison is ours now!", "hash": "6ed8c284491135c1", "src": "vmangos@13b49dc"}
 {"id": "6edb42d5d7a22ac8", "field": "text", "en": "While Cyndra is not bubbly like her potions, her kind manner is suitable for teaching her trade.  You can find her just east of the Inn in Dolanaar.", "hash": "6edb42d5d7a22ac8", "src": "vmangos@13b49dc"}
 {"id": "6eddabd2707bec3e", "field": "text", "en": "Master craftsman Omarion just vanished one night. Like a toot in the wind... Poof! Gone! Bah, now I'm the only one left to craft the goods for the boys on the front lines. ", "hash": "6eddabd2707bec3e", "src": "vmangos@13b49dc"}
+{"id": "6ee783d56a9853cc", "field": "text", "en": "Where's the commander now?", "hash": "6ee783d56a9853cc", "src": "collector@1.60.1.71619", "npcs": [260383]}
 {"id": "6ee81efe6788ba3d", "field": "text", "en": "None can stand against the Serpent Lords!", "hash": "6ee81efe6788ba3d", "src": "vmangos@13b49dc"}
 {"id": "6eea63550b5d2185", "field": "text", "en": "Outstandin' fightin'! Ya made an old man proud. Keep it up and ale will be on me ta'night.", "hash": "6eea63550b5d2185", "src": "vmangos@13b49dc"}
 {"id": "6eec29471dc66aad", "field": "text", "en": "$n claims the mine!  If left unchallenged, the Alliance will control it in 1 minute!", "hash": "6eec29471dc66aad", "src": "vmangos@13b49dc"}

@@ -46,6 +46,7 @@ WFJ.Data.add("english", {
   ["gossip:19dfd8c542c80089"] = { text = "again=1 race=2" },
   ["gossip:19e0823c43d0081f"] = { text = "armor=3 copper=1 shine=4" },
   ["gossip:19e4092173ba79b2"] = { text = "axe=1 know=3 use=2 what=4" },
+  ["gossip:19e6294999b6609f"] = { text = "ah=1 business=6 contact=2 get=7 well=4" },
   ["gossip:19f0c23c9f8c0f0a"] = { text = "cleaning=10 fish=2 gutting=8 today=5 welp=1" },
   ["gossip:19f20e46c4901c4d"] = { text = "angry=27 bad=4 but=25 daughters=31 fear=20 gets=35 he=21 his=26 job=10 just=6 laugh=32 learn=1 listen=30 more=15 now=14 quickly=2 right=12 send=19 sure=11 takes=9 teach=22 that=3 thing=5 way=34 what=23 words=28 you=17" },
   ["gossip:19f36be12c3c557e"] = { text = "arcane=7 carrying=10 limited=9 looking=12 mystical=2 something=11 supplies=8 support=5 tradesmen=3 we=1" },

@@ -570,7 +570,6 @@ WFJ.Data.add("gloss", {
   [173569] = "気を起こす\tきをおこす\tgot the notion to; decided",
   [173570] = "気取る\tきどる\taffected; coy",
   [173571] = "気持ち\tきもち\tfeelings; how (they) felt",
-  [173572] = "気概\tきがい\tmettle (spirit)",
   [173573] = "気立てがいい\tきだてがいい\tgood-natured (and)",
   [173574] = "気軽\tきがる\tdon't hesitate; freely",
   [173575] = "気配\tけはい\tsign (of presence)",

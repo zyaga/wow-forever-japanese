@@ -9,6 +9,7 @@ WFJ.Data.add("english", {
   ["gossip:031de8b8af2d653f"] = { text = "aid=4 calling=5 lets=3 massive=1 roar=2" },
   ["gossip:032b0b600d3e6e77"] = { text = "house=4 inside=5 keeps=7 practice=6 side=2 village=1" },
   ["gossip:032c24bb3a92072d"] = { text = "afford=5 armor=9 create=10 day=6 give=4 new=8 night=7 old=11 other=17 patch=16 salvaged=13 something=24 tasks=18 this=1 time=20 war=2 whatever=15" },
+  ["gossip:032ddcb67fdd2a9a"] = { text = "accept=46 alert=16 approves=39 choose=50 chuff=41 claws=28 curious=18 deadly=26 determination=44 displaying=29 eyes=10 follow=12 gaze=14 great=36 indifferent=4 its=9 last=34 legs=24 lets=8 long=6 near=2 one=35 peers=22 reaction=31 relaxed=13 rider=53 seemingly=19 seems=33 senses=45 sharp=15 stretches=25 this=3 watch=32 will=56 worthy=52 yawn=7 you=1 your=30" },
   ["gossip:03389631816a9f47"] = { text = "beasts=24 but=38 claw=27 conduct=9 dangerous=23 encountered=15 ever=19 greatest=17 help=42 here=1 highly=4 him=31 hunting=34 i=13 if=39 intelligent=5 means=28 one=22 plan=35 related=2 seem=3 seen=20 sharp=26 that=29 underestimate=37 volatile=7 way=41 with=12" },
   ["gossip:033955e254d41ee1"] = { text = "faire=1 other=2 what=3" },
   ["gossip:0339a0310a409600"] = { text = "anywhere=12 architect=9 brightest=14 chief=8 elimination=23 engineering=6 ensure=17 gnomish=5 good=24 i=1 invention=10 job=20 just=27 know=26 market=31 modern=2 my=19 now=28 our=13 power=11 principles=7 radiation=22 right=29 schematic=25 shine=16 world=3" },

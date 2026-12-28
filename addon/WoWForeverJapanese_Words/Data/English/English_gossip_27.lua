@@ -47,5 +47,6 @@ WFJ.Data.add("english", {
   ["gossip:27f46cda551c794d"] = { text = "busy=4 important=2 things=3 us=1" },
   ["gossip:27f57043b5856aa3"] = { text = "all=15 and=12 around=52 banality=26 better=16 clearly=19 diggers=40 dirt=50 ditch=38 doing=2 dream=18 dreamer=9 future=17 good=10 help=55 however=24 i=8 keep=28 lack=7 lady=11 mired=27 needs=41 piles=51 replied=35 ripped=45 shackles=43 shuffling=53 such=46 these=49 those=29 time=47 told=33 us=14 vision=6 visionary=23 what=1 world=37 you=3" },
   ["gossip:27fa866940e0216f"] = { text = "consider=7 next=1 run=3 that=5 these=2 things=6 time=4" },
+  ["gossip:27fae7f89ee23ebf"] = { text = "errant=3 souls=5 such=1 unfortunate=4" },
   ["gossip:27fc745eac042bea"] = { text = "beautiful=18 death=19 equipment=3 fine=2 give=16 go=9 home=8 instruments=20 make=4 seek=12 smith=11 they=17 thing=15 very=1" },
 })
