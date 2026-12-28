@@ -753,13 +753,13 @@ def _plan_frequency(
         out[schema.freq_relpath("ja", shard)] = lua_writer.word_table_text(
             "freqJa", rows,
             "Japanese words of the game text (dictionary form, its reading), each with how often it is used "
-            "in quest, NPC talk, book, window, item and spell text",
+            "in quest, NPC talk, book, window, item and spell text, then its place among them (1 is the most used)",
         )
     for shard, rows in sorted(frequency.shards(frequency.rows(english), frequency.EN_SHARDS).items()):
         out[schema.freq_relpath("en", shard)] = lua_writer.word_table_text(
             "freqEn", rows,
             "English words of the game text, each with how many lines of quest, NPC talk, book, window, item "
-            "and spell text list it",
+            "and spell text list it, then its place among them (1 is listed by the most lines)",
         )
     grammar, problems = frequency.load_grammar(root.parent / "pipeline", japanese)
     if problems:
