@@ -8,6 +8,7 @@ local function load(saved)
   H.loadPure("Core/Glosses.lua", "WoWForeverJapanese", WFJ)
   H.loadPure("Core/WordFrequency.lua", "WoWForeverJapanese", WFJ)
   H.loadPure("Core/WordStatus.lua", "WoWForeverJapanese", WFJ)
+  H.loadPure("Core/WordTally.lua", "WoWForeverJapanese", WFJ)
   WFJ.Readings = {
     tokenWords = function() return { { "ウォリアー", "Warrior" } } end,
     contractionHead = function(lower) return lower:match("^(%a+)'") end,
@@ -17,6 +18,7 @@ local function load(saved)
     ["だろう\tだろう"] = "7,0,0,0,0,0", ["増加\tぞうか"] = "6,0,0,0,0,0", ["増加する\tぞうかする"] = "5,0,0,0,0,0",
     ["谷\tたに"] = "4,0,0,0,0,0" })
   WFJ.Data.add("freqEn", { enemy = "7,0,0,0,0,0", you = "5,0,0,0,0,0", gold = "2,0,0,0,0,0" })
+  H.rankFreq(WFJ)
   WFJ.Data.add("grammar", { ["だろう\tだろう"] = "1" })
   local kept = WFJ.WordStatus.load(saved)
   return WFJ.WordStatus, kept, WFJ

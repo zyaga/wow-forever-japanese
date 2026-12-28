@@ -11,6 +11,7 @@ describe("word status marks on chat", function()
     WFJ.Placeholders = { CLASS = {}, RACE = {} }
     WFJ.Data.add("freqJa", { ["今日\tきょう"] = "5,0,0,0,0,0", ["行く\tいく"] = "3,0,0,0,0,0" })
     WFJ.Data.add("freqEn", { need = "4,0,0,0,0,0" })
+    require("tests.lua.spec.helpers").rankFreq(WFJ)
     ChatMarks, S, Status = WFJ.ChatMarks, WFJ.Settings, WFJ.WordStatus
     Status.load(nil)
     frame = Env.chatFrame({ { SAID, Env.SAY } })

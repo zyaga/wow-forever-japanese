@@ -33,13 +33,14 @@ def test_real_toc_fields_and_load_order(root):
         "Core/Words.lua",  # the saved word list
         "Core/AnkiExport.lua",  # the list ready-made for the Anki add-on
         # word status: how often a word is used, its status, the score, the mark plan, the import
-        "Core/WordData.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua", "Core/WordScore.lua",
+        "Core/WordData.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua", "Core/WordTally.lua", "Core/WordScore.lua",
         "Core/WordMarks.lua",
         "Core/WordImport.lua",
         "Core/ChatWords.lua", "Core/ChatPhrases.lua",  # the words and phrases of the chat tools
         "Core/Fsrs.lua", "Core/Study.lua",  # studying it: the memory model, then the queue
         "Core/RecentLines.lua", "Core/Reports.lua", "Core/ReportText.lua",  # fix reports
-        "Core/Diag.lua", "Core/Perf.lua", "Core/BugReport.lua",  # the problem log, its timing, the bug report link
+        "Core/Diag.lua", "Core/Perf.lua", "Core/Slices.lua",  # the problem log, its timing, long work in slices
+        "Core/BugReport.lua",  # the bug report link
         "UI/Font.lua", "UI/Frames.lua", "UI/ReadingPopup.lua", "UI/Readings.lua", "UI/WordSave.lua", "UI/WordMarks.lua", "UI/Render.lua",
         "UI/VoicePlayer.lua",  # voice playback, after Render that starts a line
         # the voice panel: its looks, head and text before the panel that uses them

@@ -134,6 +134,8 @@ Text.T = {
   ["marks.status"] = { en = "Known: %s   Learning: %s   Ignored: %s   (of %s words in the game)",
     ja = "既知：%s   学習中：%s   無視：%s   （ゲームの単語 %s語のうち）" },
   ["marks.game"] = { en = "You know %s%% of the game's text", ja = "ゲーム全体の理解度：%s%%" },
+  -- in place of the counts while they are being worked out, a little each frame
+  ["marks.counting"] = { en = "Counting the game's words…", ja = "ゲームの単語を集計中…" },
   ["marks.open"] = { en = "Known words", ja = "既知の単語" },
   ["marks.kind.quest"] = { en = "Quests", ja = "クエスト" },
   ["marks.kind.gossip"] = { en = "NPC talk", ja = "NPCの会話" },
@@ -156,6 +158,7 @@ Text.T = {
   -- one line in the window: kept short enough never to wrap
   ["known.last"] = { en = "Last import: %s marked, %s already marked, %s left as set, %s not in the game.",
     ja = "前回の取り込み：追加 %s・済み %s・手動のまま %s・ゲームにない %s" },
+  ["known.importing"] = { en = "Importing… %s words read so far.", ja = "取り込み中…（%s語を処理済み）" },
   -- the chat tools (docs/systems/chat-tools.md): the settings section, the copy box, the phrase book and its
   -- topics, the player's own chat words
   ["section.chat"] = { en = "Chat", ja = "チャット" },

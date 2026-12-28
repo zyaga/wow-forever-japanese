@@ -8,10 +8,12 @@
 --   Status.step(lang, key)         → the new status: unknown → learning → known → unknown; ignored → unknown
 --   Status.ignore(lang, key)       → the new status: ignored, or unknown for a word that was ignored
 --   Status.learnNext(lang, key)    → true for one of the most used words that are still unknown
---   Status.counts(lang)            → known, learning, ignored among the game's words
+--   Status.counts(lang)            → known, learning, ignored among the game's words | nil while being counted
 --   Status.sync(entries, cardOf)   the saved word list and its study cards move statuses up, never down
 --   Status.batch(fn)               runs fn and announces its changes once
--- Every change fires the State event "wordStatus".
+--   Status.hold() / release()      the same for changes spread over several frames (an import in slices)
+-- Every change fires the State event "wordStatus", and tells Core/WordTally which word moved from what to what:
+-- the counts and the words to learn next are worked out there.
 -- With no status set by the player a word is unknown, unless it is a grammar word (ignored) or a する verb whose
 -- noun is known (known). A status the player set wins.
 -- Saved (WFJ_Known, account-wide): { schema = 1, ja = { [key] = "k" | "l" | "i" | "u" }, en = { … },
@@ -29,7 +31,6 @@ local NAME = { u = "unknown", l = "learning", k = "known", i = "ignored" }
 
 local saved = { schema = SCHEMA, ja = {}, en = {} }
 local frozen = false -- saved by a newer addon version: kept as it is, never written
-local learnNext, counted = {}, {} -- per language, worked out again after any change
 
 local version = 0 -- goes up with every change: what a caller keeps beside something it worked out
 local quiet, pending = false, false
@@ -39,23 +40,40 @@ local function changed()
     pending = true
     return
   end
-  learnNext, counted = {}, {}
   version = version + 1
   if WFJ.State then WFJ.State.fire("wordStatus") end
 end
 
 function Status.version() return version end
 
--- The word data loaded after something read it empty: the counts and the words to learn next are worked out again,
--- and everything drawn from them is told.
-function Status.refresh() changed() end
+-- every status may differ from what was counted: the counts and the words to learn next start over
+local function recount()
+  if WFJ.WordTally then WFJ.WordTally.reset() end
+end
 
--- Runs `fn` and announces every change it made once, at the end (an import sets thousands of words).
-function Status.batch(fn)
+-- The word data loaded after something read it empty: what was counted from it is thrown away, and everything
+-- drawn from the statuses is told.
+function Status.refresh()
+  recount()
+  changed()
+end
+
+-- From here to `release` the changes are announced once, at the release (an import sets thousands of words over
+-- many frames).
+function Status.hold()
   quiet, pending = true, false
-  local ok, err = pcall(fn)
+end
+
+function Status.release()
   quiet = false
   if pending then changed() end
+end
+
+-- Runs `fn` and announces every change it made once, at the end.
+function Status.batch(fn)
+  Status.hold()
+  local ok, err = pcall(fn)
+  Status.release()
   if not ok then error(err, 0) end
 end
 
@@ -64,6 +82,7 @@ function Status.load(t)
   frozen = type(t) == "table" and type(t.schema) == "number" and t.schema > SCHEMA
   if frozen then
     saved = { schema = SCHEMA, ja = {}, en = {} }
+    recount()
     changed()
     return t
   end
@@ -81,6 +100,7 @@ function Status.load(t)
     if field ~= "schema" and field ~= "ja" and field ~= "en" and field ~= "lastImport" then t[field] = nil end
   end
   saved = t
+  recount()
   changed()
   return t
 end
@@ -150,10 +170,26 @@ function Status.entries(lang)
   return out
 end
 
+-- The one place a status is written. A Japanese noun's status is also its する verb's while that verb has none
+-- of its own, so both are read before and after, and Core/WordTally hears of each word that moved.
+local function write(lang, key, code)
+  local Tally = WFJ.WordTally
+  local verb
+  if lang == "ja" then
+    local word, reading = key:match("^(.+)\t(.+)$")
+    verb = word and (word .. "する\t" .. reading .. "する")
+  end
+  local was, verbWas = Status.get(lang, key), verb and Status.get(lang, verb)
+  saved[lang][key] = code
+  if not Tally then return end
+  Tally.moved(lang, key, was, Status.get(lang, key))
+  if verb then Tally.moved(lang, verb, verbWas, Status.get(lang, verb)) end
+end
+
 function Status.set(lang, key, status)
   if frozen or not CODE[status] or type(key) ~= "string" or not saved[lang] then return false end
   -- an unknown the player set is kept too: it is their word on it, and a later save or study card leaves it be
-  saved[lang][key] = CODE[status]
+  write(lang, key, CODE[status])
   changed()
   return true
 end
@@ -170,35 +206,11 @@ function Status.ignore(lang, key)
 end
 
 function Status.learnNext(lang, key)
-  local set = learnNext[lang]
-  if not set then
-    set = {}
-    local F, found = WFJ.WordFrequency, 0
-    for rank = 1, F.count(lang) do
-      local k = F.at(lang, rank)
-      if Status.get(lang, k) == "unknown" then
-        set[k] = true
-        found = found + 1
-        if found >= Status.LEARN_NEXT then break end
-      end
-    end
-    learnNext[lang] = set
-  end
-  return set[key] == true
+  return WFJ.WordTally.learnNext(lang, key)
 end
 
 function Status.counts(lang)
-  local c = counted[lang]
-  if not c then
-    c = { known = 0, learning = 0, ignored = 0, unknown = 0 }
-    local F = WFJ.WordFrequency
-    for rank = 1, F.count(lang) do
-      local status = Status.get(lang, F.at(lang, rank))
-      c[status] = c[status] + 1
-    end
-    counted[lang] = c
-  end
-  return c.known, c.learning, c.ignored
+  return WFJ.WordTally.counts(lang)
 end
 
 -- ── The last import's numbers (Core/WordImport) ─────────────────────────────
@@ -242,11 +254,11 @@ function Status.sync(entries, cardOf)
       if card and type(card.s) == "number" and card.s >= Status.KNOWN_AT then
         -- never over a word the player set ignored or unknown by hand
         if now ~= "known" and own ~= "i" and own ~= "u" then
-          saved[lang][key] = CODE.known
+          write(lang, key, CODE.known)
           moved = true
         end
       elseif now == "unknown" and own == nil then
-        saved[lang][key] = CODE.learning
+        write(lang, key, CODE.learning)
         moved = true
       end
     end

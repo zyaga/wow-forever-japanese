@@ -120,6 +120,27 @@ function H.loadPure(relpath, addonName, ns)
   return run(relpath, chunk, addonName, ns)
 end
 
+-- Gives every frequency row its rank as the build does (most used first, equal totals by key), so a spec writes
+-- its rows as counts alone. Run it after the last `WFJ.Data.add` of frequency rows; running it again is harmless.
+function H.rankFreq(WFJ)
+  for _, type_ in ipairs({ "freqJa", "freqEn" }) do
+    local rows, keys, totals = WFJ.Data[type_], {}, {}
+    for key, row in pairs(rows) do
+      local uses, total = { row:match("^(%d+),(%d+),(%d+),(%d+),(%d+),(%d+)") }, 0
+      for _, n in ipairs(uses) do total = total + tonumber(n) end
+      rows[key], totals[key] = table.concat(uses, ","), total
+      keys[#keys + 1] = key
+    end
+    table.sort(keys, function(x, y)
+      if totals[x] ~= totals[y] then return totals[x] > totals[y] end
+      return x < y
+    end)
+    for rank, key in ipairs(keys) do rows[key] = rows[key] .. "," .. rank end
+  end
+  if WFJ.WordFrequency then WFJ.WordFrequency.reset() end
+  return WFJ
+end
+
 function H.vectors()
   return dofile(ROOT .. "/vectors/hash_vectors.lua")
 end

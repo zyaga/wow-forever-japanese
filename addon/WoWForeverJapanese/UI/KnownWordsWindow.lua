@@ -1,7 +1,8 @@
 -- UI/KnownWordsWindow.lua: the known words window (docs/systems/word-status.md). A tool window the player opens
 -- (/wfj known, the Words settings page): paste a list of words and mark them known or ignored (Core/WordImport),
 -- see the counts and how much of the game's text is known (Core/WordScore), and get the statuses back as text.
--- After an import the box holds the pieces the game's text does not use. It shows no game text.
+-- After an import the box holds the pieces the game's text does not use. It shows no game text. The counts, the
+-- score and an import are worked out a little each frame (Core/Slices): the lines say so until they are there.
 local _, WFJ = ...
 local Window = {}
 WFJ.KnownWordsWindow = Window
@@ -14,6 +15,7 @@ local frame
 local lang -- the language of the words being pasted: nil until the window opens (then the one being studied)
 local as = "known" -- what an import marks its matches
 local box = "paste" -- what the box holds: "paste", "missing" (after an import) or "exported"
+local importing -- the import under way (Core/WordImport's job), nil when none is
 
 -- the language a player studies: English in English first, Japanese otherwise
 function Window.studied()
@@ -24,9 +26,11 @@ local function put(fs, key, size, ...)
   W.put(fs, W.pick(Text.get(key, ...)), size)
 end
 
--- → the whole-game score line and the per-kind line for `language`, each as an English and Japanese pair
+-- → the whole-game score line and the per-kind line for `language`, each as an English and Japanese pair; empty
+-- while the words are still being counted (the counts line says so)
 function Window.scoreText(language)
   local score = WFJ.WordScore.game(language)
+  if not score then return "", "" end
   local whole = score.counted > 0 and ("%.1f"):format(100 * score.known / score.counted) or "0"
   local en, ja = {}, {}
   for _, kind in ipairs(WFJ.WordFrequency.KINDS) do
@@ -39,9 +43,11 @@ function Window.scoreText(language)
   return gameEn .. "\n" .. table.concat(en, "   "), gameJa .. "\n" .. table.concat(ja, "   ")
 end
 
--- → the counts line for `language` as an English and Japanese pair
+-- → the counts line for `language` as an English and Japanese pair; while they are being counted, a line that
+-- says so (asking is what starts the count, and the State event "wordTally" says when to ask again)
 function Window.countsText(language)
   local known, learning, ignored = WFJ.WordStatus.counts(language)
+  if not known then return Text.get("marks.counting") end
   return Text.get("marks.status", known, learning, ignored, WFJ.WordFrequency.count(language))
 end
 
@@ -60,7 +66,9 @@ local function relabel()
   frame.import:setLabel(Text.get("known.import"))
   frame.export:setLabel(Text.get("known.export"))
   local last = WFJ.WordStatus.lastImport(lang)
-  if last then
+  if importing then
+    put(frame.last, "known.importing", importing.handled)
+  elseif last then
     put(frame.last, "known.last", 12, last.marked or 0, last.already or 0, last.kept or 0, last.missing or 0)
   else
     W.put(frame.last, "", 12)
@@ -69,8 +77,11 @@ local function relabel()
   W.put(frame.score, W.pick(Window.scoreText(lang)), 12)
 end
 
--- Marks the box's words and leaves the pieces it could not find in the box. → the import's result
+-- Marks the box's words and leaves the pieces it could not find in the box, a slice of the list each frame: the
+-- line under the buttons counts the words read until it is done. A click while an import runs does nothing.
+-- → the import's result when it ended here (no timer to spread it over), else nil
 function Window.import()
+  if importing then return nil end
   -- statuses saved by a newer version cannot be changed here: the pasted words stay in the box, with why
   if WFJ.WordStatus.readonly() then
     W.put(frame.last, W.pick(Text.get("marks.refused")), 12)
@@ -81,11 +92,30 @@ function Window.import()
     W.put(frame.last, W.pick(Text.get("marks.waiting")), 12)
     return nil
   end
-  local result = WFJ.WordImport.apply(lang, frame.text.getText(), as)
-  box = #result.missing > 0 and "missing" or "paste"
-  frame.text.editor:SetText(table.concat(result.missing, "\n"))
-  relabel()
-  return result
+  local job = WFJ.WordImport.job(lang, frame.text.getText(), as)
+  importing = job
+  local function slice(over)
+    local ok, more = pcall(job.step, over)
+    if ok and more then
+      put(frame.last, "known.importing", job.handled)
+      return true
+    end
+    importing = nil
+    if not ok then
+      relabel()
+      error(more, 0)
+    end
+    box = #job.result.missing > 0 and "missing" or "paste"
+    frame.text.editor:SetText(table.concat(job.result.missing, "\n"))
+    relabel()
+    return false
+  end
+  if WFJ.Slices then
+    WFJ.Slices.add("wordImport", slice)
+  else
+    while slice(function() return false end) do end
+  end
+  return job.done and job.result or nil
 end
 
 -- Fills the box with the player's statuses, selected for the player's own copy.
@@ -151,3 +181,4 @@ end
 
 WFJ.State.on("language", function() if frame and frame:IsShown() then pcall(relabel) end end)
 WFJ.State.on("wordStatus", function() if frame and frame:IsShown() then pcall(relabel) end end)
+WFJ.State.on("wordTally", function() if frame and frame:IsShown() then pcall(relabel) end end)

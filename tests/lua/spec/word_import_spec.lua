@@ -21,7 +21,9 @@ describe("Core/WordImport", function()
   it("matches a form whose row also says how common it is, and never a word that only joins others", function()
     local WFJ = Env.load()
     WFJ.Data.add("chatja", { ["開いて"] = "ひらいて=5=9", ["のは"] = "==6" })
-    assert.same({ "開く\tあく", "開く\tひらく" }, WFJ.WordImport.match("ja", "開いて"))
+    local keys = WFJ.WordImport.match("ja", "開いて")
+    table.sort(keys) -- every reading of the dictionary form, in no stated order
+    assert.same({ "開く\tあく", "開く\tひらく" }, keys)
     assert.is_nil(WFJ.WordImport.match("ja", "のは"))
   end)
 

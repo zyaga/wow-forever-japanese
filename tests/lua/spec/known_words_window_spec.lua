@@ -10,6 +10,7 @@ describe("the known words window", function()
     WFJ.Placeholders = { CLASS = {}, RACE = {} }
     WFJ.Data.add("freqJa", { ["今日\tきょう"] = "6,0,0,0,0,0", ["行く\tいく"] = "3,1,0,0,0,0" })
     WFJ.Data.add("freqEn", { need = "4,0,0,0,0,0", help = "2,0,0,0,0,0" })
+    require("tests.lua.spec.helpers").rankFreq(WFJ)
     Window, Status = WFJ.KnownWordsWindow, WFJ.WordStatus
     Status.load(nil)
     frame = Window.open()
@@ -46,6 +47,62 @@ describe("the known words window", function()
     frame:Hide()
     Window.open()
     assert.is_truthy(frame.last:GetText() ~= "" and frame.last:GetText():find("前回", 1, true))
+  end)
+
+  it("runs an import a slice at a time, says so, and does nothing on a second click meanwhile", function()
+    local H = require("tests.lua.spec.helpers")
+    H.loadChunk("Core/Slices.lua", "WoWForeverJapanese", WFJ)
+    local timers = {}
+    -- no clock: a slice ends at its second ask, two words a frame
+    WFJ.Slices.setDeps({ after = function(_, fn) timers[#timers + 1] = fn end })
+    local function frames(n)
+      for _ = 1, n do
+        local due = timers
+        timers = {}
+        for _, fn in ipairs(due) do fn() end
+      end
+    end
+    local fired = 0
+    WFJ.State.on("wordStatus", function() fired = fired + 1 end)
+    paste("今日, 行き ぜったいない あ い う え お")
+    assert.is_nil(Window.import()) -- not done in the click's own run
+    assert.is_nil(Window.import()) -- a second click
+    assert.equals(1, #timers)
+    frames(2)
+    assert.is_truthy(frame.last:GetText():find("取り込み中", 1, true))
+    assert.equals(0, fired) -- the changes are announced once, at the end
+    assert.is_truthy(frame.text.getText():find("今日", 1, true)) -- the pasted words stay until it is done
+    frames(40)
+    assert.equals(1, fired)
+    assert.equals("known", Status.get("ja", "今日\tきょう"))
+    assert.equals("known", Status.get("ja", "行く\tいく"))
+    assert.equals("ぜったいない\nあ\nい\nう\nえ\nお", frame.text.getText())
+    assert.is_truthy(frame.last:GetText():find("前回", 1, true))
+    assert.is_truthy(frame.counts:GetText():find("既知：2", 1, true))
+    -- done: the button works again
+    paste("今日")
+    assert.is_nil(Window.import())
+    frames(40)
+    assert.equals("", frame.text.getText())
+  end)
+
+  it("says the words are being counted until they are, then shows the counts and the score", function()
+    local H = require("tests.lua.spec.helpers")
+    H.loadChunk("Core/Slices.lua", "WoWForeverJapanese", WFJ)
+    local timers = {}
+    WFJ.Slices.setDeps({ after = function(_, fn) timers[#timers + 1] = fn end })
+    Status.load({ schema = 1, ja = { ["今日\tきょう"] = "k" }, en = {} })
+    frame:Hide()
+    Window.open()
+    assert.is_truthy(frame.counts:GetText():find("集計中", 1, true))
+    assert.equals("", frame.score:GetText())
+    for _ = 1, 10 do
+      local due = timers
+      timers = {}
+      for _, fn in ipairs(due) do fn() end
+    end
+    assert.is_truthy(frame.counts:GetText():find("既知：1", 1, true))
+    assert.is_truthy(frame.score:GetText():find("ゲーム全体の理解度", 1, true))
   end)
 
   it("marks its matches ignored when that is chosen", function()

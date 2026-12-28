@@ -89,7 +89,7 @@ describe("Core/WordMarks", function()
     S.LEARN_NEXT = 2 -- 倒す and 谷, so 青い and 食べる are alone in their sentences but not common
     assert.are.equal("- - - - - - - -", highlights(Marks.plan(TEXT, words(), { highlight = "commonNew" })))
     S.LEARN_NEXT = 20
-    S.set("ja", "倒す\tたおす", "unknown")
+    WFJ.WordTally.reset() -- the size of the set changed under it
     assert.are.equal("- - - - H - H -", highlights(Marks.plan(TEXT, words(), { highlight = "commonNew" })))
   end)
 

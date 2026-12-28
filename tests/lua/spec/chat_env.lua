@@ -8,7 +8,7 @@ local Env = {}
 
 Env.FILES = { "Core/Const.lua", "Core/Compat.lua", "Core/Data.lua", "Core/Readings.lua", "Core/Glosses.lua",
   "Core/State.lua", "Core/Settings.lua", "Core/Modifier.lua", "Core/Words.lua", "Core/WordFrequency.lua",
-  "Core/WordStatus.lua", "Core/WordScore.lua", "Core/WordMarks.lua", "Core/WordImport.lua", "Core/ChatWords.lua",
+  "Core/WordStatus.lua", "Core/WordTally.lua", "Core/WordScore.lua", "Core/WordMarks.lua", "Core/WordImport.lua", "Core/ChatWords.lua",
   "Core/ChatPhrases.lua", "UI/Font.lua", "UI/OptionsText.lua", "UI/OptionsWidgets.lua",
   "UI/Readings.lua", "UI/WordSave.lua", "UI/WordMarks.lua", "UI/ChatLines.lua", "UI/ChatCards.lua", "UI/ChatCopy.lua",
   "UI/ChatPhraseLines.lua", "UI/PhraseBook.lua", "UI/ChatWordsWindow.lua", "UI/ChatMarks.lua",

@@ -5,7 +5,7 @@ local Stub = require("tests.lua.spec.wow_stub")
 
 local FILES = { "Core/Const.lua", "Core/Data.lua", "Core/Readings.lua", "Core/Glosses.lua", "Core/State.lua",
   "Core/Settings.lua", "Core/Modifier.lua", "Core/Translator.lua", "Core/SurfaceState.lua", "Core/Compat.lua",
-  "Core/Words.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua", "Core/WordScore.lua", "Core/WordMarks.lua",
+  "Core/Words.lua", "Core/Slices.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua", "Core/WordTally.lua", "Core/WordScore.lua", "Core/WordMarks.lua",
   "UI/Font.lua", "UI/ReadingPopup.lua", "UI/Readings.lua", "UI/WordSave.lua", "UI/WordMarks.lua",
   "UI/Render.lua", "UI/OptionsText.lua", "UI/OptionsWidgets.lua" }
 
@@ -149,6 +149,7 @@ describe("Word status marks on a cover", function()
     WFJ.Data.add("freqJa", { ["生き物\tいきもの"] = "9,0,0,0,0,0", ["狩る\tかる"] = "5,0,0,0,0,0",
       ["少し\tすこし"] = "3,0,0,0,0,0", ["数\tかず"] = "2,0,0,0,0,0" })
     WFJ.Data.add("freqEn", { reduce = "4,0,0,0,0,0", number = "2,0,0,0,0,0" })
+    require("tests.lua.spec.helpers").rankFreq(WFJ)
     WFJ.Data.add("english", { ["quest:456"] = { description = "number=4 reduce=3" } })
     WFJ.Lookup = { get = function() return nil end }
     R, S, Status, Marks = WFJ.Render, WFJ.Settings, WFJ.WordStatus, WFJ.WordMarks
@@ -283,6 +284,30 @@ describe("Word status marks on a cover", function()
     click("生き物", "RightButton")
     assert.are.equal("unknown", Status.get("ja", key))
     assert.are.equal(0, WFJ.Words.count()) -- none of these saved the word
+  end)
+
+  it("says the new known count with the change: at once when the words are counted, else when they are", function()
+    cover.scripts.OnEnter(cover)
+    click("生き物", "LeftButton")
+    click("生き物", "LeftButton") -- known
+    assert.is_truthy(Stub.prints[#Stub.prints]:find("既知 1語", 1, true))
+    -- the words not counted yet, and the counting spread over frames
+    local queue = {}
+    WFJ.Slices.setDeps({ after = function(_, fn) queue[#queue + 1] = fn end })
+    WFJ.WordTally.reset()
+    local before = #Stub.prints
+    click("生き物", "LeftButton") -- back to unknown
+    assert.are.equal("unknown", Status.get("ja", "生き物\tいきもの"))
+    assert.are.equal(before, #Stub.prints)
+    for _ = 1, 10 do
+      local due = queue
+      queue = {}
+      for _, fn in ipairs(due) do fn() end
+    end
+    assert.are.equal(before + 1, #Stub.prints)
+    assert.is_truthy(Stub.prints[#Stub.prints]:find("生き物", 1, true))
+    assert.is_truthy(Stub.prints[#Stub.prints]:find("既知 0語", 1, true))
+    WFJ.Slices.setDeps({})
   end)
 
   it("leaves an unmodified click and the save click as they were", function()

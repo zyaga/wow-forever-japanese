@@ -1,7 +1,8 @@
 -- Core/WordImport.lua: marking a pasted list of words, and the player's statuses as text (docs/systems/
 -- word-status.md). Pure: no globals, no frames. The window is UI/KnownWordsWindow.
 --   Import.match(lang, piece)        → the word keys a pasted piece stands for | nil
---   Import.apply(lang, text, status) → { marked, already, kept, missing = { piece, … } }
+--   Import.job(lang, text, status)   → { step(over) → true while work is left, result, done, handled }
+--   Import.apply(lang, text, status) → { marked, already, kept, missing = { piece, … } }: the job run to its end
 --   Import.export(lang)              → one line per word the player set a status on
 -- A pasted text is words in any mix of commas, spaces, tabs, new lines and Japanese punctuation. Furigana brackets
 -- and HTML tags are dropped, and so is everything not of the language. A Japanese piece is matched as a dictionary
@@ -84,10 +85,20 @@ local function exact(lang, line)
   return nil
 end
 
-function Import.apply(lang, text, status)
+local function never() return false end
+
+-- The import as work for Core/Slices: a pasted list is thousands of words, and matching the first Japanese one
+-- needs the dictionary-form index of the whole frequency list. `job.result` is the import's numbers once
+-- `job.done`; `job.handled` counts the pieces and lines looked at so far. The changes are announced once, at the end.
+function Import.job(lang, text, status)
   local Status = WFJ.WordStatus
   local out = { marked = 0, already = 0, kept = 0, missing = {} }
-  if type(text) ~= "string" or (status ~= "known" and status ~= "ignored") or Status.readonly() then return out end
+  local job = { result = out, done = false, handled = 0 }
+  if type(text) ~= "string" or (status ~= "known" and status ~= "ignored") or Status.readonly() then
+    job.done = true
+    job.step = function() return false end
+    return job
+  end
   local seenPiece, seenKey = {}, {}
   -- `stated`: the line names its own status (an exported line), which is then set whatever the word had
   local function mark(key, to, stated)
@@ -103,29 +114,67 @@ function Import.apply(lang, text, status)
       out.marked = out.marked + 1
     end
   end
-  Status.batch(function()
-    for raw in (text .. "\n"):gmatch("([^\r\n]*)[\r\n]") do
-      local line = raw:gsub("%b[]", ""):gsub("%b<>", " ")
-      local key, lineStatus = exact(lang, line)
-      if key then
-        mark(key, lineStatus or status, lineStatus ~= nil)
-      else
-        for piece in pieces(lang, line) do
-          if not seenPiece[piece] then
-            seenPiece[piece] = true
-            local keys = Import.match(lang, piece)
-            if keys then
-              for _, k in ipairs(keys) do mark(k, status) end
-            else
-              out.missing[#out.missing + 1] = piece
-            end
-          end
+  local nextLine = (text .. "\n"):gmatch("([^\r\n]*)[\r\n]")
+  local nextPiece -- the pieces of the line being read, when it names no word exactly
+  -- → true when the text is used up
+  local function one()
+    if nextPiece then
+      local piece = nextPiece()
+      if not piece then
+        nextPiece = nil
+        return false
+      end
+      if not seenPiece[piece] then
+        seenPiece[piece] = true
+        local keys = Import.match(lang, piece)
+        if keys then
+          for _, k in ipairs(keys) do mark(k, status) end
+        else
+          out.missing[#out.missing + 1] = piece
         end
       end
+      return false
     end
-  end)
-  Status.noteImport(lang, { marked = out.marked, already = out.already, kept = out.kept, missing = #out.missing })
-  return out
+    local raw = nextLine()
+    if not raw then return true end
+    local line = raw:gsub("%b[]", ""):gsub("%b<>", " ")
+    local key, lineStatus = exact(lang, line)
+    if key then
+      mark(key, lineStatus or status, lineStatus ~= nil)
+    else
+      nextPiece = pieces(lang, line)
+    end
+    return false
+  end
+  local held = false
+  function job.step(over)
+    if job.done then return false end
+    if lang == "ja" and WFJ.WordFrequency.index(over) then return true end
+    if not held then
+      Status.hold()
+      held = true
+    end
+    local ok, finished = pcall(function()
+      while not one() do
+        job.handled = job.handled + 1
+        if over() then return false end
+      end
+      return true
+    end)
+    if ok and not finished then return true end
+    Status.release()
+    job.done = true
+    if not ok then error(finished, 0) end
+    Status.noteImport(lang, { marked = out.marked, already = out.already, kept = out.kept, missing = #out.missing })
+    return false
+  end
+  return job
+end
+
+function Import.apply(lang, text, status)
+  local job = Import.job(lang, text, status)
+  while job.step(never) do end
+  return job.result
 end
 
 -- One line per word the player set a status on: "word<TAB>reading<TAB>status" (English: "word<TAB>status"),

@@ -13,11 +13,12 @@ local TAIL = {
   "Core/UIStrings.lua", "Core/Objectives.lua", "Core/SurfaceState.lua",
   "Core/Collector.lua", "Core/CollectorSend.lua", "Core/CollectorRemind.lua", "Core/Intro.lua",
   "Core/Words.lua", "Core/AnkiExport.lua", "Core/WordData.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua",
-  "Core/WordScore.lua",
+  "Core/WordTally.lua", "Core/WordScore.lua",
   "Core/WordMarks.lua",
   "Core/WordImport.lua", "Core/ChatWords.lua", "Core/ChatPhrases.lua", "Core/Fsrs.lua", "Core/Study.lua",
   "Core/RecentLines.lua", "Core/Reports.lua", "Core/ReportText.lua", "Core/Diag.lua", -- the fix reports, the log
   "Core/Perf.lua", -- the write paths' timing
+  "Core/Slices.lua", -- long work done a little each frame
   "Core/BugReport.lua",
   "UI/Font.lua", "UI/Frames.lua", "UI/ReadingPopup.lua", "UI/Readings.lua", "UI/WordSave.lua", "UI/WordMarks.lua",
   "UI/Render.lua",

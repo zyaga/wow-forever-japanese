@@ -5,7 +5,7 @@ local Loader = require("tests.lua.spec.loader")
 local FILES = { "Core/Const.lua", "Core/Compat.lua", "Core/Normalize.lua", "Core/Hash.lua", "Core/Data.lua",
   "Core/Names.lua", "Data/Meta.lua", "Core/State.lua",
   "Core/Settings.lua", "Core/ErrorVoices.lua", "Core/Modifier.lua", "Core/Collector.lua", "Core/Words.lua",
-  "Core/Fsrs.lua", "Core/Study.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua", "Core/WordScore.lua",
+  "Core/Fsrs.lua", "Core/Study.lua", "Core/Slices.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua", "Core/WordTally.lua", "Core/WordScore.lua",
   "UI/Font.lua", "UI/OptionsText.lua", "UI/OptionsWidgets.lua", "UI/KeyCapture.lua", "UI/RevealBinding.lua",
   "UI/Options.lua", "UI/WordsWindow.lua", "UI/StudyWindow.lua", "UI/KnownWordsWindow.lua" }
 local VOICE = { "Core/Voice.lua" } -- the voice pack registry, loaded by the tests that register a pack
@@ -393,6 +393,44 @@ describe("Settings pages from the registry and PAGES", function()
     O.pages.about:Show()
     assert.is_truthy(O.versionLine.en:GetText():find("1.2 MB", 1, true))
     assert.is_truthy(O.versionLine.en:GetText():find(shippedQuests(WFJ) .. " quests", 1, true))
+  end)
+
+  it("says the words are being counted when the Words page shows, and fills the counts when they are", function()
+    local timers = {}
+    WFJ.Slices.setDeps({ after = function(_, fn) timers[#timers + 1] = fn end })
+    WFJ.Data.add("freqJa", { ["敵\tてき"] = "3,0,0,0,0,0,1", ["谷\tたに"] = "1,0,0,0,0,0,2" })
+    WFJ.WordFrequency.reset()
+    WFJ.WordStatus.load({ schema = 1, ja = { ["敵\tてき"] = "k" }, en = {} })
+    local walks, walk = 0, WFJ.WordFrequency.walk
+    WFJ.WordFrequency.walk = function(...)
+      walks = walks + 1
+      return walk(...)
+    end
+    -- the stub makes frames hidden; in the client a new frame is shown, so the page's rows are on screen with it
+    O.pages.words.scroll:Show()
+    O.pages.words.body:Show()
+    O.pages.words:Show()
+    assert.are.equal(0, walks) -- nothing is counted in the run that shows the page
+    assert.are.equal(1, #timers)
+    assert.are.equal(ja("marks.counting"), O.marksStatus.pair[2])
+    for _ = 1, 20 do
+      local due = timers
+      timers = {}
+      for _, fn in ipairs(due) do fn() end
+    end
+    assert.is_true(walks > 0)
+    assert.are.equal(ja("marks.status", 1, 0, 0, 2), O.marksStatus.pair[2])
+    WFJ.WordFrequency.walk = walk
+  end)
+
+  it("fills every row even when one raises, then raises that row's error", function()
+    local after = false
+    table.insert(O.refreshers, 1, function() error("this row broke") end)
+    O.refreshers[#O.refreshers + 1] = function() after = true end
+    local ok, err = pcall(O.refresh)
+    assert.is_false(ok)
+    assert.is_truthy(tostring(err):find("this row broke", 1, true))
+    assert.is_true(after)
   end)
 
   it("the page title is the addon's name, the same in both languages", function()

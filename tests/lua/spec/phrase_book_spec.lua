@@ -87,6 +87,27 @@ describe("the phrase book", function()
     assert.is_true(card:IsShown())
   end)
 
+  it("still opens, collapses and follows its setting after another listener raised on the same events", function()
+    -- a settings page on screen refreshes on these events before the phrase book hears them; a row that raises
+    -- there ends that one event for the listeners after it
+    for _, event in ipairs({ "language", "enabled" }) do
+      WFJ.State.on(event, function() error("a settings row broke") end)
+      assert.is_false(pcall(WFJ.State.fire, event, true))
+    end
+    local button = Book.frames()
+    assert.is_true(button:IsShown())
+    local card = Book.open()
+    assert.is_true(card:IsShown())
+    assert.is_false(button:IsShown())
+    Book.collapse()
+    assert.is_true(button:IsShown())
+    assert.is_false(card:IsShown())
+    WFJ.Settings.set("chat.phraseButton", false)
+    assert.is_false(button:IsShown())
+    WFJ.Settings.set("chat.phraseButton", true)
+    assert.is_true(button:IsShown())
+  end)
+
   it("keeps one spot for both frames: a drag of either saves it and moves the other", function()
     local button = Book.frames()
     button:GetScript("OnDragStop")(button)
