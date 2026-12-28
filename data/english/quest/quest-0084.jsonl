@@ -89,6 +89,8 @@
 {"id": 84170, "field": "title", "en": "Just Compensation", "hash": "467758ec92279ae5", "src": "wdb@1.60.1.71542"}
 {"id": 84170, "field": "objectives", "en": "Bring a Belt of Valor and a set of Gauntlets of Valor to Deliana in Ironforge.", "hash": "b902f02bbd1be297", "src": "wdb@1.60.1.71542"}
 {"id": 84170, "field": "description", "en": "You kept your word and brought the device built by Mux.  I believe a reward is in order if I'm to keep you interested in saving my skin.  Bring me the belt and set of gauntlets that you wish to upgrade.  I promise the ones I give you in return will be far superior.", "hash": "35c57e0be1d20782", "src": "wdb@1.60.1.71542"}
+{"id": 84170, "field": "progress", "en": "You're ready to perform the trade?", "hash": "6608fbe7a3784aee", "src": "collector@1.60.1.71619"}
+{"id": 84170, "field": "completion", "en": "You've kept your end of the bargain, I shall keep mine.$B$BJust remember that I'm holding on to the best pieces until your work is finished.", "hash": "86434e096ae72f30", "src": "collector@1.60.1.71619"}
 {"id": 84171, "field": "title", "en": "Just Compensation", "hash": "467758ec92279ae5", "src": "wdb@1.60.1.71542"}
 {"id": 84171, "field": "objectives", "en": "Bring a Wildheart Belt and a set of Wildheart Gloves to Mokvar in Orgrimmar.", "hash": "2338cd92afbed11f", "src": "wdb@1.60.1.71542"}
 {"id": 84171, "field": "description", "en": "You've proven to be a very reliable individual, $n.  As much as I trust that you'll help me through this predicament, it would be wise of me to reward you according to your performance.$B$BFor now I will exchange your belt and gloves.  If we both see this through I shall make the rest of the pieces available to you.", "hash": "d0d704630b514d4c", "src": "wdb@1.60.1.71542"}
@@ -122,6 +124,8 @@
 {"id": 84181, "field": "title", "en": "Anthion's Parting Words", "hash": "4e493fc809f8bed1", "src": "wdb@1.60.1.71542"}
 {"id": 84181, "field": "objectives", "en": "Return to Deliana in Ironforge with a set of Magister's Boots, Magister's Leggings and Magister's Mantle.", "hash": "7709557d38496b5b", "src": "wdb@1.60.1.71542"}
 {"id": 84181, "field": "description", "en": "Valthalak's soul was stored in this amulet.  In our greed we foolishly split it into three parts, not knowing the curse that would await us.$B$BThe only way to stop Valthalak's spell is to put the medallion back together.  Return to Deliana and tell her that Bodley is her only hope for finding the remaining pieces.  Speak to her about any rewards you've arranged for.$B$BI, for once, shall rest in peace.  I wish you the best of luck; you shall need every bit of it!", "hash": "84b4d2d217ddef6c", "src": "wdb@1.60.1.71542"}
+{"id": 84181, "field": "progress", "en": "You're back, $N. You must tell me all about what you've found out. But first let us arrange for your reward.", "hash": "323bc67b3f3c98d7", "src": "collector@1.60.1.71619"}
+{"id": 84181, "field": "completion", "en": "I can't believe our lives are all but forfeit all because of a stupid medallion! And you're sure Anthion mentioned Bodley?$B$BWell, you've done your job so let's get your reward out of the way.", "hash": "fbf11a330733f673", "src": "collector@1.60.1.71619"}
 {"id": 84182, "field": "title", "en": "Anthion's Parting Words", "hash": "4e493fc809f8bed1", "src": "wdb@1.60.1.71542"}
 {"id": 84182, "field": "objectives", "en": "Return to Deliana in Ironforge with a set of Lightforge Boots, Lightforge Legplates and Lightforge Spaulders.", "hash": "a2b23468dd4e04f4", "src": "wdb@1.60.1.71542"}
 {"id": 84182, "field": "description", "en": "Valthalak's soul was stored in this amulet.  In our greed we foolishly split it into three parts, not knowing the curse that would await us.$B$BThe only way to stop Valthalak's spell is to put the medallion back together.  Return to Deliana and tell her that Bodley is her only hope for finding the remaining pieces.  Speak to her about any rewards you've arranged for.$B$BI, for once, shall rest in peace.  I wish you the best of luck; you shall need every bit of it!", "hash": "84b4d2d217ddef6c", "src": "wdb@1.60.1.71542"}
@@ -235,6 +239,8 @@
 {"id": 84377, "field": "title", "en": "End of the Dark Horde", "hash": "3409b38ac5b74cea", "src": "wdb@1.60.1.71542"}
 {"id": 84377, "field": "objectives", "en": "Take the Head of Rend Blackhand to Master Mathias Shaw in Stormwind.", "hash": "b41d6d2bb281c462", "src": "wdb@1.60.1.71542"}
 {"id": 84377, "field": "description", "en": "The deed is done. Dal'rend Blackhand, Warchief of the Dark Horde, lies dead at your feet.\r\n\r\nTake his head and present it to Master Shaw.", "hash": "6335af8eae39d161", "src": "wdb@1.60.1.71542"}
+{"id": 84377, "field": "progress", "en": "I'm well aware of your recent whereabouts, $N.$B$BDo you have something to show me?", "hash": "175c624f5685598f", "src": "collector@1.60.1.71619"}
+{"id": 84377, "field": "completion", "en": "The Warchief of the Dark Horde is dead at last...$B$BThis is the end of an era of terror in our lands. And, perhaps, a boon in our efforts against the Horde as well.$B$BWe must let all of Stormwind know of your victory!", "hash": "3027864d301968bf", "src": "collector@1.60.1.71619"}
 {"id": 84394, "field": "title", "en": "Greater Friend of the Library", "hash": "f10ee12c19358efe", "src": "wdb@1.60.1.71542"}
 {"id": 84395, "field": "title", "en": "Undead Potatoes", "hash": "e94bc43757269bf6", "src": "wdb@1.60.1.71542"}
 {"id": 84396, "field": "title", "en": "Magma or Lava?", "hash": "ddd086e3d25b0c63", "src": "wdb@1.60.1.71542"}
@@ -250,7 +256,11 @@
 {"id": 84399, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71346"}
 {"id": 84399, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71346"}
 {"id": 84400, "field": "title", "en": "The Knight and the Lady", "hash": "ec2c7ac866b88b9c", "src": "wdb@1.60.1.71542"}
+{"id": 84400, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71619"}
+{"id": 84400, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71619"}
 {"id": 84401, "field": "title", "en": "Scourge: Undead Menace or Misunderstood?", "hash": "d1d7a21a1478ee64", "src": "wdb@1.60.1.71542"}
+{"id": 84401, "field": "progress", "en": "Have you brought something to add to our collection?", "hash": "1400fbf0acd9ea67", "src": "collector@1.60.1.71542"}
+{"id": 84401, "field": "completion", "en": "Thank you, $N. Our knowledge expands through your efforts.$B$BIf you discover more magical works that might benefit the library, please bring them to me.", "hash": "e184a784ef602550", "src": "collector@1.60.1.71542"}
 {"id": 84402, "field": "title", "en": "Necromancy 101", "hash": "aebf1ec4897e8522", "src": "wdb@1.60.1.71542"}
 {"id": 84414, "field": "title", "en": "Send Me On Me Way", "hash": "415fa18dec8365c1", "src": "wdb@1.60.1.71542"}
 {"id": 84414, "field": "objectives", "en": "Observe Orthas as he moves on from this world.", "hash": "9da87f0531c75eca", "src": "wdb@1.60.1.71542"}

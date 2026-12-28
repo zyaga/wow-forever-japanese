@@ -12,6 +12,7 @@
 {"id": 4146, "field": "name", "en": "Jocaste", "hash": "20efbdc1a9df8054", "src": "collector@1.60.1.71037"}
 {"id": 4155, "field": "name", "en": "Idriana", "hash": "a5e92cef06e631ed", "src": "collector@1.60.1.71542"}
 {"id": 4156, "field": "name", "en": "Astaia", "hash": "cee4e0e26b84c55b", "src": "collector@1.60.1.70959"}
+{"id": 4197, "field": "name", "en": "Ken'zigla", "hash": "9cda18759e621820", "src": "collector@1.60.1.71619"}
 {"id": 4198, "field": "name", "en": "Braelyn Firehand", "hash": "cae8c4fb532bed3d", "src": "collector@1.60.1.70938"}
 {"id": 4200, "field": "name", "en": "Laird", "hash": "432d414b62e34bdf", "src": "collector@1.60.1.70840"}
 {"id": 4201, "field": "name", "en": "Ziz Fizziks", "hash": "6cf0b9999a7e24a0", "src": "collector@1.60.1.70888"}
@@ -53,6 +54,7 @@
 {"id": 4709, "field": "name", "en": "Zamek", "hash": "38ee3f42a395b515", "src": "collector@1.60.1.70862"}
 {"id": 4721, "field": "name", "en": "Zangen Stonehoof", "hash": "c5038a062e651ff4", "src": "collector@1.60.1.70862"}
 {"id": 4722, "field": "name", "en": "Rau Cliffrunner", "hash": "163050ffa7732601", "src": "collector@1.60.1.70938"}
+{"id": 4730, "field": "name", "en": "Lelanai", "hash": "55243f24e80ed0bd", "src": "collector@1.60.1.71427"}
 {"id": 4732, "field": "name", "en": "Randal Hunter", "hash": "3e54dfb7ca2caf24", "src": "collector@1.60.1.71542"}
 {"id": 4753, "field": "name", "en": "Jartsam", "hash": "698d0295c2ca6a67", "src": "collector@1.60.1.71346"}
 {"id": 4772, "field": "name", "en": "Ultham Ironhorn", "hash": "2fc60d004d13bf28", "src": "collector@1.60.1.70888"}

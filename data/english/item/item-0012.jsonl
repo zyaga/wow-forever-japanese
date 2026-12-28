@@ -18,12 +18,13 @@
 {"id": 12010, "field": "description", "en": "Equip: Restores 3 Mana per 5 sec.", "hash": "1eb36457ec4acac4", "src": "collector@1.60.1.71427"}
 {"id": 12011, "field": "name", "en": "Forest Hoop", "hash": "ec0b221b0736b663", "src": "db2@1.60.1.71542"}
 {"id": 12012, "field": "name", "en": "Marsh Ring", "hash": "66faf9d0f612d97a", "src": "db2@1.60.1.71542"}
-{"id": 12012, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71139"}
+{"id": 12012, "field": "description", "en": "Equip: Increases healing done by up to 7 and damage done by up to 2 for all magical spells and effects.", "hash": "47a259a220fbde4e", "src": "collector@1.60.1.71619"}
 {"id": 12013, "field": "name", "en": "Desert Ring", "hash": "9e2e926166f76b03", "src": "db2@1.60.1.71542"}
 {"id": 12014, "field": "name", "en": "Arctic Ring", "hash": "edf2ffcbf1bcdd63", "src": "db2@1.60.1.71542"}
-{"id": 12014, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71139"}
+{"id": 12014, "field": "description", "en": "Equip: Increases healing done by up to 9 and damage done by up to 3 for all magical spells and effects.", "hash": "3cfb5ebef7a29ba4", "src": "collector@1.60.1.71619"}
 {"id": 12015, "field": "name", "en": "Swamp Ring", "hash": "358aa81965726d62", "src": "db2@1.60.1.71542"}
 {"id": 12016, "field": "name", "en": "Jungle Ring", "hash": "727c5fe155299df2", "src": "db2@1.60.1.71542"}
+{"id": 12016, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71427"}
 {"id": 12017, "field": "name", "en": "Prismatic Band", "hash": "55d5bfc44727f3ae", "src": "db2@1.60.1.71542"}
 {"id": 12018, "field": "name", "en": "Conservator Helm", "hash": "380e2ea945f3b50b", "src": "db2@1.60.1.71542"}
 {"id": 12019, "field": "name", "en": "Cerulean Talisman", "hash": "09aced4a2f2ffa56", "src": "db2@1.60.1.71542"}
@@ -35,7 +36,7 @@
 {"id": 12023, "field": "name", "en": "Tellurium Necklace", "hash": "a026c1f3999e04b7", "src": "db2@1.60.1.71542"}
 {"id": 12024, "field": "name", "en": "Vanadium Talisman", "hash": "99b36afbb9aca93f", "src": "db2@1.60.1.71542"}
 {"id": 12025, "field": "name", "en": "Selenium Chain", "hash": "43d43af719849d3a", "src": "db2@1.60.1.71542"}
-{"id": 12025, "field": "description", "en": "Equip: Increases healing done by up to 9 and damage done by up to 3 for all magical spells and effects.", "hash": "3cfb5ebef7a29ba4", "src": "collector@1.60.1.71346"}
+{"id": 12025, "field": "description", "en": "Equip: Increases damage and healing done by magical spells and effects by up to 5.", "hash": "48243c367fa8a860", "src": "collector@1.60.1.71427"}
 {"id": 12026, "field": "name", "en": "Quicksilver Pendant", "hash": "2bd16a9091faf710", "src": "db2@1.60.1.71542"}
 {"id": 12027, "field": "name", "en": "Vermilion Necklace", "hash": "cd5e97ded368392c", "src": "db2@1.60.1.71542"}
 {"id": 12028, "field": "name", "en": "Basalt Necklace", "hash": "0eb8c1c0ba8cf327", "src": "db2@1.60.1.71542"}
@@ -57,7 +58,7 @@
 {"id": 12040, "field": "name", "en": "Forest Pendant", "hash": "8b8ed279c9db2f83", "src": "db2@1.60.1.71542"}
 {"id": 12041, "field": "name", "en": "Windshear Leggings", "hash": "d46b092055f8ae6f", "src": "db2@1.60.1.71542"}
 {"id": 12042, "field": "name", "en": "Marsh Chain", "hash": "aafa7414be28565e", "src": "db2@1.60.1.71542"}
-{"id": 12042, "field": "description", "en": "Equip: Increases damage and healing done by magical spells and effects by up to 4.", "hash": "48243bb37fa8887f", "src": "collector@1.60.1.71346"}
+{"id": 12042, "field": "description", "en": "Equip: +8 Attack Power.", "hash": "389bc117052c991d", "src": "collector@1.60.1.71619"}
 {"id": 12043, "field": "name", "en": "Desert Choker", "hash": "f1c8c0af27f06b4b", "src": "db2@1.60.1.71542"}
 {"id": 12043, "field": "description", "en": "Equip: Increases your chance to dodge an attack by 1%.", "hash": "15cb314acb3c8207", "src": "collector@1.60.1.71037"}
 {"id": 12044, "field": "name", "en": "Arctic Pendant", "hash": "cae27d1b70a85467", "src": "db2@1.60.1.71542"}

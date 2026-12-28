@@ -45,6 +45,7 @@
 {"id": "58bb02898f3df6ea", "field": "text", "en": "How do I do that?", "hash": "58bb02898f3df6ea", "src": "vmangos@13b49dc"}
 {"id": "58c0eb0554a18937", "field": "text", "en": "Alright I'm going! Stop yelling!", "hash": "58c0eb0554a18937", "src": "vmangos@13b49dc"}
 {"id": "58c9f986cbecad8f", "field": "text", "en": "Hi Ho, Hi Ho, and all that... let's get a move on.", "hash": "58c9f986cbecad8f", "src": "vmangos@13b49dc"}
+{"id": "58cd73f0a4459fed", "field": "text", "en": "<Keep Listening.>", "hash": "58cd73f0a4459fed", "src": "collector@1.60.1.71619", "npcs": [260383]}
 {"id": "58ce7406d4f88db5", "field": "text", "en": "If you're looking for information that the Cenarion Circle might have archived somewhere, then I'm the one to talk to.  Then again, you need to know what information you're looking for first before I can really help you.$B$BSee how that works?  Brilliant!", "hash": "58ce7406d4f88db5", "src": "vmangos@13b49dc"}
 {"id": "58d22665a1372849", "field": "text", "en": "Your leader takes residence at the doorstep to Naxxramas. Do you think he does not feel the pressure?\n", "hash": "58d22665a1372849", "src": "vmangos@13b49dc"}
 {"id": "58e2b6d802172940", "field": "text", "en": "Oi! You... I need another drink, get yer butt over here!", "hash": "58e2b6d802172940", "src": "collector@1.60.1.70888"}

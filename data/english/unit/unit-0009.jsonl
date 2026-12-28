@@ -1,9 +1,13 @@
 {"id": 9047, "field": "name", "en": "Jenal", "hash": "209c5197ee8551e3", "src": "collector@1.60.1.71139"}
+{"id": 9076, "field": "name", "en": "Ghede", "hash": "ec57bda1d643ad64", "src": "collector@1.60.1.71619"}
 {"id": 9078, "field": "name", "en": "Shadowmage Vivian Lagrave", "hash": "3b316087cdb717fc", "src": "collector@1.60.1.71309"}
 {"id": 9080, "field": "name", "en": "Lexlort", "hash": "29426c65727ea888", "src": "collector@1.60.1.71309"}
+{"id": 9082, "field": "name", "en": "Thal'trak Proudtusk", "hash": "68dcaf81474b8309", "src": "collector@1.60.1.71542"}
+{"id": 9084, "field": "name", "en": "Thunderheart", "hash": "d8d42eaddab111e5", "src": "collector@1.60.1.71542"}
 {"id": 9087, "field": "name", "en": "Bashana Runetotem", "hash": "707b2484579a3935", "src": "collector@1.60.1.70938"}
 {"id": 9116, "field": "name", "en": "Eridan Bluewind", "hash": "abaed5514b01a662", "src": "collector@1.60.1.71139"}
 {"id": 9117, "field": "name", "en": "J.D. Collie", "hash": "bb2eefa68fce1f19", "src": "collector@1.60.1.70888"}
+{"id": 9118, "field": "name", "en": "Larion", "hash": "615acf3c44e512eb", "src": "collector@1.60.1.71619"}
 {"id": 9119, "field": "name", "en": "Muigin", "hash": "babc159e0027d75d", "src": "collector@1.60.1.70888"}
 {"id": 9177, "field": "name", "en": "Oralius", "hash": "79556a03785d6024", "src": "collector@1.60.1.71139"}
 {"id": 9238, "field": "name", "en": "Quentin", "hash": "1bc60243da4ad954", "src": "collector@1.60.1.71139"}
@@ -35,6 +39,7 @@
 {"id": 9623, "field": "name", "en": "A-Me 01", "hash": "6cd1a1906608d58c", "src": "collector@1.60.1.71139"}
 {"id": 9706, "field": "name", "en": "Yorba Screwspigot", "hash": "cd2b449fb02ab464", "src": "collector@1.60.1.70938"}
 {"id": 9796, "field": "name", "en": "Galgar", "hash": "76f6f64254d2c294", "src": "collector@1.60.1.70205"}
+{"id": 9836, "field": "name", "en": "Mathredis Firestar", "hash": "5f8047f48eec8d97", "src": "collector@1.60.1.71542"}
 {"id": 9997, "field": "name", "en": "Spraggle Frock", "hash": "e2ce30237e437935", "src": "collector@1.60.1.70938"}
 {"id": 9998, "field": "name", "en": "Shizzle", "hash": "0747a10d95d5c531", "src": "collector@1.60.1.70938"}
 {"id": 9999, "field": "name", "en": "Ringo", "hash": "ad933da01b79dd22", "src": "collector@1.60.1.71139"}

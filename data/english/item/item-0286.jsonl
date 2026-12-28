@@ -42,6 +42,7 @@
 {"id": 286200, "field": "name", "en": "Dillinger's Report", "hash": "9f37693c2094f8a0", "src": "db2@1.60.1.71542"}
 {"id": 286201, "field": "name", "en": "Kristof's Report", "hash": "764ebdf1f4319dd0", "src": "db2@1.60.1.71542"}
 {"id": 286202, "field": "name", "en": "Gordo's Report", "hash": "996ffb8dbfd9a76f", "src": "db2@1.60.1.71542"}
+{"id": 286203, "field": "description", "en": "Use: Adds this toy to your Toy Box.", "hash": "2a954a39d838053c", "src": "collector@1.60.1.71619"}
 {"id": 286204, "field": "name", "en": "Tomb Weed", "hash": "739d084a832a3a9f", "src": "db2@1.60.1.71542"}
 {"id": 286205, "field": "name", "en": "Half-Eaten Fish", "hash": "867f276a111505d5", "src": "db2@1.60.1.71542"}
 {"id": 286209, "field": "name", "en": "Shiny Junk", "hash": "aa182b326128491f", "src": "db2@1.60.1.71542"}

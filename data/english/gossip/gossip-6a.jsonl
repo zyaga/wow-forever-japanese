@@ -39,6 +39,7 @@
 {"id": "6adf0c94d4890a11", "field": "text", "en": "We're nearly there. Let's move.", "hash": "6adf0c94d4890a11", "src": "collector@1.60.1.71037"}
 {"id": "6ae0fe469ee558a0", "field": "text", "en": "Feel the power of the Brotherhood!", "hash": "6ae0fe469ee558a0", "src": "vmangos@13b49dc"}
 {"id": "6ae33a6f62505abf", "field": "text", "en": "I want to create a guild crest.", "hash": "6ae33a6f62505abf", "src": "vmangos@13b49dc"}
+{"id": "6aee6e6477df1af5", "field": "text", "en": "Few have the ambition to seek true power. Fewer still have the resolve to do what is necessary to claim it. Power belongs to those who are willing to pay its price, $C.", "hash": "6aee6e6477df1af5", "src": "collector@1.60.1.71619", "npcs": [5909]}
 {"id": "6aeee7790083880c", "field": "text", "en": "Dere be intruders! Don' let dem approach!", "hash": "6aeee7790083880c", "src": "collector@1.60.1.70862"}
 {"id": "6af22cd3b4d8ea0f", "field": "text", "en": "The Alliance Flag was returned to its base by $n!", "hash": "6af22cd3b4d8ea0f", "src": "vmangos@13b49dc"}
 {"id": "6af9e0946435e937", "field": "text", "en": "*sigh* ...113 degrees Kraklenheit. Can't you do any better?", "hash": "6af9e0946435e937", "src": "vmangos@13b49dc"}

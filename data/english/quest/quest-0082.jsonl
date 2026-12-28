@@ -23,6 +23,7 @@
 {"id": 82135, "field": "objectives", "en": "Bring the Mannoroc Echoing Orb to Katherine the Pure in Stormwind.", "hash": "7b393e276040e613", "src": "wdb@1.60.1.71542"}
 {"id": 82135, "field": "description", "en": "<Aeonas says nothing, he merely hands you the orb and turns away>", "hash": "31a53d64e36b5306", "src": "wdb@1.60.1.71542"}
 {"id": 82208, "field": "title", "en": "Greater Friend of the Library", "hash": "f10ee12c19358efe", "src": "wdb@1.60.1.71542"}
+{"id": 82208, "field": "completion", "en": "Thanks to your donations, the library is thriving.$B$BPlease, take this.", "hash": "f9cf0f054c56684c", "src": "collector@1.60.1.71619"}
 {"id": 82656, "field": "title", "en": "Wild Leather Vest", "hash": "762367c6094c8546", "src": "wdb@1.60.1.71542"}
 {"id": 82656, "field": "objectives", "en": "Bring 2 Turtle Scale Breastplates, 2 Turtle Scale Gloves, and a Wildvine to Jangdor Swiftstrider in Camp Mojache.", "hash": "8af7a605ef9e85dc", "src": "wdb@1.60.1.71542"}
 {"id": 82656, "field": "description", "en": "Wild Leather vests are the staple of any Wild Leather armor set.  The frame of the vest and the wildvine weave within it produces a product that offers maximum protection of the torso while allowing for potent magic to work its way through the garment.$B$BFor this pattern, I will require two Turtle Scale breastplates, two sets of Turtle Scale gloves, and a wildvine.  This is not an easy lesson, but it is one you certainly have the skill to complete.", "hash": "0f2311f8213324c0", "src": "wdb@1.60.1.71542"}

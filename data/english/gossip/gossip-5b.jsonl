@@ -25,6 +25,7 @@
 {"id": "5b8f0dc7b3d837f6", "field": "text", "en": "Burn in hate, $r.", "hash": "5b8f0dc7b3d837f6", "src": "vmangos@13b49dc"}
 {"id": "5b8f83ed1734b8f2", "field": "text", "en": "The easiest creature for you to summon is the imp. You should already be able to bring forth this minion but for completeness' sake I will start with him.", "hash": "5b8f83ed1734b8f2", "src": "vmangos@13b49dc"}
 {"id": "5b9f8c717d7faf1f", "field": "text", "en": "<Narain holds an unopened envelope to his forehead.>$B$BWhat is... Mmmm... Velvet!$B$BAm I right?", "hash": "5b9f8c717d7faf1f", "src": "vmangos@13b49dc"}
+{"id": "5ba37d25236e2a6a", "field": "text", "en": "<The horse paws at the ground with one hoof and watches you.>", "hash": "5ba37d25236e2a6a", "src": "collector@1.60.1.71619", "npcs": [270542]}
 {"id": "5bb3dfe40e2a62b9", "field": "text", "en": "Argh, the pain. Will it ever leave me?", "hash": "5bb3dfe40e2a62b9", "src": "vmangos@13b49dc"}
 {"id": "5bbe908fb91a284b", "field": "text", "en": "Ah, there's one!", "hash": "5bbe908fb91a284b", "src": "vmangos@13b49dc"}
 {"id": "5bcedff68aae0fcb", "field": "text", "en": "The West Frostwolf Tower was destroyed by the Alliance!", "hash": "5bcedff68aae0fcb", "src": "vmangos@13b49dc"}

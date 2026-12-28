@@ -221,7 +221,7 @@
 {"id": 250522, "field": "name", "en": "Crusader's Silvered Chain Shirt", "hash": "c64615e975b177c9", "src": "db2@1.60.1.71542"}
 {"id": 250523, "field": "name", "en": "Veteran's Silvered Chain Leggings", "hash": "182890e85a333d7c", "src": "db2@1.60.1.71542"}
 {"id": 250524, "field": "name", "en": "Guard's Silvered Chain Leggings", "hash": "68fade156d476f6a", "src": "db2@1.60.1.71542"}
-{"id": 250524, "field": "description", "en": "Equip: Increased Defense +8 (+0.32% Crit Avoid, Avoid).", "hash": "9971cb9835d3abf4", "src": "collector@1.60.1.70938"}
+{"id": 250524, "field": "description", "en": "Equip: Increased Defense +8.", "hash": "2442fe2b0c4f1ad0", "src": "collector@1.60.1.71619"}
 {"id": 250525, "field": "name", "en": "Protector's Silvered Chain Leggings", "hash": "7405378ab416dac4", "src": "db2@1.60.1.71542"}
 {"id": 250526, "field": "name", "en": "Acolyte's Silvered Chain Leggings", "hash": "5d30089734955e02", "src": "db2@1.60.1.71542"}
 {"id": 250527, "field": "name", "en": "Crusader's Silvered Chain Leggings", "hash": "eecec4f81bfcfc1d", "src": "db2@1.60.1.71542"}

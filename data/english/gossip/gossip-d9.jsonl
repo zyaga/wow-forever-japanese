@@ -5,6 +5,7 @@
 {"id": "d91ad167ea7af0ef", "field": "text", "en": "Off to Orgrimmar with you, $n. Say hi to Thrall for me!", "hash": "d91ad167ea7af0ef", "src": "vmangos@13b49dc"}
 {"id": "d91d539d5f66491d", "field": "text", "en": "At last... Freed from his cursed grasp!", "hash": "d91d539d5f66491d", "src": "vmangos@13b49dc"}
 {"id": "d924a1397fa96a9a", "field": "text", "en": "Greetings, $n. I am Doctor Gregory Victor, head trauma surgeon of Horde Trauma.", "hash": "d924a1397fa96a9a", "src": "vmangos@13b49dc"}
+{"id": "d925590fb94355e3", "field": "text", "en": "You cannot... escape your doom...", "hash": "d925590fb94355e3", "src": "collector@1.60.1.71427"}
 {"id": "d93368049a05069d", "field": "text", "en": "Anyone suspicious is to be taken down quickly. Get to your posts as quickly as possible!", "hash": "d93368049a05069d", "src": "vmangos@13b49dc"}
 {"id": "d9355a6b551b77bc", "field": "text", "en": "Here for training eh? Just began my training meself, but I would be glad ta teach ye what I can.", "hash": "d9355a6b551b77bc", "src": "vmangos@13b49dc"}
 {"id": "d938cb9642c19cf9", "field": "text", "en": "Yes, please summon it back!", "hash": "d938cb9642c19cf9", "src": "vmangos@13b49dc"}

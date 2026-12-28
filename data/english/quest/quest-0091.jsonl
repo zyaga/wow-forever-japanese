@@ -122,6 +122,7 @@
 {"id": 91735, "field": "title", "en": "Remote Contact", "hash": "d066ec0761f2f270", "src": "wdb@1.60.1.71542"}
 {"id": 91735, "field": "objectives", "en": "Speak to Jediga in Azshara.", "hash": "3ddb4b4dbc9aba09", "src": "wdb@1.60.1.71542"}
 {"id": 91735, "field": "description", "en": "Listen, $c, you'd best not be hangin' round here for long. But since you are, perhaps you can do a little favor for me?\r\n\r\nI be expecting a certain something from a Jediga, in Azshara. She and some orcs be havin' a camp out there. Go and tell her Jes'rimon sent you, and I'll owe you one.", "hash": "df413697d70c8847", "src": "wdb@1.60.1.71542"}
+{"id": 91735, "field": "completion", "en": "Ah, so you've been in contact with Jes'rimon have you? Well then, let us get straight to business.", "hash": "19e6294999b6609f", "src": "collector@1.60.1.71542"}
 {"id": 91736, "field": "title", "en": "Applejack Still", "hash": "df0277855a8d1825", "src": "wdb@1.60.1.71542"}
 {"id": 91736, "field": "progress", "en": "A strong scent of apples burns your nose as you inspect the device.", "hash": "90ed44dcab7901a8", "src": "forever-vo@025070f"}
 {"id": 91736, "field": "completion", "en": "The machine dispenses a clear liquid into a bottle...", "hash": "8ee6ab894fdfa345", "src": "collector@1.60.1.70862"}
