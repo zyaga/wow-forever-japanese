@@ -13,6 +13,7 @@ local RANK_MS = 0.1
 local function clock() return os.clock() * 1000 end
 
 -- the game runs its Lua without a compiler: timed the same way here
+local jit = rawget(_G, "jit")
 if jit then jit.off() end
 
 local function load()
@@ -80,8 +81,8 @@ describe("the shipped word list, counted in slices", function()
         end
       end
       local marked = 0
-      WFJ.WordFrequency.walk(lang, nil, function() return false end, function(word, rank)
-        if rank and rank <= 5000 then
+      WFJ.WordFrequency.walk(lang, nil, function() return false end, function(word, place)
+        if place and place <= 5000 then
           WFJ.WordStatus.set(lang, word, "known")
           marked = marked + 1
         end

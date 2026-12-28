@@ -574,7 +574,7 @@ def test_the_result_command_fails_a_run_with_a_tooltip_problem_and_prints_what_c
     # and every hovered frame's tooltip read, none of them English
     fine = fine.replace('["tooltips"] = {', HOVERED + '\n["tooltips"] = {', 1)
     fine = fine.replace('["tooltips"] = {', FROZE + '\n["tooltips"] = {', 1)
-    fine = fine.replace('["tooltips"] = {', CHAT + '\n' + MARKS + '\n["tooltips"] = {', 1)
+    fine = fine.replace('["tooltips"] = {', CHAT + '\n' + SETTINGS + '\n' + MARKS + '\n["tooltips"] = {', 1)
     # and the bag click read, with nothing tainted by the addon
     fine = fine.replace('["tooltips"] = {', BAGGED + '\n["tooltips"] = {', 1)
     fine = fine.replace('["tooltips"] = {', CLEAN + '\n["tooltips"] = {', 1)
@@ -730,7 +730,7 @@ SETTINGS = ('["settings"] = { ["pages"] = { "about\t1.2", "collector\t0.9", "mai
 
 def test_the_settings_read_shows_each_page_times_it_and_opens_the_phrase_book_from_the_words_page():
     lua = client_surface.probe_lua({"entries": []}, walk=True, english=["Friends"], keys=["FRIENDS"])
-    body = lua[lua.index("local function WFJScanSettingsRead"):lua.index("-- The chat tools read.")]
+    body = lua[lua.index("WFJScanTaint.settings = function(done)"):lua.index("-- The chat tools read.")]
     # the addon's own command shows each page, the Words page last, and each show is timed
     assert 'local SETTINGS_PAGES = { "about", "collector", "voice", "main", "words" }' in lua
     # the Voice page only with a voice pack, and before the word status read, whose window starts the count
@@ -750,7 +750,7 @@ def test_the_settings_read_shows_each_page_times_it_and_opens_the_phrase_book_fr
     # a panel the player had open stays open; no setting and no status is written
     assert "if not wasOpen then pcall(HideUIPanel, panel) end" in body
     assert "WFJ_DB" not in body and "WFJ_Known" not in body and "SetText(" not in body
-    assert "outOfCombat(function() WFJScanSettingsRead(nxt) end)" in lua
+    assert "outOfCombat(function() WFJScanTaint.settings(nxt) end)" in lua
 
 
 def test_the_settings_read_fails_a_slow_page_an_unfilled_counts_line_and_a_phrase_book_that_does_not_show():

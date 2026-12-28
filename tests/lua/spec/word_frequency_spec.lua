@@ -39,7 +39,7 @@ describe("Core/WordFrequency", function()
   it("sorts nothing and walks nothing to answer for one word", function()
     local F = load()
     local sort = table.sort
-    table.sort = function() error("a sort") end
+    table.sort = function() error("a sort") end -- luacheck: ignore
     local ok, err = pcall(function()
       F.count("ja")
       F.rank("ja", "倒す\tたおす")
@@ -47,7 +47,7 @@ describe("Core/WordFrequency", function()
       F.grammar("だろう\tだろう")
       F.at("ja", 1)
     end)
-    table.sort = sort
+    table.sort = sort -- luacheck: ignore
     assert.is_true(ok, err)
     assert.is_false(F.ordered("ja")) -- nothing above walked the list to its end
   end)

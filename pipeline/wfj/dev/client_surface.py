@@ -3656,13 +3656,15 @@ end
 --   button   the page's phrase book button was found; card  the phrase card showed after its click
 --   had      the phrase book's chat button was showing before the read; kept  and after the card was closed
 -- It changes no setting and no word's status.
+-- reached through the table above and with its own names in a block: the file's chunk is near its 200 local names
+do
 local SETTINGS_PAGES = { "about", "collector", "voice", "main", "words" }
 local SETTINGS_WAIT = 15 -- seconds the counts line may take
 local COUNTING = { "集計中", "Counting the game" }
 local COUNTED = { "ゲームの単語", "words in the game" }
 local BOOK_BUTTON = { ["定型文を開く"] = true, ["Open the phrase book"] = true }
 local settingsReader = CreateFrame("Frame")
-local function WFJScanSettingsRead(done)
+WFJScanTaint.settings = function(done)
   local db = probeDb()
   local record = { pages = {}, waited = 0 }
   db.settings = record
@@ -3775,6 +3777,7 @@ local function WFJScanSettingsRead(done)
     return finish()
   end
   nextPage()
+end
 end
 
 -- The chat tools read. The phrase book's card and the player's own chat words window are the addon's own windows:
@@ -5314,7 +5317,7 @@ SlashCmdList.WFJTEST = function(how)
     { "chat", function(nxt) WFJScanChatRead() WFJScanSecretLine(function() WFJScanSecretFreeze(nxt) end) end },
     -- The client refuses to open its Settings panel in a fight. Before the word status read, whose window asks for
     -- the counts: here the Words page should be the first to ask, as it was for the player who met the error.
-    { "settings", function(nxt) outOfCombat(function() WFJScanSettingsRead(nxt) end) end },
+    { "settings", function(nxt) outOfCombat(function() WFJScanTaint.settings(nxt) end) end },
     -- the addon's own known words window, and the word status marks wherever they are
     { "marks", function(nxt) outOfCombat(function() WFJScanMarksRead(nxt) end) end },
     -- the interface is hidden and shown again, which waits for the end of a fight too
