@@ -93,7 +93,8 @@ REVERIFY_TYPES = ("ui", "quest", "objective", "area", "item", "spell")
 
 
 def reverify(
-    lines: list[dict[str, Any]], rows: list[dict[str, Any]], scopes: dict[int | str, Scope], type_: str
+    lines: list[dict[str, Any]], rows: list[dict[str, Any]], scopes: dict[int | str, Scope], type_: str,
+    prov: dict[str, Any] | None = None,
 ) -> int:
     """A draft is written against the English the store holds now, so every line the draft names
     (added, replaced or unchanged) records that English as the one it was checked against: `check` then
@@ -147,6 +148,8 @@ def reverify(
     # `-sg<N>`, say): it keeps shipping, and the stamp would mark Japanese written for the old English as
     # checked against the new. Rule the old variant reject, or redraft under its version, then re-verify.
     below = [k for k in current if k in by and _ranked_below(by[k], drafted[k], scopes[k[0]], k[1])]
+    if prov is not None:
+        below = [k for k in below if not _drawn_again(by[k], drafted[k], scopes[k[0]], k[1], prov)]
     if below:
         shown = ", ".join(f"{i}/{f}" for i, f in below[:10])
         raise ValueError(
@@ -171,6 +174,23 @@ def _ranked_below(line: dict[str, Any], ja: str, scope: Scope, field_name: str) 
         return True
     best = variant_rank(mine, field_name, scope)
     return any(variant_rank(c, field_name, scope) < best for c in live if c is not mine)
+
+
+def _drawn_again(line: dict[str, Any], ja: str, scope: Scope, field_name: str, prov: dict[str, Any]) -> bool:
+    """The drafted text is one an older machine draft already wrote for this line, and a newer draft of other
+    text ranks above it. The draft wrote it again for the English the store holds now, so that variant takes
+    this draft's provenance and ranks as the newest import. Left alone (False) when the variant is hand-written
+    or ruled, or when it would still rank below (a higher style version, a hand-written line)."""
+    ident = ja_identity(ja)
+    mine = next((v for v in [line, *line["conflicts"]] if ja_identity(v["ja"]) == ident), None)
+    if mine is None or not decisions.is_machine(mine["provenance"]) or mine.get("ruling") is not None:
+        return False
+    was = mine["provenance"]
+    mine["provenance"] = dict(prov)
+    if _ranked_below(line, ja, scope, field_name):
+        mine["provenance"] = was
+        return False
+    return True
 
 
 def run_draft(a: argparse.Namespace) -> int:
@@ -198,7 +218,9 @@ def run_draft(a: argparse.Namespace) -> int:
     store = Store(root)
     merged, c = merge_draft(store.load(a.type), rows, prov, a.type)
     if getattr(a, "reverify", False):
-        c["reverified"] = reverify(merged, rows, scopes_for(Store(root, english=True), store, a.type), a.type)
+        c["reverified"] = reverify(
+            merged, rows, scopes_for(Store(root, english=True), store, a.type), a.type, prov
+        )
     store.save(a.type, merged)
     print(
         f"draft {a.type} ({prov['source']}, model {a.model}, critic {a.critic or '-'}): "

@@ -400,6 +400,7 @@ A player's fix report is a small batch of its own: `make report-intake ISSUE=N` 
 - **`make import-draft` refuses** (unknown type, bad name, non-integer id, duplicate or invalid row): nothing was written; fix the import file and rerun.
 - **`draft: --reverify: no English for N row(s)`**: the row names an (id, field) with no English. For UI, add the key to `pipeline/ui_keys.txt` and run `make import-english` first, or drop the row.
 - **`draft: --reverify: N row(s) have a hand-written variant not ruled reject`**: the line needs a ruling before a redraft can take it over, or drop the row.
+- **`draft: --reverify: N row(s) rank below another variant`**: another variant would keep shipping over the drafted text (an older draft under a higher `-sg<N>`). Rule that variant reject or redraft under its style version. A draft that writes again the text an older machine draft holds (the English went back to an earlier wording) is not refused: that variant takes this draft's provenance, so it is the newest import and ships.
 - **`draft: --reverify: N row(s) lose to a variant ruled accept`**: move the `accept` ruling onto the redraft, then re-verify.
 - **`--reverify is for ui, quest, objective, area, item, spell only`**: the flag was passed with another `TYPE`.
 
