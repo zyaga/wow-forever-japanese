@@ -3648,13 +3648,15 @@ end
 -- shows it, since a page that works something long out as it shows is ended by the client ("script ran too long").
 -- The Words page is last: its counts line is filled a little each frame, so the read waits for it, then opens the
 -- phrase book from the page's own button. The panel is closed again when the read opened it. Into `probe.settings`:
---   pages    each page shown and the milliseconds its show took (the panel's own first opening is not timed)
---   counts   the Words page's counts line once filled; waited  the seconds it took
+--   pages    each page shown and the milliseconds its show took (the panel's own first opening is not timed);
+--            the Voice page only with a voice pack loaded, since the addon has none without one
+--   counts   the Words page's counts line once filled; waited  the seconds it took, a fight's time left out
+--   first    the line said the words were being counted when the page showed: the run saw the count start
 --   counting the line still said the words were being counted when the wait ran out: a failure
 --   button   the page's phrase book button was found; card  the phrase card showed after its click
 --   had      the phrase book's chat button was showing before the read; kept  and after the card was closed
 -- It changes no setting and no word's status.
-local SETTINGS_PAGES = { "about", "collector", "main", "words" }
+local SETTINGS_PAGES = { "about", "collector", "voice", "main", "words" }
 local SETTINGS_WAIT = 15 -- seconds the counts line may take
 local COUNTING = { "集計中", "Counting the game" }
 local COUNTED = { "ゲームの単語", "words in the game" }
@@ -3730,6 +3732,8 @@ local function WFJScanSettingsRead(done)
   local i = 0
   local function nextPage()
     i = i + 1
+    -- with no voice pack the addon has no Voice page, and its command would show the main page instead
+    if SETTINGS_PAGES[i] == "voice" and not voicePackLoaded() then i = i + 1 end
     local id = SETTINGS_PAGES[i]
     local started = debugprofilestop()
     local ok, err = pcall(slash, "config " .. id)
@@ -3743,8 +3747,8 @@ local function WFJScanSettingsRead(done)
       return finish()
     end
     record.pages[#record.pages + 1] = id .. "\t" .. took
-    local since, frames = GetTime(), 0
-    settingsReader:SetScript("OnUpdate", function()
+    local waited, frames = 0, 0
+    settingsReader:SetScript("OnUpdate", function(_, elapsed)
       frames = frames + 1
       if frames < 3 then return end
       if SETTINGS_PAGES[i + 1] then
@@ -3755,7 +3759,10 @@ local function WFJScanSettingsRead(done)
       if not book then findBook() end
       local counting = false
       pcall(function() counting = holds(look().texts, COUNTING) ~= nil end)
-      record.waited = math.floor((GetTime() - since) * 10 + 0.5) / 10
+      if record.first == nil then record.first = counting end
+      -- the addon counts nothing in a fight: that time is not the page's
+      if not InCombatLockdown() then waited = waited + (elapsed or 0) end
+      record.waited = math.floor(waited * 10 + 0.5) / 10
       if counting and record.waited < SETTINGS_WAIT then return end
       settingsReader:SetScript("OnUpdate", nil)
       finish()
@@ -5130,7 +5137,7 @@ end)()
 SLASH_WFJTEST1 = "/wfjtest"
 -- the names `/wfjtest <part>` takes, in run order (the parts are built in the handler)
 -- (a test holds this list to the parts table)
-local TEST_PART_NAMES = "craft, walk, live, closed, tooltips, novoice, names, plates, load, chat, marks, bagclick, touch, send, covers, open, watch, isolate, freeze, settings"
+local TEST_PART_NAMES = "craft, walk, live, closed, tooltips, novoice, names, plates, load, chat, settings, marks, bagclick, touch, send, covers, open, watch, isolate, freeze"
 local TEST_PARTS = {}
 for name in TEST_PART_NAMES:gmatch("[^, ]+") do TEST_PARTS[name] = true end
 local testRunning = false
@@ -5305,6 +5312,9 @@ SlashCmdList.WFJTEST = function(how)
     { "load", function(nxt) WFJScanLoadRead() nxt() end },
     -- the addon's own chat windows: opened, read and closed at once
     { "chat", function(nxt) WFJScanChatRead() WFJScanSecretLine(function() WFJScanSecretFreeze(nxt) end) end },
+    -- The client refuses to open its Settings panel in a fight. Before the word status read, whose window asks for
+    -- the counts: here the Words page should be the first to ask, as it was for the player who met the error.
+    { "settings", function(nxt) outOfCombat(function() WFJScanSettingsRead(nxt) end) end },
     -- the addon's own known words window, and the word status marks wherever they are
     { "marks", function(nxt) outOfCombat(function() WFJScanMarksRead(nxt) end) end },
     -- the interface is hidden and shown again, which waits for the end of a fight too
@@ -5321,8 +5331,6 @@ SlashCmdList.WFJTEST = function(how)
     { "isolate", function(nxt) outOfCombat(function() WFJScanTaint.isolate(nxt) end) end, only = true },
     -- in a fight the copy takes no cards and the client hides a tooltip's rows from addons
     { "freeze", function(nxt) outOfCombat(function() WFJScanFreezeRead(nxt) end) end },
-    -- the client refuses to open its Settings panel in a fight. Last: the panel covers the screen while it is read
-    { "settings", function(nxt) outOfCombat(function() WFJScanSettingsRead(nxt) end) end },
   }
   local byName = {}
   for _, part in ipairs(parts) do byName[part[1]] = part end
@@ -6744,7 +6752,8 @@ SETTINGS_SHOW_MS = 50.0  # a settings page that takes longer to show is working 
 def read_settings(text: str) -> dict[str, Any] | None:
     """The window test's settings read out of a saved-variables file, or None when the run had none: each settings
     page shown with the milliseconds its show took (`pages`), the Words page's counts line once it was filled
-    (`counts`) and the seconds that took (`waited`), whether the line still said the words were being counted when
+    (`counts`) and the seconds that took (`waited`), whether the line said the words were being counted when the
+    page showed (`first`: the run saw the count start), whether the line still said the words were being counted when
     the wait ran out (`counting`), whether the page's phrase book button was found (`button`) and opened the
     phrase card (`card`), whether the phrase book's chat button showed before the read (`had`) and after it
     (`kept`), and why it could not read (`refused`)."""
@@ -6762,7 +6771,7 @@ def read_settings(text: str) -> dict[str, Any] | None:
         pages.append((name, float(took or 0)))
     out: dict[str, Any] = {"pages": pages, "counts": str(record.get("counts") or ""),
                            "waited": float(record.get("waited") or 0), "refused": str(record.get("refused") or "")}
-    for flag in ("counting", "button", "card", "had", "kept"):
+    for flag in ("counting", "first", "button", "card", "had", "kept"):
         out[flag] = bool(record.get(flag))
     return out
 
@@ -7374,7 +7383,10 @@ def _own_reads(saved: str, section: str | None = None, ui: Path | None = None) -
     settings = read_settings(saved) if part("settings") else None
     if settings is not None and not settings["refused"]:
         print("settings pages: " + ", ".join(f"{name} {took:g} ms" for name, took in settings["pages"])
-              + f"; counts line filled after {settings['waited']:g} s: {settings['counts'] or 'nothing'}; "
+              + f"; counts line filled after {settings['waited']:g} s"
+              + (" (the count started with the page)" if settings["first"] else
+                 " (the words were counted before the page showed, so this run did not see the count start)")
+              + f": {settings['counts'] or 'nothing'}; "
               f"phrase card {'opened' if settings['card'] else 'did not open'} from the page")
     bagclick = read_bagclick(saved) if part("bagclick") else None
     if bagclick is not None:

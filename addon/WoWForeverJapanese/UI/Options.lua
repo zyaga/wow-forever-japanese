@@ -857,6 +857,7 @@ end
 
 WFJ.State.on("words", refreshIfVisible) -- the Words page's counts follow the list and the study window's grades
 WFJ.State.on("study", refreshIfVisible)
+WFJ.State.on("wordStatus", refreshIfVisible) -- a status set while the page is open moves its counts
 WFJ.State.on("wordTally", refreshIfVisible) -- the counts and the score are there (Core/WordTally counted the words)
 
 -- PLAYER_REGEN_DISABLED / ENABLED (Main): combat stops any capture; the key controls follow when a page is on screen.

@@ -10,8 +10,8 @@
 --   Status.learnNext(lang, key)    → true for one of the most used words that are still unknown
 --   Status.counts(lang)            → known, learning, ignored among the game's words | nil while being counted
 --   Status.sync(entries, cardOf)   the saved word list and its study cards move statuses up, never down
---   Status.batch(fn)               runs fn and announces its changes once
---   Status.hold() / release()      the same for changes spread over several frames (an import in slices)
+--   Status.hold() / release(later) changes made between the two are announced once; `later`: not yet, at a
+--                                  release without it (an import in slices holds while each slice runs)
 -- Every change fires the State event "wordStatus", and tells Core/WordTally which word moved from what to what:
 -- the counts and the words to learn next are worked out there.
 -- With no status set by the player a word is unknown, unless it is a grammar word (ignored) or a する verb whose
@@ -58,23 +58,18 @@ function Status.refresh()
   changed()
 end
 
--- From here to `release` the changes are announced once, at the release (an import sets thousands of words over
--- many frames).
+-- From here to `release` the changes are not announced. `release(true)` keeps them for a later release (an import
+-- sets thousands of words over many frames, and announces them once at its end); `release()` announces them.
 function Status.hold()
-  quiet, pending = true, false
+  quiet = true
 end
 
-function Status.release()
+function Status.release(later)
   quiet = false
-  if pending then changed() end
-end
-
--- Runs `fn` and announces every change it made once, at the end.
-function Status.batch(fn)
-  Status.hold()
-  local ok, err = pcall(fn)
-  Status.release()
-  if not ok then error(err, 0) end
+  if pending and not later then
+    pending = false
+    changed()
+  end
 end
 
 -- `t`: the account's own table, or nil before it exists. → the table to save
@@ -122,13 +117,13 @@ end
 function Status.englishKey(token)
   local F = WFJ.WordFrequency
   local lower = token:lower()
-  if F.rank("en", lower) then return lower end
+  if F.has("en", lower) then return lower end
   -- a contraction is its first word (you're: you), a plural with no row of its own its singular (golds: gold),
   -- as on an English word card
   local head = WFJ.Readings and WFJ.Readings.contractionHead and WFJ.Readings.contractionHead(lower)
-  if head and F.rank("en", head) then return head end
+  if head and F.has("en", head) then return head end
   local singular = lower:match("^(%a%a%a+[^s])s$")
-  if singular and F.rank("en", singular) then return singular end
+  if singular and F.has("en", singular) then return singular end
   return lower
 end
 

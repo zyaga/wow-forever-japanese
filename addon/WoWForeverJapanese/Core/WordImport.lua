@@ -29,7 +29,7 @@ local function fromForm(piece)
   local g = WFJ.Glosses and WFJ.Glosses.get(tonumber(n))
   if g then return F.forms(g.lemma) or { g.lemma .. "\t" .. g.lemmaReading } end
   local key = piece .. "\t" .. reading
-  return F.rank("ja", key) and { key } or nil
+  return F.has("ja", key) and { key } or nil
 end
 
 local function kana(piece)
@@ -40,7 +40,7 @@ function Import.match(lang, piece)
   local F = WFJ.WordFrequency
   if lang == "en" then
     local key = WFJ.WordStatus.englishKey(piece)
-    return F.rank("en", key) and { key } or nil
+    return F.has("en", key) and { key } or nil
   end
   local keys = F.forms(piece) or fromForm(piece)
   if keys then return keys end
@@ -80,7 +80,7 @@ local function exact(lang, line)
   end
   local key = a .. "\t" .. b
   if STATUSES[c] and b ~= "" then return key, c end
-  if WFJ.WordFrequency.rank("ja", key) then return key, nil end
+  if WFJ.WordFrequency.has("ja", key) then return key, nil end
   return nil
 end
 
@@ -121,6 +121,7 @@ function Import.job(lang, text, status)
         nextPiece = nil
         return false
       end
+      job.handled = job.handled + 1
       if not seenPiece[piece] then
         seenPiece[piece] = true
         local keys = Import.match(lang, piece)
@@ -137,28 +138,28 @@ function Import.job(lang, text, status)
     local line = raw:gsub("%b[]", ""):gsub("%b<>", " ")
     local key, lineStatus = exact(lang, line)
     if key then
+      job.handled = job.handled + 1
       mark(key, lineStatus or status, lineStatus ~= nil)
     else
       nextPiece = pieces(lang, line)
     end
     return false
   end
-  local held = false
   function job.step(over)
     if job.done then return false end
     if lang == "ja" and WFJ.WordFrequency.index(over) then return true end
-    if not held then
-      Status.hold()
-      held = true
-    end
+    -- held only while a slice runs: a status the player sets between two slices is announced at once
+    Status.hold()
     local ok, finished = pcall(function()
       while not one() do
-        job.handled = job.handled + 1
         if over() then return false end
       end
       return true
     end)
-    if ok and not finished then return true end
+    if ok and not finished then
+      Status.release(true)
+      return true
+    end
     Status.release()
     job.done = true
     if not ok then error(finished, 0) end

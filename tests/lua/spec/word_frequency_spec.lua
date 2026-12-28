@@ -59,6 +59,8 @@ describe("Core/WordFrequency", function()
     WFJ.Data.add("freqJa", { ["敵\tてき"] = "3,0,0,0,0,9" }) -- a word data folder older than the addon
     local F = WFJ.WordFrequency
     assert.is_nil(F.rank("ja", "敵\tてき"))
+    assert.is_true(F.has("ja", "敵\tてき")) -- the list has the word all the same
+    assert.is_false(F.has("ja", "谷\tたに"))
     assert.are.same({ 3, 0, 0, 0, 0, 9 }, F.uses("ja", "敵\tてき"))
     local seen
     walkAll(F, "ja", function(key, rank, q, _, _, _, _, s) seen = { key, rank, q, s } end)
@@ -92,7 +94,7 @@ describe("Core/WordFrequency", function()
     for i = 1, 200 do rows["語" .. i .. "\tご"] = "1,0,0,0,0,0," .. i end
     WFJ.Data.add("freqJa", rows)
     local F = WFJ.WordFrequency
-    assert.are.equal(64, F.CHECK_EVERY)
+    assert.are.equal(16, F.CHECK_EVERY)
     local seen, slices, cursor = {}, 0, nil
     repeat
       slices = slices + 1
@@ -102,7 +104,7 @@ describe("Core/WordFrequency", function()
       end)
       if cursor ~= nil then assert.is_false(F.ordered("ja")) end
     until cursor == nil
-    assert.are.equal(4, slices) -- 64, 64, 64, then the last 8
+    assert.are.equal(13, slices) -- twelve times CHECK_EVERY rows, then the last 8
     local n = 0
     for _ in pairs(seen) do n = n + 1 end
     assert.are.equal(200, n)
@@ -132,7 +134,7 @@ describe("Core/WordFrequency", function()
     local F = WFJ.WordFrequency
     local slices = 0
     while F.index(function() return true end) do slices = slices + 1 end
-    assert.are.equal(2, slices) -- 64 and 64, then the last 22 with nothing left
+    assert.are.equal(9, slices) -- nine times CHECK_EVERY rows, then the last 6 with nothing left
     assert.is_false(F.index(function() error("asked for time with no work left") end))
     assert.are.same({ "語150\tご150" }, F.forms("語150"))
     assert.are.same({ "語1\tご1" }, F.read("ご1"))

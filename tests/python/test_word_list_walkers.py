@@ -13,7 +13,7 @@ WALKERS = {"Core/WordFrequency.lua", "Core/WordTally.lua", "Core/WordImport.lua"
 
 # a walk of the list, the index over all of it, or the rows themselves
 WHOLE_LIST = re.compile(r"""
-    (?:WordFrequency|Frequency|\bF)\.(?:walk|index|forms|read)\s*\(   # the walk, and the index built over every row
+    (?:WordFrequency|Frequency|\bF)\.(?:walk|index|forms|read|at|ordered)\s*\(   # the walk, a loop down the ranks, the index
     | Data\.tables\.freq(?:Ja|En) | Data\.freq(?:Ja|En)             # the rows
     | ["']freq(?:Ja|En)["']
 """, re.X)
@@ -40,8 +40,7 @@ def test_only_the_modules_built_for_it_walk_the_word_frequency_list(root):
 
 def test_the_walkers_hand_the_walk_a_time_limit(root):
     # a walk with no limit is a walk in one run: every call passes the slice's `over`
-    for rel in ("Core/WordTally.lua",):
-        calls = [line.strip() for line in _code(root / ADDON / rel) if "F.walk(" in line]
-        assert calls and all(", over," in call for call in calls), calls
+    calls = [line.strip() for line in _code(root / ADDON / "Core/WordTally.lua") if "F.walk(" in line]
+    assert calls and all(", over," in call for call in calls), calls
     lines = "\n".join(_code(root / ADDON / "Core/WordImport.lua"))
     assert "WordFrequency.index(over)" in lines

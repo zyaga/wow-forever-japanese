@@ -300,9 +300,9 @@ function Marks.click(cover, word, button)
     return true
   end
   -- the count of known words is said with the change: at once when the words are counted, else when they are
-  local word, status = key:gsub("\t.*", ""), statusText(to)
+  local shown, status = key:gsub("\t.*", ""), statusText(to)
   WFJ.WordTally.whenDone(lang, function()
-    print("WFJ: " .. pick("marks.changed", word, status, (WFJ.WordStatus.counts(lang))))
+    print("WFJ: " .. pick("marks.changed", shown, status, (WFJ.WordStatus.counts(lang))))
   end)
   View.reshow(cover)
   return true

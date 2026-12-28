@@ -2,8 +2,8 @@
 -- change. Pure: loaded with no WoW globals.
 local H = require("tests.lua.spec.helpers")
 
-local FILES = { "Core/Data.lua", "Core/State.lua", "Core/Slices.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua",
-  "Core/WordTally.lua", "Core/WordScore.lua" }
+local FILES = { "Core/Data.lua", "Core/Glosses.lua", "Core/State.lua", "Core/Slices.lua", "Core/WordFrequency.lua",
+  "Core/WordStatus.lua", "Core/WordTally.lua", "Core/WordScore.lua", "Core/WordImport.lua" }
 
 -- → the modules over `rows` (counts alone; ranked here), with a timer the spec runs by hand when `sliced`
 local function world(rows, sliced, saved)
@@ -107,7 +107,7 @@ describe("Core/WordTally", function()
     w.frame()
     assert.is_nil(Tally.counts("ja")) -- 330 rows are more than one slice
     w.finish()
-    assert.is_true(w.slices >= 3) -- with no clock a slice ends at its second ask: 128 rows
+    assert.is_true(w.slices >= 3) -- with no clock a slice ends at its second ask
     assert.are.same({ "ja" }, w.fired)
     local counts, score = reference(w.WFJ, "ja")
     assert.are.same(counts, { Tally.counts("ja") })
@@ -164,6 +164,12 @@ describe("Core/WordTally", function()
         assert.are.same(score, Tally.score("ja"))
       end
     end
+    -- an import moves many words at once
+    local job = w.WFJ.WordImport.job("ja", "語1 語2 語3 語4 語5 語6 語7 語8 語9", "ignored")
+    while job.step(function() return false end) do end
+    local afterImport, importScore = reference(w.WFJ, "ja")
+    assert.are.same(afterImport, { Tally.counts("ja") })
+    assert.are.same(importScore, Tally.score("ja"))
     Status.set("ja", "だろう\tだろう", "unknown") -- a grammar word taken out of ignored
     Status.set("ja", "ない語\tないご", "known") -- a word the game's list does not hold is in no sum
     local counts, score = reference(w.WFJ, "ja")

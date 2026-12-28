@@ -68,6 +68,13 @@ describe("word status marks on chat", function()
     assert.equals(2, marks())
   end)
 
+  it("draws the lines again when the words to learn next are found", function()
+    ChatMarks.look()
+    assert.equals(0, ChatMarks.look())
+    WFJ.State.fire("wordTally", "ja")
+    assert.equals(1, ChatMarks.look())
+  end)
+
   it("stops at its share of a frame, with no old marks on the lines left, and goes on in the next", function()
     ChatMarks.look()
     local clock, was = 0, _G.debugprofilestop

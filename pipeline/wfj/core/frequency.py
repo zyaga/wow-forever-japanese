@@ -70,7 +70,8 @@ def rows(counts: Counts) -> dict[str, str]:
     """{key: "q,g,b,u,i,s,r"}: the addon's row for each word, its uses per kind then its place in `ranked`
     (1 is the most used)."""
     return {
-        key: ",".join(str(n) for n in (*counts[key], rank)) for rank, key in enumerate(ranked(counts), start=1)
+        key: ",".join(str(n) for n in (*counts[key], rank))
+        for rank, key in enumerate(ranked(counts), start=1)
     }
 
 

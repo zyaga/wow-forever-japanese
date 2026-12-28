@@ -732,7 +732,13 @@ def test_the_settings_read_shows_each_page_times_it_and_opens_the_phrase_book_fr
     lua = client_surface.probe_lua({"entries": []}, walk=True, english=["Friends"], keys=["FRIENDS"])
     body = lua[lua.index("local function WFJScanSettingsRead"):lua.index("-- The chat tools read.")]
     # the addon's own command shows each page, the Words page last, and each show is timed
-    assert 'local SETTINGS_PAGES = { "about", "collector", "main", "words" }' in lua
+    assert 'local SETTINGS_PAGES = { "about", "collector", "voice", "main", "words" }' in lua
+    # the Voice page only with a voice pack, and before the word status read, whose window starts the count
+    assert 'if SETTINGS_PAGES[i] == "voice" and not voicePackLoaded() then i = i + 1 end' in body
+    names = [p.split(" ")[0] for p in _parts(lua)]
+    assert names.index("settings") == names.index("marks") - 1
+    # a fight's time is not counted against the page: the addon counts nothing in one
+    assert "if not InCombatLockdown() then waited = waited + (elapsed or 0) end" in body
     assert 'pcall(slash, "config " .. id)' in body and "debugprofilestop() - started" in body
     # the panel's own first opening is not one of the timed calls
     assert body.index('pcall(slash, "config main")') > body.index("local function nextPage()")
@@ -781,7 +787,7 @@ def test_the_word_status_read_opens_the_known_words_window_and_changes_no_status
     lua = client_surface.probe_lua({"entries": []}, walk=True, english=["Friends"], keys=["FRIENDS"])
     assert _before(lua, "WFJScanChatRead", "WFJScanMarksRead")
     assert _before(lua, "WFJScanMarksRead", "WFJScanFreezeRead")
-    body = lua[lua.index("local function WFJScanMarksRead"):lua.index("-- The chat tools read.")]
+    body = lua[lua.index("local function WFJScanMarksRead"):lua.index("-- The settings read.")]
     # the addon's own command opens the window, and a window the player had open is left open
     assert body.count('slash("known")') == 1 and "if not wasOpen then slash(" in body
     assert "if not wasOpen and _G.WFJKnownWordsWindow then _G.WFJKnownWordsWindow:Hide() end" in body
@@ -994,9 +1000,9 @@ FROZE = ('["freeze"] = { ["items"] = 3, ["lines"] = 4, ["cards"] = 4, ["bound"] 
          '["missing"] = { }, ["stuck"] = { } },')
 
 
-def test_the_frozen_tooltip_read_presses_only_the_freeze_binding():
+def test_the_frozen_tooltip_read_runs_last_and_presses_only_the_freeze_binding():
     lua = client_surface.probe_lua({"entries": []}, walk=True, english=["Friends"], keys=["FRIENDS"])
-    assert _parts(lua)[-2:] == ["freeze WFJScanFreezeRead", "settings WFJScanSettingsRead"]
+    assert _parts(lua)[-1] == "freeze WFJScanFreezeRead"
     assert "outOfCombat(function() WFJScanFreezeRead(nxt) end)" in lua
     body = lua[lua.index("local function WFJScanFreezeRead"):lua.index("-- The character window, opened by")]
     # it runs what the key runs, twice per tooltip, and never clicks or uses an item

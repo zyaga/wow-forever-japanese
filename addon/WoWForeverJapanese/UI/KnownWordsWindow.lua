@@ -67,7 +67,7 @@ local function relabel()
   frame.export:setLabel(Text.get("known.export"))
   local last = WFJ.WordStatus.lastImport(lang)
   if importing then
-    put(frame.last, "known.importing", importing.handled)
+    put(frame.last, "known.importing", 12, importing.handled)
   elseif last then
     put(frame.last, "known.last", 12, last.marked or 0, last.already or 0, last.kept or 0, last.missing or 0)
   else
@@ -92,21 +92,27 @@ function Window.import()
     W.put(frame.last, W.pick(Text.get("marks.waiting")), 12)
     return nil
   end
-  local job = WFJ.WordImport.job(lang, frame.text.getText(), as)
+  local pasted = frame.text.getText()
+  local job = WFJ.WordImport.job(lang, pasted, as)
   importing = job
   local function slice(over)
-    local ok, more = pcall(job.step, over)
-    if ok and more then
-      put(frame.last, "known.importing", job.handled)
+    -- whatever raises in here, the import is over and the button works again
+    local ok, more = pcall(function()
+      if not job.step(over) then return false end
+      put(frame.last, "known.importing", 12, job.handled)
       return true
-    end
+    end)
+    if ok and more then return true end
     importing = nil
     if not ok then
-      relabel()
+      pcall(relabel)
       error(more, 0)
     end
-    box = #job.result.missing > 0 and "missing" or "paste"
-    frame.text.editor:SetText(table.concat(job.result.missing, "\n"))
+    -- the words not found go into the box, unless the player put something else there meanwhile
+    if frame.text.getText() == pasted then
+      box = #job.result.missing > 0 and "missing" or "paste"
+      frame.text.editor:SetText(table.concat(job.result.missing, "\n"))
+    end
     relabel()
     return false
   end
@@ -115,6 +121,8 @@ function Window.import()
   else
     while slice(function() return false end) do end
   end
+  -- waiting for its first slice (a fight holds it): the line says so at once
+  if importing then relabel() end
   return job.done and job.result or nil
 end
 

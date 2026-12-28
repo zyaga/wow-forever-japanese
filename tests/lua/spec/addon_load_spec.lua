@@ -606,36 +606,26 @@ describe("the word data folder", function()
     assert.is_true(ns.WordFrequency.count("ja") > 0)
   end)
 
-  it("logs nothing on a good load and builds no frequency list before the first read", function()
+  it("logs nothing on a good load and walks no frequency list before the first read", function()
     Stub.install(H.ADDON_DIR .. "/WoWForeverJapanese.toc")
     Stub.installQuestAPI(); Stub.installTooltipAPI(); Stub.installGossipAPI(); Stub.installItemTextAPI()
     _G.WFJ_DB = { schema = 1, settings = {} }
     local ns = Loader.load("WoWForeverJapanese")
-    -- the first read of the list during the login, for a failure to name
-    local readFrom, original = nil, {}
-    for _, name in ipairs({ "count", "rank", "at", "usesAt", "forms", "read" }) do
+    -- anything that walks the whole list or builds an index over it during the login, for a failure to name
+    local walkedFrom
+    for _, name in ipairs({ "walk", "index", "forms", "read" }) do
       local fn = ns.WordFrequency[name]
-      original[name] = fn
       ns.WordFrequency[name] = function(...)
-        readFrom = readFrom or debug.traceback("frequency list read (" .. name .. ") from", 2)
+        walkedFrom = walkedFrom or debug.traceback("frequency list walked (" .. name .. ") from", 2)
         return fn(...)
       end
     end
     Stub.fireAll("ADDON_LOADED", "WoWForeverJapanese")
     for _, e in ipairs(WFJ_Log.entries) do assert.are_not.equal("worddata", e.kind, e.msg) end
-    -- the list is built on first use, not at login
-    local function upvalue(fn, wanted)
-      for i = 1, 30 do
-        local name, value = debug.getupvalue(fn, i)
-        if name == nil then return nil end
-        if name == wanted then return value end
-      end
-    end
-    local lists = upvalue(upvalue(original.count, "build"), "lists")
-    assert.is_table(lists)
-    assert.is_nil(next(lists), readFrom)
+    -- the list is walked on first use, not at login
+    assert.is_nil(walkedFrom, walkedFrom)
+    assert.is_false(ns.WordFrequency.ordered("ja"))
     assert.is_true(ns.WordFrequency.count("ja") > 0)
-    assert.is_not_nil(next(lists))
   end)
 
   it("stays unloaded with every word feature off, the phrase book still working", function()

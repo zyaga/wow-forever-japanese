@@ -7,7 +7,6 @@
 --   Slices.step()          the timer's callback
 --   Slices.flush()         combat ended: the waiting jobs go on
 --   Slices.deferred()      whether there is a timer to defer to
---   Slices.pending()       how many jobs wait
 -- Without a timer a job runs to its end inside `add`. A job that raises is dropped and logged; the others go on.
 local _, WFJ = ...
 local Slices = {}
@@ -24,8 +23,6 @@ function Slices.setDeps(d)
 end
 
 function Slices.deferred() return type(deps.after) == "function" end
-
-function Slices.pending() return #queue end
 
 local function never() return false end
 
@@ -59,7 +56,10 @@ function Slices.add(name, fn)
     while fn(never) do end
     return
   end
-  if waiting[name] then return end
+  if waiting[name] then
+    schedule() -- a queue that missed its wake-up goes on with the next ask
+    return
+  end
   waiting[name] = true
   queue[#queue + 1] = { name = name, fn = fn }
   schedule()

@@ -5,7 +5,8 @@ local Stub = require("tests.lua.spec.wow_stub")
 
 local FILES = { "Core/Const.lua", "Core/Data.lua", "Core/Readings.lua", "Core/Glosses.lua", "Core/State.lua",
   "Core/Settings.lua", "Core/Modifier.lua", "Core/Translator.lua", "Core/SurfaceState.lua", "Core/Compat.lua",
-  "Core/Words.lua", "Core/Slices.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua", "Core/WordTally.lua", "Core/WordScore.lua", "Core/WordMarks.lua",
+  "Core/Words.lua", "Core/Slices.lua", "Core/WordFrequency.lua", "Core/WordStatus.lua", "Core/WordTally.lua",
+  "Core/WordScore.lua", "Core/WordMarks.lua",
   "UI/Font.lua", "UI/ReadingPopup.lua", "UI/Readings.lua", "UI/WordSave.lua", "UI/WordMarks.lua",
   "UI/Render.lua", "UI/OptionsText.lua", "UI/OptionsWidgets.lua" }
 
@@ -307,6 +308,22 @@ describe("Word status marks on a cover", function()
     assert.are.equal(before + 1, #Stub.prints)
     assert.is_truthy(Stub.prints[#Stub.prints]:find("生き物", 1, true))
     assert.is_truthy(Stub.prints[#Stub.prints]:find("既知 0語", 1, true))
+    WFJ.Slices.setDeps({})
+  end)
+
+  it("highlights the words to learn next once they are found, with nothing else changed", function()
+    local queue = {}
+    WFJ.Slices.setDeps({ after = function(_, fn) queue[#queue + 1] = fn end })
+    WFJ.WordTally.reset()
+    Marks.redraw(); settle()
+    assert.are.equal(0, #shown(GREEN)) -- not found yet: no word is one to learn next
+    for _ = 1, 10 do
+      local due = queue
+      queue = {}
+      for _, fn in ipairs(due) do fn() end
+    end
+    settle()
+    assert.are.equal(1, #shown(GREEN)) -- 生き物, drawn by the event alone
     WFJ.Slices.setDeps({})
   end)
 

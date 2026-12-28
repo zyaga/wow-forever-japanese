@@ -4,6 +4,7 @@
 --   Frequency.rank(lang, key)    → the word's place, most used first (1 = the most used) | nil
 --   Frequency.uses(lang, key)    → { n, … } per kind of text, in Frequency.KINDS order | nil
 --   Frequency.grammar(key)       → true for a Japanese grammar word (it starts as Ignored)
+--   Frequency.has(lang, key)     → whether the list has the word (its row; a row may carry no rank)
 --   Frequency.walk(lang, cursor, over, fn) → the cursor to go on from | nil at the end of the list
 --   Frequency.ordered(lang)      → whether a walk has reached the end, so `at` answers
 --   Frequency.at(lang, rank)     → the word key at that place | nil (also before the list is ordered)
@@ -22,7 +23,9 @@ local Frequency = {}
 WFJ.WordFrequency = Frequency
 
 Frequency.KINDS = { "quest", "gossip", "book", "ui", "item", "spell" }
-Frequency.CHECK_EVERY = 64 -- rows between two readings of the clock
+-- rows between two readings of the clock: few enough that a slice ends within a fraction of a millisecond of
+-- its time with the client's interpreter (a row costs about 20 microseconds there)
+Frequency.CHECK_EVERY = 16
 
 local TYPE = { ja = "freqJa", en = "freqEn" }
 local USES = "^(%d+),(%d+),(%d+),(%d+),(%d+),(%d+)"
@@ -48,6 +51,10 @@ function Frequency.generation() return generation end
 function Frequency.count(lang) return WFJ.Data.count(TYPE[lang]) end
 
 -- nil for a word the list does not hold, and for a row with no rank (a word data folder older than the addon)
+-- Whether the list has the word. Asked for by the row, never by its rank: an older word data folder's rows
+-- carry none.
+function Frequency.has(lang, key) return rows(lang)[key] ~= nil end
+
 function Frequency.rank(lang, key)
   local row = rows(lang)[key]
   return row and tonumber(row:match(RANK)) or nil

@@ -68,8 +68,11 @@ describe("the known words window", function()
     assert.is_nil(Window.import()) -- not done in the click's own run
     assert.is_nil(Window.import()) -- a second click
     assert.equals(1, #timers)
+    -- waiting for its first slice, the line already says so
+    assert.equals("取り込み中…（0語を処理済み）", frame.last:GetText())
     frames(2)
-    assert.is_truthy(frame.last:GetText():find("取り込み中", 1, true))
+    assert.is_truthy(frame.last:GetText():find("^取り込み中…（%d+語を処理済み）$"))
+    assert.equals(12, select(2, frame.last:GetFont()))
     assert.equals(0, fired) -- the changes are announced once, at the end
     assert.is_truthy(frame.text.getText():find("今日", 1, true)) -- the pasted words stay until it is done
     frames(40)
@@ -79,11 +82,15 @@ describe("the known words window", function()
     assert.equals("ぜったいない\nあ\nい\nう\nえ\nお", frame.text.getText())
     assert.is_truthy(frame.last:GetText():find("前回", 1, true))
     assert.is_truthy(frame.counts:GetText():find("既知：2", 1, true))
-    -- done: the button works again
+    -- done: the button works again; words typed into the box while an import runs are left alone
     paste("今日")
     assert.is_nil(Window.import())
+    paste("あとで")
     frames(40)
-    assert.equals("", frame.text.getText())
+    assert.equals("あとで", frame.text.getText())
+    assert.is_nil(Window.import())
+    frames(40)
+    assert.equals("あとで", frame.text.getText()) -- not a word of the game: left in the box as not found
   end)
 
   it("says the words are being counted until they are, then shows the counts and the score", function()

@@ -126,6 +126,47 @@ describe("Core/WordImport", function()
     assert.are.equal("ignored", again.WordStatus.get("en", "enemy"))
   end)
 
+  it("gives the same result however short its slices are, and counts the words it read", function()
+    local text = "倒す, 食[た]べる\t<b>敵</b> hello 123\n倒して、倒しました。\n開く\tあく\n青い\tあおい\tignored\nぜったいない"
+    local whole = Env.load()
+    local want = apply(whole, "ja", text, "known")
+    local WFJ = Env.load()
+    local job = WFJ.WordImport.job("ja", text, "known")
+    local steps = 0
+    while job.step(function() return true end) do steps = steps + 1 end -- every slice is over at its first ask
+    assert.is_true(steps > 5)
+    assert.are.same(want, job.result)
+    assert.are.same(whole.WordStatus.entries("ja"), WFJ.WordStatus.entries("ja"))
+    -- "敵 谷" is two words read, a line that names one word exactly is one
+    local count = Env.load().WordImport.job("ja", "敵 谷\n開く\tあく", "known")
+    while count.step(function() return false end) do end
+    assert.are.equal(3, count.handled)
+  end)
+
+  it("matches English words and plurals against a word data folder that ships no ranks", function()
+    local WFJ = Env.load()
+    WFJ.Data.freqEn = {}
+    WFJ.Data.add("freqEn", { enemy = "7,0,0,0,0,0", gold = "4,0,0,0,0,0" })
+    WFJ.WordFrequency.reset()
+    assert.are.equal("gold", WFJ.WordStatus.englishKey("golds"))
+    local r = apply(WFJ, "en", "enemy golds zebra", "known")
+    assert.are.same({ 2, { "zebra" } }, { r.marked, r.missing })
+  end)
+
+  it("lets a status set between two slices of an import be announced at once", function()
+    local WFJ = Env.load()
+    local fired = 0
+    WFJ.State = { fire = function(event) if event == "wordStatus" then fired = fired + 1 end end }
+    local job = WFJ.WordImport.job("ja", "敵 谷 倒す 青い", "known")
+    local asked = 0
+    assert.is_true(job.step(function() asked = asked + 1; return asked > 1 end))
+    assert.are.equal(0, fired) -- the import's own changes wait for its end
+    WFJ.WordStatus.set("ja", "食べる\tたべる", "learning") -- the player's click, between two slices
+    assert.are.equal(1, fired)
+    while job.step(function() return false end) do end
+    assert.are.equal(2, fired)
+  end)
+
   it("keeps the last import's numbers, and announces a whole import once", function()
     local WFJ = Env.load()
     local fired = 0

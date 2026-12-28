@@ -304,7 +304,11 @@ function WFJ.OnLoad()
   step("slices", function()
     WFJ.Slices.setDeps({ clock = debugprofilestop, after = type(C_Timer) == "table" and C_Timer.After or nil,
       inCombat = function() return InCombatLockdown() end,
-      log = function(message) WFJ.Diag.log("slices", message) end })
+      -- a job that raised is dropped: its error goes where every other error of the addon goes
+      log = function(message)
+        WFJ.Diag.log("slices", message)
+        WFJ.ErrorLog.recordCaught(message)
+      end })
   end)
   -- the addon's own Lua errors (Core/ErrorLog wrapped the error handler when its file loaded), kept in WFJ_Log;
   -- after compat, which its clock reads `date` through

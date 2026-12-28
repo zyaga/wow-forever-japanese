@@ -88,13 +88,22 @@ describe("the phrase book", function()
   end)
 
   it("still opens, collapses and follows its setting after another listener raised on the same events", function()
-    -- a settings page on screen refreshes on these events before the phrase book hears them; a row that raises
-    -- there ends that one event for the listeners after it
-    for _, event in ipairs({ "language", "enabled" }) do
+    -- a settings page on screen refreshes on these events before the phrase book hears them
+    -- the settings pages listen first in the game: a fresh world with the raising listener ahead of the book's
+    Env.teardown()
+    WFJ = Env.setup()
+    Book = WFJ.PhraseBook
+    Env.chatFrame({})
+    for _, event in ipairs({ "language", "enabled", "chat" }) do
       WFJ.State.on(event, function() error("a settings row broke") end)
-      assert.is_false(pcall(WFJ.State.fire, event, true))
     end
+    Book.init(Env.db)
     local button = Book.frames()
+    assert.is_true(button:IsShown())
+    assert.is_false(pcall(WFJ.State.fire, "language", true))
+    assert.is_false(pcall(WFJ.Settings.set, "chat.phraseButton", false))
+    assert.is_false(button:IsShown()) -- the book heard the change although the listener before it raised
+    assert.is_false(pcall(WFJ.Settings.set, "chat.phraseButton", true))
     assert.is_true(button:IsShown())
     local card = Book.open()
     assert.is_true(card:IsShown())
@@ -102,10 +111,6 @@ describe("the phrase book", function()
     Book.collapse()
     assert.is_true(button:IsShown())
     assert.is_false(card:IsShown())
-    WFJ.Settings.set("chat.phraseButton", false)
-    assert.is_false(button:IsShown())
-    WFJ.Settings.set("chat.phraseButton", true)
-    assert.is_true(button:IsShown())
   end)
 
   it("keeps one spot for both frames: a drag of either saves it and moves the other", function()

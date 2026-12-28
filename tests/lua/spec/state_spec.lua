@@ -16,6 +16,18 @@ describe("State: pub/sub fires in order, setters fire only on change", function(
     assert.are.equal(0, WFJ.State.fire("nobody"))
   end)
 
+  it("lets every handler hear an event when one raises, then raises that error", function()
+    local log = {}
+    WFJ.State.on("y", function() log[#log + 1] = "first" end)
+    WFJ.State.on("y", function() error("second broke") end)
+    WFJ.State.on("y", function() error("third broke") end)
+    WFJ.State.on("y", function() log[#log + 1] = "fourth" end)
+    local ok, err = pcall(WFJ.State.fire, "y")
+    assert.is_false(ok)
+    assert.is_truthy(tostring(err):find("second broke", 1, true))
+    assert.are.same({ "first", "fourth" }, log)
+  end)
+
   it("names are English until set, and setNames fires only when the value changes", function()
     local seen = {}
     -- loaded on its own: the helper that loads several files turns names on for the specs that cover them
