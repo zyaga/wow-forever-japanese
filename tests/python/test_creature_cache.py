@@ -35,7 +35,7 @@ def test_a_build_with_no_pinned_layout_is_refused(fixture, tmp_path):
     assert creature_cache.read_build(path) == 99999
 
 
-@pytest.mark.parametrize("build_id", [70959, 71542])
+@pytest.mark.parametrize("build_id", [70959, 71542, 71619])
 def test_a_cache_of_a_later_build_reads_with_its_pinned_layout(fixture, tmp_path, build_id):
     buf = bytearray(fixture.read_bytes())
     struct.pack_into("<I", buf, 4, build_id)  # the records are laid out as in 70938
