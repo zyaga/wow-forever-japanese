@@ -64,7 +64,7 @@ A click counts when it is pressed and released on the same word, read by polling
 
 **The word card** of a word with a key gains, above the save hint, a status line: the status in its colour, `#` and the word's rank among the game's words, and **Common** in green when the word is one of the words to learn next. Under it a hint names the two clicks. All of it follows the language showing.
 
-**When the save click is Shift+click** ([Settings](settings.md), `words.saveClick`), the status clicks are off, and the card's hint says so: pick another save click to set a status by click.
+**When the save click is Shift+click** ([Settings](settings.md), `words.saveClick`), that click saves, so it no longer steps the status, and the card's hint says so: pick another save click to step a status by click. Shift+right-click still ignores a word or takes it back. **When the reveal key is a Shift key**, both status clicks are off: holding Shift switches the language, so the word under the mouse is no longer the one pointed at.
 
 ### The marks
 The marks are textures on the word-card cover that `UI/Readings` already lays over the text, so they scroll and clip with it, and they are never made in combat on their own (a cover is only made out of combat). `UI/WordMarks` draws them 0.05 seconds after a cover is laid, once for any number of asks; again with the rectangles just measured when the mouse enters the cover; again when the cover is shown or changes size; and on every marked cover when a status changes, an import runs, a setting moves or word cards are switched (State events `wordStatus` and `wordMarks`). A cover that is detached loses its marks at once.
@@ -226,7 +226,7 @@ It clicks nothing and imports nothing. A run with no marked text on screen is no
 
 ## Edge cases
 - **A する verb**: Known while its noun is Known and the player set no status on the verb itself.
-- **The save click is Shift+click**: the status clicks are off and the card says so; Shift+click saves as before.
+- **The save click is Shift+click**: Shift+click saves and changes no status, and the card says so; Shift+right-click still works. **The reveal key is a Shift key**: neither click changes a status.
 - **A kana word with several dictionary forms** (かえる is 帰る and 変える): an import leaves it in the box; the player pastes the kanji form or a `word<TAB>reading` line.
 - **A pasted word the game never uses**: left in the box, counted as not in the game.
 - **A quest split over several paragraphs**: one tag, on the first, for the whole quest.

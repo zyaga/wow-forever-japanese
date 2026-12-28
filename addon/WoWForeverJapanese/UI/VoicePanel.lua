@@ -260,18 +260,18 @@ local function factionKit()
   if type(exists) ~= "function" then return nil end
   local factionOf = Compat.resolve("UnitFactionGroup")
   local faction = type(factionOf) == "function" and factionOf("player") or nil
-  for _, kit in ipairs({ faction and ("TalkingHeads-" .. faction), "TalkingHeads-Neutral" }) do
-    if kit and exists(kit .. "-TextBackground") then return kit end
+  for _, kit in ipairs({ "TalkingHeads-" .. (faction or "Neutral"), "TalkingHeads-Neutral" }) do
+    if exists(kit .. "-TextBackground") then return kit end
   end
   return nil
 end
 
--- The chosen look with its faction kit filled in; look 1 when the client has no kit.
+-- The chosen look with its faction kit filled in; the dark look of the same size when the client has no kit.
 local function resolveLook()
   local L = LOOKS[Q.opt.look] or LOOKS[1]
   if not L.kit then return L end
   local kit = factionKit()
-  if not kit then return LOOKS[1] end
+  if not kit then return L.bg.crop and LOOKS[3] or LOOKS[1] end
   return setmetatable({
     bg = { atlas = L.bg.atlas:format(kit), atlasSize = L.bg.atlasSize, crop = L.bg.crop },
     ring = L.ring and { atlas = L.ring.atlas:format(kit), x = L.ring.x, y = L.ring.y } or nil,
@@ -566,7 +566,7 @@ function Panel.update()
   end
   Head.setTalking(f.head, st.playing)
   updateQueue(st)
-  f.pause:SetNormalTexture((st.paused or (st.item ~= nil and not st.playing)) and ICON.play or ICON.pause)
+  f.pause:SetNormalTexture(st.playing and ICON.pause or ICON.play)
   showArrows(st)
   if not fadeFrom then f:SetAlpha(1) end -- mid-fade, the tick owns the alpha
   applyControls()
@@ -662,7 +662,7 @@ local function build()
   f.on:SetPoint("RIGHT", f.replay, "LEFT", -2, 0)
   f.pause = control(ICON.pause, function()
     local st = P.state()
-    return word((st.paused or not st.playing) and "resume" or "pause")
+    return word(st.playing and "pause" or st.item and "resume" or "replay") -- ended: a click plays the line again
   end, function() P.togglePause() end)
   f.pause:SetPoint("RIGHT", f.on, "LEFT", -2, 0)
   f.back = control(ICON.back, function() return word("back") end, function() P.step(-1) end, ARROW)

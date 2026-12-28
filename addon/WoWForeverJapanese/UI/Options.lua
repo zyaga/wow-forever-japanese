@@ -225,7 +225,7 @@ end
 -- The note that stops `v` becoming the toggle key, or nil. Re-checked on Replace: the modifier may have moved onto
 -- the pending key since it was proposed.
 local function toggleRefusal(v)
-  if S.get("modifier"):upper() == v:upper() then return { "warn.revealConflict", KC.keyText(v) } end
+  if S.get("modifier"):upper() == v:upper() then return { Text.directed("warn.revealConflict"), KC.keyText(v) } end
   return nil
 end
 
@@ -379,29 +379,18 @@ end
 -- The Voice entry players install from CurseForge (pipeline/voice-packs.toml's entry slug).
 Options.VOICE_URL = "https://www.curseforge.com/wow/addons/wow-forever-japanese-voice"
 
--- A pack folder as the About page names it: WoWForeverJapanese_VoiceLevels1to10 → "Levels 1-10" / "レベル1-10",
--- …VoiceOther → "Other" / "その他". → en, ja, and the band's first level to sort by (nil for a pack with no band)
-function Options.voicePackName(folder)
-  local rest = folder:sub(#"WoWForeverJapanese_Voice" + 1)
-  local lo, hi = rest:match("^Levels(%d+)to(%d+)$")
-  if lo then return ("Levels %s-%s"):format(lo, hi), ("レベル%s-%s"):format(lo, hi), tonumber(lo) end
-  if rest == "Other" then return "Other", "その他" end
-  if rest == "" then return "Voice", "音声" end
-  return rest, rest
-end
-
 -- → the English and Japanese list of the voice packs that registered, bands in level order, the rest after; nil when
 -- none did
 local function voiceLoaded()
   local packs = WFJ.Voice and WFJ.Voice.hasPack() and WFJ.Voice.packs()
   if not packs then return nil end
-  local bands, rest = {}, {}
+  local bands, rest, seen = {}, {}, {}
   for folder in pairs(packs) do
-    local lo, hi = folder:match("Levels(%d+)to(%d+)$")
+    local en, ja, lo, hi = WFJ.Voice.packTitle(folder)
     if lo then
-      bands[#bands + 1] = { lo = tonumber(lo), hi = tonumber(hi) }
+      if not seen[lo] then bands[#bands + 1] = { lo = lo, hi = hi } end -- a band can ship in parts
+      seen[lo] = true
     else
-      local en, ja = Options.voicePackName(folder)
       rest[#rest + 1] = { en = en, ja = ja, folder = folder }
     end
   end
@@ -588,7 +577,7 @@ end
 -- Names the reveal key, so it follows a key change.
 function A.aboutHold(page, x, y, width)
   local l = W.label(page, "", "", x, y, width)
-  local function fill() W.setPair(l, Text.get("about.hold", Options.keyName())) end
+  local function fill() W.setPair(l, Text.get(Text.directed("about.hold"), Options.keyName())) end
   fill()
   Options.refreshers[#Options.refreshers + 1] = fill
   return W.labelHeight(l, 24)
@@ -800,7 +789,7 @@ local function refreshKeyRow(ctl, combat)
     en, ja = Text.get("warn.afterCombat", KC.keyText(cur))
   elseif M.class(cur) == "bound" then
     local action = KC.conflict(cur, KC.REVEAL)
-    if action then en, ja = Text.get("warn.takeover", KC.keyText(cur), action, KC.keyText(cur)) end
+    if action then en, ja = Text.get(Text.directed("warn.takeover"), KC.keyText(cur), action, KC.keyText(cur)) end
   end
   stackedText(ctl.warning, en, ja)
 end
@@ -816,7 +805,7 @@ local function refreshToggle(t, combat)
   if combat then en, ja = Text.get("warn.combat")
   elseif t.note then en, ja = Text.get(unpack(t.note))
   elseif key and key:upper() == S.get("modifier"):upper() then -- bound to the modifier's key in Key Bindings later
-    en, ja = Text.get("warn.revealConflict", KC.keyText(key))
+    en, ja = Text.get(Text.directed("warn.revealConflict"), KC.keyText(key))
   end
   stackedText(t.warning, en, ja)
 end

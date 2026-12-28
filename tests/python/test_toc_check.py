@@ -60,7 +60,7 @@ def test_real_toc_fields_and_load_order(root):
         "UI/Character.lua", "UI/Reputation.lua", "UI/Skills.lua",
         "UI/PvPRank.lua",  # camelot's PvP rank panel
         "UI/SpellBook.lua",
-        "UI/SpellBookNames.lua",  # the spellbook page's Japanese drawn over the game's own, an experiment (ADR-058)
+        "UI/SpellBookNames.lua",  # the spellbook page's Japanese drawn over the game's own (ADR-058)
         "UI/Talents.lua", "UI/Trainer.lua", "UI/GossipChrome.lua", "UI/Merchant.lua", "UI/Bank.lua",
         "UI/Bags.lua", "UI/Mail.lua", "UI/Friends.lua",
         "UI/FriendsTooltip.lua",  # the friends list's own tooltip

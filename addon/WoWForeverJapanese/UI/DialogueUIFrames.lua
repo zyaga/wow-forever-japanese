@@ -469,7 +469,7 @@ function Frames.install(window)
   guarded(scanFrames)
   guarded(events)
   if type(window) == "table" then WFJ.DialogueUI.onOpen(window, scanSoon) end
-  for _, event in ipairs({ "language", "enabled", "area" }) do
+  for _, event in ipairs({ "language", "enabled", "area", "names" }) do
     WFJ.State.on(event, function() guarded(refresh) end)
   end
 end

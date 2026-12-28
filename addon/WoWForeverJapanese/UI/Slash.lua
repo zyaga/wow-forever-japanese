@@ -2,7 +2,7 @@
 --   /wfj                      status: every setting and its value
 --   /wfj on | off | toggle    the master switch (sugar for `enabled`)
 --   /wfj <setting> [<value>]  read or set any setting; dotted ids may be split: /wfj area quests off
---   /wfj config [collector|about]   open the settings (a page)
+--   /wfj config [words|voice|collector|about]   open the settings (a page)
 --   /wfj debug                unresolved Compat candidates, surfaces whose init raised, state, font
 --                             failures, memory, data counts, panel error
 --   /wfj debug hash           run the shipped hash vectors through Normalize + Hash in-client
@@ -65,19 +65,22 @@ local function toggleText()
   return key and KC.keyText(key) or "not set"
 end
 
+-- What the held key shows: the language that is not first.
+local function heldShows() return WFJ.State.direction == "en" and "Japanese" or "English" end
+
 function Slash.version()
   print(("WoW Forever Japanese %s (norm %s, %s)"):format(WFJ.VERSION, WFJ.NORM_VERSION, _VERSION))
 end
 
 function Slash.status()
-  say("translation %s · hold %s for English · modifier %s", fmt(WFJ.State.enabled),
-    WFJ.Modifier.display(S.get("modifier")), WFJ.State.modifierHeld and "held" or "up")
+  say("translation %s · hold %s for %s · modifier %s", fmt(WFJ.State.enabled),
+    WFJ.Modifier.display(S.get("modifier")), heldShows(), WFJ.State.modifierHeld and "held" or "up")
   for _, d in ipairs(S.list()) do
     if not S.isHidden(d) then print(("  %s = %s"):format(d.id, fmt(S.get(d.id)))) end
   end
   print(("  togglekey = %s"):format(toggleText())) -- a binding, not a setting, but set on the same page
   print("  /wfj on|off|toggle · /wfj <setting> <value> · /wfj readings|glosses [on|off] · /wfj togglekey [<key>|none]"
-    .. " · /wfj config [collector|about] · /wfj collector · /wfj bug · /wfj debug · /wfj version")
+    .. " · /wfj config [words|voice|collector|about] · /wfj collector · /wfj bug · /wfj debug · /wfj version")
 end
 
 -- First 60 bytes of the Japanese, cut back to a UTF-8 boundary (never mid-sequence), one line.
@@ -436,7 +439,7 @@ function Slash.togglekey(value, extra)
   local chord, why = KC.parseChord(value)
   if not chord then return say("togglekey: %s", why) end
   if S.get("modifier"):upper() == chord then
-    return say("togglekey: %s is the key you hold for English (/wfj modifier)", KC.keyText(chord))
+    return say("togglekey: %s is the key you hold for %s (/wfj modifier)", KC.keyText(chord), heldShows())
   end
   local action = KC.conflict(chord, KC.TOGGLE)
   if action and not confirmed() then
@@ -583,7 +586,9 @@ function Slash.handle(msg)
       else
         say("%s = %s", id, fmt(S.get(id)))
       end
-      if action then say("%s was used for \"%s\"; while the addon is loaded it shows English instead", key, action) end
+      if action then
+        say("%s was used for \"%s\"; while the addon is loaded it shows %s instead", key, action, heldShows())
+      end
       return
     end
     if ok then return say("%s = %s", id, fmt(S.get(id))) end

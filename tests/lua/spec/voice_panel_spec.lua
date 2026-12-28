@@ -332,6 +332,41 @@ describe("the voice player with the voice panel on", function()
     assert.is_false(f:IsShown())
   end)
 
+  it("with no picture for the player's faction a parchment look takes the neutral one", function()
+    _G.UnitFactionGroup = function() return nil end -- a character with no faction yet
+    S.set("voice.panel.size", "strip")
+    Stub.showDetail()
+    assert.are.equal("TalkingHeads-Neutral-TextBackground", panel().lookNow.bg.atlas)
+    assert.are.equal(62, panel().lookNow.height)
+  end)
+
+  it("on a client with no parchment at all the panel turns dark and keeps the size chosen", function()
+    _G.C_Texture.GetAtlasExists = function() return false end
+    S.set("voice.panel.size", "strip")
+    Stub.showDetail()
+    assert.are.equal(WFJ.VoicePanelLooks[3], panel().lookNow)
+    S.set("voice.panel.size", "full")
+    assert.are.equal(WFJ.VoicePanelLooks[1], panel().lookNow)
+  end)
+
+  it("once the last line has ended the pause button plays it again, and says so", function()
+    Stub.showDetail()
+    local f = panel()
+    runTimers() -- the line ends; the panel still shows it
+    assert.is_nil(P.current())
+    assert.is_true(f:IsShown())
+    local tip
+    f.pause.scripts.OnEnter(f.pause) -- makes the panel's own tooltip
+    _G.WFJVoicePanelTip.SetText = function(_, text) tip = text end
+    f.pause.scripts.OnEnter(f.pause)
+    assert.are.equal("最初から再生", tip)
+    assert.are.equal("Interface\\Buttons\\UI-SpellbookIcon-NextPage-Up", f.pause.textures.normal)
+    local before = #sounds
+    f.pause.scripts.OnClick(f.pause)
+    assert.are.equal(before + 1, #sounds)
+    assert.are.equal("2-description", P.current())
+  end)
+
   it("a pause keeps the page the voice was on, so its words can be read; it never jumps back to the first", function()
     setQuest(4)
     Stub.showDetail()

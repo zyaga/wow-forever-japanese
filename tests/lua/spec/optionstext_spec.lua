@@ -37,6 +37,40 @@ describe("UI/OptionsText: every page string in both languages", function()
   end)
 end)
 
+describe("UI/OptionsText: the lines that say what the held key shows", function()
+  local WFJ, Text
+  setup(function()
+    WFJ = H.loadChunks({ "Core/State.lua", "UI/OptionsText.lua" })
+    Text = WFJ.OptionsText
+  end)
+  after_each(function() WFJ.State.setDirection("ja") end)
+
+  it("say English in Japanese first and Japanese in English first, in both languages", function()
+    for _, key in ipairs({ "about.hold", "warn.takeover", "warn.revealConflict" }) do
+      WFJ.State.setDirection("ja")
+      assert.are.equal(key, Text.directed(key))
+      WFJ.State.setDirection("en")
+      local d = Text.directed(key)
+      assert.are_not.equal(key, d)
+      assert.are_not.equal(Text.T[key].ja, Text.T[d].ja)
+      assert.is_truthy(Text.T[d].en:find("Japanese", 1, true), d)
+      assert.is_truthy(Text.T[d].ja:find("日本語", 1, true), d)
+    end
+    assert.are.equal("study.footer", Text.directed("study.footer")) -- the same either way
+  end)
+
+  it("the tagline is true whichever language is first", function()
+    assert.is_truthy(Text.T.tagline.en:find("switch", 1, true))
+    assert.is_truthy(Text.T.tagline.ja:find("切り替", 1, true))
+  end)
+end)
+
+describe("UI/OptionsText: no text is kept that nothing shows", function()
+  it("there is no copy for the voice panel page that was folded into Voice", function()
+    assert.is_nil(H.loadChunks({ "UI/OptionsText.lua" }).OptionsText.T["page.voicePanel"])
+  end)
+end)
+
 describe("UI/OptionsText: the pages' explanations are short", function()
   it("each is one sentence or two, never a paragraph, in both languages", function()
     local Text = H.loadChunks({ "UI/OptionsText.lua" }).OptionsText
@@ -54,14 +88,41 @@ describe("UI/OptionsText: the pages' explanations are short", function()
 end)
 
 describe("UI/OptionsText.SLASH names every command", function()
+  local function source(path)
+    local f = assert(io.open(H.ADDON_DIR .. "/" .. path, "rb"))
+    local text = f:read("*a")
+    f:close()
+    return text
+  end
+
+  it("lists every settings page after config, as does the status line", function()
+    local Text = H.loadChunks({ "UI/OptionsText.lua" }).OptionsText
+    local pages = {}
+    for id in source("UI/Options.lua"):gmatch('{ id = "(%l+)", title = "page%.') do
+      if id ~= "main" then pages[#pages + 1] = id end -- the page /wfj config opens by itself
+    end
+    assert.are.equal(4, #pages)
+    local list = "/wfj config [" .. table.concat(pages, " | ") .. "]"
+    assert.is_truthy(table.concat(Text.SLASH, "\n"):find(list, 1, true), list)
+    assert.is_truthy(source("UI/Slash.lua"):find("/wfj config [" .. table.concat(pages, "|") .. "]", 1, true))
+  end)
+
   it("lists every top-level verb and every debug sub-verb", function()
     local Text = H.loadChunks({ "UI/OptionsText.lua" }).OptionsText
     -- the About page shows the player's verbs; the diagnostic ones are kept beside them
     local all = table.concat(Text.SLASH, "\n") .. "\n" .. table.concat(Text.SLASH_DEBUG, "\n")
-    for _, verb in ipairs({ "on", "off", "toggle", "config", "debug", "glosses", "readings", "togglekey", "collector",
-        "version", "modifier", "area", "marker", "fix", "intro" }) do
+    for _, verb in ipairs({ "modifier", "area", "marker" }) do -- settings, not verbs of their own
+      assert.is_truthy(all:find("/wfj " .. verb, 1, true), verb)
+    end
+    -- the verbs as the dispatcher compares them, so a new one cannot be left off the list
+    local verbs = 0
+    for verb in source("UI/Slash.lua"):gmatch('lower == "(%l+)"') do
+      verbs = verbs + 1
       assert.is_truthy(all:find("/wfj " .. verb, 1, true) or all:find("| " .. verb, 1, true), verb)
     end
+    assert.is_true(verbs >= 20, verbs .. " verbs read")
+    assert.is_truthy(all:find("/wfj panel reset", 1, true))
+    assert.is_truthy(all:find("/wfj study [reset]", 1, true))
     local debug = {}
     for list in all:gmatch("/wfj debug %[(.-)%]\n") do debug[#debug + 1] = list end
     for list in all:gmatch("/wfj debug %[(.-)%]$") do debug[#debug + 1] = list end

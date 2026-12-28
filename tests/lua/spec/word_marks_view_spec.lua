@@ -223,7 +223,7 @@ describe("Word status marks on a cover", function()
     Status.set("ja", "数\tかず", "known")
     settle()
     assert.are.equal(1, #shown(GREEN))
-    S.set("marks.highlight", "commonNew"); settle()
+    assert.is_true(S.set("marks.highlight", "commonNew")); settle()
     assert.are.equal(1, #shown(GREEN))
   end)
 

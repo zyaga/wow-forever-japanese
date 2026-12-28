@@ -64,7 +64,8 @@ function Settings.get(id)
   return d.default
 end
 
--- Strings are matched case-insensitively (slash input: `/wfj area quests OFF`). A `key` value is canonicalized by
+-- Strings are matched case-insensitively (slash input: `/wfj area quests OFF`); a choice is stored as its definition
+-- writes it (`commonNew`). A `key` value is canonicalized by
 -- its definition's `normalize` (`/wfj modifier LAlt` → lalt, `q` → Q).
 local function coerce(d, v)
   if d.kind == "key" then
@@ -80,7 +81,7 @@ local function coerce(d, v)
     return false, "expected on|off"
   end
   for _, c in ipairs(d.choices) do
-    if c == v then return true, v end
+    if c:lower() == v then return true, c end
   end
   return false, "expected one of " .. table.concat(d.choices, "|")
 end
@@ -159,7 +160,7 @@ end
 
 -- ── Definitions ─────────────────────────────────────────────────────────────
 -- `apply` closures resolve their modules at call time (load runs after every file is loaded).
--- Collector settings (`collector.enabled`, `collector.capMB`) are defined by Core/Collector.lua.
+-- Collector settings (`collector.enabled`, `collector.remind`) are defined by Core/Collector.lua.
 
 local function area(id)
   return function(v) WFJ.State.setArea(id, v) end
@@ -373,7 +374,7 @@ Settings.define{ id = "study.newPerDay", kind = "choice", choices = { "5", "10",
 Settings.define{ id = "study.combatHide", kind = "boolean", default = true, apply = studyChanged,
   label = "Hide the study window in combat", ja = "戦闘中は学習ウィンドウを隠す" }
 Settings.define{ id = "study.sound", kind = "boolean", default = true, apply = studyChanged,
-  label = "Play a sound on Good", ja = "正解のとき音を鳴らす" }
+  label = "Play the study card's sounds", ja = "学習カードの音を鳴らす" }
 
 -- The chat tools (docs/systems/chat-tools.md): word cards on chat lines (UI/ChatCards), the copy icon
 -- (UI/ChatCopy), the phrase book's button (UI/PhraseBook) and a received phrase shown in the reader's language

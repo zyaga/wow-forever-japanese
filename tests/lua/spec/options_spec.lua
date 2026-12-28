@@ -605,7 +605,7 @@ describe("Settings pages from the registry and PAGES", function()
     assert.is_truthy(all:find("Altを押している間は", 1, true))
     assert.is_truthy(all:find(WFJ.MARKER.stale .. "　翻訳後に", 1, true))
     assert.is_truthy(all:find(WFJ.MARKER.missing .. "　まだ翻訳", 1, true))
-    assert.is_truthy(all:find("/wfj config [collector | about]", 1, true))
+    assert.is_truthy(all:find("/wfj config [words | voice | collector | about]", 1, true))
     assert.is_truthy(all:find("/wfj bug", 1, true))
     assert.is_truthy(all:find(WFJ.OptionsText.T["about.bug"].ja, 1, true))
     -- one way in: the button opens the report window; the bare new-issue link is gone
@@ -642,11 +642,22 @@ describe("Settings pages from the registry and PAGES", function()
     WFJ.Voice.register({ format = 2, folder = "WoWForeverJapanese_VoiceLevels41to50", lines = {} })
     O.refresh()
     assert.are.equal("Japanese voice: Levels 1-20, Levels 41-50, Other", O.aboutVoice.pair[1])
+    -- a band that ships in parts is one band here
+    for _, folder in ipairs({ "WoWForeverJapanese_VoiceLevels1to10Part2", "WoWForeverJapanese_VoiceLevels51to60",
+      "WoWForeverJapanese_VoiceLevels51to60Part2", "WoWForeverJapanese_VoiceLevels51to60Part3" }) do
+      WFJ.Voice.register({ format = 2, folder = folder, lines = {} })
+    end
+    O.refresh()
+    assert.are.equal("Japanese voice: Levels 1-20, Levels 41-60, Other", O.aboutVoice.pair[1])
+    assert.are.equal("日本語音声：レベル1-20、レベル41-60、その他", O.aboutVoice.en:GetText())
     assert.is_false(box:IsShown())
     -- no voice setting on the About page: those stay on the voice page
     for _, c in ipairs(O.controls) do assert.is_nil(c.id:match("^voice%."), c.id) end
-    assert.are.same({ "Levels 51-60", "レベル51-60", 51 }, { O.voicePackName("WoWForeverJapanese_VoiceLevels51to60") })
-    assert.are.same({ "Voice", "音声" }, { O.voicePackName("WoWForeverJapanese_Voice") })
+    local title = WFJ.Voice.packTitle
+    assert.are.same({ "Levels 51-60", "レベル51-60", 51, 60 }, { title("WoWForeverJapanese_VoiceLevels51to60") })
+    assert.are.same({ "Levels 51-60 (part 3)", "レベル51-60（パート3）", 51, 60 },
+      { title("WoWForeverJapanese_VoiceLevels51to60Part3") })
+    assert.are.same({ "Voice", "音声" }, { title("WoWForeverJapanese_Voice") })
   end)
 
   it("never takes keyboard input outside a capture: pages built hidden, no OnKeyDown until a capture starts", function()

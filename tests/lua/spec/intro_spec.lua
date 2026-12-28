@@ -270,6 +270,38 @@ describe("UI/IntroWindow, the window", function()
     assert.are.equal(2, select(2, f.about.en:GetText():gsub("\n", "")))
   end)
 
+  it("a key change refused in combat says so in place of the hold point, until the fight ends", function()
+    local f = IW.open()
+    f.confirm.scripts.OnClick(f.confirm)
+    local held = f.hold.ja:GetText()
+    Stub.combat = true
+    f.capture.button.scripts.OnClick(f.capture.button)
+    Stub.combat = false
+    assert.are.same({ T["warn.combat"].ja, T["warn.combat"].en }, { f.hold.ja:GetText(), f.hold.en:GetText() })
+    Stub.fireAll("PLAYER_REGEN_ENABLED")
+    assert.are.equal(held, f.hold.ja:GetText())
+  end)
+
+  it("a fight that starts while the window listens for a key stops the listening and says so", function()
+    local f = IW.open()
+    f.confirm.scripts.OnClick(f.confirm)
+    f.capture.button.scripts.OnClick(f.capture.button)
+    assert.is_true(f.capture.active)
+    Stub.fireAll("PLAYER_REGEN_DISABLED")
+    assert.is_false(f.capture.active)
+    assert.are.equal(T["warn.combat"].ja, f.hold.ja:GetText())
+    Stub.fireAll("PLAYER_REGEN_ENABLED")
+  end)
+
+  it("in English first with the word cards off the tour still says the key shows Japanese", function()
+    WFJ.Settings.set("direction", "en")
+    WFJ.Settings.set("readings.enabled", false)
+    local f = IW.open()
+    local key = ("|cffffd200%s|r"):format(WFJ.Options.keyName())
+    assert.are.equal(T["intro.hold.en"].en:format(key), f.hold.en:GetText())
+    assert.are.equal(T["intro.lead.en"].en, f.tour.start.lead.en:GetText())
+  end)
+
   describe("the frozen tooltip point", function()
     local saved
     before_each(function() saved = _G.GetBindingKey end)
