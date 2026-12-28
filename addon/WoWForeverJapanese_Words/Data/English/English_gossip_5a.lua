@@ -36,6 +36,7 @@ WFJ.Data.add("english", {
   ["gossip:5abd49cbd79b4c96"] = { text = "ability=34 continue=27 cursed=25 cut=8 ensure=20 existence=26 failed=29 fall=21 fleeing=6 i=1 learned=32 light=13 our=24 peasants=9 prayer=35 protect=41 save=10 spell=36 tested=37 towards=14 walk=15 what=3 while=7 will=38 you=4" },
   ["gossip:5abe50285d25a593"] = { text = "how=1 use=2" },
   ["gossip:5ac97603abb3524c"] = { text = "comprising=6 construction=31 creatures=25 dangers=15 dispatched=24 ease=28 easily=23 eerily=11 gorge=5 hiccup=33 men=22 only=20 quiet=13 ran=14 ravaged=7 reached=29 region=18 relative=27 retrospect=10 things=21 throat=1 through=32 tunnel=3 wasteland=8 way=4 we=2 wildlife=19 without=34" },
+  ["gossip:5ad0fb729b2224f5"] = { text = "and=1 carrion=18 fat=17 maggots=13 me=7 my=14 people=15 sacrifice=16 this=3 wrong=4 you=2" },
   ["gossip:5ad2cb011fd31998"] = { text = "central=1 go=4 ring=2 you=3" },
   ["gossip:5ad64456eb32b6e7"] = { text = "bars=15 bugs=5 collecting=16 currently=17 fight=7 here=13 iron=14 it=10 listen=2 lives=6 need=12 projected=27 total=24 war=22 we=4" },
   ["gossip:5ad8cfcd73ff04c2"] = { text = "apart=6 base=4 call=1 half=5 their=3" },

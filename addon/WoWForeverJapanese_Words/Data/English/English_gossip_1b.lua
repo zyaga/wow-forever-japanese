@@ -44,6 +44,7 @@ WFJ.Data.add("english", {
   ["gossip:1be279ed40c1f550"] = { text = "happens=4 this=1 what=3" },
   ["gossip:1be4545c159ed8a6"] = { text = "engineer=4 hello=1 i=2 master=3" },
   ["gossip:1be7c357cb0c01e4"] = { text = "breath=5 free=2 last=1 moment=4" },
+  ["gossip:1bebc4b880effeda"] = { text = "all=3 claims=4 ruin=1 us=2" },
   ["gossip:1bec2b7812418866"] = { text = "before=4 kneel=1 mortal=2" },
   ["gossip:1bef9508c8a891a4"] = { text = "taken=1" },
   ["gossip:1bf6801c092f362e"] = { text = "keg=1 slowly=3 top=2 twists=4" },

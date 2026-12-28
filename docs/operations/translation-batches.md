@@ -400,6 +400,7 @@ A player's fix report is a small batch of its own: `make report-intake ISSUE=N` 
 - **`make import-draft` refuses** (unknown type, bad name, non-integer id, duplicate or invalid row): nothing was written; fix the import file and rerun.
 - **`draft: --reverify: no English for N row(s)`**: the row names an (id, field) with no English. For UI, add the key to `pipeline/ui_keys.txt` and run `make import-english` first, or drop the row.
 - **`draft: --reverify: N row(s) have a hand-written variant not ruled reject`**: the line needs a ruling before a redraft can take it over, or drop the row.
+- **`draft: --reverify: N row(s) rank below another variant`**: another variant would keep shipping over the drafted text (an older draft under a higher `-sg<N>`). Rule that variant reject or redraft under its style version. A draft that writes again the text an older machine draft holds (the English went back to an earlier wording) is not refused: that variant takes this draft's provenance, so it is the newest import and ships.
 - **`draft: --reverify: N row(s) lose to a variant ruled accept`**: move the `accept` ruling onto the redraft, then re-verify.
 - **`--reverify is for ui, quest, objective, area, item, spell only`**: the flag was passed with another `TYPE`.
 
@@ -454,6 +455,55 @@ quest line in its own NPC's voice was merged. The sends also carry, for each que
 display id. The new lines were drafted with their word lists; three turn-in texts and one objectives text that the
 merge had dropped were drafted again. A creature pass in game answered 428 of 428 NPCs the voice had no model for;
 their displays, races and sexes come from the client's creature cache.
+
+### 1.60.1.71542 → 1.60.1.71619, with twenty-seven players' sends (2026-12-28)
+
+The sends (#362 to #365 and #367 to #389) carry 1,533 entries from five builds, 1.60.1.71309 to 1.60.1.71619, most
+of them from 71619 and 71542. They were imported first; one send had two `label_only` lines refused, the other 26 nothing.
+Two NPC lines were put right by hand: a send writes `$C` wherever its recorder's class word stands, and "a rogue arcane
+anomaly" (recorded by a rogue) and "had a mage working for them" (recorded by a mage) both arrived as a second key
+beside the line that already ships with the plain word. The new keys were dropped and their NPCs added to the lines
+that ship. Sends also undid earlier hand fixes: a woman's game records "thank you miss!" where the stored line holds
+`$Gmister:miss;`. The intake now keeps a stored line that holds both forms when a send records the woman's form.
+A woman priest's send also wrote "priestess" where the turn-ins of 5650 and 5658 hold `$C`; those two keep the
+English and Japanese they had. Two interface strings seen in chat were added: the line for
+dismissing a pet and the refusal after entering too many instances.
+
+Quest cache: 5,893 records, 142 of them placeholders, read by the layout of 69913 with a second padding width (8
+records carry 96 bits after the string lengths). Against 71542: 14 new quests, no changed record, and 31 quests this
+cache did not answer, which keep their English. Creature cache: 10,396 records, a new layout pin. Client tables: the
+wago.tools cross-check compares 19 tables and finds no value that differs; every row wago has and the install lacks is
+an encrypted one (ItemSparse 89, Spell and SpellName 930, QuestV2 92, ItemEffect 55, the same sections as on 71542),
+filled from wago.tools by `make tables-locked`. Against 71542 the tables hold 10 more items, 8 more spells, 17 new and
+62 fewer broadcast texts and two new interface strings, the Prefer TCP option and its tooltip. The UI extract: one
+file differs (the network settings, for that option). Served text: no new column. Client-table rows: 15 new NPC lines,
+listed as `gossip`; 10 of them were not in the store yet.
+
+The import order of 70888: no line fell back to an older source, and no line that shipped stopped shipping. The
+maintainer's Collector file added nothing new.
+
+| Type | Reworded and drafted again | Stays as it was, listed | Drafted |
+|---|---|---|---|
+| quest | 4 turn-ins, 2 progress, and the turn-in of 5513, where a woman was called 兄弟 | the descriptions of 7795, 7800, 7805, 7811, 7818, 7823, 7824 and 7836 stay stale: the build serves no English for them | 13 titles, 11 objectives, 11 descriptions, 24 progress, 46 turn-ins |
+| gossip | none | 6 lines in in-game languages (one of them new) and two that only call out the name Umbrinoth, in `pipeline/gossip_left_english.txt` | 81 |
+| item | 11 lines (two came out as they were) | 277519 and 279976, as before | 4 |
+| spell | 3 descriptions (one came out as it was) | the 44 descriptions and 11 auras that cannot be drafted, as before | 8 descriptions, 6 auras |
+| ui | none | none | 4 (Prefer TCP and its tooltip, two chat lines) |
+| objective, area, book | none | the 11 book pages (pictures, or a name) | 3 objectives |
+
+Nine of the eleven reworded item lines are on items with a random property (11965 to 12042, 15222, 250524): a send
+records the tooltip of the one copy its player held, so each round's English for them is another property's line.
+Two of this round's redrafts were word for word what an older draft had written for the same English, which the
+import refused as ranking below the newer draft; such a redraft now takes the new draft's provenance and ships.
+Quest 94877's turn-in has two texts in the game: sends recorded "You do your Alliance proud, $R" on 70888 and on
+71619, and "You do your people proud, $N" on 71427. The store holds one English per line, so it follows the newest
+send.
+
+Names: 8 words spelled (Doomwarden, Groverunner, Warhide, Al'aro, Bathel'daelune, Bruisers, Moonstones, Nazjatar).
+Word lists: 195 quest, NPC and interface lines (2,988 words) and 2 tooltip sentences. Speakers: 14 new; they and one older speaker were given an age; the newer Spoken commit changes no voice
+set, and 13 lines take the speaker a player's quest window showed.
+
+Voice: 126 files made from 114 lines of text (8,865 characters), last, on the maintainer's yes, in two runs. The first read 30 lines; then both reader cards went silent after the last model call of their second batch, with no error, and the run was stopped after 30 minutes (about $0.75 billed). A card call was allowed an hour then; it is 900 seconds now, and a card prints a line when a batch starts, is written and is committed to the volume. The second run read the other 84 lines from the same run folder in 334 seconds with none failed.
 
 ### 1.60.1.71346 → 1.60.1.71542, with fifty-two players' sends (2026-12-22)
 

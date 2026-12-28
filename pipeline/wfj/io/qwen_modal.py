@@ -32,6 +32,7 @@ QWEN_TTS = "0.1.1"  # the version `make voice-qwen-setup` pins
 MODEL_REVISION = "fd4b254389122332181a7c3db7f27e918eec64e3"  # the weights local runs read: both sound alike
 GPU = os.environ.get("WFJ_MODAL_GPU", "L40S")
 BATCH = int(os.environ.get("WFJ_MODAL_BATCH", "15"))  # lines per call: small, so every card stays busy
+CALL_LIMIT = 900  # seconds one call to a card may take, as for the aligners
 PARAGRAPHS = int(os.environ.get("WFJ_MODAL_PARAGRAPHS", "24"))  # paragraphs the GPU reads in one model call
 
 image = (
@@ -48,7 +49,8 @@ app = modal.App("wfj-voice", image=image)
 app.include(align_modal.app)  # the aligners time each line from its WAV on the volume, as it is read
 
 
-@app.cls(gpu=GPU, timeout=3600, max_containers=int(os.environ.get("WFJ_MODAL_CONTAINERS", "10")),
+# a batch reads in a few minutes: a call that hangs ends at CALL_LIMIT and its lines are read again
+@app.cls(gpu=GPU, timeout=CALL_LIMIT, max_containers=int(os.environ.get("WFJ_MODAL_CONTAINERS", "10")),
          volumes={"/audio": align_modal.volume})
 class Reader:
     @modal.enter()
@@ -77,6 +79,8 @@ class Reader:
                 self.refs[name] = path
         reqs = [{**ln, "ref_wav": self.refs[ln["ref"]]} for ln in lines]
         out = []
+        first = lines[0]["key"] if lines else ""
+        print(f"reader: {len(lines)} lines from {first}: reading", flush=True)
         read = self.worker.speak_many(self.model, self.prompts, reqs, PARAGRAPHS)
         for ln, got in zip(lines, read, strict=True):
             if isinstance(got, str):
@@ -89,9 +93,11 @@ class Reader:
                 kept = Path(f"/audio/runs/{run}/{ln['key']}.wav")
                 kept.parent.mkdir(parents=True, exist_ok=True)
                 kept.write_bytes(buf.getvalue())
+        print(f"reader: {len(lines)} lines from {first}: read and written", flush=True)
         self.worker.free("cuda")
         if run:
             align_modal.volume.commit()
+            print(f"reader: {len(lines)} lines from {first}: volume committed", flush=True)
         return out
 
 

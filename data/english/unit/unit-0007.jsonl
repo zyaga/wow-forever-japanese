@@ -1,3 +1,4 @@
+{"id": 7010, "field": "name", "en": "Zilzibin Drumlore", "hash": "a05a9f45f5e2339b", "src": "collector@1.60.1.71542"}
 {"id": 7024, "field": "name", "en": "Agent Kearnen", "hash": "e5ae8a34bc3482bd", "src": "collector@1.60.1.71139"}
 {"id": 7088, "field": "name", "en": "Thuwd", "hash": "d08e3a0b67b2c054", "src": "collector@1.60.1.70959"}
 {"id": 7161, "field": "name", "en": "Wrenix the Wretched", "hash": "f8e39853dc8f4b59", "src": "collector@1.60.1.70790"}
@@ -6,6 +7,7 @@
 {"id": 7233, "field": "name", "en": "Taskmaster Fizzule", "hash": "d406ce64e25a4a3e", "src": "collector@1.60.1.70862"}
 {"id": 7292, "field": "name", "en": "Dinita Stonemantle", "hash": "57c5c7f1bd51c6c6", "src": "collector@1.60.1.70862"}
 {"id": 7311, "field": "name", "en": "Uthel'nay", "hash": "829fd028cdc40680", "src": "collector@1.60.1.71139"}
+{"id": 7312, "field": "name", "en": "Dink", "hash": "09385492307e4f95", "src": "collector@1.60.1.71542"}
 {"id": 7313, "field": "name", "en": "Priestess A'moora", "hash": "6824818298a800dd", "src": "collector@1.60.1.70790"}
 {"id": 7315, "field": "name", "en": "Darnath Bladesinger", "hash": "30f115a8681d080c", "src": "collector@1.60.1.70888"}
 {"id": 7316, "field": "name", "en": "Sister Aquinne", "hash": "89304be291e67d32", "src": "collector@1.60.1.70790"}
@@ -42,6 +44,7 @@
 {"id": 7801, "field": "name", "en": "Gilveradin Sunchaser", "hash": "47f92ee64e0dcabd", "src": "collector@1.60.1.71346"}
 {"id": 7802, "field": "name", "en": "Galvan the Ancient", "hash": "60544a7fe30b8fb1", "src": "collector@1.60.1.71139"}
 {"id": 7804, "field": "name", "en": "Trenton Lighthammer", "hash": "031c4962ddc3814e", "src": "collector@1.60.1.70888"}
+{"id": 7806, "field": "name", "en": "Homing Robot OOX-09/HL", "hash": "4087d795792cb27b", "src": "collector@1.60.1.71619"}
 {"id": 7807, "field": "name", "en": "Homing Robot OOX-22/FE", "hash": "62b323ed5929c56b", "src": "collector@1.60.1.71037"}
 {"id": 7825, "field": "name", "en": "Oran Snakewrithe", "hash": "b5fb53c68af73749", "src": "collector@1.60.1.70862"}
 {"id": 7826, "field": "name", "en": "Ambassador Ardalan", "hash": "d68fed079b5ba3e1", "src": "collector@1.60.1.71346"}

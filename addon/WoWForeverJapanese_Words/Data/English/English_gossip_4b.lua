@@ -17,6 +17,7 @@ WFJ.Data.add("english", {
   ["gossip:4b46de9dff98191b"] = { text = "here=3 long=2 remain=4 thank=1" },
   ["gossip:4b4cb920324c306d"] = { text = "collected=10 give=2 like=11 lot=5 moment=1 numbers=4 remember=3 stockpiled=19 well=12" },
   ["gossip:4b4ed946741310ed"] = { text = "all=7 and=1 contact=19 day=48 drink=56 food=55 forced=47 go=3 happened=28 hide=45 household=22 i=42 it=4 knew=6 know=13 known=9 lost=20 only=30 other=25 our=43 quarters=44 quiet=51 relatively=50 school=49 screams=31 scrounge=57 separated=24 servants=26 sneak=54 tortured=36 ultimately=21 we=5 what=27 when=52 where=2 would=14" },
+  ["gossip:4b5322f29ae86807"] = { text = "accepting=50 and=35 anticipation=7 back=30 backs=30 bares=22 behind=16 bows=38 choose=41 companion=44 confident=47 fangs=21 feet=9 flee=24 forth=12 gaze=20 growls=5 head=37 huff=28 impressed=26 lashing=18 long=14 move=33 near=2 rider=48 rock=13 seems=27 slightly=4 stalwart=43 tail=15 watching=32 weighing=34 you=1" },
   ["gossip:4b54885a03b11325"] = { text = "end=2 his=5 magic=6 other=9 soulgems=10 spirit=4 tell=3 then=1 undo=7 where=11" },
   ["gossip:4b5da104d512a700"] = { text = "look=2 where=1" },
   ["gossip:4b722f77da190b3e"] = { text = "best=1 brew=2 brews=2" },

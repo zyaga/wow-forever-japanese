@@ -19,6 +19,7 @@ WFJ.Data.add("english", {
   ["gossip:8c5cd5132919ae58"] = { text = "class=1 legacy=2 talents=3 unlearn=4" },
   ["gossip:8c6358aa2b427784"] = { text = "where=1" },
   ["gossip:8c6681bf373fae0b"] = { text = "alive=16 all=12 boss=2 henchmen=11 king=5 some=15 tribute=14 you=1" },
+  ["gossip:8c6a1b67b48aaf01"] = { text = "eager=3 wings=1" },
   ["gossip:8c6d1fcfa8f9cb06"] = { text = "destroyed=1" },
   ["gossip:8c6ff777f99fce69"] = { text = "escaped=4 peasants=3 saved=2 we=1" },
   ["gossip:8c789c548e810071"] = { text = "just=5 located=3 opens=1 pitching=8 southwest=6 tents=7 when=2" },

@@ -69,6 +69,7 @@
 {"id": 5811, "field": "name", "en": "Kamari", "hash": "6528e8d11091e647", "src": "collector@1.60.1.71309"}
 {"id": 5819, "field": "name", "en": "Mirelle Tremayne", "hash": "fb7f53469e755c1d", "src": "collector@1.60.1.70959"}
 {"id": 5875, "field": "name", "en": "Gan'rul Bloodeye", "hash": "bee30b139b1688d3", "src": "collector@1.60.1.70938"}
+{"id": 5878, "field": "name", "en": "Thun'grim Firegaze", "hash": "c4560ed6018da132", "src": "collector@1.60.1.71542"}
 {"id": 5880, "field": "name", "en": "Un'Thuwa", "hash": "6f2f00ea963eba0e", "src": "collector@1.60.1.71037"}
 {"id": 5884, "field": "name", "en": "Mai'ah", "hash": "5b9910e797c3f284", "src": "collector@1.60.1.70790"}
 {"id": 5885, "field": "name", "en": "Deino", "hash": "b748c329a12ea0bd", "src": "collector@1.60.1.71139"}
@@ -82,6 +83,9 @@
 {"id": 5905, "field": "name", "en": "Prate Cloudseer", "hash": "0d3dc7808a80eb7a", "src": "collector@1.60.1.70938"}
 {"id": 5906, "field": "name", "en": "Xanis Flameweaver", "hash": "7990a745e31c8c20", "src": "collector@1.60.1.70938"}
 {"id": 5907, "field": "name", "en": "Kranal Fiss", "hash": "58e7ed66906930f5", "src": "collector@1.60.1.70938"}
+{"id": 5908, "field": "name", "en": "Grunt Dogran", "hash": "a5402abc69467b5b", "src": "collector@1.60.1.71619"}
+{"id": 5909, "field": "name", "en": "Cazul", "hash": "a5364d97d021b019", "src": "collector@1.60.1.71619"}
+{"id": 5910, "field": "name", "en": "Zankaja", "hash": "6d47ea12606e8610", "src": "collector@1.60.1.71619"}
 {"id": 5911, "field": "name", "en": "Grunt Logmar", "hash": "81613893e1ba791c", "src": "collector@1.60.1.70862"}
 {"id": 5938, "field": "name", "en": "Uthan Stillwater", "hash": "e124201b2f671893", "src": "collector@1.60.1.71309"}
 {"id": 5939, "field": "name", "en": "Vira Younghoof", "hash": "622fbf5440f166cb", "src": "collector@1.60.1.71427"}

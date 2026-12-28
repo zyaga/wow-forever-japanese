@@ -19,6 +19,7 @@ WFJ.Data.add("english", {
   ["gossip:db30e7b7a9bb3987"] = { text = "agent=3 ah=1 all=22 arriving=5 asked=13 behalf=28 draft=11 give=23 hands=18 he=6 information=21 instructions=10 journey=26 luck=29 mentioned=7 neatly=14 need=20 note=16 quite=25 sealed=15 should=24 soon=4 this=19 wish=30 yes=2 you=8" },
   ["gossip:db3eb6e7dc0de197"] = { text = "choice=10 daughters=5 fight=9 he=4 me=8 myself=1 one=6 prove=3 see=15 sneering=13 then=11 who=12" },
   ["gossip:db46bc097b5255e6"] = { text = "cheers=2 ran=1" },
+  ["gossip:db4b99e0e302db7a"] = { text = "already=20 and=28 armored=10 blessing=34 both=36 care=25 excellent=1 eyes=3 fine=9 fond=22 happy=15 hope=33 one=11 our=8 picked=18 provide=12 see=7 seems=23 so=14 that=29 with=35 world=37 you=17 your=2" },
   ["gossip:db4d536dcb669fb9"] = { text = "cut=7 head=6 one=3 see=5 time=1 working=4 you=2" },
   ["gossip:db51d29cb9c8b47e"] = { text = "noticeably=1 weakened=2 working=3" },
   ["gossip:db57966fbb2a62b9"] = { text = "mean=2 what=1" },

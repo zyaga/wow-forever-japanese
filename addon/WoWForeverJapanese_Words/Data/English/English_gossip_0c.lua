@@ -11,6 +11,7 @@ WFJ.Data.add("english", {
   ["gossip:0c0c4e7187ea208b"] = { text = "go=1 look=4 south=2" },
   ["gossip:0c0f61acf899319a"] = { text = "about=6 along=11 bowl=27 brazier=2 cool=29 from=20 height=4 inscriptions=13 looks=17 metal=9 no=23 normal=16 rails=10 save=14 seated=26 shows=24 signs=22 smooth=8 third=5 top=25 touch=28 wear=21 weather=19 your=3" },
   ["gossip:0c112ded613df865"] = { text = "hail=1 worth=2" },
+  ["gossip:0c1c2128eb0b599b"] = { text = "transmute=1" },
   ["gossip:0c27bb8d420cb24b"] = { text = "against=12 all=31 bonds=19 destroy=25 duty=18 enemies=5 fills=17 fortress=9 free=20 fulfill=32 i=3 know=15 long=27 name=22 plotting=13 rage=16 ride=6 roles=33 sit=10 spits=1 them=24 us=11 warrior=4 we=30" },
   ["gossip:0c2a1666f178cd1c"] = { text = "chains=5 get=2 here=1 or=3 put=6 you=4" },
   ["gossip:0c313ff638c79d75"] = { text = "bow=1 goblins=6 handy=12 hunting=10 make=7 never=5 rifles=9 smell=15 still=13 these=8 use=3 used=3 very=11" },

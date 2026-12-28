@@ -763,7 +763,6 @@ WFJ.Data.add("gloss", {
   [66765] = "審問\tしんもん\thearing",
   [66766] = "審査\tしんさ\tassessment",
   [66767] = "審査\tしんさ\treview",
-  [66768] = "審査する\tしんさする\twill be reviewing",
   [66769] = "審議\tしんぎ\tcouncil (deliberation)",
   [66770] = "審議中\tしんぎちゅう\ton the floor (under debate)",
   [66771] = "寮母\tりょうぼ\tMatron",

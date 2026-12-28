@@ -1,0 +1,22 @@
+{"id": 1337177, "field": "name", "en": "Fireball", "hash": "c16308c21a375f45", "src": "db2@1.60.1.71619"}
+{"id": 1337177, "field": "description", "en": "Hurls a fiery ball that causes $s1 Fire damage and an additional $o2 Fire damage over $d.", "hash": "dbc51345ec8b892d", "src": "db2@1.60.1.71619"}
+{"id": 1337177, "field": "aura", "en": "$s2 Fire damage every $t2 seconds.", "hash": "a1772ba6ae58c5d0", "src": "db2@1.60.1.71619"}
+{"id": 1337178, "field": "name", "en": "Lesser Heal", "hash": "9ecd0a9e5b61355e", "src": "db2@1.60.1.71619"}
+{"id": 1337178, "field": "description", "en": "Heal your target for $s1.", "hash": "bdf1d263c3b5155c", "src": "db2@1.60.1.71619"}
+{"id": 1337215, "field": "name", "en": "Reckless Swings", "hash": "83060870d4975a53", "src": "db2@1.60.1.71619"}
+{"id": 1337215, "field": "description", "en": "Your next $n melee attacks generate ${$1329554s1/10/$1329554s2} additional Rage. Lasts $d.", "hash": "848ad0437975ed98", "src": "db2@1.60.1.71619"}
+{"id": 1337215, "field": "aura", "en": "Melee attacks grant ${$1329554s1/10/$1329554s2} additional Rage.", "hash": "3f6743d25b0fd994", "src": "db2@1.60.1.71619"}
+{"id": 1337225, "field": "name", "en": "Death Wish", "hash": "803f653967d0fa8c", "src": "db2@1.60.1.71619"}
+{"id": 1337225, "field": "description", "en": "When activated, increases your Physical damage done by $s1% and makes you immune to Fear effects, but increases all damage you take by $s3%. Lasts $d.", "hash": "d95a537b25bb52f0", "src": "db2@1.60.1.71619"}
+{"id": 1337225, "field": "aura", "en": "Increases physical damage by $12328w1%.  Reduces armor and all resistances by $12328w3%.  Immune to Fear effects.", "hash": "6105e036b6fbb665", "src": "db2@1.60.1.71619"}
+{"id": 1337226, "field": "name", "en": "Arcane Blast", "hash": "1addb3da8681d6b4", "src": "db2@1.60.1.71619"}
+{"id": 1337226, "field": "description", "en": "Blasts the target with energy, dealing Arcane damage. Each time you cast Arcane Blast, you gain $s1% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by $400573s2%. Effect stacks up to $400573u times and lasts $400573d.", "hash": "c3693545b448a4ea", "src": "db2@1.60.1.71619"}
+{"id": 1337226, "field": "aura", "en": "Spell damage increased by $400573w1% of Intellect and mana cost of Arcane Blast increased by $400573w2%.", "hash": "6d7a07d6732f8dc5", "src": "db2@1.60.1.71619"}
+{"id": 1337371, "field": "name", "en": "Poison Bolt", "hash": "e91d12bd52a12ff6", "src": "db2@1.60.1.71619"}
+{"id": 1337371, "field": "description", "en": "Shoots poison at an enemy, inflicting Nature damage, then additional damage every $t2 sec. for $d.", "hash": "2c66ca3a5e6ed22c", "src": "db2@1.60.1.71619"}
+{"id": 1337371, "field": "aura", "en": "Nature damage inflicted every $t2 sec.", "hash": "aae6fcde14863898", "src": "db2@1.60.1.71619"}
+{"id": 1337373, "field": "name", "en": "Chain Lightning", "hash": "a424aa7106c28efc", "src": "db2@1.60.1.71619"}
+{"id": 1337373, "field": "description", "en": "Strikes an enemy with a lightning bolt that arcs to another nearby enemy. The spell affects up to $x1 targets, causing Nature damage to each.", "hash": "91b98b1ace781456", "src": "db2@1.60.1.71619"}
+{"id": 1337374, "field": "name", "en": "Charge", "hash": "024f52bd3f49c2c8", "src": "db2@1.60.1.71619"}
+{"id": 1337374, "field": "description", "en": "Charges an enemy, knocking it back and inflicting normal damage plus $s3.", "hash": "dd4784745378939a", "src": "db2@1.60.1.71619"}
+{"id": 1337374, "field": "aura", "en": "Stunned.", "hash": "27f9528639a00eee", "src": "db2@1.60.1.71619"}

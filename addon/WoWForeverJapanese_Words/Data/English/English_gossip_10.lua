@@ -36,6 +36,7 @@ WFJ.Data.add("english", {
   ["gossip:10a3d085bc51a7a8"] = { text = "come=5 cowards=2 fight=3 filthy=1" },
   ["gossip:10acb4364f368b1f"] = { text = "beast=10 beyond=27 clear=12 corpse=13 could=35 covered=7 cuts=6 darkness=30 deceased=3 deep=4 fingers=22 gashes=5 hand=17 hidden=31 it=23 large=9 lying=2 mauled=11 notice=19 pry=24 reach=20 reveal=33 sort=8 stiff=21 that=26 things=32 torch=16 travels=28 unlit=15 useful=34" },
   ["gossip:10af33a9afbe5ed0"] = { text = "doubt=10 encounter=4 my=2 so=6 time=1" },
+  ["gossip:10b137cf32840309"] = { text = "business=14 care=15 charming=25 debauchery=18 digits=38 hands=37 here=2 honor=4 i=1 just=39 longer=29 lucky=34 offers=10 one=6 pride=8 pursue=32 real=13 rejected=11 secret=22 short=36 still=12 stop=27 sure=16 that=24 warriors=20" },
   ["gossip:10b3e9f1e3b53e1f"] = { text = "appears=2 clicking=4 excited=3 play=6" },
   ["gossip:10b43f0a55c38a4b"] = { text = "once=1 ours=3" },
   ["gossip:10b4830aa41466a2"] = { text = "feared=3 here=1 moment=7 perish=2 wounds=4" },

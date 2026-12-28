@@ -32,6 +32,7 @@
 {"id": "4d8246eec5539370", "field": "text", "en": "Now we just have to free Tobias and we can get out of here. This way!", "hash": "4d8246eec5539370", "src": "vmangos@13b49dc"}
 {"id": "4d8beda3d1290927", "field": "text", "en": "I have something for you.", "hash": "4d8beda3d1290927", "src": "collector@1.60.1.70938", "npcs": [1244]}
 {"id": "4d957417274108f7", "field": "text", "en": "Durtham Greldon over in The Forlorn Cavern can teach ye the in's and out's of lockpicking.  Just don't be practicing any of those in's or out's here in Ironforge, if ye understand my meaning.", "hash": "4d957417274108f7", "src": "vmangos@13b49dc"}
+{"id": "4d98e8abbec942d0", "field": "text", "en": "Pleased to make your acquaintance. May I help you?", "hash": "4d98e8abbec942d0", "src": "collector@1.60.1.71619", "npcs": [3523]}
 {"id": "4da2f5f1886cfb4f", "field": "text", "en": "Ah, the sweet salt air of Ratchet.", "hash": "4da2f5f1886cfb4f", "src": "vmangos@13b49dc"}
 {"id": "4da665cde68807ff", "field": "text", "en": "Brother Wilhelm often trains with Lyria Du Lac out in back of the smithy in Goldshire.  You could probably learn a thing or two about being a paladin from him.", "hash": "4da665cde68807ff", "src": "vmangos@13b49dc"}
 {"id": "4daf2bd21f055cbc", "field": "text", "en": "(Continue.)", "hash": "4daf2bd21f055cbc", "src": "vmangos@13b49dc"}

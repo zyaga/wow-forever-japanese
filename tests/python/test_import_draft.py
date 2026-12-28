@@ -339,6 +339,36 @@ def _sg_ui_store(d: Path, ruling: dict | None = None) -> None:
     Store(d, english=True).save("ui", [{"id": "A", "field": "text", "en": "A", **UI_NOW}])
 
 
+def test_reverify_takes_text_an_older_draft_wrote_when_the_draft_writes_it_again(data, tmp_path):
+    # the English went back to what an older draft translated: the redraft is that older text, which a newer
+    # draft of other text outranks. It takes this draft's provenance, so it is the newest import and ships
+    newer = {**UI_MACHINE, "source": "draft-ui-later@2026-09-16", "imported": "2026-09-16"}
+    older = [{"ja": "体力が2増加", "provenance": dict(UI_MACHINE)}]
+    line = {**_line("A", "text", "体力が7.5増加", newer, conflicts=older), "status": "stale", "english": dict(UI_OLD)}
+    Store(data).save("ui", [line])
+    Store(data, english=True).save("ui", [{"id": "A", "field": "text", "en": "A", **UI_NOW}])
+    assert _run_ui(_draft(tmp_path, [{"id": "A", "field": "text", "ja": "体力が2増加"}]), reverify=True) == 0
+    got = _by(data, "ui")[("A", "text")]
+    again = next(v for v in [got, *got["conflicts"]] if v["ja"] == "体力が2増加")
+    assert again["provenance"]["source"] == "draft-ui-second@2026-09-19"
+    assert got["english"] == UI_NOW
+
+
+def test_reverify_refuses_text_an_older_draft_wrote_when_it_would_tie_with_a_draft_of_the_same_day(
+        data, tmp_path, capsys):
+    # the newer draft of other text was imported the day this one is: taking this draft's provenance would
+    # tie the two and ship nothing, so the import stops and writes nothing
+    newer = {**UI_MACHINE, "source": "draft-ui-later@2026-09-19", "imported": "2026-09-19"}
+    older = [{"ja": "体力が2増加", "provenance": dict(UI_MACHINE)}]
+    line = {**_line("A", "text", "体力が7.5増加", newer, conflicts=older), "status": "stale", "english": dict(UI_OLD)}
+    Store(data).save("ui", [line])
+    Store(data, english=True).save("ui", [{"id": "A", "field": "text", "en": "A", **UI_NOW}])
+    before = Store(data).load("ui")
+    assert _run_ui(_draft(tmp_path, [{"id": "A", "field": "text", "ja": "体力が2増加"}]), reverify=True) == 1
+    assert "rank below another variant (A/text)" in capsys.readouterr().err
+    assert Store(data).load("ui") == before
+
+
 def test_reverify_refuses_a_row_ranked_below_an_older_draft(data, tmp_path, capsys):
     # a UI draft name needs no `-sg<N>`, so the older `-sg12` draft keeps winning the tiebreak: stamping
     # the new English would ship the old number as checked against it; the import stops and writes nothing

@@ -337,7 +337,7 @@ WFJ.Data.add("spell", {
   [15819] = { "Attack Powerが$N1上昇します。", nil, 0xff5c97b2, nil, "um", 1 },
   [15820] = { "Attack Powerが$N1上昇します。", nil, 0xff5c97b2, nil, "um", 1 },
   [15821] = { "Attack Powerが$N1上昇します。", nil, 0xff5c97b2, nil, "um", 1 },
-  [15822] = { "飲んだ者を$D1の間、夢のない眠りにつかせます。その間に体力を$N2、マナを$N3回復します。", "Dreamless Sleepの状態です。", 0x6caebbed, 0xdc16b705, "uu", 3, 0 },
+  [15822] = { "飲んだ者を$D1の間、夢のない眠りにつかせます。その間に体力を$N2、マナを$N3回復します。", "Dreamless Sleepの状態です。", 0x07ab97f5, 0xdc16b705, "uu", 3, 0 },
   [15823] = { "Attack Powerが$N1上昇します。", nil, 0xff5c97b2, nil, "um", 1 },
   [15824] = { "Attack Powerが$N1上昇します。", nil, 0xff5c97b2, nil, "um", 1 },
   [15825] = { "Attack Powerが$N1上昇します。", nil, 0xff5c97b2, nil, "um", 1 },

@@ -458,7 +458,6 @@ WFJ.Data.add("gloss", {
   [156455] = "ない\tない\twithout (incorporeal)",
   [156456] = "ない\tない\twithout (inert)",
   [156457] = "ない\tない\twithout (nonsensical)",
-  [156458] = "ない\tない\twithout (not exist)",
   [156459] = "ない\tない\twithout (実体のない: disembodied)",
   [156460] = "なかなか\tなかなか\thardly (not readily)",
   [156461] = "ながらも\tながらも\tbut (though)",

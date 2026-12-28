@@ -21,6 +21,7 @@ WFJ.Data.add("english", {
   ["gossip:d343319736d58496"] = { text = "after=5 back=7 find=1 here=3 know=8 reporting=6 shift=4 speak=2" },
   ["gossip:d34cdc39cef759a7"] = { text = "anywhere=8 assure=10 blade=6 find=5 finer=4 need=2 traveler=3 weapon=1" },
   ["gossip:d3564fb521f9ab41"] = { text = "and=6 believers=2 come=5 future=8 see=9 true=1 you=7" },
+  ["gossip:d358d711db97d4b1"] = { text = "found=2 what=1" },
   ["gossip:d35d8995dd5667d4"] = { text = "ago=1 and=25 came=30 ended=2 fall=19 halls=11 held=13 inside=12 kin=5 look=22 our=4 sacrificed=8 sealed=16 should=21 themselves=7 these=10 us=17 vowed=24 we=29 when=3 while=15" },
   ["gossip:d3632b258385ff52"] = { text = "approach=1 cat=3 great=2 legs=6 long=4 motion=9 nimble=5 no=11 sound=10 stretches=7" },
   ["gossip:d37193b3d2e1da56"] = { text = "and=17 any=13 become=25 body=22 both=29 brother=39 call=31 cause=10 element=15 end=28 evil=14 fight=19 friend=2 friends=30 i=3 known=4 member=8 mercilessly=18 met=1 my=38 one=24 organization=6 our=9 political=21 proud=7 simple=11 stamping=33 surfaces=12 we=20 wide=5 wish=26" },

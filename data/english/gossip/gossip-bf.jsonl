@@ -17,6 +17,7 @@
 {"id": "bf78560941b11221", "field": "text", "en": "%s sniffs the elixir then eagerly digs in!", "hash": "bf78560941b11221", "src": "vmangos@13b49dc"}
 {"id": "bf7998a66917594d", "field": "text", "en": "$n brought us booze!  Let's party!", "hash": "bf7998a66917594d", "src": "vmangos@13b49dc"}
 {"id": "bf79ce1f07faa453", "field": "text", "en": "You need to find Swart.  Look for him inside the barracks on the east side of Razor Hill.", "hash": "bf79ce1f07faa453", "src": "vmangos@13b49dc"}
+{"id": "bf86e8edddccacc4", "field": "text", "en": "Brace yourselves, this is it! We're making history!", "hash": "bf86e8edddccacc4", "src": "collector@1.60.1.71619", "npcs": [227996]}
 {"id": "bf87a6d07bc71f97", "field": "text", "en": "I hope this frond takes root...", "hash": "bf87a6d07bc71f97", "src": "vmangos@13b49dc"}
 {"id": "bf9122e7087d079d", "field": "text", "en": "Well done, soldiers! At ease!", "hash": "bf9122e7087d079d", "src": "vmangos@13b49dc"}
 {"id": "bf92474e52ca5f1b", "field": "text", "en": "Hey Knot - I'm a Leatherworker.  Think you could teach me how to make the ogre suit?", "hash": "bf92474e52ca5f1b", "src": "vmangos@13b49dc"}

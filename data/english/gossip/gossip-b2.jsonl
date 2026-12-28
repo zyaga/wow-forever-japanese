@@ -37,6 +37,7 @@
 {"id": "b297a32b0ddc1e40", "field": "text", "en": "Well met, $C.  If you're here for business, then get yourself a brew and we'll have ourselves a talk.", "hash": "b297a32b0ddc1e40", "src": "vmangos@13b49dc"}
 {"id": "b2a61f0ef906f540", "field": "text", "en": "Five and five years, and he still searches for her, though she was no beauty, and there were many ladies that would take her place.", "hash": "b2a61f0ef906f540", "src": "vmangos@13b49dc"}
 {"id": "b2aea9ea853107fa", "field": "text", "en": "You can thank me anytime for making your life more interesting.", "hash": "b2aea9ea853107fa", "src": "vmangos@13b49dc"}
+{"id": "b2bbe7ce83bdbef8", "field": "text", "en": "You've wasted enough of my time.", "hash": "b2bbe7ce83bdbef8", "src": "collector@1.60.1.71427"}
 {"id": "b2c0a1099df3a769", "field": "text", "en": "You hold evil in your hands, fool! REPENT!", "hash": "b2c0a1099df3a769", "src": "vmangos@13b49dc"}
 {"id": "b2c3d1286eca47bd", "field": "text", "en": "I can teach you to craft fine leather armor, if you have the aptitude.", "hash": "b2c3d1286eca47bd", "src": "forever-vo@025070f", "npcs": [251993]}
 {"id": "b2c947b43400c3c8", "field": "text", "en": "I very much doubt that he will have anything to say, stranger...", "hash": "b2c947b43400c3c8", "src": "vmangos@13b49dc"}
@@ -49,4 +50,5 @@
 {"id": "b2ede4467fcf0668", "field": "text", "en": "You must continue! Their resolve is weakening. Drink from my power and be renewed once again!", "hash": "b2ede4467fcf0668", "src": "vmangos@13b49dc"}
 {"id": "b2f1c47cdfa5d54a", "field": "text", "en": "With the cult running roughshod over most of the island with impunity, Lorthuna undoubtedly thinks we are on the back foot. We can use that overconfidence against her.", "hash": "b2f1c47cdfa5d54a", "src": "collector@1.60.1.70790"}
 {"id": "b2f4edeed99afd0b", "field": "text", "en": "You know enough to be dangerous, but you still look like you need training to me $n.", "hash": "b2f4edeed99afd0b", "src": "vmangos@13b49dc"}
+{"id": "b2fd2fc8e67e7247", "field": "text", "en": "What do you need from me, Sergeant?", "hash": "b2fd2fc8e67e7247", "src": "collector@1.60.1.71619", "npcs": [260383]}
 {"id": "b2fd9df242a87e34", "field": "text", "en": "Ye should be on yer way $g lad : lass;. My pet here is hungry and he likes the smell of ye.", "hash": "b2fd9df242a87e34", "src": "vmangos@13b49dc"}

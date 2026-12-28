@@ -40,5 +40,6 @@
 {"id": "5ccdbd6c0b2c1ce5", "field": "text", "en": "%s looks over at Lotwil nervously.", "hash": "5ccdbd6c0b2c1ce5", "src": "vmangos@13b49dc"}
 {"id": "5cd3c002cf9fd297", "field": "text", "en": "Bah! My power rules here!", "hash": "5cd3c002cf9fd297", "src": "vmangos@13b49dc"}
 {"id": "5ce4538819d8d86c", "field": "text", "en": "%s attempts to run away in fear!", "hash": "5ce4538819d8d86c", "src": "vmangos@13b49dc"}
+{"id": "5ce68805dccc1e50", "field": "text", "en": "We ought not to speak, $R. But, eh. I think we're fine for a chat out here.", "hash": "5ce68805dccc1e50", "src": "collector@1.60.1.71619", "npcs": [259901]}
 {"id": "5cf709170a13d657", "field": "text", "en": "I know you will, $n.$B$BI myself am a priestess, though, unlike you I am long since gone from this world. My spirit, however, remains here, as do the spirits of the thousands who were brutally slain by the mad Prince, Arthas Menethil and his legion of undeath.", "hash": "5cf709170a13d657", "src": "vmangos@13b49dc"}
 {"id": "5cfe76ffb1aa78ad", "field": "text", "en": "I managed to discover that certain parts of the brain when removed or stimulated will make a subject much more docile. ", "hash": "5cfe76ffb1aa78ad", "src": "vmangos@13b49dc"}

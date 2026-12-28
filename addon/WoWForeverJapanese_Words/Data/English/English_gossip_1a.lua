@@ -38,6 +38,7 @@ WFJ.Data.add("english", {
   ["gossip:1a9e268832814f23"] = { text = "need=4 okay=1 talk=5" },
   ["gossip:1a9f490858fc048c"] = { text = "aid=13 chamber=9 could=1 find=10 getting=12 he=11 head=7 i=3 join=4 will=15 wish=6" },
   ["gossip:1aa2c618bbcb1473"] = { text = "left=3 minutes=4 only=5 party=9 shopping=1 wait=6 well=8" },
+  ["gossip:1aaca776fff4fd02"] = { text = "acumen=28 ah=1 arcane=27 bind=3 cornerstone=5 craftsmanship=48 each=38 earn=26 fibres=40 he=24 his=36 how=21 inferior=12 intellect=13 it=16 knowledge=11 magic=43 make=52 makes=52 masterworks=37 melt=14 merely=29 metal=39 mind=9 mine=9 never=50 notable=35 power=53 powerful=42 ritual=4 see=23 sense=20 such=10 thought=7 title=25 truly=45 unparalleled=46 what=51 works=17 would=15 yes=19" },
   ["gossip:1aad6cc39f78c3e6"] = { text = "bones=4 good=6 got=3 hm=1 pretty=5 time=2" },
   ["gossip:1ab507eb661bdf23"] = { text = "dwarf=2 here=4 sketch=3 standing=5" },
   ["gossip:1ab6364479e5e585"] = { text = "me=4 power=7 reached=8 so=2 soon=3 summoned=5 why=1 yet=6" },
