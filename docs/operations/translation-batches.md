@@ -486,8 +486,8 @@ maintainer's Collector file added nothing new.
 |---|---|---|---|
 | quest | 6 turn-ins, 2 progress | the descriptions of 7795, 7800, 7805, 7811, 7818, 7823, 7824 and 7836 stay stale: the build serves no English for them | 13 titles, 11 objectives, 11 descriptions, 24 progress, 46 turn-ins |
 | gossip | none | 6 lines in in-game languages (one of them new) and two that only call out the name Umbrinoth, in `pipeline/gossip_left_english.txt` | 81 |
-| item | 11 lines (four came out as they were) | 277519 and 279976, as before | 4 |
-| spell | 3 descriptions | the 44 descriptions and 11 auras that cannot be drafted, as before | 8 descriptions, 6 auras |
+| item | 11 lines (two came out as they were) | 277519 and 279976, as before | 4 |
+| spell | 3 descriptions (one came out as it was) | the 44 descriptions and 11 auras that cannot be drafted, as before | 8 descriptions, 6 auras |
 | ui | none | none | 4 (Prefer TCP and its tooltip, two chat lines) |
 | objective, area, book | none | the 11 book pages (pictures, or a name) | 3 objectives |
 
