@@ -938,6 +938,7 @@ WFJ.Data.add("gloss", {
   [63940] = "好き\tすき\tI like",
   [63941] = "好き\tすき\tany (I wish)",
   [63942] = "好き\tすき\tany (he likes)",
+  [63943] = "好き\tすき\tas (you) like",
   [63944] = "好き\tすき\tas ya like",
   [63945] = "好き\tすき\tas you like",
   [63946] = "好き\tすき\tas you like (好きに: freely)",

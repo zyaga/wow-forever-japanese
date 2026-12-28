@@ -1,6 +1,6 @@
 # Coverage: how much of the game ships in Japanese
 
-> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-28 at commit `b49a862de`.
+> **Generated** by `make coverage` (`pipeline/wfj/dev/coverage.py`) on 2026-12-28 at commit `5deb71791`.
 > Do not edit by hand: every pull request that changes `data/` re-runs it. Measured from
 > the English the Forever client serves, every line of it; a line that is only a
 > name, a placeholder quest or a picture-only page counts as done (nothing to translate).
@@ -366,8 +366,8 @@ Lines are non-empty values; a server cache counts the records this install holds
 
 | Type | Lines that can carry a word list | With one | Done | Stale | Words | With a meaning |
 |---|---|---|---|---|---|---|
-| quest | 23,890 | 23,890 | 100.0% | 201 | 378,065 | 100.0% |
-| gossip | 12,300 | 12,300 | 100.0% | 0 | 122,372 | 100.0% |
+| quest | 23,890 | 23,890 | 100.0% | 201 | 378,067 | 100.0% |
+| gossip | 12,300 | 12,300 | 100.0% | 0 | 122,365 | 100.0% |
 | ui | 15,516 | 15,516 | 100.0% | 0 | 48,467 | 100.0% |
 | book | 1,167 | 1,167 | 100.0% | 0 | 39,629 | 100.0% |
 | item | 11,319 | 11,319 | 100.0% | 34 | 62,256 | 100.0% |
@@ -383,11 +383,11 @@ translation uses for it. The pairs are read off the meanings the readings alread
 
 | Type | Lines with English and a word list | Words that can take a card | With one | Done |
 |---|---|---|---|---|
-| quest | 23,874 | 488,589 | 444,089 | 90.9% |
-| gossip | 12,293 | 161,660 | 148,052 | 91.6% |
+| quest | 23,874 | 488,589 | 444,093 | 90.9% |
+| gossip | 12,293 | 161,660 | 148,054 | 91.6% |
 | ui | 14,537 | 49,606 | 44,539 | 89.8% |
 | book | 1,102 | 44,735 | 40,920 | 91.5% |
-| **All** | | **744,590** | **677,600** | **91.0%** |
+| **All** | | **744,590** | **677,606** | **91.0%** |
 
 A word is counted each time it occurs. Names (a capitalised word inside a sentence) and codes
 the client fills in are not counted, and neither are the words that take no card by design: the
@@ -406,7 +406,7 @@ outnumber lines.
 |---|---|---|---|---|---|---|
 | Quest offer | 4,722 | 4,803 | 4,799 | 1 | 3 | 504 |
 | Quest progress | 3,651 | 3,708 | 3,670 | 7 | 31 | 143 |
-| Quest turn-in | 4,991 | 5,058 | 5,000 | 11 | 47 | 231 |
+| Quest turn-in | 4,991 | 5,058 | 5,001 | 10 | 47 | 231 |
 | NPC talk (greetings, gossip, quest text keyed by its English) | 2,706 | 3,319 | 3,292 | 0 | 27 | 3 |
 | Book and letter pages | 1,102 | 1,102 | 1,102 | 0 | 0 | 1,039 |
 | The character's error lines (one file per race and sex, and per NPC voice) | 50 | 3,600 | 3,600 | 0 | 0 | 0 |

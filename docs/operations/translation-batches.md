@@ -458,14 +458,15 @@ their displays, races and sexes come from the client's creature cache.
 
 ### 1.60.1.71542 → 1.60.1.71619, with twenty-seven players' sends (2026-12-28)
 
-The sends (#362 to #365 and #367 to #389) carry 1,533 entries from eight builds, 1.60.1.70938 to 1.60.1.71619, nearly
-all of them from 71542. They were imported first; one send had two `label_only` lines refused, the other 26 nothing.
+The sends (#362 to #365 and #367 to #389) carry 1,533 entries from five builds, 1.60.1.71309 to 1.60.1.71619, most
+of them from 71619 and 71542. They were imported first; one send had two `label_only` lines refused, the other 26 nothing.
 Two NPC lines were put right by hand: a send writes `$C` wherever its recorder's class word stands, and "a rogue arcane
 anomaly" (recorded by a rogue) and "had a mage working for them" (recorded by a mage) both arrived as a second key
 beside the line that already ships with the plain word. The new keys were dropped and their NPCs added to the lines
 that ship. Sends also undid earlier hand fixes: a woman's game records "thank you miss!" where the stored line holds
-`$Gmister:miss;`. The intake now keeps a stored line that holds both forms when a send records the woman's form, and
-three more lines got both forms (5513, 5650, 5658). Two interface strings seen in chat were added: the line for
+`$Gmister:miss;`. The intake now keeps a stored line that holds both forms when a send records the woman's form.
+A woman priest's send also wrote "priestess" where the turn-ins of 5650 and 5658 hold `$C`; those two keep the
+English and Japanese they had. Two interface strings seen in chat were added: the line for
 dismissing a pet and the refusal after entering too many instances.
 
 Quest cache: 5,893 records, 142 of them placeholders, read by the layout of 69913 with a second padding width (8
@@ -476,15 +477,14 @@ an encrypted one (ItemSparse 89, Spell and SpellName 930, QuestV2 92, ItemEffect
 filled from wago.tools by `make tables-locked`. Against 71542 the tables hold 10 more items, 8 more spells, 17 new and
 62 fewer broadcast texts and two new interface strings, the Prefer TCP option and its tooltip. The UI extract: one
 file differs (the network settings, for that option). Served text: no new column. Client-table rows: 15 new NPC lines,
-listed as `gossip`; 10 of them were not in the store yet. The build serves no English any more for 339 era-only
-quests whose stand-in English (1,386 lines) is gone; none of them shipped Japanese.
+listed as `gossip`; 10 of them were not in the store yet.
 
 The import order of 70888: no line fell back to an older source, and no line that shipped stopped shipping. The
 maintainer's Collector file added nothing new.
 
 | Type | Reworded and drafted again | Stays as it was, listed | Drafted |
 |---|---|---|---|
-| quest | 6 turn-ins, 2 progress | the descriptions of 7795, 7800, 7805, 7811, 7818, 7823, 7824 and 7836 stay stale: the build serves no English for them | 13 titles, 11 objectives, 11 descriptions, 24 progress, 46 turn-ins |
+| quest | 4 turn-ins, 2 progress, and the turn-in of 5513, where a woman was called 兄弟 | the descriptions of 7795, 7800, 7805, 7811, 7818, 7823, 7824 and 7836 stay stale: the build serves no English for them | 13 titles, 11 objectives, 11 descriptions, 24 progress, 46 turn-ins |
 | gossip | none | 6 lines in in-game languages (one of them new) and two that only call out the name Umbrinoth, in `pipeline/gossip_left_english.txt` | 81 |
 | item | 11 lines (two came out as they were) | 277519 and 279976, as before | 4 |
 | spell | 3 descriptions (one came out as it was) | the 44 descriptions and 11 auras that cannot be drafted, as before | 8 descriptions, 6 auras |
@@ -495,13 +495,15 @@ Nine of the eleven reworded item lines are on items with a random property (1196
 records the tooltip of the one copy its player held, so each round's English for them is another property's line.
 Two of this round's redrafts were word for word what an older draft had written for the same English, which the
 import refused as ranking below the newer draft; such a redraft now takes the new draft's provenance and ships.
-Quest 94877's turn-in went back to the wording of 71037 ("You do your Alliance proud, $R") the same way.
+Quest 94877's turn-in has two texts in the game: sends recorded "You do your Alliance proud, $R" on 70888 and on
+71619, and "You do your people proud, $N" on 71427. The store holds one English per line, so it follows the newest
+send.
 
 Names: 8 words spelled (Doomwarden, Groverunner, Warhide, Al'aro, Bathel'daelune, Bruisers, Moonstones, Nazjatar).
-Word lists: 198 lines, 3,005 words. Speakers: 14 new; they and one older speaker were given an age; the newer Spoken commit changes no voice
+Word lists: 195 quest, NPC and interface lines (2,988 words) and 2 tooltip sentences. Speakers: 14 new; they and one older speaker were given an age; the newer Spoken commit changes no voice
 set, and 13 lines take the speaker a player's quest window showed.
 
-Voice: 127 files owed from 115 lines, 8,991 characters, made last on the maintainer's yes.
+Voice: 126 files owed, read from 114 lines of text (8,865 characters), made last on the maintainer's yes.
 
 ### 1.60.1.71346 → 1.60.1.71542, with fifty-two players' sends (2026-12-22)
 

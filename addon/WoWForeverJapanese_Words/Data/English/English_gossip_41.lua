@@ -15,7 +15,7 @@ WFJ.Data.add("english", {
   ["gossip:4138f29ed5a62cff"] = { text = "bad=1 but=2 handy=3 show=6 tricks=4" },
   ["gossip:413b25d55ac4baf1"] = { text = "death=1" },
   ["gossip:414ab8a60d8dfcd5"] = { text = "ages=6 present=2 reads=5 tag=3 this=1" },
-  ["gossip:414b922122d8cfd6"] = { text = "again=74 because=13 burnt=25 bury=69 but=54 camp=23 clearly=8 dead=68 eyes=1 faces=33 fire=51 first=26 flee=58 foul=18 free=30 gleam=2 got=38 half=24 honest=55 i=11 imp=12 killed=48 lock=20 me=16 question=5 really=44 set=52 should=53 subjugation=29 terror=56 their=28 them=59 then=21 they=15 thing=19 this=4 time=6 times=6 together=67 took=72 wait=7 waiting=7 warlocks=46 watch=60 way=57 when=31 worth=64" },
+  ["gossip:414b922122d8cfd6"] = { text = "again=71 because=13 burnt=24 bury=66 but=52 camp=22 clearly=8 dead=65 eyes=1 faces=32 fire=49 first=25 flee=56 foul=18 free=29 gleam=2 got=36 half=23 honest=53 i=11 imp=12 killed=46 lock=20 me=16 question=5 really=42 set=50 should=51 subjugation=28 terror=54 their=27 them=57 then=47 they=15 thing=19 this=4 time=6 times=6 together=64 took=69 wait=7 waiting=7 warlocks=44 watch=58 way=55 when=30 worth=61" },
   ["gossip:414e345f6ddfbccb"] = { text = "blind=2 outside=5 right=4 standing=6 youngling=3" },
   ["gossip:414e95aa837aad76"] = { text = "before=4 berserk=7 came=10 charging=3 ground=12 knights=2 orcs=8 stood=5 thousand=6 valley=9" },
   ["gossip:414eeff95ccafbab"] = { text = "enter=3 foolish=5 tower=2 who=4" },

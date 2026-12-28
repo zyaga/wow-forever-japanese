@@ -459,6 +459,7 @@ WFJ.Data.add("gloss", {
   [104456] = "着る\tきる\tdon",
   [104457] = "着る\tきる\thave on (wearing)",
   [104460] = "着る\tきる\tin (wearing)",
+  [104461] = "着る\tきる\tnot wish to wear",
   [104462] = "着る\tきる\tplease wear",
   [104463] = "着る\tきる\tput on",
   [104464] = "着る\tきる\tremain (dressed) (as worn)",

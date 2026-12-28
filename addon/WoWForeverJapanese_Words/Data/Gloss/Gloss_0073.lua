@@ -550,6 +550,7 @@ WFJ.Data.add("gloss", {
   [73549] = "忘れる\tわすれる\twon't forget",
   [73550] = "忘れる\tわすれる\twon't forget (can't forget)",
   [73551] = "忘れる\tわすれる\twould be forgotten",
+  [73552] = "忘れる\tわすれる\twould do well to not forget",
   [73553] = "忘れる\tわすれる\twouldn't forget",
   [73554] = "忘れ去る\tわすれさる\tforgotten",
   [73555] = "忘れ去る\tわすれさる\thad been forgotten",

@@ -14,7 +14,7 @@ an old setting stops working). A release moves those lines under its version num
 - Japanese for what Forever 1.60.1.71619 added and for what players sent in 27 more Collector sends: 81 NPC lines, 70 quest progress and turn-in texts, 13 more quest titles, 11 of them with their objectives and description (with word cards), and 18 item and spell tooltips. The new **Prefer TCP** network option and two chat lines (dismissing a pet, entering too many instances) are in Japanese too. New quest and NPC lines are voiced where it is known who says them.
 
 ### Changed
-- 8 quest texts and 11 item and spell tooltips whose English changed on 1.60.1.71619 or in a player's send are written again from the new English.
+- 7 quest texts and 11 item and spell tooltips whose English changed on 1.60.1.71619 or in a player's send are written again from the new English.
 - The spell and item tooltips the game reworded on 1.60.1.71542 follow the new wording, Mortal Strike, Power Infusion and Infusion of Light among them, and so do the character window's Health tooltips. 14 quest texts the game or a player's send corrected are written again from the new English, and two quest offers by women no longer read as a man's.
 
 ### Fixed

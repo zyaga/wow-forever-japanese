@@ -14,6 +14,7 @@ WFJ.Data.add("gloss", {
   [39011] = "乗り越える\tのりこえる\thave been through (overcome)",
   [39012] = "乗り越える\tのりこえる\thave overcome",
   [39013] = "乗り越える\tのりこえる\thave passed",
+  [39014] = "乗り越える\tのりこえる\thave passed (overcome)",
   [39015] = "乗り越える\tのりこえる\tif you pass",
   [39016] = "乗り越える\tのりこえる\tin passing (getting through)",
   [39017] = "乗り越える\tのりこえる\tinsurmountable",

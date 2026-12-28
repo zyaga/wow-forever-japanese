@@ -850,6 +850,7 @@ WFJ.Data.add("gloss", {
   [14855] = "それなら\tそれなら\twell then",
   [14856] = "それなら\tそれなら\twell, then",
   [14857] = "それなら\tそれなら\twith that (then)",
+  [14858] = "それならそれでいい\tそれならそれでいい\tso be it",
   [14859] = "それなり\tそれなり\ta bit of (to a fair degree)",
   [14860] = "それなり\tそれなり\tadequate (fitting)",
   [14861] = "それなり\tそれなり\tcertain",

@@ -294,7 +294,7 @@
 {"en": "Al'Aketh", "ja": "アルアケス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Al'Akir", "ja": "アラキア", "check": true, "provenance": {"class": "human", "source": "hearthstone@256589", "imported": "2026-11-10"}}
 {"en": "Al'Ameth", "ja": "アルアメス", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
-{"en": "al'aro", "ja": "アルアロ", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-r71619b@2026-12-28", "imported": "2026-12-28"}}
+{"en": "al'aro", "ja": "アラロ", "check": true, "provenance": {"class": "machine", "model": "claude-fable-5-2", "source": "draft-names-r71619c@2026-12-28", "imported": "2026-12-28"}}
 {"en": "Al'tabim", "ja": "アルタビム", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Ala'ro", "ja": "アラロ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
 {"en": "Alaana", "ja": "アラーナ", "check": true, "provenance": {"class": "machine", "model": "claude-opus-5-5", "source": "draft-names-glossary-000@2026-11-10", "imported": "2026-11-10"}}
