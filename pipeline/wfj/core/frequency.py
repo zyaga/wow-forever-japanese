@@ -3,7 +3,8 @@
 A Japanese word is its dictionary form with that form's reading; a word listed without one is itself with
 its reading. An English word is the lower-cased word of a line's English word card row. Each word carries one
 count per kind of text, in `KINDS` order: for Japanese how many times it is used, for English how many lines
-list it. The addon ranks the words itself (most used first, ties by key), so a new word changes one file.
+list it. A row ends with the word's place in the ranking (most used first, ties by key), so the addon never
+sorts the list; a data round that moves one word's place rewrites the rows after it.
 """
 
 from __future__ import annotations
@@ -66,12 +67,16 @@ def ranked(counts: Counts) -> list[str]:
 
 
 def rows(counts: Counts) -> dict[str, str]:
-    """{key: "q,g,b,u,i,s"}: the addon's row for each word."""
-    return {key: ",".join(str(n) for n in per_kind) for key, per_kind in counts.items()}
+    """{key: "q,g,b,u,i,s,r"}: the addon's row for each word, its uses per kind then its place in `ranked`
+    (1 is the most used)."""
+    return {
+        key: ",".join(str(n) for n in (*counts[key], rank))
+        for rank, key in enumerate(ranked(counts), start=1)
+    }
 
 
 def shards(rows_: dict[str, str], count: int) -> dict[int, dict[str, str]]:
-    """The rows by file, from the key alone, so a new word changes one file."""
+    """The rows by file, from the key alone, so a word stays in its file from one data round to the next."""
     out: dict[int, dict[str, str]] = {}
     for key, row in rows_.items():
         out.setdefault(zlib.crc32(key.encode("utf-8")) % count, {})[key] = row

@@ -4,7 +4,7 @@
 --   Score.line(lang, kind, id)  → known, counted for one line's own words
 --   Score.text(lang, kind, id)  → known, counted for the text a line belongs to: a quest's whole text, else the line
 --   Score.game(lang)            → { known, counted, kinds = { [kind] = { known, counted } } }: every word weighted by
---                                 how often the game uses it
+--                                 how often the game uses it | nil while Core/WordTally is still counting
 --   Score.percent(known, counted) → a whole percent, or nil for a text with nothing counted
 local _, WFJ = ...
 local Score = {}
@@ -44,27 +44,8 @@ function Score.text(lang, kind, id)
   return Score.line(lang, kind, id)
 end
 
-local games = {} -- lang → { version, score }
 function Score.game(lang)
-  local Status, F = WFJ.WordStatus, WFJ.WordFrequency
-  local kept = games[lang]
-  if kept and kept.version == Status.version() then return kept.score end
-  local score = { known = 0, counted = 0, kinds = {} }
-  for _, kind in ipairs(F.KINDS) do score.kinds[kind] = { known = 0, counted = 0 } end
-  for rank = 1, F.count(lang) do
-    local key = F.at(lang, rank)
-    local status = Status.get(lang, key)
-    if status ~= "ignored" then
-      -- read by rank: the frequency list keeps one number array per kind, no table per word
-      for at, kind in ipairs(F.KINDS) do
-        local n, k = F.usesAt(lang, rank, at) or 0, score.kinds[kind]
-        k.counted, score.counted = k.counted + n, score.counted + n
-        if status == "known" then k.known, score.known = k.known + n, score.known + n end
-      end
-    end
-  end
-  games[lang] = { version = Status.version(), score = score }
-  return score
+  return WFJ.WordTally.score(lang)
 end
 
 function Score.percent(known, counted)

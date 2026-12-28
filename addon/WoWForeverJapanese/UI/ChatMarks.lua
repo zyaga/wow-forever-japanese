@@ -164,6 +164,7 @@ function ChatMarks.init()
     left = select(2, ChatMarks.look())
   end)
   WFJ.State.on("wordMarks", follow)
+  WFJ.State.on("wordTally", follow) -- the words to learn next were found
   WFJ.State.on("enabled", follow)
   WFJ.State.on("language", follow) -- the other language's words take the marks: every line is drawn again
   follow()

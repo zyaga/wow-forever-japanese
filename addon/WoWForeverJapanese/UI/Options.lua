@@ -496,8 +496,8 @@ end
 function A.marksStatus(page, x, y, width)
   local counts = W.label(page, "", "", x, y, width)
   local score = W.label(page, "", "", x, y - 22, width)
-  -- filled only while the page is on screen: the counts build the word frequency list, which the settings
-  -- built at login must not do for a page nobody opened
+  -- filled only while the page is on screen: asking for the counts starts counting every word of the game
+  -- (a little each frame, Core/WordTally), which the settings built at login must not do for a page nobody opened
   local function fill()
     if not page:IsVisible() then return end
     local K = WFJ.KnownWordsWindow
@@ -839,7 +839,13 @@ function Options.refresh()
     end
   end
   if Options.toggle then refreshToggle(Options.toggle, combat) end
-  for _, fn in ipairs(Options.refreshers) do fn() end
+  -- every row is filled even when one raises (the list is every page's): the first error is raised after the last
+  local failed
+  for _, fn in ipairs(Options.refreshers) do
+    local ok, err = pcall(fn)
+    if not ok and failed == nil then failed = err end
+  end
+  if failed ~= nil then error(failed, 0) end
 end
 
 -- A page is on screen only while the Settings panel shows it (IsVisible: shown and every parent shown).
@@ -851,6 +857,8 @@ end
 
 WFJ.State.on("words", refreshIfVisible) -- the Words page's counts follow the list and the study window's grades
 WFJ.State.on("study", refreshIfVisible)
+WFJ.State.on("wordStatus", refreshIfVisible) -- a status set while the page is open moves its counts
+WFJ.State.on("wordTally", refreshIfVisible) -- the counts and the score are there (Core/WordTally counted the words)
 
 -- PLAYER_REGEN_DISABLED / ENABLED (Main): combat stops any capture; the key controls follow when a page is on screen.
 function Options.setCombat(flag)

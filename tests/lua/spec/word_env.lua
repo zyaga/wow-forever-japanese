@@ -4,7 +4,7 @@ local H = require("tests.lua.spec.helpers")
 local Env = {}
 
 Env.FILES = { "Core/Data.lua", "Core/Glosses.lua", "Core/Readings.lua", "Core/WordFrequency.lua",
-  "Core/WordStatus.lua", "Core/WordScore.lua", "Core/WordMarks.lua", "Core/WordImport.lua" }
+  "Core/WordStatus.lua", "Core/WordTally.lua", "Core/WordScore.lua", "Core/WordMarks.lua", "Core/WordImport.lua" }
 
 -- → WFJ with the modules loaded and the data below
 function Env.load(saved)
@@ -20,6 +20,7 @@ function Env.load(saved)
     ["増加\tぞうか"] = "0,0,0,0,0,6", ["増加する\tぞうかする"] = "0,0,0,0,0,5", ["谷\tたに"] = "4,0,0,0,0,0" })
   WFJ.Data.add("freqEn", { enemy = "7,0,0,0,0,0", defeat = "4,0,0,0,0,0", valley = "2,0,0,0,0,0",
     you = "5,0,0,0,0,0" })
+  H.rankFreq(WFJ)
   WFJ.Data.add("grammar", { ["だろう\tだろう"] = "1" })
   WFJ.Data.add("chatja", { ["倒して"] = "たおして=1", ["倒し"] = "たおし=1", ["敵"] = "てき=2" })
   WFJ.Data.add("reading", {

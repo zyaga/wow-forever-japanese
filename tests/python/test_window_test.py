@@ -574,7 +574,7 @@ def test_the_result_command_fails_a_run_with_a_tooltip_problem_and_prints_what_c
     # and every hovered frame's tooltip read, none of them English
     fine = fine.replace('["tooltips"] = {', HOVERED + '\n["tooltips"] = {', 1)
     fine = fine.replace('["tooltips"] = {', FROZE + '\n["tooltips"] = {', 1)
-    fine = fine.replace('["tooltips"] = {', CHAT + '\n' + MARKS + '\n["tooltips"] = {', 1)
+    fine = fine.replace('["tooltips"] = {', CHAT + '\n' + SETTINGS + '\n' + MARKS + '\n["tooltips"] = {', 1)
     # and the bag click read, with nothing tainted by the addon
     fine = fine.replace('["tooltips"] = {', BAGGED + '\n["tooltips"] = {', 1)
     fine = fine.replace('["tooltips"] = {', CLEAN + '\n["tooltips"] = {', 1)
@@ -723,11 +723,71 @@ MARKS = ('["marks"] = { ["window"] = 9, ["frames"] = 3, ["shown"] = 14, ["texts"
          '["quest"] = 783, ["on"] = true, ["expect"] = true, ["english"] = { }, ["stale"] = { }, ["tags"] = { } },')
 
 
+SETTINGS = ('["settings"] = { ["pages"] = { "about\t1.2", "collector\t0.9", "main\t2.1", "words\t3.4" }, '
+            '["waited"] = 0.4, ["counting"] = false, ["counts"] = "既知：3   学習中：1   無視：0   '
+            '（ゲームの単語 31,175語のうち）", ["button"] = true, ["card"] = true, ["had"] = true, ["kept"] = true },')
+
+
+def test_the_settings_read_shows_each_page_times_it_and_opens_the_phrase_book_from_the_words_page():
+    lua = client_surface.probe_lua({"entries": []}, walk=True, english=["Friends"], keys=["FRIENDS"])
+    body = lua[lua.index("WFJScanTaint.settings = function(done)"):lua.index("-- The chat tools read.")]
+    # the addon's own command shows each page, the Words page last, and each show is timed
+    assert 'local SETTINGS_PAGES = { "about", "collector", "voice", "main", "words" }' in lua
+    # the Voice page only with a voice pack, and before the word status read, whose window starts the count
+    assert 'if SETTINGS_PAGES[i] == "voice" and not voicePackLoaded() then i = i + 1 end' in body
+    names = [p.split(" ")[0] for p in _parts(lua)]
+    assert names.index("settings") == names.index("marks") - 1
+    # a fight's time is not counted against the page: the addon counts nothing in one
+    assert "if not InCombatLockdown() then waited = waited + (elapsed or 0) end" in body
+    assert 'pcall(slash, "config " .. id)' in body and "debugprofilestop() - started" in body
+    # the panel's own first opening is not one of the timed calls
+    assert body.index('pcall(slash, "config main")') > body.index("local function nextPage()")
+    assert body.count("record.pages[#record.pages + 1]") == 1
+    # it waits for the counts line, then clicks the page's own phrase book button and closes the card again
+    assert "counting and record.waited < SETTINGS_WAIT" in body
+    assert 'seen.book:GetScript("OnClick")(seen.book)' in body
+    assert 'if card and not cardWasOpen and card:IsShown() then slash("phrases") end' in body
+    # a panel the player had open stays open; no setting and no status is written
+    assert "if not wasOpen then pcall(HideUIPanel, panel) end" in body
+    assert "WFJ_DB" not in body and "WFJ_Known" not in body and "SetText(" not in body
+    assert "outOfCombat(function() WFJScanTaint.settings(nxt) end)" in lua
+
+
+def test_the_settings_read_fails_a_slow_page_an_unfilled_counts_line_and_a_phrase_book_that_does_not_show():
+    def run(record: str) -> list[str]:
+        return client_surface.settings_problems(client_surface.read_settings(
+            "WFJScanDB = {\n[\"probe\"] = {\n" + record + "\n},\n}\n"))
+
+    assert run(SETTINGS) == []
+    assert client_surface.settings_problems(None) == [
+        "settings pages not read: this run's test addon has no such read (make scan-install, then run it again)"]
+    assert run(SETTINGS.replace('["waited"] = 0.4', '["waited"] = 0.4, ["refused"] = "the Settings panel did not '
+                                'open"')) == ["settings pages not read: the Settings panel did not open"]
+    # a page that works something long out as it shows
+    assert run(SETTINGS.replace("words\t3.4", "words\t352.5")) == [
+        "settings page words took 352.5 ms to show (over 50 ms)"]
+    assert run(SETTINGS.replace('["counting"] = false', '["counting"] = true')
+               .replace('["waited"] = 0.4', '["waited"] = 15')) == [
+        "Words settings page still counting the game's words after 15 s"]
+    assert run(SETTINGS.replace('["counts"] = "既知', '["nocounts"] = "既知')) == [
+        "Words settings page shows no counts line"]
+    assert run(SETTINGS.replace(', "words\t3.4"', "")) == ["Words settings page not shown"]
+    assert run(SETTINGS.replace('["button"] = true', '["button"] = false')) == [
+        "Words settings page shows no phrase book button"]
+    assert run(SETTINGS.replace('["card"] = true', '["card"] = false')) == [
+        "phrase card did not open from the Words settings page's button"]
+    assert run(SETTINGS.replace('["kept"] = true', '["kept"] = false')) == [
+        "phrase book's chat button gone after the settings pages were shown"]
+    # a button the player had hidden is not expected back
+    assert run(SETTINGS.replace('["had"] = true', '["had"] = false')
+               .replace('["kept"] = true', '["kept"] = false')) == []
+
+
 def test_the_word_status_read_opens_the_known_words_window_and_changes_no_status():
     lua = client_surface.probe_lua({"entries": []}, walk=True, english=["Friends"], keys=["FRIENDS"])
     assert _before(lua, "WFJScanChatRead", "WFJScanMarksRead")
     assert _before(lua, "WFJScanMarksRead", "WFJScanFreezeRead")
-    body = lua[lua.index("local function WFJScanMarksRead"):lua.index("-- The chat tools read.")]
+    body = lua[lua.index("local function WFJScanMarksRead"):lua.index("-- The settings read.")]
     # the addon's own command opens the window, and a window the player had open is left open
     assert body.count('slash("known")') == 1 and "if not wasOpen then slash(" in body
     assert "if not wasOpen and _G.WFJKnownWordsWindow then _G.WFJKnownWordsWindow:Hide() end" in body
@@ -1058,6 +1118,7 @@ WFJScanDB = {
 ["freeze"] = { ["items"] = 3, ["lines"] = 4, ["cards"] = 4, ["bound"] = "CTRL-F", ["expect"] = true, ["missing"] = { }, ["stuck"] = { } },
 ["chat"] = { ["topics"] = 9, ["phrases"] = 132, ["words"] = 12, ["list"] = 9, ["expect"] = true, ["blank"] = { }, ["copy"] = "WFJ テスト", ["sizes"] = { "592x380" }, ["english"] = { }, ["secretTry"] = { ["looks"] = 7, ["marks"] = 2, ["answers"] = { "IsMouseOver" } }, ["secretFreeze"] = { ["copied"] = false, ["secretSize"] = true } },
 ["marks"] = { ["window"] = 9, ["frames"] = 3, ["shown"] = 14, ["texts"] = 2, ["bare"] = false, ["quest"] = 783, ["on"] = true, ["expect"] = true, ["english"] = { }, ["stale"] = { }, ["tags"] = { } },
+["settings"] = { ["pages"] = { "about\\t1.2", "words\\t3.4" }, ["waited"] = 0.4, ["counting"] = false, ["counts"] = "既知：3", ["button"] = true, ["card"] = true, ["had"] = true, ["kept"] = true },
 ["bagclick"] = { ["checked"] = 412, ["ours"] = { }, ["others"] = { } },
 ["craft"] = { ["checked"] = 2600, ["ours"] = { }, ["others"] = { }, ["own"] = 0, ["shown"] = true, ["line"] = 164 },
 ["touch"] = { ["frames"] = 900, ["made"] = 5, ["insideN"] = 0, ["onClientN"] = 0, ["onClient"] = { }, ["inside"] = { } },

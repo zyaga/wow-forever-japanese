@@ -21,10 +21,17 @@ function State.on(event, fn)
   list[#list + 1] = fn
 end
 
+-- Every listener hears the event even when one of them raises: the first error is raised after the last listener
+-- ran, so a broken listener cannot leave the ones registered after it on the old state.
 function State.fire(event, ...)
   local list = handlers[event]
   if not list then return 0 end
-  for i = 1, #list do list[i](...) end
+  local failed
+  for i = 1, #list do
+    local ok, err = pcall(list[i], ...)
+    if not ok and failed == nil then failed = err end
+  end
+  if failed ~= nil then error(failed, 0) end
   return #list
 end
 

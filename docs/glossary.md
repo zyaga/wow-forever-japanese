@@ -794,9 +794,9 @@ _Avoid_: import window, known list, deck import
 → [Word status → The known words window](systems/word-status.md#the-known-words-window)
 
 **Frequency list**:
-How often each [[Word key]] of the game's shipped text is used, per kind of text (quest, NPC talk, book, window, item, spell), built by `make generate` from the shipped readings (`Data/Freq/`, in the [[Word data folder]]): Japanese words counted by use, English words by the lines that list them. The addon ranks the words from it (most used first) for the [[Learn-next set]], the rank on the [[Word card]] and the whole game's [[Comprehension score]]. Counts of single words only, never a line.
+How often each [[Word key]] of the game's shipped text is used, per kind of text (quest, NPC talk, book, window, item, spell), built by `make generate` from the shipped readings (`Data/Freq/`, in the [[Word data folder]]): Japanese words counted by use, English words by the lines that list them. Each row ends with the word's rank (1 is the most used), which the addon reads for the [[Learn-next set]], the rank on the [[Word card]] and the whole game's [[Comprehension score]]. Counts and ranks of single words only, never a line.
 _Avoid_: word frequency dictionary, corpus, an outside list (it is the game's own text)
-→ [Word status → The frequency data](systems/word-status.md#the-frequency-data) · [ADR-111](adr/111-word-status-marks-frequency-and-score.md)
+→ [Word status → The frequency data](systems/word-status.md#the-frequency-data) · [ADR-111](adr/111-word-status-marks-frequency-and-score.md) · [ADR-121](adr/121-word-ranks-ship-and-the-counts-run-in-slices.md)
 
 **Word data folder**:
 `WoWForeverJapanese_Words`, the second addon folder in the release zip, beside `WoWForeverJapanese`. It holds the generated word data: readings, meanings, English word maps, the chat word lists and the [[Frequency list]]. Its TOC is `LoadOnDemand`, so the client loads it only when the addon asks: at login while any of word cards, chat word cards or word status marks is on, or when one is turned on or a word window opens (`Core/WordData.lua`). Without it the translation shows as usual and the word features show nothing. The client cannot unload it: turning the features off frees its memory at the next `/reload`. In Japanese: 単語データ.

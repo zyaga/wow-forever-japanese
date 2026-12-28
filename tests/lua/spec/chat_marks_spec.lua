@@ -11,6 +11,7 @@ describe("word status marks on chat", function()
     WFJ.Placeholders = { CLASS = {}, RACE = {} }
     WFJ.Data.add("freqJa", { ["今日\tきょう"] = "5,0,0,0,0,0", ["行く\tいく"] = "3,0,0,0,0,0" })
     WFJ.Data.add("freqEn", { need = "4,0,0,0,0,0" })
+    require("tests.lua.spec.helpers").rankFreq(WFJ)
     ChatMarks, S, Status = WFJ.ChatMarks, WFJ.Settings, WFJ.WordStatus
     Status.load(nil)
     frame = Env.chatFrame({ { SAID, Env.SAY } })
@@ -65,6 +66,13 @@ describe("word status marks on chat", function()
     Status.set("ja", "今日\tきょう", "known")
     assert.equals(1, ChatMarks.look())
     assert.equals(2, marks())
+  end)
+
+  it("draws the lines again when the words to learn next are found", function()
+    ChatMarks.look()
+    assert.equals(0, ChatMarks.look())
+    WFJ.State.fire("wordTally", "ja")
+    assert.equals(1, ChatMarks.look())
   end)
 
   it("stops at its share of a frame, with no old marks on the lines left, and goes on in the next", function()

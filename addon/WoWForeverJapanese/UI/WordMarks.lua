@@ -299,8 +299,11 @@ function Marks.click(cover, word, button)
     print("WFJ: " .. pick("marks.refused"))
     return true
   end
-  local known = WFJ.WordStatus.counts(lang)
-  print("WFJ: " .. pick("marks.changed", (key:gsub("\t.*", "")), statusText(to), known))
+  -- the count of known words is said with the change: at once when the words are counted, else when they are
+  local shown, status = key:gsub("\t.*", ""), statusText(to)
+  WFJ.WordTally.whenDone(lang, function()
+    print("WFJ: " .. pick("marks.changed", shown, status, (WFJ.WordStatus.counts(lang))))
+  end)
   View.reshow(cover)
   return true
 end
@@ -330,4 +333,5 @@ function Marks.arrived(cover)
 end
 
 WFJ.State.on("wordStatus", Marks.redraw)
+WFJ.State.on("wordTally", Marks.redraw) -- the words to learn next were found: the highlight follows them
 WFJ.State.on("wordMarks", Marks.redraw)

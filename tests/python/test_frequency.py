@@ -40,7 +40,27 @@ def test_a_line_shipped_under_a_second_key_is_counted_once():
 def test_the_ranking_is_most_used_first_then_by_key():
     counts = {"b\tb": [1, 1, 0, 0, 0, 0], "a\ta": [2, 0, 0, 0, 0, 0], "c\tc": [0, 0, 0, 0, 0, 9]}
     assert fq.ranked(counts) == ["c\tc", "a\ta", "b\tb"]
-    assert fq.rows(counts)["c\tc"] == "0,0,0,0,0,9"
+
+
+def test_a_row_ends_with_the_words_place_in_the_ranking():
+    counts = {"b\tb": [1, 1, 0, 0, 0, 0], "a\ta": [2, 0, 0, 0, 0, 0], "c\tc": [0, 0, 0, 0, 0, 9]}
+    assert fq.rows(counts) == {"c\tc": "0,0,0,0,0,9,1", "a\ta": "2,0,0,0,0,0,2", "b\tb": "1,1,0,0,0,0,3"}
+
+
+def test_the_shipped_ranks_of_a_language_run_from_one_with_no_gap_and_follow_the_totals(root):
+    for lang in ("ja", "en"):
+        found = []
+        for path in sorted((root / WORDS / "Data" / "Freq").glob(f"Freq_{lang}_*.lua")):
+            for line in path.read_text("utf-8").splitlines():
+                if line.startswith("  ["):
+                    key, _, value = line.strip().rstrip(",").partition("] = ")
+                    *uses, rank = (int(n) for n in value.strip('"').split(","))
+                    assert len(uses) == len(fq.KINDS), line
+                    found.append((rank, -sum(uses), key))
+        found.sort()
+        assert [rank for rank, _, _ in found] == list(range(1, len(found) + 1)), lang
+        # most used first: the totals never go up as the rank goes down the list
+        assert all(a[1] <= b[1] for a, b in zip(found, found[1:], strict=False)), lang
 
 
 def test_an_english_word_is_counted_by_the_lines_that_list_it():

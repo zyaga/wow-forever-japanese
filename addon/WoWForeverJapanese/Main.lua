@@ -300,6 +300,16 @@ function WFJ.OnLoad()
   step("perf", function()
     WFJ.Perf.setDeps({ clock = debugprofilestop, mem = collectgarbage, frame = GetTime })
   end)
+  -- long work a little each frame (Core/Slices): counting the game's words, an import
+  step("slices", function()
+    WFJ.Slices.setDeps({ clock = debugprofilestop, after = type(C_Timer) == "table" and C_Timer.After or nil,
+      inCombat = function() return InCombatLockdown() end,
+      -- a job that raised is dropped: its error goes where every other error of the addon goes
+      log = function(message)
+        WFJ.Diag.log("slices", message)
+        WFJ.ErrorLog.recordCaught(message)
+      end })
+  end)
   -- the addon's own Lua errors (Core/ErrorLog wrapped the error handler when its file loaded), kept in WFJ_Log;
   -- after compat, which its clock reads `date` through
   step("errorlog", function()
@@ -712,6 +722,7 @@ local function onEvent(self, event, name, ...)
     WFJ.NamePlateSetting.flush() -- a nameplate setting asked for in combat
     WFJ.QuestMap.onCombatEnded() -- the map's quest list keeps the client's English in combat
     WFJ.ChatUnlisted.flush() -- chat lines that waited for combat to end
+    WFJ.Slices.flush() -- work in slices that waited the same way
     WFJ.Options.setCombat(false)
     WFJ.StudyWindow.setCombat(false)
     step("worddata.combat", WFJ.WordData.combatEnded) -- a load asked for in combat
