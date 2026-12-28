@@ -4,6 +4,7 @@ WFJ.Data.add("english", {
   ["gossip:ce0175ef8a8c68b8"] = { text = "binding=7 cantrip=8 cast=9 place=10 point=2 portal=3 shift=5 slightly=4 solidify=11 this=1" },
   ["gossip:ce0408d8326f63ad"] = { text = "back=6 good=2 mmm=1 once=4 work=5" },
   ["gossip:ce0432dd7a56f544"] = { text = "back=7 humans=9 now=4 power=6 take=10 thank=1 those=8 your=5" },
+  ["gossip:ce0995b4d68aa00c"] = { text = "again=46 all=43 and=76 banner=18 believes=70 best=69 bestow=68 blessings=11 but=58 cave=4 clan=27 crystals=23 current=60 destroyed=25 dim=6 ever=32 fighting=20 glow=12 grow=51 her=29 i=72 if=53 illuminated=16 journey=80 judgment=74 keep=57 knows=62 least=44 many=24 may=9 noticed=8 now=10 only=17 our=22 outsider=21 predicament=61 rare=33 rather=13 remain=42 sacred=34 scattered=39 she=45 smiles=48 some=54 sparse=14 take=82 tears=30 that=64 this=37 those=41 torches=15 trust=63 under=19 unusually=5 us=47 wall=38 way=3 weak=28 you=66" },
   ["gossip:ce1925729b4aa50f"] = { text = "friend=2 hello=1" },
   ["gossip:ce1cc74520aeab0d"] = { text = "before=3 friendly=5 gnomes=4 need=6 pilot=1 teach=2" },
   ["gossip:ce1d6c229e4ee268"] = { text = "citizen=2 directions=3 hail=1 need=4" },

@@ -1,6 +1,8 @@
 {"id": 14183, "field": "name", "en": "Artilleryman Sheldonore", "hash": "949ec42ba7801b67", "src": "collector@1.60.1.71542"}
 {"id": 14242, "field": "name", "en": "Sulhasa", "hash": "ff389de50205ff34", "src": "collector@1.60.1.70862"}
+{"id": 14355, "field": "name", "en": "Azj'Tordin", "hash": "f5a8ef0c547a1a79", "src": "collector@1.60.1.71619"}
 {"id": 14374, "field": "name", "en": "Scholar Runethorn", "hash": "49e16c2af70947d4", "src": "collector@1.60.1.71309"}
+{"id": 14394, "field": "name", "en": "Major Mattingly", "hash": "fe3f36a9c206de3e", "src": "collector@1.60.1.71619"}
 {"id": 14450, "field": "name", "en": "Orphan Matron Nightingale", "hash": "8444e0f90f0c36a8", "src": "collector@1.60.1.70959"}
 {"id": 14469, "field": "name", "en": "Niby the Almighty", "hash": "04d42be12765a2f3", "src": "collector@1.60.1.71139"}
 {"id": 14470, "field": "name", "en": "Impsy", "hash": "1021977382cd3816", "src": "collector@1.60.1.71139"}
@@ -27,6 +29,7 @@
 {"id": 14740, "field": "name", "en": "Katoom the Angler", "hash": "d311938328633f25", "src": "collector@1.60.1.71346"}
 {"id": 14741, "field": "name", "en": "Huntsman Markhor", "hash": "1a28be89f72c5909", "src": "collector@1.60.1.71346"}
 {"id": 14743, "field": "name", "en": "Jhordy Lapforge", "hash": "27a4f59ff20f1434", "src": "collector@1.60.1.70888"}
+{"id": 14757, "field": "name", "en": "Elder Torntusk", "hash": "8bbcfbef536ad59a", "src": "collector@1.60.1.71619"}
 {"id": 14828, "field": "name", "en": "Gelvas Grimegate", "hash": "fe5b465fb2e44502", "src": "collector@1.60.1.70862"}
 {"id": 14829, "field": "name", "en": "Yebb Neblegear", "hash": "cd6a85118ca9486d", "src": "collector@1.60.1.70862"}
 {"id": 14832, "field": "name", "en": "Kerri Hicks", "hash": "39848abc7903ae22", "src": "collector@1.60.1.70862"}

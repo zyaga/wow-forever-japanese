@@ -57,6 +57,7 @@ local UI = {
   FACTION_STANDING_CHANGED = { "You are now %s with %s.", "%2$sとの評判が%1$sになりました。" },
   FACTION_STANDING_LABEL5 = { "Friendly", "友好" },
   FEEDPET_LOG_FIRSTPERSON = { "Your pet begins eating the %s.", "あなたのペットが%sを食べ始めた。" },
+  SPELLDISMISSPETSELF = { "Your %s is dismissed.", "あなたの%sは去っていった。" },
   WHO_LIST_FORMAT = { "|Hplayer:%s|h[%s]|h: Level %d %s %s - %s", "|Hplayer:%s|h[%s]|h: レベル %d %s %s - %s" },
   WHO_LIST_GUILD_FORMAT = { "|Hplayer:%s|h[%s]|h: Level %d %s %s <%s> - %s",
     "|Hplayer:%s|h[%s]|h: レベル %d %s %s <%s> - %s" },
@@ -177,6 +178,8 @@ describe("SYSTEM chat lines", function()
     assert.are.equal("Darnassusとの評判が友好になりました。", f:Last())
     system(f, "Your pet begins eating the Tough Jerky.")
     assert.are.equal("あなたのペットがTough Jerkyを食べ始めた。", f:Last())
+    system(f, "Your Imp is dismissed.")
+    assert.are.equal("あなたのImpは去っていった。", f:Last())
     system(f, "|Hplayer:Reyn|h[Reyn]|h: Level 12 Night Elf Druid - Teldrassil")
     assert.are.equal("|Hplayer:Reyn|h[Reyn]|h: レベル 12 Night Elf Druid - Teldrassil", f:Last())
     system(f, "|Hplayer:Reyn|h[Reyn]|h: Level 12 Night Elf Druid <Sleepy Owls> - Teldrassil")

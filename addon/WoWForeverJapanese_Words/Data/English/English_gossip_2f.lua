@@ -16,6 +16,7 @@ WFJ.Data.add("english", {
   ["gossip:2f31e22489c6f180"] = { text = "amazing=4 beard=7 bring=17 creatures=12 fantastic=11 find=2 hills=10 make=6 materials=3 tales=16 these=9 things=5 whack=15" },
   ["gossip:2f349dbc5dc94a08"] = { text = "acquisition=18 core=12 elemental=14 find=25 fortified=3 i=7 know=9 may=21 mineral=5 one=8 our=10 planes=15 rebirth=1 source=6 such=16 things=17 this=24 vessel=2 world=11" },
   ["gossip:2f3b7a3810dfb218"] = { text = "beast=4 like=5 lured=3 me=6 originally=2 this=1 wonder=8" },
+  ["gossip:2f3cc697e28bac51"] = { text = "adventures=39 adventurous=35 air=23 all=28 almost=15 approach=2 boundless=38 choose=45 clearly=32 companion=44 curious=33 ears=7 enticing=40 flick=10 forth=8 gently=22 if=46 impress=18 new=36 perks=6 places=29 posture=11 rider=37 seems=14 seen=27 smells=31 sniffs=24 straighten=12 things=30 this=3 you=1" },
   ["gossip:2f3f907fbb253fd9"] = { text = "drifting=3 hope=8 i=5 left=7 like=4 love=1 wind=2" },
   ["gossip:2f424216b0e45106"] = { text = "friend=1 life=3 you=2" },
   ["gossip:2f43aa16ded6c892"] = { text = "cell=3 he=1 killed=8 last=2 they=7 unless=6" },

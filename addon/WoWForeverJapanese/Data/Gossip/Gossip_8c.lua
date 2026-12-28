@@ -19,6 +19,7 @@ WFJ.Data.add("gossip", {
   ["8c5cd5132919ae58"] = { "クラスかレガシーのタレントを忘れたい。", "." },
   ["8c6358aa2b427784"] = { "Elder Moonstrikeはどこだ？", "." },
   ["8c6681bf373fae0b"] = { "お前、大ボスになった！お前、王！King {name}万歳、Gordokの王！\n\nお前がボスになったから、手下みんなお前に貢ぎ物する！何人か生かしといたよな、ボス？", "." },
+  ["8c6a1b67b48aaf01"] = { "Hippogryphは翼を広げたくてうずうずしている", "." },
   ["8c6d1fcfa8f9cb06"] = { "Stonehearth BunkerがHordeに破壊された！", "." },
   ["8c6ff777f99fce69"] = { "我々は救われた！農民たちはScourgeから逃げ延びたぞ！", "." },
   ["8c789c548e810071"] = { "Darkmoon Faireが開かれるときは、Mulgoreが会場になるよ。Thunder Bluffのすぐ南西にテントを張るからね！", "." },

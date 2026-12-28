@@ -27,11 +27,13 @@
 {"id": 11218, "field": "name", "en": "Kerlonian Evershade", "hash": "a88f290111cb9f71", "src": "collector@1.60.1.70862"}
 {"id": 11219, "field": "name", "en": "Liladris Moonriver", "hash": "fe59d6dcec5c1d5b", "src": "collector@1.60.1.70862"}
 {"id": 11259, "field": "name", "en": "Nataka Longhorn", "hash": "54c286f6e581397c", "src": "collector@1.60.1.70959"}
+{"id": 11286, "field": "name", "en": "Magistrate Marduke", "hash": "d76cfaa3f7202e72", "src": "collector@1.60.1.71542"}
 {"id": 11317, "field": "name", "en": "Jinar'Zillen", "hash": "87d29da06c92443b", "src": "collector@1.60.1.70959"}
 {"id": 11378, "field": "name", "en": "Foreman Thazz'ril", "hash": "d466e581849b776c", "src": "collector@1.60.1.70205"}
 {"id": 11401, "field": "name", "en": "Priestess Alathea", "hash": "60d1ffedc7012956", "src": "collector@1.60.1.70790"}
 {"id": 11406, "field": "name", "en": "High Priest Rohan", "hash": "bacc2e441750f888", "src": "collector@1.60.1.70862"}
 {"id": 11438, "field": "name", "en": "Bibbly F'utzbuckle", "hash": "211ca17b3d283bec", "src": "collector@1.60.1.70938"}
+{"id": 11536, "field": "name", "en": "Quartermaster Miranda Breechlock", "hash": "29afe57036ec19f6", "src": "collector@1.60.1.71619"}
 {"id": 11548, "field": "name", "en": "Loh'atu", "hash": "da4f674d5e9f1a99", "src": "collector@1.60.1.71139"}
 {"id": 11554, "field": "name", "en": "Grazle", "hash": "9febbb3e5a5c2333", "src": "collector@1.60.1.71139"}
 {"id": 11556, "field": "name", "en": "Salfa", "hash": "be0e0076873414df", "src": "collector@1.60.1.71139"}
@@ -54,6 +56,7 @@
 {"id": 11801, "field": "name", "en": "Rabine Saturna", "hash": "53da4216524e48a9", "src": "collector@1.60.1.71309"}
 {"id": 11802, "field": "name", "en": "Dendrite Starblaze", "hash": "e1a93d32ee5c9e01", "src": "collector@1.60.1.70790"}
 {"id": 11806, "field": "name", "en": "Sentinel Onaeya", "hash": "3882cbb6c088dcfa", "src": "collector@1.60.1.70862"}
+{"id": 11807, "field": "name", "en": "Tristane Shadowstone", "hash": "8335c6b27c1b10e6", "src": "collector@1.60.1.71542"}
 {"id": 11814, "field": "name", "en": "Kali Remik", "hash": "6defabcbcebc64bc", "src": "collector@1.60.1.71139"}
 {"id": 11820, "field": "name", "en": "Locke Okarr", "hash": "b15433254f52d21c", "src": "collector@1.60.1.70888"}
 {"id": 11821, "field": "name", "en": "Darn Talongrip", "hash": "6c183c2309abdb06", "src": "collector@1.60.1.70888"}

@@ -26,6 +26,7 @@ WFJ.Data.add("english", {
   ["gossip:6b6aeea9c915413a"] = { text = "battle=5 bloody=4 cold=3 perfect=6 wage=2 we=1" },
   ["gossip:6b6f4a0821040b2e"] = { text = "after=1 bear=12 began=8 creature=5 feathers=10 might=14 owl=9 soon=2 visions=6 we=3 will=13 with=11" },
   ["gossip:6b7733fd8a3a6cac"] = { text = "congratulations=2" },
+  ["gossip:6b83df60cd05394b"] = { text = "sharper=3 shears=4 sword=2 waiting=6 with=5" },
   ["gossip:6b925997d4748c7f"] = { text = "armor=10 assassination=18 believe=7 better=23 business=19 deal=16 fashioning=11 fella=5 get=20 guy=2 i=1 interested=14 sane=4 sooner=21 this=9 what=6" },
   ["gossip:6b935d16ef9ae33b"] = { text = "learned=3 shield=1 what=2" },
   ["gossip:6b95fb08c39a7711"] = { text = "throats=8 war=1" },

@@ -6,3 +6,6 @@
 473bc6b3c4692b41  # a line said in a game language the recording character does not speak: the client shows made-up words, never the same sentence a speaker sees
 c06fcdac0a597da0  # a line said in a game language the recording character does not speak: the client shows made-up words, never the same sentence a speaker sees
 90f71fe77e2100a4  # a line said in a game language the recording character does not speak: the client shows made-up words, never the same sentence a speaker sees
+a86a9b16e09f9b15  # a line said in a game language the recording character does not speak: the client shows made-up words, never the same sentence a speaker sees
+985192b1e9efcb0b  # only the name Umbrinoth, called out: a name stays in English letters, so there is nothing to translate
+a9cba3c5d5f6f6a2  # only the name Umbrinoth, called out: a name stays in English letters, so there is nothing to translate

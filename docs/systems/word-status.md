@@ -174,7 +174,7 @@ WFJ_Known = {
 ### The frequency data
 `make generate` builds the frequency lists from the shipped readings ([Pipeline → Generate + validate](pipeline.md#generate--validate)):
 
-- **`Data/Freq/Freq_ja_NN.lua`** (4 files, `WFJ.Data.freqJa`): every distinct Japanese word key of the shipped reading rows, `["dictionary form<TAB>reading"] = "q,g,b,u,i,s,r"`: how many times it is used in quest, NPC talk, book, window, item and spell text, then its place among the words (1 is the most used). A line shipped under two keys (a female variant, a repeated quest's text) is counted once. Today: 31,175 words, 819,881 uses.
+- **`Data/Freq/Freq_ja_NN.lua`** (4 files, `WFJ.Data.freqJa`): every distinct Japanese word key of the shipped reading rows, `["dictionary form<TAB>reading"] = "q,g,b,u,i,s,r"`: how many times it is used in quest, NPC talk, book, window, item and spell text, then its place among the words (1 is the most used). A line shipped under two keys (a female variant, a repeated quest's text) is counted once. Today: 31,234 words, 822,913 uses.
 - **`Data/Freq/Freq_en_NN.lua`** (2 files, `WFJ.Data.freqEn`): every English word of the shipped English word card rows and of the common word list, `["word"] = "q,g,b,u,i,s,r"`: how many lines of each kind list it, then its place among the words.
 - **`Data/Freq/Freq_grammar.lua`** (`WFJ.Data.grammar`, `[key] = "1"`): the grammar list, from `pipeline/grammar_words.txt`.
 

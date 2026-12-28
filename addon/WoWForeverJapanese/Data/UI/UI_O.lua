@@ -278,6 +278,7 @@ WFJ.Data.add("ui", {
   ["OPTION_TOOLTIP_PING_TARGET_KEYBIND"] = { "「すべて表示」と「環境」の切り替えは、オプション > キー割り当て > ピンシステム でキーを割り当てて行えます。", 0xebdaca4a, "." },
   ["OPTION_TOOLTIP_PING_TARGET_UNITS"] = { "ピンがワールド内のユニットにだけ当たり、環境オブジェクトや場所は無視します。", 0x24c1aa69, "." },
   ["OPTION_TOOLTIP_PING_VOLUME"] = { "ピンのサウンドの音量を調整します", 0xf4a2fc6c, "." },
+  ["OPTION_TOOLTIP_PREFER_TCP"] = { "UDP接続が不安定な場合や、遅延が大きい場合にチェックしてください。", 0x1b86eecc, "." },
   ["OPTION_TOOLTIP_PRIMARY_MONITOR"] = { "表示に使うメインモニターを変更できます。", 0x69334a13, "." },
   ["OPTION_TOOLTIP_PROFANITY_FILTER"] = { "不適切な言葉をフィルタリングします。", 0xebdf54d8, "." },
   ["OPTION_TOOLTIP_PROJECTED_TEXTURES"] = { "テクスチャを環境に投影します。無効にするとパフォーマンスが向上することがあります。", 0x14dd7c45, "." },

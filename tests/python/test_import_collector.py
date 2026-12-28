@@ -422,3 +422,22 @@ def test_fills_name_slot_only_for_a_glued_slot_and_the_same_words():
     assert not fills_name_slot("Hello, $N. Go.", "Hello, Champion. Go.")
     assert not fills_name_slot("Hello, friend. Go.", "Hello, friend. Go.")
     assert not fills_name_slot("", "")
+
+
+
+def test_a_send_with_the_female_word_keeps_a_line_that_holds_both_forms(tmp_path: Path, monkeypatch, capsys):
+    """A send records the word its player saw. Where the stored collector line holds both forms of a gender
+    choice, a woman's recording is that line, not a rewording; another word in the same place is."""
+    data = _data_dir(tmp_path, monkeypatch)
+    english = Store(data, english=True)
+    both = "You're a real lifesaver, $Glad:lass;."
+    english.save("quest", [english_line(95943, "completion", both, key(normalize_v1(both)), "collector@1.60.1.71139")])
+    sent = "You're a real lifesaver, lass."
+    assert run(["english", "collector", _write(tmp_path, dump(entry("quest", 95943, "completion", sent)))]) == 0
+    (line,) = english.load("quest")
+    assert line["en"] == both and line["src"] == "collector@1.60.1.71139"
+    assert "replaced" not in capsys.readouterr().out.split("rejected")[1]
+    other = "You're a real lifesaver, friend."
+    assert run(["english", "collector", _write(tmp_path, dump(entry("quest", 95943, "completion", other)), "b.lua")]) == 0
+    (line,) = english.load("quest")
+    assert line["en"] == other

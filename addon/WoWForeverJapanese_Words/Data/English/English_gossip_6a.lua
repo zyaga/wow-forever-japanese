@@ -42,6 +42,7 @@ WFJ.Data.add("english", {
   ["gossip:6adf0c94d4890a11"] = { text = "move=2 nearly=1" },
   ["gossip:6ae0fe469ee558a0"] = { text = "feel=2 power=1" },
   ["gossip:6ae33a6f62505abf"] = { text = "create=3 crest=2 guild=1" },
+  ["gossip:6aee6e6477df1af5"] = { text = "ambition=4 belongs=26 claim=9 few=7 fewer=18 it=8 its=20 necessary=11 pay=22 power=2 price=21 resolve=14 seek=3 still=17 those=6 true=1 what=12" },
   ["gossip:6aeee7790083880c"] = { text = "intruders=1" },
   ["gossip:6af22cd3b4d8ea0f"] = { text = "base=1 returned=2" },
   ["gossip:6af9e0946435e937"] = { text = "better=3 can't=4 degrees=2 sigh=1" },

@@ -366,6 +366,7 @@ WFJ.Data.add("reading", {
   ["ui:TRAINING_POINTS"] = { text = "訓練=くんれん=121434 ポイント=ポイント=34990" },
   ["ui:TRAINING_POINTS_ABBREV"] = { text = "訓練=くんれん=121435" },
   ["ui:TRAINING_POINTS_TUTORIAL"] = { text = "ペット=ペット=34892 忠誠度=ちゅうせいど=73699 レベル=レベル=35510 上げる=あげる=37110 訓練=くんれん=121434 ポイント=ポイント=34990 獲得できます=かくとくできます=100476" },
+  ["ui:TRANSFER_ABORT_TOO_MANY_INSTANCES"] = { text = "短時間=たんじかん=164638 入場した=にゅうじょうした=174977 インスタンス=インスタンス=31969 数=かず=85983 多すぎます=おおすぎます=175028" },
   ["ui:TRANSMOGRIFICATION"] = { text = "トランスモグ=トランスモグ=33828" },
   ["ui:TRANSMOGRIFIED_ENCHANT"] = { text = "幻影=げんえい=69570" },
   ["ui:TRANSMOGRIFIED_HEADER"] = { text = "トランスモグ=トランスモグ=33827 後=ご=71989 外見=がいけん=61892" },

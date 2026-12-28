@@ -167,6 +167,7 @@ WFJ.Data.add("reading", {
   ["ui:PREFERRED_PLAY_SETTINGS"] = { text = "プレイ=プレイ=34786 希望=きぼう=69117 設定=せってい=121868" },
   ["ui:PREFERRED_PLAY_SETTINGS_LOCKED_REASON_FORMAT"] = { text = "あと=あと=425 再び=ふたたび=48301 変更できます=へんこうできます=61666" },
   ["ui:PREFERRED_PLAY_SETTINGS_UNAVAILABLE_REASON"] = { text = "アカウント=アカウント=31757 設定=せってい=121862 読み込み=よみこみ=123941 後=ご=71989 利用できます=りようできます=50681" },
+  ["ui:PREFER_TCP"] = { text = "優先する=ゆうせんする=174970" },
   ["ui:PREMADE_GROUP_SEARCH_DELIST_WARNING_TEXT"] = { text = "募集グループ=ぼしゅうグループ=52991 すでに=すでに=11364 グループ=グループ=32812 登録しています=とうろくしています=102899 この=この=8884 検索=けんさく=91125 始める=はじめる=64318 ため=ため=15748 募集=ぼしゅう=52975 取り下げますか=とりさげますか=54754" },
   ["ui:PRESET_LABEL"] = { text = "プリセット=プリセット=34766" },
   ["ui:PRESS_AND_HOLD_CASTING_OPTION"] = { text = "長押し=ながおし=133035 キャスト=キャスト=32528" },

@@ -11,6 +11,7 @@ WFJ.Data.add("english", {
   ["gossip:6d2b7cbb9f142cf4"] = { text = "strike=1" },
   ["gossip:6d305e5741917b2e"] = { text = "challenge=2 first=1 prepare=3" },
   ["gossip:6d35d93d193a1935"] = { text = "day=1 find=13 go=11 her=5 learn=9 most=2 need=14 practices=7 profession=6 spends=3 there=4 will=15" },
+  ["gossip:6d4d8e6abf994b62"] = { text = "blood=7 company=4 full=12 if=11 justice=8 paid=13 peace=3 price=9 righteousness=2 seldom=6 well=1" },
   ["gossip:6d4f0bded25575a8"] = { text = "can't=5 here=1 see=4 work=2" },
   ["gossip:6d529a58e771bbf4"] = { text = "acuity=8 believe=10 grasp=5 magic=3 mental=7 nature=4 portal=2 possess=9 you=1" },
   ["gossip:6d55a421c2bb9e4f"] = { text = "blood=2 come=1" },

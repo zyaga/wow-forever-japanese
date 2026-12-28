@@ -16,6 +16,7 @@ WFJ.Data.add("english", {
   ["gossip:a746f2a4d45abb4d"] = { text = "approach=2 horse=3 softly=4 whinnies=5 you=1" },
   ["gossip:a747f3db4f0edd9d"] = { text = "bless=4 guide=6 path=5 thank=1 you=3" },
   ["gossip:a748415fa65fae51"] = { text = "seem=3" },
+  ["gossip:a749d163df075372"] = { text = "bred=10 choice=2 companion=13 generations=8 highest=5 loyal=12 quality=6 these=3" },
   ["gossip:a7533681c2c3ed25"] = { text = "jawed=5 speak=8 stand=6 use=2 weapon=1 well=4 ye=3" },
   ["gossip:a7538374408b1397"] = { text = "all=4 challenge=3 death=2 example=6 your=1" },
   ["gossip:a7541e6cfcf72454"] = { text = "best=5 come=8 deals=6 greetings=1 itself=3 lass=2 looking=7 outside=4 place=9 right=10" },
