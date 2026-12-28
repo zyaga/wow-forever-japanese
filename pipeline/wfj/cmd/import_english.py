@@ -519,6 +519,11 @@ def fills_name_slot(template: str, en: str) -> bool:
     return re.fullmatch(pattern, _spacing(en)) is not None
 
 
+def _is_female_wording(stored: str, recorded_hash: str) -> bool:
+    female = female_variant(stored)
+    return female is not None and hash_key(normalize_v1(female)) == recorded_hash
+
+
 def _merge_entry(
     type_: str,
     en: Any,
@@ -553,6 +558,11 @@ def _merge_entry(
         c["differs"] += 1
         notes["differs"].append(f"  {type_} {en.id_} {en.field} (kept the template from {cur['src']})")
     elif fills_name_slot(cur["en"], en.en):
+        if not set(en.npcs) <= set(cur.get("npcs", [])):
+            cur["npcs"] = sorted(set(cur.get("npcs", [])) | set(en.npcs))
+        c["unchanged"] += 1
+    elif _is_female_wording(cur["en"], en.hash_):
+        # the stored line holds both forms of a gender choice; a woman's game recorded the second
         if not set(en.npcs) <= set(cur.get("npcs", [])):
             cur["npcs"] = sorted(set(cur.get("npcs", [])) | set(en.npcs))
         c["unchanged"] += 1
