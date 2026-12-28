@@ -503,7 +503,7 @@ Names: 8 words spelled (Doomwarden, Groverunner, Warhide, Al'aro, Bathel'daelune
 Word lists: 195 quest, NPC and interface lines (2,988 words) and 2 tooltip sentences. Speakers: 14 new; they and one older speaker were given an age; the newer Spoken commit changes no voice
 set, and 13 lines take the speaker a player's quest window showed.
 
-Voice: 126 files owed, read from 114 lines of text (8,865 characters), made last on the maintainer's yes.
+Voice: 126 files made from 114 lines of text (8,865 characters), last, on the maintainer's yes, in two runs. The first read 30 lines; then both reader cards went silent after the last model call of their second batch, with no error, and the run was stopped after 30 minutes (about $0.75 billed). A card call was allowed an hour then; it is 900 seconds now, and a card prints a line when a batch starts, is written and is committed to the volume. The second run read the other 84 lines from the same run folder in 334 seconds with none failed.
 
 ### 1.60.1.71346 → 1.60.1.71542, with fifty-two players' sends (2026-12-22)
 
