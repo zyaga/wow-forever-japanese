@@ -338,6 +338,7 @@ WFJ.Data.add("english", {
   ["ui:TRAINER_CANNOT_EXCEED_MAX_PROFESSIONS"] = { text = "learn=1 primary=2 professions=3" },
   ["ui:TRAINING_POINTS"] = { text = "training=1" },
   ["ui:TRAINING_POINTS_TUTORIAL"] = { text = "gain=7 increase=4 level=3 loyalty=2" },
+  ["ui:TRANSFER_ABORT_TOO_MANY_INSTANCES"] = { text = "entered=2 instances=3" },
   ["ui:TRANSMOGRIFICATION"] = { text = "transmogrification=1" },
   ["ui:TRANSMOGRIFIED_ENCHANT"] = { text = "illusion=1" },
   ["ui:TRANSMOGRIFY"] = { text = "transmogrify=1" },

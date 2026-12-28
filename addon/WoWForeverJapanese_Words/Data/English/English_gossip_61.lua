@@ -28,6 +28,7 @@ WFJ.Data.add("english", {
   ["gossip:6194b17a05733da3"] = { text = "hey=1 talk=3" },
   ["gossip:61955939760ceb0e"] = { text = "access=12 designated=4 function=3 information=11 insight=17 leisure=21 my=2 offer=13 permissible=14 ready=27 regarding=10 salutations=1 share=26 synthesis=9 this=23 when=15 world=5 you=25" },
   ["gossip:6195631e5db75799"] = { text = "day=15 existence=3 given=12 index=4 life=7 me=6 meaningless=19 perspective=11 rather=9 that=13 trials=16 tribulations=17 understand=1 unique=10 your=14" },
+  ["gossip:6196ff1a2e8b2576"] = { text = "blood=2 little=1 time=4" },
   ["gossip:6198903834732a24"] = { text = "beasts=8 defend=15 handle=23 herself=12 i=5 keep=9 know=6 long=22 madness=20 need=11 overgrown=19 ready=24 right=1 then=2 trained=17 way=4 well=14 when=25 you=7" },
   ["gossip:61a43cc6c437a5f8"] = { text = "get=4 open=7 others=1 outside=5 wolves=6" },
   ["gossip:61b2a38a06a0f52a"] = { text = "fled=9 he=5 plague=2 struck=3 taking=8 this=1 when=4" },

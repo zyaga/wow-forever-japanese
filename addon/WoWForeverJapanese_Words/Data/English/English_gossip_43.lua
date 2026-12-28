@@ -50,6 +50,7 @@ WFJ.Data.add("english", {
   ["gossip:43b52babc310c83b"] = { text = "behind=3 guard=5 hurry=6 one=8 smoke=7 wreck=4" },
   ["gossip:43c16414ec2abcef"] = { text = "taken=1" },
   ["gossip:43c17b2623854fd1"] = { text = "gots=4 right=3 us=2 yeah=1" },
+  ["gossip:43c490be5a6ba287"] = { text = "about=3 reside=2 tell=5" },
   ["gossip:43c56166e54e3d17"] = { text = "allowed=27 any=12 baby=11 board=24 boat=13 bomb=6 breath=19 breathtaking=20 course=1 danger=9 everything=2 exploding=8 faster=14 flames=3 get=16 helium=5 huge=4 like=7 safer=15 smoking=26 speaking=22 there's=10 truly=18 view=17 while=25 zeppelin=23" },
   ["gossip:43d0c85e50ef4dc6"] = { text = "exactly=1" },
   ["gossip:43d0f1da79bcf1aa"] = { text = "another=1 purchase=2" },

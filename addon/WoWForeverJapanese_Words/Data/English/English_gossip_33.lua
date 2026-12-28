@@ -17,6 +17,7 @@ WFJ.Data.add("english", {
   ["gossip:334589cebe5d8b96"] = { text = "eat=2 what=1" },
   ["gossip:3346d37f9cc660ea"] = { text = "display=2 ingots=1" },
   ["gossip:3347503aacf34dff"] = { text = "all=6 amazing=15 and=17 artifacts=13 delicious=8 drink=11 end=18 event=5 everybody=30 excitement=19 exotic=12 food=9 forget=21 greatest=4 most=26 one=1 prizes=16 read=14 strong=10 turn=20 way=29 welcome=2 winner=31 wondrous=27 world=3" },
+  ["gossip:334a4926628435c8"] = { text = "want=2 what=1" },
   ["gossip:334adcef17724e42"] = { text = "graveyards=1 tell=2" },
   ["gossip:33559eb0c56f68ad"] = { text = "accomplishment=13 back=1 blade=2 here=10 making=11 poison=6 veins=5 without=9" },
   ["gossip:33581f36d40ee504"] = { text = "and=13 cease=19 know=5 master=8 meddling=3 mortals=6 nearly=9 price=4 rises=15 soon=1 when=16 whole=10 world=18 you=2 your=17" },

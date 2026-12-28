@@ -40,6 +40,7 @@ WFJ.Data.add("english", {
   ["gossip:09a9fd5d45f9cf6a"] = { text = "afforded=10 consorting=4 deserters=6 fear=5 found=2 last=1 mercy=9 now=3 some=8 traitors=7" },
   ["gossip:09ac3b2ccd14b9dc"] = { text = "good=3 time=2" },
   ["gossip:09afdccfde65e14a"] = { text = "control=1 head=2 remains=6 without=3" },
+  ["gossip:09b3a97aa33493c2"] = { text = "accomplished=37 air=34 all=38 approach=2 armor=17 around=33 body=14 bow=41 cat=4 champion=51 choose=48 claws=24 closely=27 completely=20 eyes=32 fitting=16 flexes=25 great=3 head=12 impressed=39 inclines=45 its=18 legs=10 long=8 making=22 movements=19 nimble=9 rider=53 seems=55 sharp=23 silent=30 slight=40 sniffs=35 snugly=15 sound=5 stretches=11 this=29 watches=28 worthy=50 you=1" },
   ["gossip:09ce8448c1300cc2"] = { text = "'em=26 all=16 almost=15 anyway=3 bad=48 before=33 brains=5 bunch=10 burned=17 buy=53 crisp=18 definitely=51 either=50 frustrated=14 gave=25 hands=11 he=7 head=23 headache=37 huh=55 i=20 it=40 knowledge=45 make=13 master=6 me=31 my=4 ran=28 rush=34 scroll=9 scrolls=9 sell=35 sense=12 smart=2 so=44 summons=32 that=36 there=1 trouble=43 useful=8 wakes=30 want=46 whack=24 with=27 world=42 worth=38" },
   ["gossip:09cf060e8eba3622"] = { text = "barely=1 blood=7 brave=15 contained=2 crimes=23 dare=9 eyes=4 foot=12 forget=19 forgive=18 hatred=3 our=10 pay=25 sanctum=11 spilling=8 step=13 stupid=17 very=14 you=5 your=22" },
   ["gossip:09d50c398109bc27"] = { text = "deed=4 rescuing=1 thank=2 will=8 your=3" },

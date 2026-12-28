@@ -44,6 +44,7 @@ WFJ.Data.add("english", {
   ["gossip:cfb61ffc8b64c85b"] = { text = "guard=1 place=4 prisoner=2" },
   ["gossip:cfb6585c27442ef9"] = { text = "captive=7 done=1 force=18 free=10 i=5 land=16 long=3 once=9 out=12 prison=6 ravaged=20 servant=2 upon=14 world=13" },
   ["gossip:cfb80984a967336e"] = { text = "all=22 delighted=6 glory=23 heed=18 leads=24 loose=16 my=2 our=19 rumors=13 sister=3 strife=10 such=15 talk=17 train=4 us=21 welcome=1 within=9 you=7" },
+  ["gossip:cfc63f123094a91d"] = { text = "better=39 bound=21 dare=11 exchange=31 grounds=10 hallowed=9 heard=17 hope=40 i=3 kingdom=5 many=15 mark=36 my=24 place=20 ruled=6 stories=30 tales=16 that=7 this=4 those=14 time=8 times=8 visitors=28 walk=12 worthy=27 years=1 you=34" },
   ["gossip:cfd03f217aeb0221"] = { text = "blessings=1 cedar=21 ceremonial=26 child=2 cliff=35 combine=33 craft=18 facing=34 flint=27 herbs=20 incense=5 mat=40 need=30 once=32 purchasing=29 rise=22 scattering=7 sinew=23 site=38 these=31 thread=24 tinder=28 tradition=8 we=3 winds=6 wondering=16 you=10" },
   ["gossip:cfd0cf3494c04d6c"] = { text = "flows=4 spirit=1 through=3 you=2" },
   ["gossip:cfd20ffde7aeeda8"] = { text = "again=3 hey=1 make=2 teach=4" },

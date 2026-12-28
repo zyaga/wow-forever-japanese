@@ -10,6 +10,7 @@ WFJ.Data.add("english", {
   ["gossip:4e1ceceb91630f2d"] = { text = "again=3 later=4 passed=2 time=1 try=5" },
   ["gossip:4e21dce54520ce4a"] = { text = "before=2 greetings=1 met=3 vaguely=4" },
   ["gossip:4e2afc6b23754081"] = { text = "beneath=12 can=6 feel=16 hammer=11 it=13 know=2 one=19 patient=7 shapes=15 show=4 steel=9 time=8 understand=22 what=3 when=20 will=23 work=10 you=1" },
+  ["gossip:4e2bf23a41550c66"] = { text = "good=7 hunt=1 join=6 like=4 skilled=5 welcome=2 you=3" },
   ["gossip:4e327bef67a4cbbc"] = { text = "druid=1 training=3" },
   ["gossip:4e34684cde53714f"] = { text = "praise=1" },
   ["gossip:4e3bb93a6c74f863"] = { text = "adventurers=3 help=5 need=4" },

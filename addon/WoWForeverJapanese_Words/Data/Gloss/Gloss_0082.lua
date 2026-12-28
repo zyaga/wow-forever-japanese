@@ -886,7 +886,6 @@ WFJ.Data.add("gloss", {
   [82888] = "授ける\tさずける\tI will give ya",
   [82889] = "授ける\tさずける\tI will grant",
   [82890] = "授ける\tさずける\tI will issue (bestow)",
-  [82891] = "授ける\tさずける\tI will teach (bestow)",
   [82892] = "授ける\tさずける\tI'll give",
   [82893] = "授ける\tさずける\tI'll grant",
   [82894] = "授ける\tさずける\tallow me to present (bestow)",

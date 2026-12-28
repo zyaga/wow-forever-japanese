@@ -4,6 +4,7 @@ WFJ.Data.add("english", {
   ["gossip:be068f8431497950"] = { text = "anvils=20 certainty=6 da'=9 find=17 fine=17 he=15 i=2 indeed=16 know=4 me=8 near=21 ol'=22 prove=13 steel=24 talk=10 teacher=18 though=7 want=14 workin=25 ye=1" },
   ["gossip:be06fdb66bc69788"] = { text = "now=1 progress=2" },
   ["gossip:be0e3f33c0d431ec"] = { text = "consider=5 told=2 what=3 you=1" },
+  ["gossip:be186834ea9e2f63"] = { text = "and=14 approach=2 both=43 choose=39 claws=21 companion=15 dirt=27 ears=29 evaluating=18 eyes=10 feel=20 feline=4 flex=23 flick=32 gaze=7 gripping=28 head=35 if=40 inclines=36 its=8 large=3 person=12 piercing=9 possible=16 rider=44 seems=46 side=30 slightly=22 soft=26 toward=34 worthy=41 you=1" },
   ["gossip:be2ed5b2511f4cb1"] = { text = "blood=5 hunger=1 innocent=3 only=6 quench=2" },
   ["gossip:be30a918742c3fc1"] = { text = "follow=5 guide=7 how=11 i=10 life=3 our=2 paths=4 spirits=1 steps=6" },
   ["gossip:be32e5a1a2cf3710"] = { text = "brought=5 good=6 hm=1 me=3 this=2" },

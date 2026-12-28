@@ -57,6 +57,7 @@ WFJ.Data.add("english", {
   ["gossip:e0dea739929d8d5d"] = { text = "attack=8 becomes=17 critical=16 dreadful=22 ease=1 even=15 forces=7 formalities=3 land=21 protection=13 recent=18 territories=12 threat=23 time=5 uprising=19" },
   ["gossip:e0e528fb821d09a9"] = { text = "gentle=2 sure=1" },
   ["gossip:e0ee4195f9e25ebe"] = { text = "pleased=2" },
+  ["gossip:e0f69fe67df91041"] = { text = "crystals=2 insert=3 yellow=1" },
   ["gossip:e0f784d50a83186d"] = { text = "bothering=7 bringer=2 heard=5 oh=4 what=1" },
   ["gossip:e0f88a1ce02eed08"] = { text = "already=1 found=3 give=5 giving=5 like=4 love=2 nice=7 someone=11 special=10 waiting=12" },
   ["gossip:e0fc3c79cdb42f03"] = { text = "generations=2 guide=10 hunters=8 i=1 passed=4 traditions=5 train=9 young=7" },

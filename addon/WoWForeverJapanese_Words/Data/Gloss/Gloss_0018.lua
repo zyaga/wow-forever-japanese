@@ -298,7 +298,6 @@ WFJ.Data.add("gloss", {
   [18298] = "できる\tできる\tare you ready (is it done)",
   [18299] = "できる\tできる\tare you?",
   [18300] = "できる\tできる\tbe",
-  [18301] = "できる\tできる\tbe (become possible)",
   [18302] = "できる\tできる\tbe (done)",
   [18303] = "できる\tできる\tbe (ready)",
   [18304] = "できる\tできる\tbe able",

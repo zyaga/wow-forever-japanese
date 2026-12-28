@@ -31,6 +31,7 @@ WFJ.Data.add("english", {
   ["gossip:5b8f0dc7b3d837f6"] = { text = "burn=3 hate=1" },
   ["gossip:5b8f83ed1734b8f2"] = { text = "already=7 but=12 creature=5 forth=10 him=14 imp=6 minion=9 sake=13 should=11 start=15 summon=4 this=8 you=1" },
   ["gossip:5b9f8c717d7faf1f"] = { text = "envelope=2 forehead=3 holds=4 right=8 unopened=1 velvet=7" },
+  ["gossip:5ba37d25236e2a6a"] = { text = "ground=4 hoof=3 horse=1 one=2 paws=5 watches=7 you=6" },
   ["gossip:5bb3dfe40e2a62b9"] = { text = "argh=1 ever=5 leave=6 pain=4" },
   ["gossip:5bbe908fb91a284b"] = { text = "ah=1 one=2 there's=3" },
   ["gossip:5bcedff68aae0fcb"] = { text = "destroyed=1" },

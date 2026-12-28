@@ -36,6 +36,7 @@ WFJ.Data.add("english", {
   ["gossip:5d8e3a0f6101abaa"] = { text = "finished=2 translation=1" },
   ["gossip:5d8e4d059e52c1cf"] = { text = "i=1 pray=4 such=2 things=3" },
   ["gossip:5d9683749400cd3f"] = { text = "alive=25 arcana=22 become=15 beings=21 certain=36 closed=2 dream=40 faced=47 fissure=1 gone=3 he=31 information=28 itself=19 older=20 seek=27 should=24 swallowed=5 that=32 time=18 want=13 warned=7 what=11 whole=4 wish=10 you=9" },
+  ["gossip:5d991116ceb281a1"] = { text = "begin=11 celebration=10 ceremony=2 choose=9 graced=3 please=7 reward=8 such=1" },
   ["gossip:5d9c583d7207144d"] = { text = "armies=5 clearly=6 defend=19 elf=16 endless=2 forces=20 greatly=22 his=4 however=8 just=9 nuisance=10 overwhelmed=7 poured=3 seem=14 slowing=23 together=18 troops=1 under=15" },
   ["gossip:5d9db59af06782b7"] = { text = "all=11 breakthrough=7 could=13 lost=12 oh=1 tragedy=5 verge=8 we=6 yet=10" },
   ["gossip:5da144c947260b5d"] = { text = "attack=1 capture=4 unchecked=3" },

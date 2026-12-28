@@ -203,7 +203,6 @@ WFJ.Data.add("gloss", {
   [125200] = "責務\tせきむ\tduty",
   [125201] = "責務\tせきむ\timperative; duty",
   [125202] = "責務\tせきむ\tresponsibility",
-  [125203] = "責務\tせきむ\tresponsibility (duty)",
   [125204] = "責務\tせきむ\ttask",
   [125205] = "責務\tせきむ\tup to (duty)",
   [125206] = "貯まる\tたまる\twhen you have (have saved up)",

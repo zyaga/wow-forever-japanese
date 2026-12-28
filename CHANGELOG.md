@@ -11,8 +11,10 @@ an old setting stops working). A release moves those lines under its version num
 
 ### Added
 - Japanese for what Forever 1.60.1.71542 added and for what players sent with the English Collector in 52 sends: 121 NPC lines, 27 of them read from the game's own files before anyone met the NPC, 123 quest progress and turn-in texts, 125 more quest titles, 109 of them with their objectives and description (with word cards), 170 item tooltips, many of them on gear that works better in one kind of place or against one kind of enemy, and 738 spell and aura tooltips. Most of the spells and 65 of the items come from entries the game's files keep encrypted, which earlier versions left in English, Moongazer's Lens and Taldramir, the Whispering Wood among them. The new names are spelled in katakana for players who chose Japanese names, and the new quest and NPC lines are voiced where it is known who says them.
+- Japanese for what Forever 1.60.1.71619 added and for what players sent in 27 more Collector sends: 81 NPC lines, 70 quest progress and turn-in texts, 13 more quest titles, 11 of them with their objectives and description (with word cards), and 18 item and spell tooltips. The new **Prefer TCP** network option and two chat lines (dismissing a pet, entering too many instances) are in Japanese too. New quest and NPC lines are voiced where it is known who says them.
 
 ### Changed
+- 8 quest texts and 12 item and spell tooltips whose English changed on 1.60.1.71619 or in a player's send are written again from the new English.
 - The spell and item tooltips the game reworded on 1.60.1.71542 follow the new wording, Mortal Strike, Power Infusion and Infusion of Light among them, and so do the character window's Health tooltips. 14 quest texts the game or a player's send corrected are written again from the new English, and two quest offers by women no longer read as a man's.
 
 ### Fixed

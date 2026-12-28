@@ -34,6 +34,7 @@ WFJ.Data.add("english", {
   ["gossip:eba5c4f5004a746f"] = { text = "cross=2 never=1" },
   ["gossip:ebae512e479941b6"] = { text = "oh=1" },
   ["gossip:ebb2c1a1a3aae91c"] = { text = "else=1 feel=3 wrath=2" },
+  ["gossip:ebc55b09e800b8e1"] = { text = "transmute=2" },
   ["gossip:ebc66f7a1d7e7a2d"] = { text = "all=7 day=13 fool=20 gates=21 gong=23 knowin'=9 last=11 misguided=19 now=2 open=26 outside=22 ring=24 some=18 startin'=28 stuff=6 that=5 there=15 thinkin'=3 told=10 war=27 way=8 whoa=1 you=4" },
   ["gossip:ebc7fc5ae6bf2bbc"] = { text = "assist=5 greetings=1 i=2 trainer=3 what=4" },
   ["gossip:ebd1d03284ab9576"] = { text = "carrots=4 day=3 stop=1 year=2" },

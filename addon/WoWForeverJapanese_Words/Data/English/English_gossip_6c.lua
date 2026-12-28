@@ -28,6 +28,7 @@ WFJ.Data.add("english", {
   ["gossip:6c6447f489af9b94"] = { text = "ancient=2 fetched=1 reads=4 text=3" },
   ["gossip:6c645a0098b676be"] = { text = "accept=9 betrayer=1 burn=13 consumed=11 eagerly=8 flames=5 heart=2 intensely=12 it=10 offering=7 powerful=3 reagent=4 such=6" },
   ["gossip:6c67eb4fa439bcf8"] = { text = "boy=3 find=2 take=4 uncle=1 urge=5" },
+  ["gossip:6c6b4eb91f392642"] = { text = "collect=2" },
   ["gossip:6c6eea75570e4c08"] = { text = "everyone=1 waves=2" },
   ["gossip:6c6f1a1882c761f7"] = { text = "ahhh=1 aiding=5 most=3 thank=6 warmth=2 welcome=4" },
   ["gossip:6c7093dc099ced94"] = { text = "deep=4 friend=1 i=6 listen=9 say=7 ventured=5 what=8 you=2" },

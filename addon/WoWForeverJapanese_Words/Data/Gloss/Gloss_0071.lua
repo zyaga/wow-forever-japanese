@@ -579,7 +579,6 @@ WFJ.Data.add("gloss", {
   [71578] = "役立てる\tやくだてる\twill go to use",
   [71579] = "役立てる\tやくだてる\twill put (it) to good use",
   [71580] = "役者\tやくしゃ\tactor",
-  [71581] = "役職\tやくしょく\tposition",
   [71582] = "彼\tかれ\tHe",
   [71583] = "彼\tかれ\tHis",
   [71584] = "彼\tかれ\tTHEM",

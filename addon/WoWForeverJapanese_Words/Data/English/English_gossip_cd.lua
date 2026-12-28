@@ -43,4 +43,5 @@ WFJ.Data.add("english", {
   ["gossip:cdf101cafc03eca7"] = { text = "hah=7 insect=6 never=3 well=1 you=2" },
   ["gossip:cdf53291f84ae7dc"] = { text = "and=29 basis=14 chance=21 connive=5 controls=31 especially=27 fight=17 find=26 force=33 here=8 hero=18 lines=1 looking=22 luxury=10 malign=32 may=7 no=11 opportunities=24 plenty=25 politicians=3 prove=20 push=37 scheme=6 such=9 survival=15 that=23 themselves=4 there=30 this=12 towards=36 we=13 welcome=2 whatever=34" },
   ["gossip:cdf7c0e0f195ca21"] = { text = "broken=6 heart=3 it=1 mean=7 my=2 not=4" },
+  ["gossip:cdfe05e27aa3f368"] = { text = "goes=3 rage=2 wild=1" },
 })

@@ -269,6 +269,7 @@ WFJ.Data.add("english", {
   ["ui:OPTION_TOOLTIP_PING_TARGET_KEYBIND"] = { text = "keybind=8 set=9 toggle=4" },
   ["ui:OPTION_TOOLTIP_PING_TARGET_UNITS"] = { text = "environmental=7 hit=6 ignoring=10 locations=9 objects=8 only=5 pings=1 units=4 world=2" },
   ["ui:OPTION_TOOLTIP_PING_VOLUME"] = { text = "adjusts=4 ping=1 sounds=2 volume=3" },
+  ["ui:OPTION_TOOLTIP_PREFER_TCP"] = { text = "check=7 connections=1 high=5 if=3 latency=4 stable=2" },
   ["ui:OPTION_TOOLTIP_PRIMARY_MONITOR"] = { text = "change=4 display=1 monitor=3 used=2" },
   ["ui:OPTION_TOOLTIP_PROFANITY_FILTER"] = { text = "filtering=3 language=2 mature=1" },
   ["ui:OPTION_TOOLTIP_PROJECTED_TEXTURES"] = { text = "disabling=4 environment=2 improve=6 may=7 performance=5 projecting=3 textures=1" },

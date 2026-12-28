@@ -174,7 +174,6 @@ WFJ.Data.add("gloss", {
   [46173] = "備え\tそなえ\tprepared (preparations)",
   [46174] = "備え\tそなえ\tprepared (readiness)",
   [46175] = "備え\tそなえ\tpreparedness",
-  [46176] = "備え\tそなえ\treadiness",
   [46177] = "備え\tそなえ\treadiness (preparations)",
   [46178] = "備え\tそなえ\tready (preparation)",
   [46179] = "備え\tそなえ\tready (preparations)",

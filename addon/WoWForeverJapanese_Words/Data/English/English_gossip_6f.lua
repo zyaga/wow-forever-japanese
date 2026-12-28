@@ -28,6 +28,7 @@ WFJ.Data.add("english", {
   ["gossip:6f61b2ff6d504160"] = { text = "cannon=1 how=2 use=3" },
   ["gossip:6f63eaffce97424f"] = { text = "barracks=9 course=3 find=12 inside=10 side=7 town=6" },
   ["gossip:6f666d665bc06fae"] = { text = "greetings=1 guide=6 hand=4 heart=5 help=9 today=7 wisdom=2 your=3" },
+  ["gossip:6f686efbd2aecaa3"] = { text = "approaches=47 awaken=39 backs=16 beneath=30 bestow=12 blessing=4 breathe=22 breeze=17 earthcallers=28 elements=38 feel=18 friend=54 gale=21 ground=31 guide=25 her=8 hooves=29 humbled=50 i=1 intent=44 marauders=3 noble=41 one=15 our=2 outsider=46 power=11 seek=5 stamp=37 tears=9 their=23 tremble=32 unknown=43 way=24 welcome=53 when=6 with=45" },
   ["gossip:6f6bea187a4e868e"] = { text = "ask=4 citizen=2 greetings=1 if=7 me=3 nothing=6" },
   ["gossip:6f707e5907db17ec"] = { text = "enjoy=3 it=4 last=6 rest=1 stay=2" },
   ["gossip:6f7cac0a7b0875fb"] = { text = "happen=3 how=1" },

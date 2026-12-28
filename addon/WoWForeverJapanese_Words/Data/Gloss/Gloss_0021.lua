@@ -252,7 +252,6 @@ WFJ.Data.add("gloss", {
   [21249] = "どなたでも\tどなたでも\tanyone (at all)",
   [21250] = "どの\tどの\tall (every)",
   [21251] = "どの\tどの\tany",
-  [21252] = "どの\tどの\tany (no)",
   [21253] = "どの\tどの\tany (which)",
   [21254] = "どの\tどの\tany (whichever)",
   [21255] = "どの\tどの\teach",

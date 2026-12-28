@@ -537,7 +537,6 @@ WFJ.Data.add("gloss", {
   [77538] = "戻ってくる\tもどってくる\t(that you) have returned",
   [77539] = "戻ってくる\tもどってくる\t(you're) back",
   [77540] = "戻ってくる\tもどってくる\t(you've) returned",
-  [77541] = "戻ってくる\tもどってくる\t(you) have returned",
   [77542] = "戻ってくる\tもどってくる\tI see you have returned",
   [77543] = "戻ってくる\tもどってくる\tam back",
   [77544] = "戻ってくる\tもどってくる\tare back",

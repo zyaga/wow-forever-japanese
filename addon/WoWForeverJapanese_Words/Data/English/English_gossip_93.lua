@@ -10,6 +10,7 @@ WFJ.Data.add("english", {
   ["gossip:931ded5dbc315417"] = { text = "help=2 something=1" },
   ["gossip:932eae0d5bd22c4b"] = { text = "best=18 blessed=7 garments=2 her=4 herself=6 listen=17 needle=5 northeastern=21 so=11 tailors=1 teachings=16 think=8 visit=15 with=3 your=9" },
   ["gossip:933471fd27088b53"] = { text = "agent=4 cloth=7 donation=8 grateful=11 here=2 i=1 if=9 most=10 organization=6 our=5" },
+  ["gossip:933a9dd2f3248d64"] = { text = "no=1 yet=2" },
   ["gossip:933c45a1ea760e7e"] = { text = "unworthy=1" },
   ["gossip:93416206db46e535"] = { text = "master=2 quiet=1 see=4 speaking=3" },
   ["gossip:934a92695649c7eb"] = { text = "father=2 hungry=4 stew=5 uh=1" },

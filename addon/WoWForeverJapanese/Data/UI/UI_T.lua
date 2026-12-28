@@ -376,6 +376,7 @@ WFJ.Data.add("ui", {
   ["TRAINING_POINTS"] = { "訓練ポイント: %s", 0xb9b47f3b, "." },
   ["TRAINING_POINTS_ABBREV"] = { "訓練P %s", 0x98ecc2cc, "." },
   ["TRAINING_POINTS_TUTORIAL"] = { "ペットの忠誠度とレベルを上げると訓練ポイントを獲得できます。", 0xe31bdd93, "." },
+  ["TRANSFER_ABORT_TOO_MANY_INSTANCES"] = { "短時間に入場したインスタンスの数が多すぎます。", 0x04ecc182, "." },
   ["TRANSMOGRIFICATION"] = { "トランスモグ", 0x7e07cc01, "." },
   ["TRANSMOGRIFIED_ENCHANT"] = { "幻影: %s", 0x47a61515, "." },
   ["TRANSMOGRIFIED_HEADER"] = { "トランスモグ後の外見:", 0x9e7af087, "." },

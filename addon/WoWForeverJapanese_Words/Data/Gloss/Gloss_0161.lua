@@ -274,7 +274,6 @@ WFJ.Data.add("gloss", {
   [161271] = "少量\tしょうりょう\tsmall amount",
   [161272] = "少量\tしょうりょう\tsmall quantity",
   [161273] = "尖る\tとがる\tpointed (sharp)",
-  [161274] = "就かせる\tつかせる\tputs (眠りに就く: fall asleep)",
   [161275] = "尽きる\tつきる\truns out",
   [161276] = "尽くす\tつくす\tmay (he) do (最善を尽くす: do one's best)",
   [161277] = "尾を引く\tおをひく\ttrailing (streaks)",

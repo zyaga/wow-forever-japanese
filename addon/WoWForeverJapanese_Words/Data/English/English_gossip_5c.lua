@@ -42,6 +42,7 @@ WFJ.Data.add("english", {
   ["gossip:5ccdbd6c0b2c1ce5"] = { text = "looks=3 nervously=1" },
   ["gossip:5cd3c002cf9fd297"] = { text = "bah=1 here=2 my=3 power=4 rules=5" },
   ["gossip:5ce4538819d8d86c"] = { text = "fear=1 run=3" },
+  ["gossip:5ce68805dccc1e50"] = { text = "but=3 chat=8 eh=4 fine=11 speak=2" },
   ["gossip:5cf709170a13d657"] = { text = "brutally=24 gone=12 here=16 his=20 however=13 i=9 know=3 legion=22 mad=18 my=14 myself=4 priestess=5 remains=17 since=10 slain=25 spirit=15 spirits=15 though=6 thousands=26 undeath=21 unlike=8 world=11 you=7" },
   ["gossip:5cfe76ffb1aa78ad"] = { text = "brain=1 certain=2 discover=11 much=8 parts=3 removed=4 stimulated=5 subject=7" },
 })

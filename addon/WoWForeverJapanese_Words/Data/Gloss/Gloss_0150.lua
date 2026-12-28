@@ -718,7 +718,6 @@ WFJ.Data.add("gloss", {
   [150718] = "くれる\tくれる\t(waits) for no one",
   [150719] = "くれる\tくれる\tshall be given",
   [150720] = "ぐあ\tぐあ\tungh",
-  [150721] = "ぐあああっ\tぐあああっ\targgh",
   [150722] = "こいつ\tこいつ\tthese beasts (these guys)",
   [150723] = "こう\tこう\tlike this; these words",
   [150724] = "こうして\tこうして\tthus (in this way)",

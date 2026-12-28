@@ -46,7 +46,6 @@ WFJ.Data.add("gloss", {
   [132043] = "重い\tおもい\tterrible (grave)",
   [132044] = "重い\tおもい\tthick (heavy)",
   [132045] = "重い\tおもい\ttoo heavy",
-  [132046] = "重い\tおもい\tweighty (heavy)",
   [132047] = "重き\tおもき\tfocus (weight)",
   [132048] = "重くする\tおもくする\tadds to (makes heavier)",
   [132049] = "重くなる\tおもくなる\tbecomes heavier",
